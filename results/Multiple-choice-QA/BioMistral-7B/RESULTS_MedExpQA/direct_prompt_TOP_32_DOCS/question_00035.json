@@ -1,0 +1,17 @@
+{
+    "background": "A 66-year-old woman diagnosed with type 2 diabetes mellitus since three months ago. She has a BMI of 31 kg/m2 and presents poor glycemic control despite a program of non-pharmacological measures (healthy diet, exercise). Which of the following hypoglycemic drugs is associated with weight gain and should we avoid in this patient?:",
+    "option": "\nA. Metformin (biguanide) \nB. Pioglitazone (thiazolidinedione) \nC. Canagliflozin (sodium-glucose cotransporter 2 inhibitor- iSGLT2) \nD. Liraglutide (GLP-1 receptor agonist)\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: Endotext, Content: While lifestyle changes such as dietary modification and increased physical activity can be very effective in improving glycemic control, over the long-term most individuals with Type 2 diabetes (T2DM) will require medications to achieve and maintain glycemic control. The purpose of this chapter is to provide the healthcare practitioner with an overview of the existing oral and injectable (non-insulin) pharmacological options available for the treatment of patients with T2DM. Currently, there are ten classes of orally available pharmacological agents to treat T2DM: 1) sulfonylureas, 2) meglitinides, 3) metformin (a biguanide), 4) thiazolidinediones (TZDs), 5) alpha glucosidase inhibitors, 6) dipeptidyl peptidase IV (DPP-4) inhibitors, 7) bile acid sequestrants, 8) dopamine agonists, 9) sodium-glucose transport protein 2 (SGLT2) inhibitors and 10) oral glucagon like peptide 1 (GLP-1) receptor agonists."
+    ],
+    "response": {
+        "content": " <final_result>B. Pioglitazone (thiazolidinedione)</final_result> Pioglitazone is associated with weight gain and should be avoided in this patient.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

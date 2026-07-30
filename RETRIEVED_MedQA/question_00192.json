@@ -1,0 +1,1159 @@
+{
+    "question": "Please refer to the summary above to answer this question\nThe authors of the study have decided to conduct a follow-up analysis on their data. They decide to stratify their results by CD4+T-lymphocyte count at the time of diagnosis. Among patients with CD4+ cell counts below 200/mm3, cART adherence was a significant predictor of DLBCL risk (RR = 0.52, p = 0.01). However, among patients with CD4+ cell counts above 200/mm3, no relationship was found between DLBCL risk and cART adherence (RR = 0.96, p = 0.36). Which of the following explains for the difference observed between the two strata?\"",
+    "option": "\nA. Poor generalizability \nB. Stratified sampling \nC. Random error \nD. Effect modification",
+    "document": [
+        {
+            "id": "PMC10239023_13",
+            "title": "PMC10239023",
+            "content": "STATISTICAL ANALYSIS We performed two-tailed nonparametric tests to compare ranks between groups. We divided lymphocyte counts into thirds from the overall distribution of T cells and NK cells to evaluate the potential prognostic value of such numbers, according to measurements at study entry. To determine the association between the thirds of lymphocyte counts and a clinical condition associated with ICL, we performed Firth’s method of bias-reduced logistic-regression analysis14 using multiple outputation.15 To divide the distribution of lymphocyte counts into thirds, we used the cutoff points of 42 and 128 CD4+ T cells, 91 and 234 CD8+ T cells, and 120 and 167 NK cells per cubic millimeter; a predefined cutoff of 100 CD4+ T cells per cubic millimeter was used in a sensitivity analysis. Longitudinal linear mixed models were used to evaluate the trajectories of CD4+ and CD8+ T-cell counts.",
+            "score": 77.51337432861328
+        },
+        {
+            "id": "PMC4183458_12",
+            "title": "PMC4183458",
+            "content": "We used random-effects meta-regression with inverse variance weights to examine the relationship between median CD4 cell count and incidence of IRD, and to investigate the importance of the study setting (2008 World Bank country classification27) and type of publication (full article, letter, abstract). In some instances we converted median age to mean age using the method proposed by Hozo et al.30 Analyses were done in WinBUGS (version 1.4.3, Cambridge, UK) and Stata (version 10.0, College Station, TX, USA). Data are presented as percentage of patients developing IRD events, with 95% credibility intervals (CrI) for combined estimates from meta-analysis, and 95% confidence intervals (CI) for study-specific estimates, and as coefficients from meta-regression models, which can be interpreted as risk ratios. Results",
+            "score": 79.10569763183594
+        },
+        {
+            "id": "PMC4643831_33",
+            "title": "PMC4643831",
+            "content": "Our results will also complement the START trial results, when they become available, for the subset of trial participants in high-income countries.34 In preliminary analyses, the data and safety monitoring board of the START trial reported that initiation of treatment at a CD4 count less than 350 cells/mm3 substantially increased the incidence of death or serious disease when compared with immediate initiation in individuals with CD4 counts higher than 500 cells per μL at baseline. We also estimated an increased risk with deferral of cART (52% after 7 years), but of smaller magnitude, perhaps reflecting residual confounding, different populations and periods, or both. Our analysis also provides estimates for all-cause mortality over 7 year follow-up in high income countries. When full results of the START trial are released, we will be able to do a more formal comparison between a randomized and an observational study assessing the benefits of early initiation of cART, which will be",
+            "score": 82.49385070800781
+        },
+        {
+            "id": "PMC4369193_24",
+            "title": "PMC4369193",
+            "content": "For models restricted to the HIV+ participants, which did not include any three-way interactions, additional covariables included CD4+ and CD8+ T-cell counts, log10 plasma HIV RNA at the study visit closest to the date of the test, ever having had an AIDS-defining condition,12 and cumulative time on PI/NNRTI/NRTI, adjusted for adherence. Results",
+            "score": 82.62020874023438
+        },
+        {
+            "id": "PMC6529021_16",
+            "title": "PMC6529021",
+            "content": "The proportional hazard assumption was used to assess the assumption for independent variables fit in the model. Cox proportional hazard models were used to calculate the hazard of mortality with a 95% CI. We used both univariate and multiple Cox regression analyses for unadjusted and adjusted HRs. Sex, age, ethnicity, residence, CD4 cell count, WHO-classified clinical stage, and duration between diagnosis and ART initiation were adjusted for the analysis. A global test was used to assess the violation of assumptions with any variable in the adjusted model. Because of very low level of missing covariate data, we used listwise deletion.",
+            "score": 86.03506469726562
+        },
+        {
+            "id": "PMC4404633_6",
+            "title": "PMC4404633",
+            "content": "Results All models show that clinical monitoring delivers significant benefit compared to a hypothetical baseline scenario with no monitoring or switching. Regular CD4 cell count monitoring confers a benefit over clinical monitoring alone, at an incremental cost that makes it affordable in more settings than VLM, which is currently more expensive. VLM without CD4 every six to 12 months provides the greatest reductions in morbidity and mortality, but incurs a high cost per DALY averted, resulting in lost opportunities to generate health gains if implemented instead of increasing ART coverage or expanding ART eligibility. Interpretation",
+            "score": 89.43218231201172
+        },
+        {
+            "id": "PMC5825001_25",
+            "title": "PMC5825001",
+            "content": "Changes from baseline in CD4 cell count at week 48 were summarised with descriptive statistics. Difference in changes from baseline in CD4 cell count between treatment groups and the associated 95% CIs were calculated by analysis of variance models, including baseline HIV-1 RNA counts, race, and treatment group as fixed effects in the model. The safety analysis set included all randomly assigned patients who received at least one dose of study drugs. Safety data in the safety analysis set were analysed with descriptive statistics. Adverse events were coded with the Medical Dictionary for Regulatory Activities (MedDRA). The study was done according to protocol without significant deviations and is registered with ClinicalTrials. gov, number NCT01705574. Role of the funding source",
+            "score": 90.26652526855469
+        },
+        {
+            "id": "PMC2877592_19",
+            "title": "PMC2877592",
+            "content": "analyses considered each outcome measure separately. After unblinding of study randomization, an exploratory analysis also evaluated CD4 count decline to &lt;350 cells/mm3 among those with CD4 counts ≥350 cells/mm3 at study entry, to reflect recent changes in ART initiation guidelines.(28) Due to the impact of ART on CD4 decline and mortality, participants initiating ART (for any reason) were censored thereafter from the risk pool for any analyses using the death or CD4 endpoints.",
+            "score": 90.9263916015625
+        },
+        {
+            "id": "PMC4632202_19",
+            "title": "PMC4632202",
+            "content": "ART adherence was excluded from the final model. To reduce skewness, we used log10 and square root transformations of BMI and CD4 cell count, respectively. To better meet the assumptions of linearity in our adjusted models, we added quadratic terms of all continuous variables.",
+            "score": 90.94194030761719
+        },
+        {
+            "id": "PMC3657555_80",
+            "title": "PMC3657555",
+            "content": "† All multivariate models were adjusted for race and length of time receiving ART, in months; models 2, 3, and 4 were also adjusted for the CD4+ count (&lt;500 per cubic millimeter vs. ≥500 per cubic millimeter) at the time of initiation of ART, whereas model 1 was also adjusted for whether ART was initiated earlier (≤4 months after the EDI) versus later (&gt;4 months after the EDI). REFERENCES",
+            "score": 91.00257873535156
+        },
+        {
+            "id": "PMC4144040_20",
+            "title": "PMC4144040",
+            "content": "versus early treatment by prespecified sub groups (geographical region, sex, and baseline CD4 count [&lt;450 cells per μL vs ≥450 cells per μL]) using Cox proportional-hazards regression. We used Cox regression stratified by geographical region to examine factors associated with the hazard of primary outcome. One analysis only included pretreatment risk factors and a covariate for treatment group; a second analysis included a time-updated covariate for proximal CD4 cell count (the CD4 cell count measured closest to each observed event time) and, thus, did not include a treatment group covariate.11 All estimated effect sizes are given with 95% CIs.",
+            "score": 91.88746643066406
+        },
+        {
+            "id": "PMC4250825_52",
+            "title": "PMC4250825",
+            "content": "subjective and objective adherence measures and biological correlates of adherence. Since adherence influences CD4 count and VL, which in turn will affect morbidity and mortality, our belief in the robustness and relevance of a study result will increase with the number of distinct outcome measures demonstrating the same result. Conversely, within-study heterogeneity of findings across outcome measure will decrease our belief in study robustness and relevance.",
+            "score": 92.01034545898438
+        },
+        {
+            "id": "PMC10240372_26",
+            "title": "PMC10240372",
+            "content": "The primary efficacy differences between treatments on CD4 counts and inflammatory marker level were assessed through the t-test and analysis of covariance (ANCOVA) model. The ANCOVA model, including the baseline CD4 counts as the covariate, study group and center as fixed factors, generated the Least square means (LSMEANs) and relative 95% confidence interval (95% CI) in both FAS and PPS. Treatment centers with less than 10 enrolled patients were merged in this model. Cochran–Mantel–Haenszel (CMH) chi-square test was used to compare the effects on CD4 improvement and other categorical data across different treatments in both FAS and PPS. Missing values in primary efficacy analysis (i.e., CD4 counts and levels of inflammatory markers) were imputed with the last recorded data before the missing assessment. No imputation was performed in the secondary and exploratory analysis for missing values, differences between study groups were analyzed with unimputed data.",
+            "score": 92.33277893066406
+        },
+        {
+            "id": "PMC3610527_22",
+            "title": "PMC3610527",
+            "content": "We also estimated absolute risks for several CD4 thresholds. To do so, we fit a weighted model like the one described that also included product (interaction) terms between CD4 threshold for initiation and follow-up time (≤6, 7 to 12, 13 to 24, and &gt;24 months). The model's predicted values were then used to estimate the 5-year survival and 5-year AIDS-free survival curves from the first time the CD4 count decreased below 0.500 ×109 cells/L. A nonparametric bootstrap with 500 samples was used to compute 95% CIs for the survival estimates. All analyses were conducted with SAS, version 9.1.3 (SAS Institute, Cary, North Carolina). The institutional review board at Harvard School of Public Health approved our research. Role of the Funding Source This research was supported by the National Institutes of Health and the Medical Research Council. The funders had no role in the study design, data collection and analysis, or decision to publish or preparation of the manuscript. Results",
+            "score": 92.39348602294922
+        },
+        {
+            "id": "PMC3130543_73",
+            "title": "PMC3130543",
+            "content": "Table 5 Health indicators stratified by baseline CD4 cell count &lt;100 cells per μL 100–199 cells per μL ≥200 cells per μL Mortality rates (per 1000 person-years) Overall 21·4 (20·1–22·8) 13·4 (12·2–14·8) 7·0 (6·4–7·5) Between the ages 20 and 44 years 19·7 (18·1–21·3) 10·7 (9·4–12·2) 5·0 (4·5–5·6) Potential years of life lost before age 65 years (per 1000 person-years) 20–64 years 460·9 264·9 138·3 Life expectancy (years; adjusted) Exact age 20 years 32·4 (SE 1·09) 42·0 (SE 0·62) 50·4 (SE 0·41) Exact age 35 years 27·0 (SE 0·37) 30·4 (SE 0·45) 37·2 (SE 0·33) Percent surviving from 20 to 44 years 59·8% 80·6% 89·9% Mortality rates are deaths per 1000 person-years (95% CI). Contributors",
+            "score": 92.6945571899414
+        },
+        {
+            "id": "PMC4643831_18",
+            "title": "PMC4643831",
+            "content": "Statistical methods Our estimates need to be adjusted for the time-dependent confounders CD4 cell count, HIVRNA level and AIDS, as well as for confounders measured at baseline. Because standard statistical methods cannot appropriately adjust for time-dependent confounders affected by prior treatment 19,20, we applied the parametric g-formula to obtain adjusted estimates for each treatment strategy under the assumptions of no residual confounding, no measurement error, and no model misspecification21.",
+            "score": 93.41824340820312
+        },
+        {
+            "id": "PMC3534765_67",
+            "title": "PMC3534765",
+            "content": "Appendix Figure 1 Age distribution of study population, by year. Appendix Figure 2 Mortality rates per 1000 person-years, by CD4 cell count and age group. Table 1 Table Demographic Characteristics of NA-ACCORD Participants in U.S. Clinical Cohorts Compared With PLWH-US as of 31 December 2008*",
+            "score": 94.34417724609375
+        },
+        {
+            "id": "PMC7640524_6",
+            "title": "PMC7640524",
+            "content": "Primary outcome measures CD4 (cells/mm3) count and BP (mm Hg). Results Compared with the comparison facilities, patients receiving treatment in the pilot facilities had increased odds of controlling their CD4 count (OR=5.84, 95% CI 3.21–8.22) and BP (OR=1.22, 95% CI 1.04–2.14). Patients aged 50–59 (OR=6.12, 95% CI 2.14–7.21) and ≥60 (OR=7.59, 95% CI 4.75–11.82) years had increased odds of controlling their CD4 counts compared with those aged 18–29 years. Likewise, patients aged 40–49 (OR=5.73, 95% CI 1.98–8.43), 50–59 (OR=7.28, 95% CI 4.33–9.27) and ≥60 (OR=9.31, 95% CI 5.12–13.68) years had increased odds of controlling their BP. In contrast, men had decreased odds of controlling their CD4 count (OR=0.12, 95% CI 0.10–0.46) and BP (OR=0.21, 95% CI 0.19–0.47) than women. Conclusion The ICDM model had a small but significant effect on BP control, hence, the need to more effectively leverage the HIV programme for optimal BP control in the setting.",
+            "score": 94.35501098632812
+        },
+        {
+            "id": "PMC2922041_55",
+            "title": "PMC2922041",
+            "content": "p=1.0 0.0 (0.0, 15)3 p=1.0 CD4 ≥500 29 1592 1.82 (1.27–2.62) 0 21 0.00 (0.00–17.57) 0.0 (0.0, 10.29) p=1.0 0.0 (0.0, 15)3 p=1.0 1 All analyses adjusted for time since study enrollment and, for the overall analysis, CD4 count (as ≥ vs. &lt;200 cells/mm3).",
+            "score": 94.61520385742188
+        },
+        {
+            "id": "PMC5492888_38",
+            "title": "PMC5492888",
+            "content": "An imbalance of individuals with low CD4 cell counts across the monitoring strategies could also bias the results. Since individuals in our study are monitored frequently over follow-up, regardless of their CD4 cell count, the “threshold 200” strategy has a higher concentration of individuals with CD4 cell count&lt;200 cells/μl than the other strategies. However, the inverse-probability weights function to balance the distribution of baseline CD4 cell count across the strategies.",
+            "score": 94.63601684570312
+        },
+        {
+            "id": "PMC3610527_77",
+            "title": "PMC3610527",
+            "content": "Consider a nonblinded clinical trial in which therapy-naive persons with CD4 cell counts at or above 0.500 × 109 cells/L are randomly assigned to receive 1 of the following 2 regimens, defined by CD4 cell count threshold: Do not initiate cART when CD4 cell count is at or above 0.500 × 109 cells/L and initiate cART within 6 months after the recorded CD4 cell count first decreases below 0.500 × 109 cells/L (0.500 threshold), or do not initiate cART when CD4 cell count is at or above 0.350 × 109 cells/L and initiate cART within 6 months after the recorded CD4 cell count first decreases below 0.350 × 109 cells/L (0.350 threshold). To emulate such a trial by using observational data, we first determined whether each person's data were consistent with 1 or both thresholds. If the data were consistent with both thresholds, the data set was expanded to include an exact copy of the data for each threshold with which the data were consistent. Finally, copies in the expanded data set were",
+            "score": 94.69482421875
+        },
+        {
+            "id": "PMC3829692_20",
+            "title": "PMC3829692",
+            "content": "Change in CD4 count was assessed using a mixed-effects model including all patients with at least one CD4 measurement, from 4 months prior to study start date to 3 months after study end date. The mixed model included a random intercept and slope for each patient, with unstructured covariance matrix, and fixed effects for month, intervention, month and intervention interaction, and provider.",
+            "score": 95.10179138183594
+        },
+        {
+            "id": "PMC7640524_27",
+            "title": "PMC7640524",
+            "content": "Propensity score matching was done to balance the effects of age and chronic disease status that differed between the study groups.26 The binary outcome dependent variables (controlled (>350 cells/mm3) versus uncontrolled (≤350 cells/mm3) CD4 count and controlled (<140/90 mm Hg) versus uncontrolled (≥140/90 mm Hg) BP) were coded as 0 for ‘uncontrolled’ and 1 for ‘controlled’. A logistic Least Absolute Shrinkage and Selection Operator regression model was fit at a 5% significance level with all the covariates for each of the dependent variables to determine predictors of CD4 count and BP control adjusting for the study arms (clusters) where patients received treatment. A constant, lambda (λ), was specified as the regularisation parameter to adjust the amount of the coefficient shrinkage. We used cross-validation to select the best λ that minimised the cross-validation function (Bayes Information Criterion).",
+            "score": 95.2077407836914
+        },
+        {
+            "id": "PMC6352790_39",
+            "title": "PMC6352790",
+            "content": "which may look a little outdated at the time of the publication of the present study. However, extending the study without doing another vital status update would have introduced bias and it was not expected that doing another vital status update was likely to change the results. Moreover, to date, no other study has investigated this association, leaving our findings novel. As the data were based on a computerised medical record with no other ascertainment method, misclassification bias and underestimation of the prevalence of some comorbidities could not be excluded. Finally, using CD4 cell count up to 1 year after the study baseline could have led to immortal time bias. However, this period of ‘immortality’ is not expected to be different in the low CD4 cell count than in the high CD4 cell count. Moreover, the CD4 count is not expected to change sufficiently to induce a CD4 group change between the study baseline and the next months for most patients as most patients had a CD4 cell",
+            "score": 95.43988800048828
+        },
+        {
+            "id": "PMC10619097_26",
+            "title": "PMC10619097",
+            "content": "count at 500 cells/mm3 of blood, given a healthy immune system normally has a CD4 cell count of 500 cells per cubic millimetre of blood and above. The follow-up period (time variable) was analysed as a continuous variable due to the small sample size. Education level and marital status were excluded from the multivariate analysis due to missing data. Only factors with a p value<0.2 at bivariate analysis were considered for multivariate analysis. There was no collinearity or overdispersion. All statistical tests were two-sided, and factors were considered statistically significant when their p value was <0.05. The interaction was assessed using a likelihood ratio test to assess the significant difference between the reduced model (with only basic variables) and the full model (with both basic variables and their interaction terms). A factor was considered a confounder if it changed the IRR of the crude model by more than 10% and was included in the final model.",
+            "score": 95.4426040649414
+        },
+        {
+            "id": "PMC2994321_36",
+            "title": "PMC2994321",
+            "content": "(hazard ratio, 8.7; 95% CI, 3.5 to 21.6), whereas a higher baseline CD4+ cell count was associated with a decreased risk (hazard ratio per increase of 100 cells per cubic millimeter, 0.2; 95% CI, 0.1 to 0.4).",
+            "score": 96.12327575683594
+        },
+        {
+            "id": "PMC6639122_52",
+            "title": "PMC6639122",
+            "content": "Although we report both mortality results with and without adjusting for the CD4 count, there are limitations in both analyses since concentration of CD4 positivity is not truly a baseline measure in this study. For example, CD4 count is an important indicator of the HIV disease stage, and imbalances between treatment groups in baseline CD4 count could confound the treatment group association with mortality. However, because the CD4 test is part of the primary outcome of this trial and is measured after HIV screening, it could be argued that the treatment group assignment itself could affect CD4 test results, arguing against the inclusion of CD4 testing in the statistical model. Therefore, we chose to present both analyses, noting that both show a protective effect of the One4All group compared with the standard-of-care group, with the analysis not accounting for CD4 count of borderline significance.",
+            "score": 96.20533752441406
+        },
+        {
+            "id": "PMC4569751_21",
+            "title": "PMC4569751",
+            "content": "two study groups for changes in the CD4+ count from study entry through follow-up using longitudinal mixed models with random intercepts. Descriptive analyses (number and rate of primary end point) were performed for accumulated person-years within strata of specific, time-updated (latest) CD4+ counts during follow-up. Statistical analyses were performed with the use of SAS software, version 9.3 (SAS Institute). All P values are two-sided.",
+            "score": 96.26083374023438
+        },
+        {
+            "id": "PMC3829692_27",
+            "title": "PMC3829692",
+            "content": "CD4 count The mean number of available CD4 measurements between the two arms (4.0 and 3.9; p=0.42) was similar, as was time to first CD4 measurement (2.2 and 2.0 months, p=0.13) and last CD4 measurements (11.5 and 11.1 months, p=0.17), suggesting CD4 monitoring was similar in both arms. The number of CD4 measurements ranged from 0 to 12 in the intervention arm and 0 to 11 in the control arm. Twenty-nine patients (14 intervention and 15 control) did not have any CD4 counts during the study period. The 982 patients with at least one measurement were included in the primary analysis. Using a mixed-effects model, patients in the intervention had a mean CD4 count increase of 5.3 cells/mm3/month versus 3.2 cells/mm3/month (difference = 2.1 cells/mm3/month, 95% CI [0.1, 4.0], p=0.040). Mean CD4 cell count change per month for the patients of the twenty-seven providers with evaluable patients in both arms are shown in Figure 3. Event Rates",
+            "score": 96.39120483398438
+        },
+        {
+            "id": "PMC4777604_27",
+            "title": "PMC4777604",
+            "content": "We calculated means with SDs and medians with IQRs to summarise continuous variables, and frequencies, proportions, and 95% CIs to summarise categorical variables. We used the Kruskal-Wallis test to compare medians. We used logistic regression models to assess the effect of CDSS on detection of and action on immunological treatment failure. Six patient-level variables (age, sex, marital status, baseline CD4 cell count, WHO stage, and treatment regimen) and two centre-level variables (site type or level and duration of electronic health record use) were used as covariates to adjust for differences in case mix between intervention and control groups. We used generalised linear mixed models with random effects to analyse clustered data. Kaplan-Meier survival function plots and hazard ratios from the clustered Cox regression were used to measure statistical differences in the survival curves comparing time-to-event data and were expressed as a p value. Data were censored at the last",
+            "score": 96.43138122558594
+        },
+        {
+            "id": "PMC3523325_3",
+            "title": "PMC3523325",
+            "content": "sample with that in the general population with standardised mortality ratios, stratified by risk groups. They also estimated the difference in risk of death at high CD4 count strata compared with a stratum of 350–499 cells per μL.",
+            "score": 96.59037017822266
+        },
+        {
+            "id": "PMC11407197_16",
+            "title": "PMC11407197",
+            "content": "The sample size was calculated by using log-rank survival data analysis of the two-population proportion formula based on the following important assumptions: 95% confidence level, exposure to an unexposed ratio of 1:1, 80% power and 5% significance level. The minimum required sample size was estimated based on the following variables: CD4 counts or percentages, CPT, WHO clinical stages III and IV, and ART adherence according to a study conducted in North-West Ethiopia.12 However, the maximum calculated sample size was obtained by taking ART adherence as a predictor variable (on good ART adherence as an unexposed group denoted by q1 (0.86) and poor ART adherence as an exposed group denoted by q0 (0.75)). After adding 10% contingency for incomplete medical records (missing), the final sample size for this study was 460 (online supplemental table 1). The four selected hospitals providing ART services were included, and children less than 5 years of age on treatment were extracted from",
+            "score": 96.62452697753906
+        },
+        {
+            "id": "REACH a mixed-methods study to investigate the measurement, prediction and improvement of_72",
+            "title": "REACH a mixed-methods study to investigate the measurement, prediction and improvement of",
+            "content": "this approach will necessarily restrict analyses to those who had attended clinic for > 1 year, as individuals who die within the first 12 months of follow-up will not contribute any EIC values to the model and will therefore be excluded. In our primary analyses, we adjusted for the demographic factors of age, year, gender, mode of acquisition and ethnic group (all fixed covariates). This was followed by additional adjustment for receipt of ART as a binary time-updated covariate. We next adjusted for the latest CD4 count, as a continuous time-updated covariate and lagged by 12 months, to investigate whether or not any association seen was explained by the fact that those with the lowest EIC values already had lower CD4 counts at the time of measurement of EIC. Finally, we adjusted for the unlagged values of CD4 – this analysis explored whether or not any residual association between EIC and mortality was mediated by lower CD4 counts over the following 12 months. For analysis (ii), we",
+            "score": 89.37008666992188
+        },
+        {
+            "id": "Screening for HIV Systematic Review to Update the U.S. Preventive Services Task Force Reco_85",
+            "title": "Screening for HIV Systematic Review to Update the U.S. Preventive Services Task Force Reco",
+            "content": "regimens in patients with CD4 counts <0.200 × 10 cells/L. Evidence showing benefits of starting ART at higher CD4 counts was limited. Although a Swiss cohort study found starting ART at CD4 counts >0.350 × 10 cells/L associated with reduced risk of mortality and progression to AIDS compared with starting at counts <0.350 × 10 cells/L, three U.S. cohort studies found no difference in risk between starting ART at CD4 counts between 0.350 and 0.500 × 10 cells/L versus delaying until CD4 counts were between 0.200 and 0.350 × 10 cells/L. - Two good-quality randomized trials,published since the prior USPSTF and one subgroup analysis from another good-quality randomized trial evaluated effects of initiating ART at different CD4 count thresholds ( and ). Five observational studies (reported in six publications) that each combined data from 12 to 23 U.S., European, and Australian cohorts (∼9,000 to >60,000 participants; duration of followup, 1 to 5 years, with substantial overlap in the",
+            "score": 98.73020935058594
+        },
+        {
+            "id": "REACH a mixed-methods study to investigate the measurement, prediction and improvement of_73",
+            "title": "REACH a mixed-methods study to investigate the measurement, prediction and improvement of",
+            "content": "unlagged values of CD4 – this analysis explored whether or not any residual association between EIC and mortality was mediated by lower CD4 counts over the following 12 months. For analysis (ii), we calculated the EIC prior to ART in the subset of patients who initiated ART and who had been under follow-up at the clinic for at least 1 year prior to ART start (to ensure that the estimate of EIC was based on sufficient patient-months to provide a robust estimate). To explore the potential for confounding, patients were first stratified into six groups based on their pre-ART EIC. The groups (< 50%, 50–69.9%, 70–79.9%, 80–89.9%, 90–99.9% and 100%) were chosen primarily for ease of clinical interpretation and to ensure that each group was of sufficient size to permit robust analyses. Associations between the pre-ART EIC value and the various demographic and clinical factors at ART start were then identified. Next, Cox models considered the association between EIC (as a fixed baseline",
+            "score": 101.12457275390625
+        },
+        {
+            "id": "REACH a mixed-methods study to investigate the measurement, prediction and improvement of_131",
+            "title": "REACH a mixed-methods study to investigate the measurement, prediction and improvement of",
+            "content": "the estimate towards 1, suggesting that in addition to poorer CD4 counts at the time of EIC assessment, those with lower EIC values also had lower CD4 counts over the subsequent 12-month period. Next we explored EIC before starting ART among patients who started ART. includes the characteristics of these 8730 individuals at the time that they started ART, with showing associations between their pre-ART EIC and these characteristics. These data indicate that males are more likely than females to have spent a greater proportion of time in care before starting ART. The same was true for patients who acquired HIV through sex between men, were of white ethnicity, had a higher median CD4 count at start of ART and who started on a NNRTI regimen. We examined the association between the proportion of time in care before starting ART and mortality after starting ART. shows the association between pre-ART EIC and post-ART mortality, after adjusting for fixed covariates (age, gender, mode of",
+            "score": 110.69883728027344
+        },
+        {
+            "id": "REACH a mixed-methods study to investigate the measurement, prediction and improvement of_128",
+            "title": "REACH a mixed-methods study to investigate the measurement, prediction and improvement of",
+            "content": "various demographic and clinical factors, as well as the results of univariable and multivariable regression models. In univariable analysis, EIC was higher in men, in those aged > 45 years, in those of white ethnicity, in those who acquired HIV through sex between men, in those with higher nadir and current CD4 counts, in later calendar years and in those who had only recently (within the last year) between first seen at the clinic. After adjustment for other factors in the model, most of these associations were unchanged with four main exceptions. First, there was no strong association between gender and EIC after controlling for the other factors. Second, although current use of ART did not appear to be associated with EIC in unadjusted analysis, after adjustment it became apparent that those currently on ART had higher levels of engagement. Third, a lower rate of EIC among those of black African origin was attenuated (and became non-significant) after adjustment, with lower rates",
+            "score": 113.46612548828125
+        },
+        {
+            "id": "Screening for HIV Systematic Review to Update the U.S. Preventive Services Task Force Reco_90",
+            "title": "Screening for HIV Systematic Review to Update the U.S. Preventive Services Task Force Reco",
+            "content": "initiation of ART at CD4 counts of 0.350 to 0.500 × 10 cells/L associated with decreased risk of death compared with deferred treatment within these thresholds after an average of 3 years of followup (adjusted RR, 0.61 [95% CI, 0.46 to 0.83]). Initiation of ART at CD4 counts >0.350 × 10 cells/L was also associated with decreased risk of the combined outcome of AIDS-defining events or death compared with deferred or no initiation of ART in two studies.,One other study found a reduction in risk that was not statistically significant. Studies on initiation of ART at CD4 counts >0.500 × 10 cells/L were less consistent. NA-ACCORD found initiation of ART at CD4 counts >0.500 × 10 cells/L associated with decreased mortality compared with deferred therapy (adjusted RR, 0.54 [95% CI, 0.35 to 0.83]), and HIV-CAUSAL found decreased mortality risk that was not statistically significant after 3 years (adjusted HR, 0.77 [95% CI, 0.58 to 1.0]). Another analysis from HIV-CAUSAL that directly compared",
+            "score": 116.84434509277344
+        },
+        {
+            "id": "Screening for HIV Systematic Review to Update the U.S. Preventive Services Task Force Reco_86",
+            "title": "Screening for HIV Systematic Review to Update the U.S. Preventive Services Task Force Reco",
+            "content": "in six publications) that each combined data from 12 to 23 U.S., European, and Australian cohorts (∼9,000 to >60,000 participants; duration of followup, 1 to 5 years, with substantial overlap in the cohorts included in the studies) also evaluated effects of starting ART at different CD4 count thresholds -. All studies were rated fair-quality. None reported blinding of outcome assessors or those analyzing data, and attrition rates were often not reported or unclear. Although all studies adjusted for important confounders in their analyses, most provided insufficient information to determine baseline comparability of patients started and not started on ART in different CD4 count strata. Three randomized, controlled trials found delayed initiation of ART associated with increased risk of the combined outcome of death or AIDS-related events. A retrospective subgroup analysis of patients (n=477) in the Strategies for Management of Antiretroviral Therapy (SMART) randomized trial who were",
+            "score": 116.91261291503906
+        },
+        {
+            "id": "REACH a mixed-methods study to investigate the measurement, prediction and improvement of_293",
+            "title": "REACH a mixed-methods study to investigate the measurement, prediction and improvement of",
+            "content": "CD4 counts at the time of starting treatment but have poorer CD4 count and viral load responses after starting treatment. Our analysis indicated that higher EIC is associated with improved clinical outcomes, even when looking at least 1 year into the future and when we consider a subgroup of patients who are already in care and who start treatment, a group that we would think would be at relatively low risk of mortality. On the whole, clinical outcomes were largely explained by poorer CD4 count profiles in those with suboptimal EIC. Although this analysis is subject to the limitations of the EIC algorithm, as described earlier, it benefits from the advantages of using the extensive UK CHIC data set to explore the health costs of disengaging from HIV care. Although death and AIDS diagnoses occur infrequently in the population, we have found a strong association with disengaging from care. The analysis is also complicated by the fact that these negative outcomes are associated with high",
+            "score": 119.8295669555664
+        },
+        {
+            "id": "Screening for HIV Systematic Review to Update the U.S. Preventive Services Task Force Reco_89",
+            "title": "Screening for HIV Systematic Review to Update the U.S. Preventive Services Task Force Reco",
+            "content": "States. Four observational studies consistently found initiation of ART at CD4 counts between 0.350 and 0.500 × 10 cells/L associated with decreased risk of mortality compared with deferred or no ART.,- One other study found a reduction in risk that was not statistically significant. The largest study, the HIV Cohorts Analyzed Using Structural Approaches to Longitudinal Data (HIV-CAUSAL) (n=62,760 from 12 cohorts), found initiation of ART at CD4 counts of 0.350 to 0.500 × 10 cells/L associated with decreased risk of mortality compared with noninitiation within this CD4 count range after an average of 3.3 years of followup (adjusted HR, 0.55 [95% CI, 0.41 to 0.74]). Similarly, the North American AIDS Cohort Collaboration on Research and Design (NA-ACCORD) (n=17,517 from 22 cohorts) found initiation of ART at CD4 counts of 0.350 to 0.500 × 10 cells/L associated with decreased risk of death compared with deferred treatment within these thresholds after an average of 3 years of followup",
+            "score": 122.62437438964844
+        },
+        {
+            "id": "Screening for HIV Systematic Review to Update the U.S. Preventive Services Task Force Reco_91",
+            "title": "Screening for HIV Systematic Review to Update the U.S. Preventive Services Task Force Reco",
+            "content": "and HIV-CAUSAL found decreased mortality risk that was not statistically significant after 3 years (adjusted HR, 0.77 [95% CI, 0.58 to 1.0]). Another analysis from HIV-CAUSAL that directly compared initiation of ART at CD4 counts >0.500 × 10 cells/L versus initiation at counts >0.350 × 10 cells/L found no difference in mortality (HR, 0.99 [95% CI, 0.73 to 1.4]). Two other large cohort studies found initiation of ART at CD4 counts >0.500 × 10 cells/L associated with no difference in risk of mortality when compared with noninitiation after 5 years (adjusted HR, 1.0 [95% CI, 0.49 to 2.1]) or when compared with slightly delayed initiation after 3 years (adjusted HR, 0.93 [95% CI, 0.60 to 1.4] for starting at CD4 counts of 0.451 to 0.550 versus 0.351 to 0.450 × 10 cells/L). In all four studies, absolute mortality rates were low in patients with CD4 counts >0.500 × 10 cells/L (range, 2% to 5%). Results were also mixed for the combined outcome of mortality plus AIDS-defining events, which",
+            "score": 124.43773651123047
+        },
+        {
+            "id": "REACH a mixed-methods study to investigate the measurement, prediction and improvement of_133",
+            "title": "REACH a mixed-methods study to investigate the measurement, prediction and improvement of",
+            "content": "patients under follow-up declined over time in each EIC group, mainly due to the censoring date in the analysis of the UK CHIC data, but this may also be due to differential survival between groups. and show the trends over time in mean CD4 count and viral load tests per person per quarter since starting ART, stratified by pre-ART EIC group (< 50%, 50–69.9%, 70–79.9%, 80–89.9%, 90–99.9% and 100%). Figures for the other tests are in . Note that separate unit costs were applied for cholesterol, high-density lipoprotein, low-density lipoprotein and triglycerides, but for simplicity we present a figure for all lipid tests combined (defined as when the patient had one or more of these tests on the same day). Trends are similar for the other types of test. Several themes emerge, and for most types of test the pattern is the same: Across all tests and pre-ART EIC groups the number of tests per patient is highest in the first quarter and then declines thereafter, levelling out by quarters 9",
+            "score": 125.37747192382812
+        },
+        {
+            "id": "Observational Evidence and Strength of Evidence Domains_99",
+            "title": "Observational Evidence and Strength of Evidence Domains",
+            "content": "is ‘HIV diagnosed’, they have a probability of either receiving ART or not receiving ART; in both regimes, patients who are diagnosed as being HIV-positive receive ART, in line with HIV best-practice guidelines, whereby all patients start ART following diagnosis, regardless of CD4 count. Diagnosed and undiagnosed HIV patients have a 3-month probability per cycle of either HIV-related causes or death from other causes; HIV-negative patients have a risk of death from other causes only. This was taken from Office for National Statistics’ (ONS) life tables. In the primary analysis, the SSK screening tool was only offered at one time point (baseline). A secondary analysis evaluated offering SSK screening tools at multiple time points (annually). Our model assessed two HIV screening tools: (1) SSKs and current practice, and (2) current practice only. patients with undiagnosed HIV who are diagnosed as being HIV-positive after using the screening tool (dependent on the sensitivity of the",
+            "score": 125.91619110107422
+        },
+        {
+            "id": "Glofitamab (Columvi)_132",
+            "title": "Glofitamab (Columvi)",
+            "content": "or output the SSCP matrix, which can then be used to perform the distributed analysis. In practice, distributed linear regression analysis and the pooled-individual-level data analysis follow similar steps but the former requires more data processing (specifically, the creation of SSCP matrix) to occur at the participating sites. When we repeated analyses in this way, the results were identical between the 2 analytic approaches, with a maximum difference in any of the parameter estimates and SEs being 2.5886×10 . The results from the remaining 11 models were also identical between the two analytic approaches. Across all 12 models, the maximum difference in any of the values was 4.4833×10 . displays the organizational structure of a typical multi-center study. The analysis center (shown in dark green circle) receives an analytic dataset from each participating site (shown in light green circle) and performs the statistical analysis. This figure shows how participating sites share their",
+            "score": 125.98526000976562
+        },
+        {
+            "id": "REACH a mixed-methods study to investigate the measurement, prediction and improvement of_16",
+            "title": "REACH a mixed-methods study to investigate the measurement, prediction and improvement of",
+            "content": "2003 to 2005 ( = 6747) and from 2006 to 2008 ( = 5615). We compared the interpretability and statistical fit of the models for each of the three diagnosis periods, for one to five trajectories. The best model for all three diagnosis groups included four trajectories. As this analysis resulted in three different models (one for each of the 3-year diagnosis periods) and the interpretation of the trajectories was not clear, we used the proportion of time in care as a more straightforward and flexible measure of engagement for further analyses. Our exploration of associations with the EIC measure included 44,432 patients, contributing 3,021,224 months of follow-up. Univariable analysis indicated that EIC was higher in later calendar years and for those who were men, aged > 45 years, of white ethnicity, who acquired HIV through sex between men, had higher nadir and current cluster of differentiation 4 (CD4) counts and had been recently first seen at the clinic. In multivariable analysis,",
+            "score": 126.22241973876953
+        },
+        {
+            "id": "REACH a mixed-methods study to investigate the measurement, prediction and improvement of_290",
+            "title": "REACH a mixed-methods study to investigate the measurement, prediction and improvement of",
+            "content": "PLWH were increasingly likely to disengage from care the longer they had been diagnosed, this pattern was not found in the analysis of UK CHIC data. There are many advantages to using cohort data, such as the associated years of follow-up, statistical power and representative patient populations. We have included a description of the limitations of using cohort data above. In addition, our analysis of predictive factors was restricted to the limited number of background factors available in the UK CHIC data set to predict disengagement from care. Our survey provided a much richer source of data for this purpose and its advantages and limitations will be discussed below under and . Our study furthermore benefits from using multiple data sources and the triangulation of our findings. We examined the association between EIC and mortality, adjusting for CD4 count to see if differences were being mediated by differences in CD4 count profiles. There were 2279 deaths in the cohort and the",
+            "score": 126.2757797241211
+        },
+        {
+            "id": "REACH a mixed-methods study to investigate the measurement, prediction and improvement of_291",
+            "title": "REACH a mixed-methods study to investigate the measurement, prediction and improvement of",
+            "content": "the association between EIC and mortality, adjusting for CD4 count to see if differences were being mediated by differences in CD4 count profiles. There were 2279 deaths in the cohort and the analysis showed that each 10% increment in EIC was associated with a 9% reduction in the risk of mortality. This remained fairly constant when we adjusted for fixed covariates but, importantly, when we adjusted for the CD4 count at the time and over follow-up, the association was attenuated completely to 1. The results were consistent when we included AIDS or death as the outcome measure, suggesting that patients with poor EIC tended to experience poorer outcomes because their CD4 counts were generally lower. Next we restricted the analysis to patients who had started ART. The analysis showed that around 40% were engaged in care for 90–100% of the time. As the proportion of EIC increased, more MSM and people of white ethnicity were represented among these groups. As we would expect, patients with",
+            "score": 126.60215759277344
+        },
+        {
+            "id": "StatPearls_60533",
+            "title": "StatPearls",
+            "content": "for Disease Control and Prevention (CDC) in the definition of AIDS. This clinical-stage indicates high susceptibility to opportunistic infections. The normal CD4 count range is between 500 and 1400 cells/microliters., taking into consideration laboratory variations. There is significant intraindividual variability in CD4 count measurement. In a pre-ART (antiretroviral therapy) study, researchers found the intraindividual coefficient variation in 1020 untreated HIV patients to be at 25% on average. This variability was found even in healthy adult subjects. Several factors contribute to this variability. Any factors that lead to an increase or decrease in WBC count may cause changes to the measured absolute CD4 count. These factors include infection, medications, or other chronic conditions. Leukocytosis may increase the absolute CD4 count, while leukopenia may result in a decreased count. Patients with a history of splenectomy tend to have higher absolute CD4 cell counts, while",
+            "score": 127.648681640625
+        },
+        {
+            "id": "REACH a mixed-methods study to investigate the measurement, prediction and improvement of_282",
+            "title": "REACH a mixed-methods study to investigate the measurement, prediction and improvement of",
+            "content": "to analyse patterns of engagement over time and to examine associations between predictive variables and the proportion of months that patients are in care following diagnosis. The EIC algorithm was developed from interviews with clinicians, who indicated that the timing between appointments is dependent on a range of factors. We used 6 months as the maximum time between routine visits in the algorithm, as described by physicians and in accordance with the UK guidelines for routine monitoring at the time. However, the EIC algorithm can be adapted to changing guidelines and to local clinic policies on how often to see patients. For example, guidelines in the UK now recommend starting ART irrespective of CD4 count, and this can be incorporated into the EIC algorithm when applied to future cohort data. Any algorithm is clearly only an approximation to a far more complex clinical process and it is difficult in an observational cohort setting to incorporate other factors, such as social",
+            "score": 128.16500854492188
+        },
+        {
+            "id": "Persistence Good Living_505",
+            "title": "Persistence Good Living",
+            "content": "CD4+states using a statistical simulation approach. This approach allowed it to simulate the clinical trajectory of a population of patients over the course of 48 weeks. The resulting population was used to estimate monthly transition probabilities. This approach is not typical in pharmacoeconomic analyses, and was conducted external to the model file. The simulation was thus a nontransparent approach to estimating the primary driver of survival in both arms. In addition to the uncertainty contributed by the sponsor’s chosen method, the values of baseline CD4+and change in CD4+cell count that are used as inputs into the simulation are highly uncertain, with standard deviations that are comparable in size to the estimated mean CD4+values. Given the central role that changes in CD4+counts play in the estimation of survival, the cumulative uncertainty contributed by the nontransparent methodology and the high level of variance in the underlying data adds considerable uncertainty to the",
+            "score": 128.46609497070312
+        },
+        {
+            "id": "Screening for HIV Systematic Review to Update the U.S. Preventive Services Task Force Reco_115",
+            "title": "Screening for HIV Systematic Review to Update the U.S. Preventive Services Task Force Reco",
+            "content": "that about 54 percent of patients presented for initial HIV care with CD4 counts <0.350 × 10 cells/L, and about 75 percent were diagnosed with CD4 counts <0.500 × 10 cells/L, suggesting that a large proportion of patients identified by screening could directly benefit from immediate initiation of ART. Additional research confirms previous findings of a small but statistically significant increase in risk of long-term cardiovascular harms primarily associated with use of protease inhibitors. -,Such long-term cardiovascular harms are an important consideration when initiating ART or selecting specific regimens, since patients will typically continue ART indefinitely. In the DAD study, the overall rate of myocardial infarction (fatal or nonfatal) after 5.8 years was 3.2 per 1,000 person-years (5.8 years median followup), with an increase in risk associated with protease inhibitors of about 10 percent per year of exposure, for an absolute increase of about 0.3 myocardial infarctions per",
+            "score": 128.67230224609375
+        },
+        {
+            "id": "StatPearls_93227",
+            "title": "StatPearls",
+            "content": "be considered by the treating clinician in managing treatment-experienced patients. In patients who had a baseline CD4+ count of 250 cells/mm or less at diagnosis or immunological failure while on antiretroviral treatment but then subsequently recovered a CD4+ count at or above 500 cells/mm,immunological recovery constitutes only a minority of all patients on effective antiretroviral treatment. The reasons are often multifactorial, including adherence, baseline CD4+ count at diagnosis, the age and sex of the patient, the type of initial antiretroviral agents initiated at diagnosis and any delays, and the patient's baseline functional status. When immunological recovery does occur, the timeline is typically over many months or years but depends on multiple factors, including the class of antiretroviral therapy, the baseline functional status of the patient, and treatment adherence. Conversely, inadequate immunological responses are associated with an increased risk of serious non-AIDS",
+            "score": 129.9801788330078
+        },
+        {
+            "id": "StatPearls_60531",
+            "title": "StatPearls",
+            "content": "multiplying this percentage with the total measured white blood cell (WBC) count. The absolute CD4 count usually corresponds to the CD4 percentages. A CD4 percentage of greater than 29% corresponds to an absolute count of more than 500 cells/microliters, 14% to 28% corresponds to an absolute count between 200 and 500 cells/microliters, and less than 14% corresponds to an absolute count of fewer than 200 cells/microliters. It is, however, important to note that an increase in WBC will cause an increase in the absolute CD4 count while the CD4 percentage remains the same. CD4 count measurements may also have inter-assay or inter-laboratory variability. CD4 count monitoring primarily serves to assess when to initiate prophylaxis against several opportunistic infections. While it is useful in monitoring response to ART, CD4 count is, by itself, insufficient in evaluating response to therapy. Viral load monitoring remains the most reliable indicator of treatment response. The CD4 count is",
+            "score": 130.2997283935547
+        },
+        {
+            "id": "Glofitamab (Columvi)_131",
+            "title": "Glofitamab (Columvi)",
+            "content": "standard multivariable-adjusted regression analysis in a multi-center study using only summary-level information from each data-contributing site. It performs the same numeric algorithm as standard individual-level regression analysis and therefore produces the same results. For continuous outcomes, we can employ distributed linear regression to generate a total sum of squares and cross products (SSCP) matrix for the intercept, dependent variable (ie, outcome), and independent variables (ie, treatment and covariates) at each data-contributing site. Once this summary-level information is provided to the analysis center, it can be used to produce the parameter estimates and SEs (or 95% CIs). Some standard statistical software procedures, including PROC REG in SAS (SAS Institute), can input or output the SSCP matrix, which can then be used to perform the distributed analysis. In practice, distributed linear regression analysis and the pooled-individual-level data analysis follow similar",
+            "score": 130.783203125
+        },
+        {
+            "id": "REACH a mixed-methods study to investigate the measurement, prediction and improvement of_63",
+            "title": "REACH a mixed-methods study to investigate the measurement, prediction and improvement of",
+            "content": "or out of care (where it occurs after the time of the next expected care episode) accordingly. This example begins in July 2005 when the patient was not pregnant, not recently diagnosed, did not have an AIDS diagnosis and was not on ART. Because she was not on ART, we are interested in her CD4 count – which was < 350 cells/mm and which had dropped (although that is not shown here), so we expect to see her again within 2 months. However, she did not reattend until 6 months later. Thus, July and August are defined as being in care (blue shading), but September to December are out of care (green shading). At the visit in January 2006, her CD4 count had continued to drop, so we expect to see her again within 2 months. She reattended in March 2006 so January and February are defined as being in care. In March 2006 she started ART, so we expect to see her within 2 months and she comes back within a month, remaining in care. We then applied the EIC algorithm to the group-based trajectory",
+            "score": 130.9854736328125
+        },
+        {
+            "id": "REACH a mixed-methods study to investigate the measurement, prediction and improvement of_292",
+            "title": "REACH a mixed-methods study to investigate the measurement, prediction and improvement of",
+            "content": "40% were engaged in care for 90–100% of the time. As the proportion of EIC increased, more MSM and people of white ethnicity were represented among these groups. As we would expect, patients with higher engagement had a higher CD4 count on average and, as a reflection, were more likely to start a non-nucleoside as opposed to a PI. The association with mortality was equally strong for this group, even though they were on treatment, with a very strong association between EIC before starting treatment and mortality after starting treatment. This was affected only minimally by adjustment for fixed covariates, but when we controlled for the CD4 count and viral load, the effect moved towards 1 and became non-significant. This confirmed that people with poor EIC generally not only have lower CD4 counts at the time of starting treatment but have poorer CD4 count and viral load responses after starting treatment. Our analysis indicated that higher EIC is associated with improved clinical",
+            "score": 132.21580505371094
+        },
+        {
+            "id": "Ciltacabtagene Autoleucel (Carvykti)_304",
+            "title": "Ciltacabtagene Autoleucel (Carvykti)",
+            "content": "covariate was used to estimate the treatment effect in terms of the OR (95% CI). For PFS and OS analyses, a stratified Cox proportional hazards model using treatment indicator as the only covariate was used to estimate the HR (95% CI). For comparison of ORR using the weighted approaches, a weighted logistic regression model was employed that contained only a treatment group indicator to estimate the treatment effect in terms of the OR (95% CI) using a robust variance estimator. Weighted Kaplan-Meier estimates were used to describe the distributions of PFS and OS. A weighted Cox proportional hazards model using the ATT approach was applied to estimate the HR with 95% Wald-type CI using a robust sandwich variance estimator. Prior to matching, there were notable imbalances in baseline characteristics between the CARTITUDE-1 and MAMMOTH cohorts. Compared with patients from the MAMMOTH (N = 190) study, the ITT population of the CARTITUDE-1 trial (N = 113) included: a lower proportion of",
+            "score": 132.31649780273438
+        },
+        {
+            "id": "Screening for HIV Systematic Review to Update the U.S. Preventive Services Task Force Reco_84",
+            "title": "Screening for HIV Systematic Review to Update the U.S. Preventive Services Task Force Reco",
+            "content": "data from 12 to 23 cohorts also consistently found initiation of ART at CD4 counts between 0.350 and 0.500 × 10 cells/L associated with decreased risk of mortality, or a trend toward decreased risk, compared with deferred or no ART. Four studies evaluating initiation of ART at CD4 counts >0.500 × 10 cells/L were inconsistent, with one study showing beneficial effects on clinical outcomes and three studies finding no clear benefit. Two studies reported inconsistent results for the association between viral load at the time of initiation of ART and subsequent mortality. The prior USPSTF review included good-quality randomized, controlled trials - and observational studies,- that consistently found ART associated with decreased risk of AIDS events and mortality compared with placebo or less-intensive regimens in patients with CD4 counts <0.200 × 10 cells/L. Evidence showing benefits of starting ART at higher CD4 counts was limited. Although a Swiss cohort study found starting ART at CD4",
+            "score": 132.44032287597656
+        },
+        {
+            "id": "REACH a mixed-methods study to investigate the measurement, prediction and improvement of_206",
+            "title": "REACH a mixed-methods study to investigate the measurement, prediction and improvement of",
+            "content": "not be so good, then I will decide not to go because I don’t want to be stressed twice by the doctor asking me what’s happening, why haven’t you been taking your medicine . . . once I start feeling a bit better, then they will find me three months later, you know, with my CD4 count back on track. I haven’t taken my meds for about a month I can’t go. It’s like going into school on Monday morning when you haven’t done your homework, just like, ah no I’ll phone in sick I won’t go to school on Monday and then I’ll do my homework and it’ll all be fine by the time I go back in on Tuesday. The vast majority of the RAs talked very warmly about how comfortable they felt at the HIV clinic and the friendliness of the staff, and patients, in general, valued getting to know staff and feeling familiar with the clinic. On the whole, patients tended to stick to the clinic with which they were familiar: . . . there is a sense almost of community there, I guess, because you are familiar with some other",
+            "score": 133.63351440429688
+        },
+        {
+            "id": "Clinical Review Report Eliglustat (Cerdelga)_93",
+            "title": "Clinical Review Report Eliglustat (Cerdelga)",
+            "content": "initial sample sizes in these groups were small (mild, N = 22; moderate, N = 53; marked, N = 58). Both the initial sample size and the extent of missing data could potentially affect the reliability of the transition probabilities estimates. The authors used t-tests and simple linear regression to explore correlations between variables, with no adjustment for confounders. For example, 59% of patients were diagnosed before 1991 (when ERT became available) and these patients were more likely to have a splenectomy, to have higher DS3 scores at baseline, and to have more bone events. Data from patients diagnosed before ERT may be less generalizable to those diagnosed and treated now. Given the small sample size, it would not have been possible to adjust for many variables in the analysis; however, there were some important confounders present. As there was no attempt to explore these potential confounders, it is difficult to interpret the results. Another issue with external validity",
+            "score": 133.70799255371094
+        },
+        {
+            "id": "Health, United States, 2015_328",
+            "title": "Health, United States, 2015",
+            "content": "more. No AIDS-defining condition and either a CD4 count of 200–499 cells/μL or a CD4 percentage of total lymphocytes of 14%–28%. Documentation of an AIDS-defining condition, or either a CD4 count of less than 200 cells/μL or a CD4 percentage of total lymphocytes of less than 14%. Documentation of an AIDS-defining condition supersedes a CD4 count or percentage that would not by itself be the basis for a stage 3 (AIDS) classification. No reported information on AIDS-defining conditions and no information available on CD4 count or percentage (see MMWR 2008;57(RR–10):1–8). The 2014 case definition was used to classify cases diagnosed beginning in 2014, and is similar to the 2008 case definition except for the following: (a) inclusion of criteria for stage 0, (b) inclusion of CD4 testing criteria for stage 3 in children, and (c) changes in cutoffs for CD4 percentages of total lymphocytes used for classifications of stages 1 and 2 in persons aged 6 years and over. The 2014 case definition",
+            "score": 133.82164001464844
+        },
+        {
+            "id": "Persistence Good Living_385",
+            "title": "Persistence Good Living",
+            "content": "significance tests were planned. CD4+ counts were performed using flow cytometry, and these assays were conducted at screening, day 1, day 8, and weeks 4, 8, 12, 16, 24, 36, 48 and every 12 weeks thereafter throughout the OL phase, or within 5 days of early termination. The FAHI was reported as a secondary patient-reported outcome in the OL phase, with data collected at baseline and every 12 weeks thereafter. The recall period was not reported. No formal comparisons were planned, as there was no comparator in the OL phase. FAHI consists of 47 items, grouped into 5 subscales: physical well-being, global/functional well-being, emotional well-being/living with HIV, social well-being, and cognitive function. A scale of 0 (not at all) to 4 (very much) is used to score 44 of the items, and a total score is calculated from the subscales. Higher scores are associated with better quality of life. In treatment-experienced patients with HIV, based on EQ-5D index, the minimally important",
+            "score": 133.95794677734375
+        },
+        {
+            "id": "Methods to Apply Results from Randomized Trials to Patients in Clinical Practice_43",
+            "title": "Methods to Apply Results from Randomized Trials to Patients in Clinical Practice",
+            "content": "two linear regression models (one for each treatment arm) for the mean of the outcome among randomized individuals. Baseline covariate information is summarized in ; all models used the baseline covariates listed in the table as main effects (baseline platelets, age, sex, treatment history, race/ethnicity, baseline white blood cell count, history of using needles or recreational drugs, transfusion history, body mass index, creatinine, and smoking). We built separate outcome models in each treatment group to allow for heterogeneity of the treatment effect over all baseline covariates included in the models. We obtained confidence intervals for the potential outcome mean under each treatment using the robust (“sandwich”) variance, accounting for the estimation of the parameters of the working models. We conducted all sensitivity analyses using the R package geex. Results were similar across estimators, suggesting that models were approximately correctly specified. The unadjusted",
+            "score": 134.02511596679688
+        },
+        {
+            "id": "NEJMcps2305278_0",
+            "title": "A Race to the Finish",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 196.1174774169922
+        },
+        {
+            "id": "NEJMcpc1916250_4",
+            "title": "Case 10-2020: An 83-Year-Old Man with Pancytopenia and Acute Renal Failure",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 210.619140625
+        },
+        {
+            "id": "NEJMcpc2312731_3",
+            "title": "Case 9-2024: An 84-Year-Old Man with a Fall",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 213.3772735595703
+        },
+        {
+            "id": "NEJMcpc2115846_17",
+            "title": "Case 9-2022: A 56-Year-Old Woman with Fever, Myalgias, Diarrhea, and Cough",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 215.54368591308594
+        },
+        {
+            "id": "NEJMcps2115778_25",
+            "title": "A Shear Decline 2",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 215.93161010742188
+        },
+        {
+            "id": "NEJMcpc2103458_15",
+            "title": "Case 26-2021: A 49-Year-Old Man with Relapsed Acute Myeloid Leukemia",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 217.22532653808594
+        },
+        {
+            "id": "NEJMcpc2309498_13",
+            "title": "Case 6-2024: A 21-Year-Old Man with Fatigue and Night Sweats",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 218.73330688476562
+        },
+        {
+            "id": "NEJMcps1610072_0",
+            "title": "Spiraling Out of Control",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 220.57730102539062
+        },
+        {
+            "id": "NEJMcps2305278_19",
+            "title": "A Race to the Finish",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 220.96487426757812
+        },
+        {
+            "id": "NEJMcpc1909626_16",
+            "title": "Case 27-2021: A 16-Year-Old Boy Seeking Human Immunodeficiency Virus Prophylaxis",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 221.1239013671875
+        },
+        {
+            "id": "NEJMcpc2309498_12",
+            "title": "Case 6-2024: A 21-Year-Old Man with Fatigue and Night Sweats",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 222.0424346923828
+        },
+        {
+            "id": "NEJMcpc1913473_2",
+            "title": "Case 3-2020: A 44-Year-Old Man with Weight Loss, Diarrhea, and Abdominal Pain",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 222.40167236328125
+        },
+        {
+            "id": "NEJMcpc2115846_13",
+            "title": "Case 9-2022: A 56-Year-Old Woman with Fever, Myalgias, Diarrhea, and Cough",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 224.70440673828125
+        },
+        {
+            "id": "NEJMcps2403674_19",
+            "title": "Avoiding Rash Decisions 2",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 226.5012969970703
+        },
+        {
+            "id": "NEJMcps1807619_0",
+            "title": "A Disturbing Decline 2",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 227.39346313476562
+        },
+        {
+            "id": "NEJMcps1613804_23",
+            "title": "Connecting the Dots",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 228.5597381591797
+        },
+        {
+            "id": "NEJMcps2400493_20",
+            "title": "Two Sides to the Story",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 229.4180908203125
+        },
+        {
+            "id": "NEJMcpc2115846_16",
+            "title": "Case 9-2022: A 56-Year-Old Woman with Fever, Myalgias, Diarrhea, and Cough",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 231.06814575195312
+        },
+        {
+            "id": "NEJMcpc2412515_10",
+            "title": "Case 7-2025: A 65-Year-Old Woman with Weakness, Back Pain, and Pancytopenia",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 231.2524871826172
+        },
+        {
+            "id": "NEJMcps1808400_0",
+            "title": "The Devil Is in the Details",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 231.36752319335938
+        },
+        {
+            "id": "NEJMcpc1909627_17",
+            "title": "Case 35-2019: A 66-Year-Old Man with Pancytopenia and Rash",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 232.1292724609375
+        },
+        {
+            "id": "NEJMcpc2115846_15",
+            "title": "Case 9-2022: A 56-Year-Old Woman with Fever, Myalgias, Diarrhea, and Cough",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 232.18017578125
+        },
+        {
+            "id": "NEJMcps1606750_0",
+            "title": "After the Party’s Over",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 233.28179931640625
+        },
+        {
+            "id": "NEJMcps1901669_11",
+            "title": "Missing the Target 2",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 233.5887908935547
+        },
+        {
+            "id": "NEJMcpc2309383_33",
+            "title": "Case 20-2024: A 73-Year-Old Man with Recurrent Fever and Liver Lesions",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 234.81918334960938
+        },
+        {
+            "id": "NEJMcpc2309498_10",
+            "title": "Case 6-2024: A 21-Year-Old Man with Fatigue and Night Sweats",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 235.6910858154297
+        },
+        {
+            "id": "NEJMcpc1909621_17",
+            "title": "Case 9-2020: A 64-Year-Old Man with Shortness of Breath, Cough, and Hypoxemia",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 239.66522216796875
+        },
+        {
+            "id": "NEJMcpc2211357_25",
+            "title": "Case 37-2022: A 55-Year-Old Man with Fatigue, Weight Loss, and Pulmonary Nodules",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 240.41253662109375
+        },
+        {
+            "id": "NEJMcpc1609309_23",
+            "title": "Case 30-2016: A 63-Year-Old Woman with Bipolar Disorder, Cancer, and Worsening Depression:",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 242.65037536621094
+        },
+        {
+            "id": "NEJMcps2115778_26",
+            "title": "A Shear Decline 2",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 243.01974487304688
+        },
+        {
+            "id": "NEJMcps2115778_27",
+            "title": "A Shear Decline 2",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 243.28305053710938
+        },
+        {
+            "id": "NEJMcps2403674_20",
+            "title": "Avoiding Rash Decisions 2",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 244.66807556152344
+        },
+        {
+            "id": "NCT00757783_53",
+            "title": "Changes in Triglyceride and Other Lipids (Levels of Fats Found in Blood) When Taking Daruna",
+            "content": "mg once daily for 48 weeks;100 mg capsule or tablet once daily for 48 weeks. Denoms includes Units is Participants. Counts includes Group id is OG000. Value is 34, Group id is OG001. Value is 31. Classes includes Title is Baseline (n=34,31). Categories includes Measurements includes Group id is OG000. Value is 5.016. Spread is 0.7846, Group id is OG001. Value is 4.562. Spread is 0.6535, Title is Change at Week 12 (n=32,30). Categories includes Measurements includes Group id is OG000. Value is -2.955. Spread is 0.8081, Group id is OG001. Value is -2.605. Spread is 0.7035, Title is Change at Week 48 (n=29,24). Categories includes Measurements includes Group id is OG000. Value is -3.269. Spread is 0.8304, Group id is OG001. Value is -2.902. Spread is 0.6620, Type is SECONDARY. Title is Change From Baseline in CD4 Cell Count at Week 12 and 48, Observed Values. Description is Participants' Cluster of Differentiation (CD) 4 Cell Count were at baseline and the change values at Week 12 and 48",
+            "score": 103.39081573486328
+        },
+        {
+            "id": "NCT02809053_82",
+            "title": "A Randomized, Double-blind, Multi-center, Multi-national Trial to Evaluate the Efficacy, Sa",
+            "content": "56. Categories includes Measurements includes Group id is OG000. Value is -144.2. Spread is 122.09, Group id is OG001. Value is -160.1. Spread is 134.09, Title is Week 20 Mean Change from Baseline. Denoms includes Units is Participants. Counts includes Group id is OG000. Value is 61, Group id is OG001. Value is 58. Categories includes Measurements includes Group id is OG000. Value is -140.8. Spread is 117.98, Group id is OG001. Value is -159.5. Spread is 135.63, Title is Week 28 Mean Change from Baseline. Denoms includes Units is Participants. Counts includes Group id is OG000. Value is 60, Group id is OG001. Value is 58. Categories includes Measurements includes Group id is OG000. Value is -136.6. Spread is 122.80, Group id is OG001. Value is -148.2. Spread is 134.79, Type is OTHER_PRE_SPECIFIED. Title is Percent Change From Baseline CD19+ B-Lymphocyte Cluster of Differentiation 19 (CD-19+ B-Cell) Counts up to Week 28. Description is Pharmacodynamic Endpoint: percent change from",
+            "score": 111.05668640136719
+        },
+        {
+            "id": "NCT01370018_13",
+            "title": "Therapy to Elevate CD4 Counts in HIV-1 Disease",
+            "content": "measure is participants. Classes includes Title is United States. Categories includes Measurements includes Group id is BG000. Value is 4, Title is CD4 counts. Param type is MEAN. Dispersion type is STANDARD_DEVIATION. Unit of measure is cells/uL. Classes includes Categories includes Measurements includes Group id is BG000. Value is 294. Spread is 125, Title is CD8. Param type is MEAN. Dispersion type is STANDARD_DEVIATION. Unit of measure is cells/uL. Classes includes Categories includes Measurements includes Group id is BG000. Value is 829. Spread is 281, Title is CD4/CD8 Ratio. Param type is MEAN. Dispersion type is STANDARD_DEVIATION. Unit of measure is Ratio. Classes includes Categories includes Measurements includes Group id is BG000. Value is 0.40. Spread is 0.19, Title is active alpha-1 proteinase inhibitor. Param type is MEAN. Dispersion type is STANDARD_DEVIATION. Unit of measure is μM. Classes includes Categories includes Measurements includes Group id is BG000. Value is 8.",
+            "score": 113.24264526367188
+        },
+        {
+            "id": "NCT00641537_171",
+            "title": "CLARITY Extension Study",
+            "content": "Value is 0, Type is PRIMARY. Title is Safety Population: Median Time to Nadir of Absolute Lymphocyte Count. Description is Median time to nadir of absolute lymphocyte count was reported. Population description is Safety population included all the randomized participants who had received at least 1 dose of study medication and had follow-up safety data. Here 'Number of participants analyzed' signifies number of participants who were evaluable for this outcome measure. Reporting status is POSTED. Param type is MEDIAN. Dispersion type is 97.5% Confidence Interval. Unit of measure is Days. Time frame is Baseline up to Week 120. Groups includes Id is OG000. Title is Cladribine Low/Placebo (LLPP). Description is Participants who received cladribine 3.5 mg/kg in previous study 25643 (NCT00213135) and completed the study who were randomized or assigned to placebo (matched to cladribine tablet) during the treatment period of 96 weeks. Participants were followed up for 24 weeks in Supplemental",
+            "score": 114.13630676269531
+        },
+        {
+            "id": "NCT00641537_114",
+            "title": "CLARITY Extension Study",
+            "content": "survival curves could not be derived, Title is 75th percentile: Lymphocytes Count. Denoms includes Units is Participants. Counts includes Group id is OG000. Value is 5, Group id is OG001. Value is 6, Group id is OG002. Value is 76, Group id is OG003. Value is 99, Group id is OG004. Value is 61. Categories includes Measurements includes Group id is OG000. Value is NA. Lower limit is NA. Upper limit is NA. Comment is Due to small number of events, estimates from Kaplan-Meier survival curves could not be derived, Group id is OG001. Value is NA. Lower limit is NA. Upper limit is NA. Comment is Due to small number of events, estimates from Kaplan-Meier survival curves could not be derived, Group id is OG002. Value is NA. Lower limit is NA. Upper limit is NA. Comment is Due to small number of events, estimates from Kaplan-Meier survival curves could not be derived, Group id is OG003. Value is NA. Lower limit is NA. Upper limit is NA. Comment is Due to small number of events, estimates from",
+            "score": 115.33383178710938
+        },
+        {
+            "id": "NCT02809053_12",
+            "title": "A Randomized, Double-blind, Multi-center, Multi-national Trial to Evaluate the Efficacy, Sa",
+            "content": "Arithmetic mean observed change from baseline of B-lymphocyte antigen cluster of differentiation 19 (CD-19+ B-cell) counts (cells/μL) up to Week 28 by treatment. Time frame is Baseline (Day 1) to Weeks 1, 2, 3, 4, 5, 12, 20 and 28, Measure is Percent Change From Baseline CD19+ B-Lymphocyte Cluster of Differentiation 19 (CD-19+ B-Cell) Counts up to Week 28. Description is Pharmacodynamic Endpoint: percent change from baseline of B-lymphocyte antigen cluster of differentiation 19 (CD-19+ B-cell) counts (cells/μL) up to Week 28 by treatment. Time frame is Baseline (Day 1) to Weeks 1, 2, 3, 4, 5, 12, 20 and 28, Measure is Area Under the Curve Change From Baseline B-lymphocyte Cluster of Differentiation 19 (CD19+ B-cell) Count Time Curve (AUEC) Over the Dosing Interval. Description is Pharmacodynamic Endpoint: Area under the change from baseline CD19+ B-cell count time curve (AUEC) over the first dosing interval on week 1 from time 0 to the time prior to the second dose (AUEC0 168,w1),",
+            "score": 116.0767593383789
+        },
+        {
+            "id": "NCT01370018_12",
+            "title": "Therapy to Elevate CD4 Counts in HIV-1 Disease",
+            "content": "Units is Participants. Counts includes Group id is BG000. Value is 4. Measures includes Title is Age, Categorical. Param type is COUNT_OF_PARTICIPANTS. Unit of measure is Participants. Classes includes Categories includes Title is <=18 years. Measurements includes Group id is BG000. Value is 0, Title is Between 18 and 65 years. Measurements includes Group id is BG000. Value is 3, Title is >=65 years. Measurements includes Group id is BG000. Value is 1, Title is Sex/Gender, Customized. Param type is NUMBER. Unit of measure is participants. Classes includes Title is Male. Categories includes Measurements includes Group id is BG000. Value is 4, Title is Female. Categories includes Measurements includes Group id is BG000. Value is 0, Title is Region of Enrollment. Param type is NUMBER. Unit of measure is participants. Classes includes Title is United States. Categories includes Measurements includes Group id is BG000. Value is 4, Title is CD4 counts. Param type is MEAN. Dispersion type is",
+            "score": 116.70082092285156
+        },
+        {
+            "id": "NCT01102972_51",
+            "title": "A Simplification Study of Unboosted Reyataz With Epzicom (ASSURE)",
+            "content": "Cell Count. Param type is MEDIAN. Dispersion type is FULL_RANGE. Unit of measure is cells per cubic millimeter. Classes includes Categories includes Measurements includes Group id is BG000. Value is 492.0. Lower limit is 77.0. Upper limit is 1196.0, Group id is BG001. Value is 480.0. Lower limit is 108.0. Upper limit is 1479.0, Group id is BG002. Value is 491.5. Lower limit is 77.0. Upper limit is 1479.0, Title is Median Baseline HIV-1 RNA Level. Param type is MEDIAN. Dispersion type is FULL_RANGE. Unit of measure is log10 copies/mL. Classes includes Categories includes Measurements includes Group id is BG000. Value is 1.591. Lower limit is 1.591. Upper limit is 3.900, Group id is BG001. Value is 1.591. Lower limit is 1.591. Upper limit is 3.285, Group id is BG002. Value is 1.591. Lower limit is 1.591. Upper limit is 3.900, Title is Number of participants with the indicated Baseline Hepatitis B (HB) Status. Description is The HB surface antigen is a protein present on the surface of",
+            "score": 116.9051513671875
+        },
+        {
+            "id": "NCT02723773_254",
+            "title": "A Long-term Follow-up Study (ZOE-LTFU) of Two Studies 110390 (ZOSTER-006) and 113077 (ZOSTE",
+            "content": "is 7668.6, Title is Year 9. Denoms includes Units is Participants. Counts includes Group id is OG000. Value is 38. Categories includes Measurements includes Group id is OG000. Value is 7706.8. Lower limit is 5941.6. Upper limit is 9996.5, Title is Year 10. Denoms includes Units is Participants. Counts includes Group id is OG000. Value is 48. Categories includes Measurements includes Group id is OG000. Value is 6800.1. Lower limit is 5048.6. Upper limit is 9159.2, Title is Year 11. Denoms includes Units is Participants. Counts includes Group id is OG000. Value is 62. Categories includes Measurements includes Group id is OG000. Value is 6214.7. Lower limit is 4807.3. Upper limit is 8034.2, Title is Year 12. Denoms includes Units is Participants. Counts includes Group id is OG000. Value is 30. Categories includes Measurements includes Group id is OG000. Value is 4770.7. Lower limit is 3523.6. Upper limit is 6459.2, Type is SECONDARY. Title is Frequency of Antigen-specific CD4 (2+)",
+            "score": 117.12156677246094
+        },
+        {
+            "id": "NCT01777997_30",
+            "title": "FTC RPV TDF on T-Cell Activation, CD4+ T-Cell Count, Inflammatory Biomarkers and Viral Reservoir",
+            "content": "type is MEDIAN. Dispersion type is INTER_QUARTILE_RANGE. Unit of measure is log10(ng/mL). Classes includes Categories includes Measurements includes Group id is BG000. Value is 2.58. Lower limit is 2.39. Upper limit is 2.82, Title is Quality of life (QoL) index. Description is QoL index was obtained by averaging the five responses on the Euro-Quality of Life questionnaire (EQ-5D), where a response of 0 indicates \"no problems/no discomfort\", 1 indicates \"some problems/moderate discomfort\" and 2 indicates \"unable to perform activities/extreme discomfort\". Baseline QoL index is the mean of the two averages obtained prior to the start of ART (study entry and study week 12). Param type is MEDIAN. Dispersion type is INTER_QUARTILE_RANGE. Unit of measure is units on a scale. Classes includes Categories includes Measurements includes Group id is BG000. Value is 0.2. Lower limit is 0.1. Upper limit is 0.3. Outcome measures module details: Outcome measures includes Type is PRIMARY. Title is",
+            "score": 118.60317993164062
+        },
+        {
+            "id": "NCT01786148_8",
+            "title": "Music for Health Project",
+            "content": "the percentage of all lymphocytes that are CD4 cells. The study assesses the percentage of CD4 lymphocytes over time. Time frame is Baseline, 3 months post-intervention, 6 months post-intervention, 9 months post-intervention, 9 to 12 months post-intervention, Measure is Clinical Indicator: Number of Participants With Non-detectable Viral Load. Description is Change in number of participants with viral load presented as number of copies if \\<50 copies versus ≥ 50 copies. Subjects were coded as having non-detectable viral loads if the \"load\" was \\< 50 copies. The analyses performed reflects the number of subjects with non-detectable load (\\<50) at Baseline, 3 months post-intervention, 6 months post-intervention, 9 months post-intervention, 9 to 12 months post-intervention. Time frame is Baseline, 3 months post-intervention, 6 months post-intervention, 9 months post-intervention, 9 to 12 months post-intervention. Eligibility module details: Eligibility criteria is Inclusion Criteria: *",
+            "score": 119.39188385009766
+        },
+        {
+            "id": "NCT02483078_65",
+            "title": "Randomized, Double-Blind, Placebo-Controlled Trial, Followed by Single-Arm Treatment of PRO 140",
+            "content": "Measurements includes Group id is OG000. Value is 41.1. Spread is 154, Group id is OG001. Value is 25. Spread is 131. Analyses includes Group ids includes OG000, OG001. Group description is The raw and change from baseline in CD4 cell count at the end of the 1-week double blind treatment period was to be summarized by treatment group for the first week during the double-blind treatment phase. For change from baseline summaries, subjects with an undefined change from baseline, because of missing data, were to be excluded. Non inferiority type is SUPERIORITY. P value is .7123. Statistical method is ANCOVA, Type is SECONDARY. Title is Mean Change From Baseline in CD4 Cell Count at Week 25 for All Patients and Within Each Stratum. Description is The raw and change from baseline in CD4 cell count at Week 25 was to be summarized for each week during the treatment phase. For change from baseline summaries, subjects with an undefined change from baseline, because of missing data, were to be",
+            "score": 119.62133026123047
+        },
+        {
+            "id": "NCT03406156_124",
+            "title": "A Study in Previously Untreated Chronic Lymphocytic Leukemia (CLL) Subjects, Excluding Thos",
+            "content": "details: Large document module details: Large docs includes Type abbrev is Prot. Has protocol is True. Has sap is False. Has icf is False. Label is Study Protocol. Date is 2019-12-19. Upload date is 2022-10-07T09:18. Filename is Prot_000.pdf. Size is 2503467, Type abbrev is SAP. Has protocol is False. Has sap is True. Has icf is False. Label is Statistical Analysis Plan. Date is 2023-06-26. Upload date is 2024-06-26T11:58. Filename is SAP_002.pdf. Size is 346556. Derived section details: Misc info module details: Version holder is 2025-03-28. Condition browse module details: Meshes includes Id is D007938. Term is Leukemia, Id is D007945. Term is Leukemia, Lymphoid, Id is D015451. Term is Leukemia, Lymphocytic, Chronic, B-Cell. Ancestors includes Id is D009370. Term is Neoplasms by Histologic Type, Id is D009369. Term is Neoplasms, Id is D008232. Term is Lymphoproliferative Disorders, Id is D008206. Term is Lymphatic Diseases, Id is D007160. Term is Immunoproliferative Disorders, Id is",
+            "score": 119.91571044921875
+        },
+        {
+            "id": "NCT00641537_112",
+            "title": "CLARITY Extension Study",
+            "content": "survival curves could not be derived, Group id is OG002. Value is 108. Lower limit is 57. Upper limit is 379, Group id is OG003. Value is 34. Lower limit is 15. Upper limit is 57, Group id is OG004. Value is 583. Lower limit is 406. Upper limit is NA. Comment is Due to higher percentiles not attained, upper limit of 95% Confidence Interval from the Kaplan-Meier survival curves could not be derived, Title is 50th percentile: Lymphocytes Count. Denoms includes Units is Participants. Counts includes Group id is OG000. Value is 5, Group id is OG001. Value is 6, Group id is OG002. Value is 76, Group id is OG003. Value is 99, Group id is OG004. Value is 61. Categories includes Measurements includes Group id is OG000. Value is NA. Lower limit is NA. Upper limit is NA. Comment is Due to small number of events, estimates from Kaplan-Meier survival curves could not be derived, Group id is OG001. Value is NA. Lower limit is NA. Upper limit is NA. Comment is Due to small number of events,",
+            "score": 120.00407409667969
+        },
+        {
+            "id": "NCT02809053_83",
+            "title": "A Randomized, Double-blind, Multi-center, Multi-national Trial to Evaluate the Efficacy, Sa",
+            "content": "Title is Percent Change From Baseline CD19+ B-Lymphocyte Cluster of Differentiation 19 (CD-19+ B-Cell) Counts up to Week 28. Description is Pharmacodynamic Endpoint: percent change from baseline of B-lymphocyte antigen cluster of differentiation 19 (CD-19+ B-cell) counts (cells/μL) up to Week 28 by treatment. Population description is Pharmacodynamic Analysis Set (PDS). Reporting status is POSTED. Param type is MEAN. Dispersion type is Standard Deviation. Unit of measure is Percent change. Time frame is Baseline (Day 1) to Weeks 1, 2, 3, 4, 5, 12, 20 and 28. Groups includes Id is OG000. Title is SAIT101. Description is SAIT101: Dose of 375 mg/m2 body surface area (BSA) intravenous on Weeks 1, 2, 3 and 4,, Id is OG001. Title is MabThera. Description is MabThera: Dose of 375 mg/m2 body surface area (BSA) intravenous on Weeks 1, 2, 3, and 4. Denoms includes Units is Participants. Counts includes Group id is OG000. Value is 76, Group id is OG001. Value is 72. Classes includes Title is",
+            "score": 120.6929931640625
+        },
+        {
+            "id": "NCT01479634_5",
+            "title": "Early HIV Therapy in Patients With High CD4 Cell Counts",
+            "content": "B. To evaluate the programmatic costs of streamlined ART delivery to asymptomatic high CD4+ count individuals. Secondary Objectives: A. To evaluate the 96 week efficacy of ART initiated in high CD4+ cell count individuals. B. To identify predictors of retention in care among high CD4+ cell count ART initiators. C. To assess adverse events among high CD4+ cell count ART initiators. D. To assess medication adherence among high CD4+ cell count ART initiators. Conditions module details: Conditions includes HIV. Keywords includes HIV, ART. Design module details: Study type is INTERVENTIONAL. Phases includes NA. Design info details: Allocation is NON_RANDOMIZED. Intervention model is PARALLEL. Primary purpose is TREATMENT. Masking info details: Masking is NONE. Enrollment info details: Count is 279. Type is ACTUAL. Arms interventions module details: Arm groups includes Label is Arm A. Type is ACTIVE_COMPARATOR. Description is Treatment for HIV in participants with CD4+ cell counts 250-350",
+            "score": 120.88453674316406
+        },
+        {
+            "id": "NCT00641537_113",
+            "title": "CLARITY Extension Study",
+            "content": "number of events, estimates from Kaplan-Meier survival curves could not be derived, Group id is OG001. Value is NA. Lower limit is NA. Upper limit is NA. Comment is Due to small number of events, estimates from Kaplan-Meier survival curves could not be derived, Group id is OG002. Value is NA. Lower limit is NA. Upper limit is NA. Comment is Due to small number of events, estimates from Kaplan-Meier survival curves could not be derived, Group id is OG003. Value is 449. Lower limit is 361. Upper limit is NA. Comment is Due to higher percentiles not attained, upper limit of 95% Confidence Interval from the Kaplan-Meier survival curves could not be derived, Group id is OG004. Value is NA. Lower limit is NA. Upper limit is NA. Comment is Due to small number of events, estimates from Kaplan-Meier survival curves could not be derived, Title is 75th percentile: Lymphocytes Count. Denoms includes Units is Participants. Counts includes Group id is OG000. Value is 5, Group id is OG001. Value is",
+            "score": 121.3813705444336
+        },
+        {
+            "id": "NCT02723773_245",
+            "title": "A Long-term Follow-up Study (ZOE-LTFU) of Two Studies 110390 (ZOSTER-006) and 113077 (ZOSTE",
+            "content": "id is OG004. Value is 24. Classes includes Title is Year 5. Denoms includes Units is Participants. Counts includes Group id is OG000. Value is 3, Group id is OG001. Value is 2, Group id is OG002. Value is 0, Group id is OG003. Value is 1, Group id is OG004. Value is 1. Categories includes Measurements includes Group id is OG000. Value is 698.00. Spread is 531.11, Group id is OG001. Value is 858.92. Spread is 639.37, Group id is OG003. Value is 376.16. Spread is NA. Comment is Standard deviation could not be calculated as there was only one participant with frequency of antigen-specific CD4 (2+) T-cells data available, Group id is OG004. Value is 376.16. Spread is NA. Comment is Standard deviation could not be calculated as there was only one participant with frequency of antigen-specific CD4 (2+) T-cells data available, Title is Year 6. Denoms includes Units is Participants. Counts includes Group id is OG000. Value is 100, Group id is OG001. Value is 39, Group id is OG002. Value is",
+            "score": 121.54777526855469
+        },
+        {
+            "id": "NCT03070223_38",
+            "title": "PREPARE (A5361s) Ancillary Study of REPRIEVE (A5332)",
+            "content": "Denoms includes Units is Participants. Counts includes Group id is BG000. Value is 316, Group id is BG001. Value is 286, Group id is BG002. Value is 602. Categories includes Title is Prospective (Mechanistic Substudy). Measurements includes Group id is BG000. Value is 87, Group id is BG001. Value is 78, Group id is BG002. Value is 165, Title is Prospective (REPRIEVE only). Measurements includes Group id is BG000. Value is 60, Group id is BG001. Value is 43, Group id is BG002. Value is 103, Title is Retrospective (Mechanistic Substudy). Measurements includes Group id is BG000. Value is 169, Group id is BG001. Value is 165, Group id is BG002. Value is 334, Title is CD4 cell count. Description is CD4 cell count at REPRIEVE enrollment (prior to initiating study treatment). Param type is MEDIAN. Dispersion type is INTER_QUARTILE_RANGE. Unit of measure is cells/mm^3. Classes includes Denoms includes Units is Participants. Counts includes Group id is BG000. Value is 316, Group id is BG001.",
+            "score": 121.98580932617188
+        },
+        {
+            "id": "NCT02105987_79",
+            "title": "A Phase IIIb Study of the Safety, Efficacy, and Tolerability of Switching to a Fixed-dose C",
+            "content": "-10%. Statistical method is Cochran-Mantel-Haenszel. Param type is Mean Difference (Net). Param value is -3.4. Ci pct value is 95. Ci num sides is TWO_SIDED. Ci lower limit is -9.1. Ci upper limit is 2.4. Estimate comment is Based on Cochran-Mantel Haenszel stratified analysis adjusting for the following Baseline stratification factor: Original ART third agent class (PI, NNRTI, or INI), Type is SECONDARY. Title is Change From Baseline in Cluster of Differentiation 4+ (CD4+) Cell Counts at Week 24. Description is Change from Baseline in CD4+ cell counts were assessed at Baseline, Weeks 4, 8, 16 and 24. No imputation for missing data or premature discontinuation was performed and the observed values were used. Baseline value is defined as the last pre-treatment value observed. Change from Baseline was calculated as the observed value minus the Baseline value. The Week 24 data were summarized. Population description is ITT-E Population. Only participants with non-missing CD4 data at Week",
+            "score": 122.39753723144531
+        },
+        {
+            "id": "NCT02801942_226",
+            "title": "Immune Profile in Subjects With New Onset Type 1 Diabetes",
+            "content": "Units is Participants. Counts includes Group id is OG000. Value is 12, Group id is OG001. Value is 10. Classes includes Title is CD69+ CD8 cells. Categories includes Measurements includes Group id is OG000. Value is 3.23. Spread is 0.299, Group id is OG001. Value is 2.28. Spread is 0.327, Title is Ki67+ CD8 cells. Categories includes Measurements includes Group id is OG000. Value is 1.06. Spread is 0.391, Group id is OG001. Value is 1.89. Spread is 0.429. Analyses includes Group ids includes OG000, OG001. Non inferiority type is OTHER. Param type is Mean Difference (Final Values). Param value is 0.95. Ci pct value is 95. Ci num sides is TWO_SIDED. Ci lower limit is 0.02. Ci upper limit is 1.87. Dispersion type is STANDARD_ERROR_OF_MEAN. Dispersion value is 0.443. Estimate comment is The mean difference in CD69+ CD8 cells (Healthy participants versus NOT1D participants) in blood has been presented, Group ids includes OG000, OG001. Non inferiority type is OTHER. Param type is Mean",
+            "score": 122.44563293457031
+        },
+        {
+            "id": "NCT03065244_24",
+            "title": "KIDCARE (Kawasaki Disease Comparative Effectiveness Trial)",
+            "content": "includes Group id is BG000. Value is 31, Group id is BG001. Value is 29, Group id is BG002. Value is 60, Title is Other. Categories includes Measurements includes Group id is BG000. Value is 0, Group id is BG001. Value is 1, Group id is BG002. Value is 1, Title is Multi-race. Categories includes Measurements includes Group id is BG000. Value is 3, Group id is BG001. Value is 6, Group id is BG002. Value is 9, Title is Unknown. Categories includes Measurements includes Group id is BG000. Value is 1, Group id is BG001. Value is 2, Group id is BG002. Value is 3, Title is WBC(white blood cells count). Param type is MEDIAN. Dispersion type is INTER_QUARTILE_RANGE. Unit of measure is cells*10^9/L. Classes includes Categories includes Measurements includes Group id is BG000. Value is 13.6. Lower limit is 10.7. Upper limit is 19.2, Group id is BG001. Value is 12.8. Lower limit is 8.5. Upper limit is 16.7, Group id is BG002. Value is 13.0. Lower limit is 9.2. Upper limit is 17.9, Title is",
+            "score": 123.40562438964844
+        },
+        {
+            "id": "NCT02028676_207",
+            "title": "Efficacy Study of Different Laboratory Management Strategies and Drug Regimens in HIV-infec",
+            "content": "equations. Statistical comment is Generalised estimating equations with independent correlation structure and robust standard errors, calculated over all post-randomization visit weeks, Group ids includes OG002, OG003, OG004. Tested non inferiority is False. Non inferiority type is SUPERIORITY_OR_OTHER. P value is 0.30. Statistical method is Generalized estimating equations. Statistical comment is Generalised estimating equations with independent correlation structure and robust standard errors, calculated over all post-randomization visit weeks, Type is SECONDARY. Title is LCM vs CDM: Change From Baseline in CD4% to Week 72. Population description is All participants alive in follow-up with CD4% (97% completeness). Reporting status is POSTED. Param type is MEAN. Dispersion type is Standard Error. Unit of measure is percentage of total lymphocytes. Time frame is Baseline, week 72. Groups includes Id is OG000. Title is Clinically Driven Monitoring (CDM). Description is Participants",
+            "score": 123.6966781616211
+        },
+        {
+            "id": "NCT02809053_91",
+            "title": "A Randomized, Double-blind, Multi-center, Multi-national Trial to Evaluate the Efficacy, Sa",
+            "content": "Group id is OG001. Value is 60. Categories includes Measurements includes Group id is OG000. Value is 11330. Spread is 9854.1, Group id is OG001. Value is -12280. Spread is 10185, Title is AUEC0-w28 (cells*day/µL). Denoms includes Units is Participants. Counts includes Group id is OG000. Value is 60, Group id is OG001. Value is 58. Categories includes Measurements includes Group id is OG000. Value is -26370. Spread is 22794, Group id is OG001. Value is -28860. Spread is 25439, Type is OTHER_PRE_SPECIFIED. Title is Normalized Area Under the Curve Change From Baseline B-lymphocyte Cluster of Differentiation 19 (CD19+ B-cell) Count Time Curve (AUEC) Over the Dosing Interval. Description is Pharmacodynamic Endpoint: Area under the change from baseline CD19+ B-cell count time curve (AUEC) over the first dosing interval on week 1 from time 0 to the time prior to the second dose (AUEC0 168,w1), AUEC over the second dosing interval on week 2 from time 0 to the time prior to the third dose",
+            "score": 123.87030029296875
+        },
+        {
+            "id": "NCT03406156_31",
+            "title": "A Study in Previously Untreated Chronic Lymphocytic Leukemia (CLL) Subjects, Excluding Thos",
+            "content": "id is BG001. Value is 36, Group id is BG002. Value is 120. Measures includes Title is Age, Continuous. Param type is MEAN. Dispersion type is STANDARD_DEVIATION. Unit of measure is years. Classes includes Categories includes Measurements includes Group id is BG000. Value is 64.5. Spread is 10.06, Group id is BG001. Value is 60.7. Spread is 9.07, Group id is BG002. Value is 63.4. Spread is 9.90, Title is Sex: Female, Male. Param type is COUNT_OF_PARTICIPANTS. Unit of measure is Participants. Calculate pct is False. Classes includes Categories includes Title is Female. Measurements includes Group id is BG000. Value is 29, Group id is BG001. Value is 9, Group id is BG002. Value is 38, Title is Male. Measurements includes Group id is BG000. Value is 55, Group id is BG001. Value is 27, Group id is BG002. Value is 82, Title is Race/Ethnicity, Customized. Param type is COUNT_OF_PARTICIPANTS. Unit of measure is Participants. Calculate pct is False. Classes includes Title is White. Categories",
+            "score": 124.00236511230469
+        },
+        {
+            "id": "NCT02483078_41",
+            "title": "Randomized, Double-Blind, Placebo-Controlled Trial, Followed by Single-Arm Treatment of PRO 140",
+            "content": "Group id is BG000. Value is 0, Group id is BG001. Value is 0, Group id is BG002. Value is 0, Title is Unknown or Not Reported. Measurements includes Group id is BG000. Value is 0, Group id is BG001. Value is 0, Group id is BG002. Value is 0, Title is Region of Enrollment. Param type is NUMBER. Unit of measure is participants. Classes includes Title is United States. Categories includes Measurements includes Group id is BG000. Value is 25, Group id is BG001. Value is 27, Group id is BG002. Value is 52, Title is Time since HIV Diagnosis. Param type is MEAN. Dispersion type is STANDARD_DEVIATION. Unit of measure is years. Classes includes Categories includes Measurements includes Group id is BG000. Value is 20.0. Spread is 9.5, Group id is BG001. Value is 20.8. Spread is 9.4, Group id is BG002. Value is 20.4. Spread is 9.4, Title is Lowest CD4+ Cell Count. Param type is COUNT_OF_PARTICIPANTS. Unit of measure is Participants. Classes includes Categories includes Title is <200 cells/mm^3.",
+            "score": 124.04847717285156
+        },
+        {
+            "id": "NCT02603107_47",
+            "title": "Study to Evaluate the Safety and Efficacy of Switching From Regimens Consisting of Boosted",
+            "content": "is Participants. Classes includes Categories includes Title is < 50 copies/mL. Measurements includes Group id is BG000. Value is 285, Group id is BG001. Value is 277, Group id is BG002. Value is 562, Title is ≥ 50 copies/mL. Measurements includes Group id is BG000. Value is 5, Group id is BG001. Value is 10, Group id is BG002. Value is 15, Title is CD4 Cell Count. Param type is MEAN. Dispersion type is STANDARD_DEVIATION. Unit of measure is cells/μL. Classes includes Categories includes Measurements includes Group id is BG000. Value is 669. Spread is 303.4, Group id is BG001. Value is 657. Spread is 285.0, Group id is BG002. Value is 663. Spread is 294.2, Title is CD4 Cell Count Category. Param type is COUNT_OF_PARTICIPANTS. Unit of measure is Participants. Classes includes Categories includes Title is < 50 cells/μL. Measurements includes Group id is BG000. Value is 0, Group id is BG001. Value is 0, Group id is BG002. Value is 0, Title is ≥ 50 to < 200 cells/μL. Measurements includes",
+            "score": 124.5656509399414
+        },
+        {
+            "id": "NCT03484117_17",
+            "title": "Retention in HIV Care for Hispanic Immigrants",
+            "content": "of participants with available laboratory data. Param type is COUNT_OF_PARTICIPANTS. Unit of measure is Participants. Classes includes Denoms includes Units is Participants. Counts includes Group id is BG000. Value is 31, Group id is BG001. Value is 35, Group id is BG002. Value is 66. Categories includes Measurements includes Group id is BG000. Value is 27, Group id is BG001. Value is 31, Group id is BG002. Value is 58, Title is Baseline CD4 cell count. Population description is Number of participants analyzed were the total number of participants with available laboratory data. Param type is COUNT_OF_PARTICIPANTS. Unit of measure is Participants. Classes includes Denoms includes Units is Participants. Counts includes Group id is BG000. Value is 31, Group id is BG001. Value is 35, Group id is BG002. Value is 66. Categories includes Title is 0-200 cells/mm^3. Measurements includes Group id is BG000. Value is 1, Group id is BG001. Value is 3, Group id is BG002. Value is 4, Title is",
+            "score": 124.69808959960938
+        },
+        {
+            "id": "NCT01777997_26",
+            "title": "FTC RPV TDF on T-Cell Activation, CD4+ T-Cell Count, Inflammatory Biomarkers and Viral Reservoir",
+            "content": "includes Title is Female. Measurements includes Group id is BG000. Value is 15, Title is Male. Measurements includes Group id is BG000. Value is 20, Title is Race/Ethnicity, Customized. Param type is NUMBER. Unit of measure is participants. Classes includes Title is White non-Hispanic. Categories includes Measurements includes Group id is BG000. Value is 6, Title is Black non-Hispanic. Categories includes Measurements includes Group id is BG000. Value is 26, Title is Hispanic (regardless of race). Categories includes Measurements includes Group id is BG000. Value is 3, Title is Region of Enrollment. Param type is NUMBER. Unit of measure is participants. Classes includes Title is United States. Categories includes Measurements includes Group id is BG000. Value is 35, Title is CD4+ T-cell count. Description is Baseline CD4+ T-cell count is the mean of the two measurements obtained prior to the start of ART (study entry and study week 12). Param type is MEDIAN. Dispersion type is",
+            "score": 125.74661254882812
+        },
+        {
+            "id": "NCT00641537_175",
+            "title": "CLARITY Extension Study",
+            "content": "limit is 379, Group id is OG003. Value is 162.0. Lower limit is 106. Upper limit is 359, Group id is OG004. Value is 380.0. Lower limit is 379. Upper limit is 400, Type is PRIMARY. Title is Safety Population: Mean Time to Nadir of Absolute Lymphocyte Count. Description is Mean time to nadir of absolute lymphocyte count was reported. Population description is Safety population included all the randomized participants who had received at least 1 dose of study medication and had follow-up safety data. Here 'Number of participants analyzed' signifies number of participants who were evaluable for this outcome measure. Reporting status is POSTED. Param type is MEAN. Dispersion type is Standard Deviation. Unit of measure is Days. Time frame is Baseline up to Week 120. Groups includes Id is OG000. Title is Cladribine Low/Placebo (LLPP). Description is Participants who received cladribine 3.5 mg/kg in previous study 25643 (NCT00213135) and completed the study who were randomized or assigned to",
+            "score": 126.06049346923828
+        },
+        {
+            "id": "NCT02533375_78",
+            "title": "Study to Investigate Efficacy and Safety of Adalimumab in Japanese Subjects With Generalize",
+            "content": "is -0.1. Spread is 0.64, Type is SECONDARY. Title is Mean Change From Baseline in White Blood Cell (WBC) Concentration Over Time. Description is Blood was drawn at each study visit, and white blood cell concentration was determined. Population description is Participants with available data. Reporting status is POSTED. Param type is MEAN. Dispersion type is Standard Deviation. Unit of measure is cells/µL. Time frame is Baseline, Week 2, Week 4, Week 8, Week 12, Week 16, Week 24, Week 36, Week 52. Groups includes Id is OG000. Title is Participants Receiving Adalimumab. Description is 80 mg at Week 0 by subcutaneous (SC) injection, followed by 40 mg every other week (eow) on and after Week 2 until Week 50. Dose escalation to 80 mg eow was allowed for participants who did not have adequate response on or after Week 8. Denoms includes Units is Participants. Counts includes Group id is OG000. Value is 10. Classes includes Title is Week 2. Denoms includes Units is Participants. Counts",
+            "score": 126.22582244873047
+        },
+        {
+            "id": "NCT00641537_111",
+            "title": "CLARITY Extension Study",
+            "content": "58. Lower limit is 34. Upper limit is 162, Group id is OG003. Value is 15. Lower limit is 12. Upper limit is 50, Group id is OG004. Value is 412. Lower limit is 379. Upper limit is 583, Title is 25th percentile: Lymphocytes Count. Denoms includes Units is Participants. Counts includes Group id is OG000. Value is 5, Group id is OG001. Value is 6, Group id is OG002. Value is 76, Group id is OG003. Value is 99, Group id is OG004. Value is 61. Categories includes Measurements includes Group id is OG000. Value is NA. Lower limit is NA. Upper limit is NA. Comment is Due to small number of events, estimates from Kaplan-Meier survival curves could not be derived, Group id is OG001. Value is NA. Lower limit is NA. Upper limit is NA. Comment is Due to small number of events, estimates from Kaplan-Meier survival curves could not be derived, Group id is OG002. Value is 108. Lower limit is 57. Upper limit is 379, Group id is OG003. Value is 34. Lower limit is 15. Upper limit is 57, Group id is",
+            "score": 126.54981231689453
+        },
+        {
+            "id": "pubmed23n0325_3283",
+            "title": "A comparison of smoothing techniques for CD4 data measured with error in a time-dependent Cox proportional hazards model.",
+            "content": "The use of CD4+ T-lymphocyte counts as a covariate presents some unique challenges in survivorship analyses due to the variability of this marker. If one does not account for the measurement error component of this variability in some manner, the estimate of the relative risk parameter in a time-dependent Cox model is biased towards zero, and coverage levels of confidence intervals may be seriously incorrect. We use a two-stage approach to reduce the variability in the observed CD4 counts in order to obtain a more accurate estimate of the relative risk parameter and more valid summary statistics. In the first stage, population based smoothing methods derived from a random-effects model plus a stochastic process or individual based smoothing methods are used to replace the observed longitudinal CD4 counts with less variable imputes at each failure time. In the second stage, we use the imputes in a time-dependent Cox model to estimate the risk parameter and its associated summary statistics. We compare the smoothing methods in simulation studies and find that the use of these smoothing methods results in a substantial reduction in bias for the true risk parameter estimate, better efficiency, and more accurate coverage rates in confidence intervals. We apply our two-stage smoothing methods to the marker CD4 in the ACTG-019 clinical trial part B.",
+            "score": 104.82379150390625
+        },
+        {
+            "id": "pubmed23n0388_15903",
+            "title": "A semi-parametric regression analysis of CD4 cell counts.",
+            "content": "This paper considers the regression analysis of CD4 cell counts, a commonly used indicator and prognostic factor of AIDS progression. For this purpose, a number of methods have been proposed and most of them are based on random effects models. We present an alternative that is based on a mean function regression model. The new method is more natural and particularly appropriate if population parameters such as treatment comparison are mainly of interest. To estimate regression parameters, we present an estimating equation-based approach, which does not require estimation of the baseline mean function. This makes the implementation of the approach and the study of the properties of the estimated regression parameters much easier than those based on random effects models. The method is illustrated with a set of CD4 cell count data arising from an AIDS clinical trial and simulated data.",
+            "score": 106.26005554199219
+        },
+        {
+            "id": "pubmed23n0068_12096",
+            "title": "Analyzing laboratory marker changes in AIDS clinical trials.",
+            "content": "Repeated measurements of laboratory markers of immunologic or disease status, such as CD4 lymphocyte counts and HIV p24 antigen levels, can be important end points in comparative clinical trials. In this report, we consider comparison of treatment groups with respect to such markers, focusing on a distribution-free approach in which each participant's data are characterized by a single summary statistic. The summary statistics examined are (a) the slope of the least-squares regression of the marker, (b) the average of the last r measurements, and (c) the difference between the averages of the last r and the first s measurements. Under various models of marker time trends, these methods are compared with regard to statistical power. It is found that the slope is usually more efficient than the other two types of summaries. Adaptations for missing data are discussed and illustrated in an analysis of CD4 counts from a recent AIDS clinical trial.",
+            "score": 108.69300079345703
+        },
+        {
+            "id": "pubmed23n0717_1701",
+            "title": "Low mortality risk but high loss to follow-up among patients in the Tanzanian national HIV care and treatment programme.",
+            "content": "OBJECTIVE To analyse survival and retention rates of the Tanzanian care and treatment programme. Routine patient-level data were available from 101 of 909 clinics. Kaplan-Meier probabilities of mortality and attrition after ART initiation were calculated. Mortality risks were corrected for biases from loss to follow-up using Egger's nomogram. Smoothed hazard rates showed mortality and attrition peaks. Cox regression identified factors associated with death and attrition. Median CD4 counts were calculated at 6 month intervals. In 88,875 adults, 18% were lost to follow up 12 months after treatment initiation, and 36% after 36 months. Cumulative mortality reached 10% by 12 months (15% after correcting for loss to follow-up) and 14% by 36 months. Mortality and attrition rates both peaked within the first six months, and were higher among males, those under 45 kg and those with CD4 counts below 50 cells/μl at ART initiation. In the first year on ART, median CD4 count increased by 126 cells/μl, with similar changes in both sexes. Earlier diagnoses through expanded HIV testing may reduce high mortality and attrition rates if combined with better patient tracing systems. Further research is needed to explore reasons for attrition.",
+            "score": 112.38351440429688
+        },
+        {
+            "id": "pubmed23n0626_20845",
+            "title": "The CD4 lymphocyte count and risk of clinical progression.",
+            "content": "The CD4 lymphocyte count was identified as a key predictor of risk of AIDS defining diseases almost 20 years ago, early in the HIV epidemic. Several issues concerning its use to predict AIDS have arisen since. These include the difference between short and long-term prediction, the use of CD4 percentage compared with absolute counts, the impact of antiretroviral therapy on the predictive value of the CD4 count, the role relative to other markers such as viral load, the derivation of scores to predict AIDS diseases, the use of CD4 count as a surrogate endpoint, the role of the CD4 count nadir compared with the current value and the differential ability to predict different AIDS diseases. All the above issues have been clarified further and this process has continued through 2004 and 2005. These developments are briefly described in this review. The CD4 count remains the strongest short-term predictor of risk of AIDS so far identified in both treated and untreated patients and should continue to be a mainstay of monitoring for both untreated and treated patients.",
+            "score": 113.60436248779297
+        },
+        {
+            "id": "pubmed23n1050_24001",
+            "title": "Identifying and predicting longitudinal trajectories of care for people newly diagnosed with HIV in South Africa.",
+            "content": "Predicting long-term care trajectories at the time of HIV diagnosis may allow targeted interventions. Our objective was to uncover distinct CD4-based trajectories and determine baseline demographic, clinical, and contextual factors associated with trajectory membership. We used data from the Sizanani trial (NCT01188941), in which adults were enrolled prior to HIV testing in Durban, South Africa from August 2010-January 2013. We ascertained CD4 counts from the National Health Laboratory Service over 5y follow-up. We used group-based statistical modeling to identify groups with similar CD4 count trajectories and Bayesian information criteria to determine distinct CD4 trajectories. We evaluated baseline factors that predict membership in specific trajectories using multinomial logistic regression. We examined calendar year of participant enrollment, age, gender, cohabitation, TB positivity, self-identified barriers to care, and ART initiation within 3 months of diagnosis. 688 participants had longitudinal data available. Group-based trajectory modeling identified four distinct trajectories: one with consistently low CD4 counts (21%), one with low CD4 counts that increased over time (22%), one with moderate CD4 counts that remained stable (41%), and one with high CD4 counts that increased over time (16%). Those with higher CD4 counts at diagnosis were younger, less likely to have TB, and less likely to identify barriers to care. Those in the least favorable trajectory (consistently low CD4 count) were least likely to start ART within 3 months. One-fifth of people newly-diagnosed with HIV presented with low CD4 counts that failed to rise over time. Less than 40% were in a trajectory characterized by increasing CD4 counts. Patients in more favorable trajectories were younger, less likely to have TB, and less likely to report barriers to healthcare. Better understanding barriers to early care engagement and ART initiation will be necessary to improve long-term clinical outcomes.",
+            "score": 113.97769165039062
+        },
+        {
+            "id": "pubmed23n0892_14327",
+            "title": "Correction: Impact of Age and Sex on CD4+ Cell Count Trajectories following Treatment Initiation: An Analysis of the Tanzanian HIV Treatment Database.",
+            "content": "[This corrects the article DOI: 10.1371/journal.pone.0164148.].",
+            "score": 114.27250671386719
+        },
+        {
+            "id": "pubmed23n0376_10867",
+            "title": "Interpreting treatment differences when patients drop out of a clinical trial.",
+            "content": "Clinical trials are the standard for identifying new drugs for the treatment of disease, but results are dependent on patient compliance. The success of treatments for HIV disease in particular may be judged in part by their effect on immunologic, virologic, or clinical measures collected on patients at regular predefined intervals. If patients drop out of a trial before study completion, the analysis of the repeatedly collected parameters needs to be undertaken and interpreted with care. The authors recommend using graphic techniques to assess the impact of the missing data on the profiles of the parameters over time. To assess treatment differences, a variety of simple tests are proposed that allow different assumptions to be made regarding the reasons for the incomplete data. A case study is presented providing an analysis of CD4 data from the Pediatric Aids Clinical Trials Group (PACTG) Protocol 051, in which only 52% of the patients completed the study while remaining on treatment; younger patients with lower CD4 counts were more likely to stop treatment earlier. This type of systematic missing data can lead to incorrect conclusions regarding different treatment effects on CD4 counts. With the data of PACTG 051, however, regardless of the methodology used, no treatment differences were found. Inconsistent conclusions would have indicated the need for more sophisticated statistical techniques to adequately test for treatment differences.",
+            "score": 117.1842041015625
+        },
+        {
+            "id": "pubmed23n0402_5117",
+            "title": "Prediction of survival and opportunistic infections in HIV-infected patients: a comparison of imputation methods of incomplete CD4 counts.",
+            "content": "In evaluating the risk of mortality or development of opportunistic infections in HIV-infected patients, the number of CD4 lymphocyte cells per cubic millimetre of blood is widely recognized as one of the best available predictors of such future events. However, its usefulness is limited by the incompleteness and variability of such CD4 measurements during follow-up. Because of these limitations, analysis of such data requires the missing measurements to be 'filled in' or the patients without them to be excluded. We consider multiple imputation of CD4 values based partly on information from other health status measures such as haemoglobin, as well as on the event status of interest. These alternative health status measures are also considered as possible independent predictors of survival endpoints. Our work is motivated by a cohort of 1530 patients enrolled in two AIDS clinical trials. We compare our approach to other strategies such as basing evaluation of risk on baseline CD4, the last measured CD4 before an event, or a time-dependent covariate based on carrying the last CD4 value forward; we conclude with a strong recommendation for multiple imputation.",
+            "score": 120.05044555664062
+        },
+        {
+            "id": "pubmed23n0889_24962",
+            "title": "Correction: The BD FACSPresto Point of Care CD4 Test accurately enumerates CD4+ T cell counts.",
+            "content": "[This corrects the article DOI: 10.1371/journal.pone.0145586.].",
+            "score": 120.43880462646484
+        },
+        {
+            "id": "pubmed23n0766_15202",
+            "title": "A novel approach to accounting for loss to follow-up when estimating the relationship between CD4 Count at ART initiation and mortality.",
+            "content": "While CD4 strongly predicts mortality on antiretroviral therapy (ART), estimates from programmatic data suffer from incomplete patient outcomes. We conducted a pooled analysis of one-year mortality data on ART accounting for lost patients. We identified articles reporting one-year mortality by ART initiation CD4 count. We estimated the average mortality among those lost as the value that maximizes the fit of a regression of the natural log of mortality on the natural log of the imputed mean CD4 count in each band. We found 20 studies representing 64,426 subjects and 51 CD4 observations. Without correcting for losses, one-year mortality was &gt;4.8% for all CD4 counts &lt;200 cells/mm(3). When searching over different values for mortality among those lost, the best fitting model occurs at 60% mortality. In this model, those with a CD4≤200 had a one-year mortality above 8.7, while those with a CD4&gt;500 had a one-year mortality &lt;6.8%. Comparing those starting ART at 500 vs. 50, one-year mortality risk was reduced by 54% (6.8 vs. 12.5%). Regardless of CD4 count, mortality was substantially higher than when assuming no mortality among those lost, ranging from a 23-94% increase. Our best fitting regression estimates that every 10% increase in CD4 count at initiation is associated with a 2.8% decline in one-year mortality, including those lost. Our study supports the health benefits of higher thresholds for CD4 count initiation and suggests that reports of programmatic ART outcomes can and should adjust results for mortality among those lost.",
+            "score": 121.65855407714844
+        },
+        {
+            "id": "pubmed23n0842_11149",
+            "title": "Missing CD4+ cell response in randomized clinical trials of maraviroc and dolutegravir.",
+            "content": "Missing data can compromise inferences from clinical trials, yet the topic has received little attention in the clinical trial community. Shortcomings in commonly used methods used to analyze studies with missing data (complete case, last- or baseline-observation carried forward) have been highlighted in a recent Food and Drug Administration-sponsored report. This report recommends how to mitigate the issues associated with missing data. We present an example of the proposed concepts using data from recent clinical trials. CD4+ cell count data from the previously reported SINGLE and MOTIVATE studies of dolutegravir and maraviroc were analyzed using a variety of statistical methods to explore the impact of missing data. Four methodologies were used: complete case analysis, simple imputation, mixed models for repeated measures, and multiple imputation. We compared the sensitivity of conclusions to the volume of missing data and to the assumptions underpinning each method. Rates of missing data were greater in the MOTIVATE studies (35%-68% premature withdrawal) than in SINGLE (12%-20%). The sensitivity of results to assumptions about missing data was related to volume of missing data. Estimates of treatment differences by various analysis methods ranged across a 61 cells/mm3 window in MOTIVATE and a 22 cells/mm3 window in SINGLE. Where missing data are anticipated, analyses require robust statistical and clinical debate of the necessary but unverifiable underlying statistical assumptions. Multiple imputation makes these assumptions transparent, can accommodate a broad range of scenarios, and is a natural analysis for clinical trials in HIV with missing data.",
+            "score": 123.51956176757812
+        },
+        {
+            "id": "pubmed23n0560_16363",
+            "title": "Complete blood cell count as a surrogate CD4 cell marker for HIV monitoring in resource-limited settings.",
+            "content": "A total lymphocyte count (TLC) of 1200 cells/mL has been used as a surrogate for a CD4 count of 200 cells/microL in resource-limited settings with varying results. We developed a more effective method based on a decision tree algorithm to classify subjects. A decision tree was used to develop models with the variables TLC, hemoglobin, platelet count, gender, body mass index, and antiretroviral treatment status of subjects from the University of Alabama at Birmingham (UAB) observational database. Models were validated on data from the Birmingham Veterans Affairs Medical Center (BVAMC) and Zambia, with primary decision trees also generated from these data. A total of 1189 patients from the UAB observational database were included. The UAB decision tree classified a CD4 count &lt; or =200 cells/microL as better than a TLC cut-point of 1200 cells/mL, based on the area under the curve of the receiver-operator characteristic curve (P &lt; 0.0001). When applied to data from the BVAMC and Zambia, the UAB-based decision tree performed better than the TLC cut-point of 1200 cells/mL (BVAMC: P &lt; 0.0001; Zambia: P = 0.0009) but worse than a decision tree based on local data (BVAMC: P &lt; or = 0.0001; Zambia: P &lt; or = 0.0001). A decision tree algorithm based on local data identifies low CD4 cell counts better than one developed from a different population or a TLC cut-point of 1200 cells/mL.",
+            "score": 124.56669616699219
+        },
+        {
+            "id": "pubmed23n0704_1452",
+            "title": "Changing predictors of mortality over time from cART start: implications for care.",
+            "content": "To determine predictors of mortality and changes in those predictors over time on combination antiretroviral therapy (cART) in South Africa. A cohort study. Using routine clinic data with up to 4 years follow-up after antiretroviral therapy initiation and with death ascertainment from a national vital statistics register, we used proportional hazards modeling to assess baseline and time-updated predictors of mortality and changes in strength of those predictors over time on cART. Furthermore, we compared CD4 count among individuals who died by duration on cART. Fifteen thousand sixty subjects (64% men, median CD4 count 127 cells/mm³) started antiretroviral therapy between January 2003 and January 2008. Over a median follow-up of 1.8 years, 2658 subjects died. The baseline characteristics of WHO stage, hemoglobin, CD4 count, HIV RNA level, and symptoms were all associated with mortality during the first 12 months of cART but lost association thereafter. However, time-updated factors of CD4 count, body mass index, symptoms, anemia, and HIV RNA suppression remained strong predictors of death. Most recent CD4 count before death rose from 71 during the first 3 months of cART to 175 cells per cubic millimeter after &gt;3 years of cART. Over 4 years of cART, risk of death declined and associations with mortality changed. An increase in CD4 count at death and changing associations with mortality may suggest a shift in causes of death, possibly from opportunistic infections to other infections and chronic illnesses.",
+            "score": 124.99569702148438
+        },
+        {
+            "id": "pubmed23n0711_12140",
+            "title": "Antiretroviral treatment cohort analysis using time-updated CD4 counts: assessment of bias with different analytic methods.",
+            "content": "Survival analysis using time-updated CD4+ counts during antiretroviral therapy is frequently employed to determine risk of clinical events. The time-point when the CD4+ count is assumed to change potentially biases effect estimates but methods used to estimate this are infrequently reported. This study examined the effect of three different estimation methods: assuming i) a constant CD4+ count from date of measurement until the date of next measurement, ii) a constant CD4+ count from the midpoint of the preceding interval until the midpoint of the subsequent interval and iii) a linear interpolation between consecutive CD4+ measurements to provide additional midpoint measurements. Person-time, tuberculosis rates and hazard ratios by CD4+ stratum were compared using all available CD4+ counts (measurement frequency 1-3 months) and 6 monthly measurements from a clinical cohort. Simulated data were used to compare the extent of bias introduced by these methods. The midpoint method gave the closest fit to person-time spent with low CD4+ counts and for hazard ratios for outcomes both in the clinical dataset and the simulated data. The midpoint method presents a simple option to reduce bias in time-updated CD4+ analysis, particularly at low CD4 cell counts and rapidly increasing counts after ART initiation.",
+            "score": 125.07151794433594
+        },
+        {
+            "id": "pubmed23n0328_4354",
+            "title": "Evaluating surrogate markers of clinical outcome when measured with error.",
+            "content": "In most clinical trials, markers are measured periodically with error. In the presence of measurement error, the naive method of using the observed marker values in the Cox model to evaluate the relationship between the marker and clinical outcome can produce biased estimates and lead to incorrect conclusions when evaluating a potential surrogate. We propose a two-stage approach to account for the measurement error and reduce the bias of the estimate. In the first stage, an empirical Bayes estimate of the time-dependent covariate is computed at each event time. In the second stage, these estimates are imputed in the Cox proportional hazards model to estimate the regression parameter of interest. We demonstrate through extensive simulations that this methodology reduces the bias of the regression estimate and correctly identifies good surrogate markers more often than the naive approach. An application evaluating CD4 count as a surrogate of disease progression in an AIDS clinical trial is presented.",
+            "score": 125.64644622802734
+        },
+        {
+            "id": "pubmed23n0338_3765",
+            "title": "Relations among CD4 lymphocyte count nadir, antiretroviral therapy, and HIV-1 disease progression: results from the EuroSIDA study.",
+            "content": "The effect of previous CD4 cell count nadir on clinical progression in patients with increases in CD4 cell counts has not been investigated. To assess risk for progression of HIV disease in patients with CD4 counts of at least 200 cells/mm3 (stratified by the lowest previous CD4 count) and compare the rate of progression in patients with CD4 counts less than 50 cells/mm3 with that in patients whose CD4 counts rebounded from less than 50 cells/mm3 to at least 200 cells/mm3. Prospective, observational multicenter study. 52 HIV outpatient clinics in Europe. Two groups were identified: those with CD4 counts of at least 200 cells/mm3 (group A) and those with CD4 counts less than 50 cells/mm3 (group B). Group A was stratified according to the lowest previous CD4 count: at least 150 cells/mm3 (stratum 1), 100 to 149 cells/mm3 (stratum 2), 50 to 99 cells/mm3 (stratum 3), and 1 to 50 cells/mm3 (stratum 4). Patients were followed until a progression event occurred (first AIDS-defining event, new AIDS-defining event, or death) or until the CD4 count decreased to less than 200 cells/mm3 (group A) or increased to more than 50 cells/mm3 (group B). Incidence rates were based on a patient-years analysis and reported as events per 100 patient-years of follow-up; the relative hazards for progression were based on Cox proportional hazards models. The overall rate of disease progression in group A was 3.9 per 100 patient-years (95% CI, 3.5 to 4.3 per 100 patient-years), whereas in group B it was much higher (72.9 per 100 patient-years [CI, 69.0 to 76.8 per 100 patient-years]). In group A, the rate increased in patients with previous low CD4 cell count nadirs, resulting in a significant increase in the relative hazard for progression. The relative hazards for strata 2, 3, and 4 were 2.29 (CI, 1.30 to 4.03), 3.65 (CI, 1.94 to 6.85), and 2.94 (CI, 1.44 to 6.00), respectively. Increases in CD4 counts from very low levels to at least 200 cells/mm3 are associated with a much reduced rate of disease progression. However, a previously low CD4 cell count nadir remains associated with a moderately higher risk for disease progression among patients with CD4 counts of at least 200 cells/mm3.",
+            "score": 125.79661560058594
+        },
+        {
+            "id": "pubmed23n0522_8872",
+            "title": "Predicting CD4 count using total lymphocyte count: a sustainable tool for clinical decisions during HAART use.",
+            "content": "Understanding the total lymphocyte count (TLC)-CD4 count relationship could aide design predictive instruments for making clinical decisions during antiretroviral therapy, especially in underserved resource-poor settings. We performed multiple regression analyses to assess the prediction of CD4 count using TLC on 771 participants with 4,836 visits. In linear and logistic regression TLC, hemoglobin, gender, history of AIDS, and weight predicted CD4 count and CD4 &lt; 200, respectively, before and after highly active antiretroviral therapy (HAART) use. On HAART, the adjusted odds ratios (OR) for TLC &lt; 1500 (optimal TLC cutoff) were 5.1 (95%CI 4.0, 6.5; P &lt; 0.001), and off HAART, 4.6 (95%CI 3.4, 6.2: P &lt; 0.001) with high predictive power. TLC predicts CD4 count and CD4 &lt; 200 cells/microL well during HAART. Including the additional factors improves performance. TLC is simple and inexpensive and can be used in many ways to develop clinical decision-making tools in underserved resource-poor settings during HAART therapy.",
+            "score": 125.81515502929688
+        },
+        {
+            "id": "pubmed23n0724_14351",
+            "title": "Assessment of the impact of adherence and other predictors during HAART on various CD4 cell responses in resource-limited settings.",
+            "content": "The aim of this study was to quantify, by modeling, the impact of significant predictors on CD4 cell response during antiretroviral therapy in a resource-limited setting. Modeling was used to determine which antiretroviral therapy response predictors (baseline CD4 cell count, clinical state, age, and adherence) significantly influence immunological response in terms of CD4 cell gain compared to a reference value at different periods of monitoring. At 6 months, CD4 cell response was significantly influenced by baseline CD4 count alone. The probability of no increase in CD4 cells was 2.6 higher in patients with a baseline CD4 cell count of ≥200/mm(3). At 12 months, CD4 cell response was significantly influenced by both baseline CD4 cell count and adherence. The probability of no increase in CD4 cells was three times higher in patients with a baseline CD4 cell count of ≥200/mm(3) and 0.15 times lower with adherent patients. At 18 months, CD4 cell response was also significantly influenced by both baseline CD4 cell count and adherence. The probability of no increase in CD4 cells was 5.1 times higher in patients with a baseline CD4 cell count of ≥200/mm(3) and 0.28 times lower with adherent patients. At 24 months, optimal CD4 cell response was significantly influenced by adherence alone. Adherence increased the probability (by 5.8) of an optimal increase in CD4 cells. Age and baseline clinical state had no significant influence on immunological response. The relationship between adherence and CD4 cell response was the most significant compared to that of baseline CD4 cell count. Counseling before initiation of treatment and educational therapy during follow-up must always help to strengthen adherence and optimize the efficiency of antiretroviral therapy in a resource-limited setting.",
+            "score": 127.59187316894531
+        },
+        {
+            "id": "pubmed23n0328_4351",
+            "title": "Estimating the parameters in the Cox model when covariate variables are measured with error.",
+            "content": "The Cox proportional hazards model is commonly used to model survival data as a function of covariates. Because of the measuring mechanism or the nature of the environment, covariates are often measured with error and are not directly observable. A naive approach is to use the observed values of the covariates in the Cox model, which usually produces biased estimates of the true association of interest. An alternative strategy is to take into account the error in measurement, which may be carried out for the Cox model in a number of ways. We examine several such approaches and compare and contrast them through several simulation studies. We introduce a likelihood-based approach, which we refer to as the semiparametric method, and show that this method is an appealing alternative. The methods are applied to analyze the relationship between survival and CD4 count in patients with AIDS.",
+            "score": 127.67294311523438
+        },
+        {
+            "id": "pubmed23n0286_13644",
+            "title": "Estimation of survival after AIDS diagnosis: CD4 T lymphocyte count versus clinical severity.",
+            "content": "We compared the relative contribution to estimating survival after AIDS diagnosis of a clinical severity measure, the Severity Index for Adults with AIDS (SIAA), and laboratory values at AIDS diagnosis that are often used prognostically. Three SIAA categories were defined from the first AIDS-defining condition and the most severe complication within 3 months. We studied 421 Italian patients surviving &gt; or = 3 months after AIDS diagnosis. Survival curves for laboratory measures grouped by quartile showed poorest survival for CD4 count &lt;100/microliter, hemoglobin &lt;8 g/dl, total lymphocyte count &lt;400/microliter, and albumin &lt;3 g/dl. Adjusting for demographics and zidovudine therapy, the estimated hazard of death was 2.4 (95% CI, 1.6-3.5) for CD4 counts &lt;100/microliter versus higher counts and 4.9 (95% CI, 3.0- 7.8) for the most versus the least severe SIAA category. SIAA offered greater prognostic discrimination than CD4 count at AIDS diagnosis.",
+            "score": 127.78007507324219
+        },
+        {
+            "id": "pubmed23n0824_6041",
+            "title": "CD4 enumeration technologies: a systematic review of test performance for determining eligibility for antiretroviral therapy.",
+            "content": "Measurement of CD4+ T-lymphocytes (CD4) is a crucial parameter in the management of HIV patients, particularly in determining eligibility to initiate antiretroviral treatment (ART). A number of technologies exist for CD4 enumeration, with considerable variation in cost, complexity, and operational requirements. We conducted a systematic review of the performance of technologies for CD4 enumeration. Studies were identified by searching electronic databases MEDLINE and EMBASE using a pre-defined search strategy. Data on test accuracy and precision included bias and limits of agreement with a reference standard, and misclassification probabilities around CD4 thresholds of 200 and 350 cells/μl over a clinically relevant range. The secondary outcome measure was test imprecision, expressed as % coefficient of variation. Thirty-two studies evaluating 15 CD4 technologies were included, of which less than half presented data on bias and misclassification compared to the same reference technology. At CD4 counts &lt;350 cells/μl, bias ranged from -35.2 to +13.1 cells/μl while at counts &gt;350 cells/μl, bias ranged from -70.7 to +47 cells/μl, compared to the BD FACSCount as a reference technology. Misclassification around the threshold of 350 cells/μl ranged from 1-29% for upward classification, resulting in under-treatment, and 7-68% for downward classification resulting in overtreatment. Less than half of these studies reported within laboratory precision or reproducibility of the CD4 values obtained. A wide range of bias and percent misclassification around treatment thresholds were reported on the CD4 enumeration technologies included in this review, with few studies reporting assay precision. The lack of standardised methodology on test evaluation, including the use of different reference standards, is a barrier to assessing relative assay performance and could hinder the introduction of new point-of-care assays in countries where they are most needed.",
+            "score": 128.30526733398438
+        },
+        {
+            "id": "pubmed23n0626_3832",
+            "title": "Prevalence, determinants, and outcomes of nonadherence to imatinib therapy in patients with chronic myeloid leukemia: the ADAGIO study.",
+            "content": "Imatinib mesylate (imatinib) has been shown to be highly efficacious in the treatment of chronic myeloid leukemia (CML). Continuous and adequate dosing is essential for optimal outcomes and with imatinib treatment possibly being lifelong, patient adherence is critical. The ADAGIO (Adherence Assessment with Glivec: Indicators and Outcomes) study aimed to assess prospectively over a 90-day period the prevalence of imatinib nonadherence in patients with CML; to develop a multivariate canonical correlation model of how various determinants may be associated with various measures of nonadherence; and to examine whether treatment response is associated with adherence levels. A total of 202 patients were recruited from 34 centers in Belgium, of whom 169 were evaluable. One-third of patients were considered to be nonadherent. Only 14.2% of patients were perfectly adherent with 100% of prescribed imatinib taken. On average, patients with suboptimal response had significantly higher mean percentages of imatinib not taken (23.2%, standard deviation [SD] = 23.8) than did those with optimal response (7.3%, SD = 19.3, P = .005; percentages calculated as proportions x 100). Nonadherence is more prevalent than patients, physicians, and family members believe it is, and therefore should be assessed routinely. It is associated with poorer response to imatinib. Several determinants may serve as alert signals, many of which are clinically modifiable.",
+            "score": 128.46401977539062
+        },
+        {
+            "id": "pubmed23n1127_12805",
+            "title": "CD4/CD8 Ratio and Cancer Risk Among Adults With HIV.",
+            "content": "Independent of CD4 cell count, a low CD4/CD8 ratio in people with HIV (PWH) is associated with deleterious immune senescence, activation, and inflammation, which may contribute to carcinogenesis and excess cancer risk. We examined whether low CD4/CD8 ratios predicted cancer among PWH in the United States and Canada. We examined all cancer-free PWH with 1 or more CD4/CD8 values from North American AIDS Cohort Collaboration on Research and Design observational cohorts with validated cancer diagnoses between 1998 and 2016. We evaluated the association between time-lagged CD4/CD8 ratio and risk of specific cancers in multivariable, time-updated Cox proportional hazard models using restricted cubic spines. Models were adjusted for age, sex, race and ethnicity, hepatitis C virus, and time-updated CD4 cell count, HIV RNA, and history of AIDS-defining illness. Among 83 893 PWH, there were 5628 incident cancers, including lung cancer (n = 755), Kaposi sarcoma (n = 501), non-Hodgkin lymphoma (n = 497), and anal cancer (n = 439). The median age at cohort entry was 43 years. The overall median 6-month lagged CD4/CD8 ratio was 0.52 (interquartile range = 0.30-0.82). Compared with a 6-month lagged CD4/CD8 of 0.80, a CD4/CD8 of 0.30 was associated with increased risk of any incident cancer (adjusted hazard ratio = 1.24 [95% confidence interval = 1.14 to 1.35]). The CD4/CD8 ratio was also inversely associated with non-Hodgkin lymphoma, Kaposi sarcoma, lung cancer, anal cancer, and colorectal cancer in adjusted analyses (all 2-sided P &lt; .05). Results were similar using 12-, 18-, and 24-month lagged CD4/CD8 values. A low CD4/CD8 ratio up to 24 months before cancer diagnosis was independently associated with increased cancer risk in PWH and may serve as a clinical biomarker.",
+            "score": 128.794677734375
+        },
+        {
+            "id": "pubmed23n0297_10427",
+            "title": "Models for empirical Bayes estimators of longitudinal CD4 counts.",
+            "content": "In this paper we consider the choice of model used in estimation of trajectories of CD4 T-cell counts by empirical Bayes estimators. Tsiatis et al. have demonstrated that empirical Bayes estimates of CD4 values correct for the bias resulting from measurement error when using CD4 as a covariate in a Cox model to predict clinical events. Here, empirical Bayes estimates from a random effects model are compared to estimates from the more general stochastic regression model presented in Taylor et al. Empirical Bayes estimators based on the two models are judged according to their ability to provide parameter estimates in a Cox model predicting clinical outcomes. Data from ACTG 118 are used as an illustration.",
+            "score": 128.865966796875
+        },
+        {
+            "id": "pubmed23n0269_18800",
+            "title": "The effects of immune status and race on health service use among people with HIV disease.",
+            "content": "The purpose of this study was to examine the relationship between CD4 lymphocyte count and health service use, and to determine whether differences in the rates of service use between Whites and people of color could be identified. Medical records for 571 HIV-infected individuals were analyzed. Incidence rates and relative rates across CD4 strata (defined by cell counts) were calculated for inpatient and outpatient events. Rate ratios comparing people of color with Whites were estimated within strata, adjusting for confounding factors using a Mantel-Haenszel pooling procedure. Both inpatient and outpatient service use increased over progressively lower levels of CD4 counts. Within each CD4 stratum and controlling for other factors, White participants had more HIV clinic visits and fewer admissions than people of color. Among participants with fewer than 51 CD4 cells per cubic millimeter, people of color were admitted 20% more often, had 35% more inpatient days per person-year, and had only 74% as many HIV clinic visits as their White counterparts. These results indicate that CD4 lymphocyte count is strongly associated with increased usage of health services. People of color with HIV disease are more likely than similar Whites to be admitted to the hospital and less likely to use outpatient care.",
+            "score": 129.1741485595703
+        },
+        {
+            "id": "pubmed23n0887_13093",
+            "title": "Baseline CD4 Count and Adherence to Antiretroviral Therapy: A Systematic Review and Meta-Analysis.",
+            "content": "In light of recent changes to antiretroviral treatment (ART) guidelines of the World Health Organization and ongoing concerns about adherence with earlier initiation of ART, we conducted a systematic review of published literature to review the association between baseline (pre-ART initiation) CD4 count and ART adherence among adults enrolled in ART programs worldwide. We performed a systematic search of English language original studies published between January 1, 2004 and September 30, 2015 using Medline, Web of Science, LILACS, AIM, IMEMR, and WPIMR databases. We calculated the odds of being adherent at higher CD4 count compared with lower CD4 count according to study definitions and pooled data using random effects models. Twenty-eight articles were included in the review and 18 in the meta-analysis. The odds of being adherent was marginally lower for patients in the higher CD4 count group (pooled odds ratio, 0.90; 95% confidence interval, 0.84 to 0.96); however, the majority of studies found no difference in the odds of adherence when comparing CD4 count strata. In analyses restricted to comparisons above and below a CD4 count of 500 cells per microliter, there was no difference in adherence (pooled odds ratio, 1.01; 95% confidence interval: 0.97 to 1.05). This review was unable to find consistent evidence of differences in adherence according to baseline CD4 count. Although this is encouraging for the new recommendations to treat all HIV-positive individuals irrespective of CD4 count, there is a need for additional high-quality studies, particularly among adults initiating ART at higher CD4 cell counts.",
+            "score": 129.79476928710938
+        },
+        {
+            "id": "pubmed23n0704_13403",
+            "title": "Normal Range of CD4 Cell Counts and Temporal Changes in Two HIVNegative Malawian Populations.",
+            "content": "Longitudinal studies were carried out to determine trends in CD4 cell counts over a four year period in healthy HIV-negative adults in a rural (134 individuals) and an urban (80 individuals) site in Malawi, using TruCountTM and FACScountTM platforms. At baseline, median counts and 95% ranges were 890 (359-1954) cells per microlitre (μl) and 725 (114-1074) cells/μl respectively. 1.5% and 6% respectively had baseline counts below 350 cells/μl and 1.5% and 2.5% below 250 cells per μl. Transient dips to below 250 cells/μl were observed in seven individuals, with two individuals having persistently low CD4 counts over more than one year. Women and individuals from the urban site were significantly more likely to have \"low CD4 count\" (&lt; 500 cells/μl) even when adjusted for other factors. In common with neighbouring countries, HIV-negative populations in Malawi have CD4 counts considerably lower than European reference ranges, and healthy individuals may have persistently or transiently low counts. Within Malawi, ranges differ according to the selected population.",
+            "score": 130.11680603027344
+        },
+        {
+            "id": "pubmed23n0993_15442",
+            "title": "Covariate random effects on the CD4 count variation during HIV disease progression in women.",
+            "content": "<bPurpose:</b To investigate the variation in CD4 count between HIV positive patients due to clinical covariates at each phase of the HIV disease progression. <bPatients and methods:</b The Centre for the AIDS Programme of Research in South Africa (CAPRISA) conducted different studies in which female patients were initially enrolled in HIV negative cohorts (phase 1). Seroconverts were further followed-up weekly to fortnightly visits up to 3 months (phase 2: acute infection), monthly visits from 3 to 12 months (phase 3: early infection), quarterly visits thereafter (phase 4: established infection) until antiretroviral therapy (ART) initiation (phase 5). <bResults:</b Eighteen out of the 46 CD4 count covariates investigated were significant. Low average CD4 counts at acute and early phase entry improved at a faster rate than entries at higher average CD4 count. During therapy, all the 18 covariates induced significantly different patients' average CD4 counts. The rate of change of CD4 count greatly varied in response to lactate dehydrogenase during the acute phase. Red blood cells increase resulted in the patients' CD4 counts approaching a common higher level during the early phase. During therapy, the already high CD4 counts improved faster than lower ones in response to the red blood cells increase. As the monocytes increased, patients with lower average CD4 counts became worse than those with higher average CD4 counts. <bConclusion:</b Changes in the covariates measurements either induced no variation effects in certain phases or improved the CD4 count at a faster rate for those patients whose average CD4 was already high or worsen the CD4 level which was already low or caused the patients' CD4 counts to approach the same level - higher or lower than the general cohort. The studied covariates induced wide variations in the CD4 count between HIV positive patients during the ART phase.",
+            "score": 130.454345703125
+        },
+        {
+            "id": "pubmed23n0331_5171",
+            "title": "Classifying individuals based on predictors of random effects. Multicenter AIDS Cohort Study.",
+            "content": "Often one wishes to describe individuals according to whether their average exposure over a period of time is above or below some meaningful threshold. In this article, we treat predictors of random effects as diagnostic tools to aid in such classification, given that the true unobservable mean exposure for each of a set of individuals is defined according to a mixed linear model. Viewing candidate predictors in this light engenders the consideration of a unique set of performance criteria, and invites the use of nomenclature commonly used by epidemiologists and decision analysts to evaluate diagnostic techniques. We describe these criteria analytically and graphically under a random effects analysis of variance model, with the expressed goal of classifying subjects with regard to their true mean. Given knowledge of the model parameters, we compare typical predictors and illustrate the fact that completely new alternatives can arise depending on the particular set of criteria emphasized. We include a brief simulation study in which we also compare prediction methods according to various classification criteria, after incorporating estimates of the unknown model parameters. We provide two examples using data from participants in the Multicenter AIDS Cohort Study. In the first example, we seek to classify HIV seronegative individuals based on their mean diastolic blood pressure. In the second, via a natural extension to a randomized regression model, we classify HIV seropositive individuals according to their CD4+ slope over time.",
+            "score": 130.46383666992188
+        },
+        {
+            "id": "pubmed23n0309_9846",
+            "title": "Meta-analysis for the evaluation of potential surrogate markers.",
+            "content": "We describe a meta-analysis approach for the evaluation of a potential surrogate marker. Surrogate markers are useful in helping to identify therapeutic mechanisms of action and disease pathogenesis, and for selecting therapies to take forward from phase II to phase III clinical trials. They have also become increasingly important for regulatory purposes by providing a basis for preliminary approval of drugs pending clinical outcome studies. Methodology for evaluating surrogate markers has focused on determining the difference in the effects of two treatments on clinical outcome in an individual clinical trial, and then estimating the proportion of this difference explained by the treatment's effects on the potential marker. Studies are, however, frequently underpowered or cease before they accumulate sufficient evidence to draw strong conclusions about the value of a potential surrogate marker using this approach, and there are also some technical difficulties with the approach. Consideration of the association between the difference in treatment effects on the clinical outcome and the difference in treatment effects on the potential marker over a range of trials provides an alternative means to evaluate a potential marker. We describe a meta-analysis approach using Bayesian methods to model this association. Importantly, this approach enables one to obtain prediction intervals for the true difference in clinical outcome for a given estimated treatment difference in the effect on the potential marker. We illustrate the methodology by applying it to results from studies of the AIDS Clinical Trials Group to assess the value of CD4 T-lymphocyte cell count as a potential surrogate marker for the treatment effects on the development of AIDS or death.",
+            "score": 133.04681396484375
+        },
+        {
+            "id": "pubmed23n0326_3340",
+            "title": "Statistical issues for HIV surrogate endpoints: point/counterpoint. An NIAID workshop.",
+            "content": "This paper summarizes the proceedings of an NIAID-sponsored workshop on statistical issues for HIV surrogate endpoints. The workshop brought together statisticians and clinicians in an attempt to shed light on some unresolved issues in the use of HIV laboratory markers (such as HIV RNA and CD4+ cell counts) in the design and analysis of clinical studies and in patient management. Utilizing a debate format, the workshop explored a series of specific questions dealing with the relationship between markers and clinical endpoints, and the choice of endpoints and methods of analysis in clinical studies. This paper provides the position statements from the two debaters on each issue. Consensus conclusions, based on the presentations and discussion, are outlined. While not providing final answers, we hope that these discussions have helped clarify a number of issues, and will stimulate further consideration of some of the highlighted problems. These issues will be critical in the proper assessment and use of future therapies for HIV disease.",
+            "score": 133.0999298095703
+        },
+        {
+            "id": "wiki20220301en572_26443",
+            "title": "Joerg Hasford",
+            "content": "Research Since 1983, Hasford serves as the responsible biostatistician of the German Chronic Myeloid Leukemia Study Group which runs randomized long term clinical trials. He performs prognostic research and has published as the main author several properly validated prognostic scores for chronic myeloid leukemia and lymphoma including the Hasford Score. In pharmacoepidemiology, he specializes in drug utilization research, in particular with pregnant women and with pharmacy claims data, patients’ compliance and persistence. He is a member of the European Network of Centres for Pharmacoepidemiology and Pharmacovigilance which is coordinated by the European Medicines Agency.",
+            "score": 138.77195739746094
+        },
+        {
+            "id": "wiki20220301en076_3269",
+            "title": "McNemar's test",
+            "content": "A second example illustrates differences between the asymptotic McNemar test and alternatives. The data table is formatted as before, with different numbers in the cells: With these data, the sample size (161 patients) is not small, however results from the McNemar test and other versions are different. The exact binomial test gives P = 0.053 and McNemar's test with continuity correction gives = 3.68 and P = 0.055. The asymptotic McNemar's test gives = 4.55 and P = 0.033 and the mid-P McNemar's test gives P = 0.035. Both the McNemar's test and mid-P version provide stronger evidence for a statistically significant treatment effect in this second example. Discussion",
+            "score": 148.7645263671875
+        },
+        {
+            "id": "wiki20220301en238_2757",
+            "title": "Glossary of clinical research",
+            "content": "Audit trail Documentation that allows reconstruction of the course of events. (ICH E6) B Baseline 1. Information gathered at the beginning of a study from which variations found in the study are measured. 2. A known value or quantity with which an unknown is compared when measured or assessed. 3. The initial time point in a clinical trial, just before a participant starts to receive the experimental treatment which is being tested. At this reference point, measurable values such as CD4 count are recorded. Safety and efficacy of a drug are often determined by monitoring changes from the baseline values. (NLM) An initial measurement that is taken at an early time point to represent a beginning condition, and is used for comparison over time to look for changes. For example, the size of a tumor will be measured before treatment (baseline) and then afterwards to see if the treatment had an effect. (NCI)",
+            "score": 149.56719970703125
+        },
+        {
+            "id": "wiki20220301en329_1900",
+            "title": "Mondo Guerra",
+            "content": "During the tenth challenge, after a question from Nina García and without having expected to do so, he revealed to the judges that his pattern of bright, bold plus signs on a pant was inspired by his HIV+ status, and that he had been keeping his HIV status a secret for ten years; in an interview he mentioned that the schedule was particularly difficult for his medication adherence, despite coming shortly after a very low CD4 count. He had not previously disclosed his HIV status to his family and the show's producers and Tim Gunn spoke with him about how he wanted to handle the issue; Guerra has described feeling a sense of relief and self-love at going public with his status. He finally disclosed to his family shortly before the tenth challenge was broadcast.",
+            "score": 150.91171264648438
+        },
+        {
+            "id": "wiki20220301en522_29377",
+            "title": "Margaret T. May",
+            "content": "Gill, J, May, M, Lewden, C, Saag, M, Mugavero, M, Reiss, P, Ledergerber, B, Mocroft, A, Harris, R, Fux, C, Justice, A, Costagliola, D, Casabona, J, Hogg, R, Khaykin, P, Lampe, F, Vehreschild, J & Sterne, J, 2010, ‘Causes of death in HIV-1 infected patients treated with antiretroviral therapy 1996-2006: collaborative analysis of 13 HIV cohort studies’. Clinical Infectious Diseases, vol 50., pp. 1387 – 1396",
+            "score": 151.95654296875
+        },
+        {
+            "id": "wiki20220301en572_26438",
+            "title": "Joerg Hasford",
+            "content": "Joerg Hasford (born 1950 in Munich) is a German physician, biometrician, and epidemiologist. He is emeritus professor in the Institute for Medical Informatics, Biometry and Epidemiology at Ludwig Maximilian University of Munich, chair of the Ethics Committee of the Physicians’ Chamber of the Free State of Bavaria, president of the Association of the Research Ethics Committees in Germany and a member of the Expert Group on Clinical Trials of the European Commission. He has been influential in the study of safety of drugs and pharmacoepidemiology. He was one of the first biostatisticians to look at reliably compiled drug dosing history data in light of pharmacometric consequences. He is the namesake of the Hasford Score, a prognostic score for chronic myeloid leukemia.",
+            "score": 153.28369140625
+        },
+        {
+            "id": "wiki20220301en245_23246",
+            "title": "Stratification (clinical trials)",
+            "content": "Stratification is sometimes called blocking, and may be used in randomized block design. Stratified purposive sampling is a type of typical case sampling, and is used to get a sample of cases that are \"average\", \"above average\", and \"below average\" on a particular variable; this approach generates three strata, or levels, each of which is relatively homogeneous, or alike. Stratification is used in quota sampling, a non-random method in which the researcher identifies strata of the population and pre-determines how many participants are needed from each stratum. This is considered a better method than convenience sampling, as it attempts to ensure different strata are properly represented. See also Stratified sampling Glossary of clinical research References Clinical trials",
+            "score": 156.0792236328125
+        },
+        {
+            "id": "wiki20220301en619_8322",
+            "title": "Leslie McClure",
+            "content": "During the COVID-19 pandemic, McClure was elected a Fellow of the Society for Clinical Trials. She is also a Fellow of the American Heart Association (Epidemiology Council) and a Fellow of the American Statistical Association. McClure was also the recipient of the Janet L. Norwood Award for Outstanding Achievement by a Woman in Statistical Sciences. Personal life McClure is married and has two children. She writes a blog called Stat Girl. References Living people People from Kansas City, Kansas University of Kansas alumni University of Iowa alumni University of Michigan alumni Drexel University faculty University of Alabama at Birmingham faculty American statisticians Fellows of the American Statistical Association Year of birth missing (living people)",
+            "score": 156.7275390625
+        },
+        {
+            "id": "wiki20220301en538_9159",
+            "title": "Inclisiran",
+            "content": "Study 1 enrolled 1,561 adults with ASCVD. At day 510, the inclisiran group had an average LDL-C decrease of 51% whereas the placebo group had an average LDL-C increase of 1%. Study 2 enrolled 1,414 adults with ASCVD. At day 510, the inclisiran group had an average LDL-C decrease of 46% whereas the placebo group had an average LDL-C increase of 4%. Study 3 enrolled 482 adults with HeFH. At day 510, the inclisiran group had an average LDL-C decrease of 40% whereas the placebo group had an average LDL-C increase of 8%. The effect of inclisiran on cardiovascular morbidity (suffering from a disease) and mortality (death) has not been determined. References Further reading External links PCSK9 inhibitors RNA interference Novartis brands Orphan drugs",
+            "score": 157.12454223632812
+        },
+        {
+            "id": "wiki20220301en584_14892",
+            "title": "Jonathan Sterne",
+            "content": "of HIV cohort studies that has led to advances in our understanding of prognosis of HIV positive people. In addition, he has written a number of meta-analysis software routines used by students and researchers around the world.",
+            "score": 158.2774658203125
+        },
+        {
+            "id": "wiki20220301en076_3268",
+            "title": "McNemar's test",
+            "content": "Examples In the first example, a researcher attempts to determine if a drug has an effect on a particular disease. Counts of individuals are given in the table, with the diagnosis (disease: present or absent) before treatment given in the rows, and the diagnosis after treatment in the columns. The test requires the same subjects to be included in the before-and-after measurements (matched pairs). In this example, the null hypothesis of \"marginal homogeneity\" would mean there was no effect of the treatment. From the above data, the McNemar test statistic: has the value 21.35, which is extremely unlikely to form the distribution implied by the null hypothesis (P < 0.001). Thus the test provides strong evidence to reject the null hypothesis of no treatment effect. A second example illustrates differences between the asymptotic McNemar test and alternatives. The data table is formatted as before, with different numbers in the cells:",
+            "score": 159.3419952392578
+        },
+        {
+            "id": "wiki20220301en051_7654",
+            "title": "CD4",
+            "content": "National Institutes of Health guidelines recommend treatment of any HIV-positive individuals, regardless of CD4 count Normal blood values are usually expressed as the number of cells per microliter (μL, or equivalently, cubic millimeter, mm3) of blood, with normal values for CD4 cells being 500–1200 cells/mm3. Patients often undergo treatments when the CD4 counts reach a level of 350 cells per microliter in Europe but usually around 500/μL in the US; people with less than 200 cells per microliter are at high risk of contracting AIDS defined illnesses. Medical professionals also refer to CD4 tests to determine efficacy of treatment.",
+            "score": 159.44586181640625
+        },
+        {
+            "id": "wiki20220301en361_31698",
+            "title": "Lee-Jen Wei",
+            "content": "Awards and recognition In 1986 he was elected as a Fellow of the American Statistical Association. In 1999 he was awarded the Outstanding Alumni Award of Fu Jen Catholic University. Professor Wei was named “Statistician of the Year” in 2007 by the Boston Chapter of the American Statistical Association. The American Statistical Association gave him the Wilks Memorial Award in 2009 \"for statistical methods used in clinical trials.\", which is one of the most prestigious awards among all the international statistical societies. References Living people American statisticians Harvard School of Public Health faculty University of Wisconsin–Madison alumni Fu Jen Catholic University alumni University of Michigan faculty Fellows of the American Statistical Association Taiwanese emigrants to the United States Year of birth missing (living people)",
+            "score": 159.8898468017578
+        },
+        {
+            "id": "wiki20220301en040_58596",
+            "title": "Index of HIV/AIDS-related articles",
+            "content": "B B-cell lymphoma – B cells – B lymphocytes (B cells) – bactericidal – bacteriostatic – bacterium – baculovirus – baseline – basophil – bDNA test – beta-2 microglobulin (β2M) – bilirubin – bioavailability – biological response modifiers (BRMs) – biopsy – biotechnology – blinded study – blips – blood–brain barrier – body fat redistribution (BFR) syndrome – body fluids – bone marrow – bone marrow suppression – booster – branched DNA assay – breakthrough infection – Broadway Cares/Equity Fights AIDS – bronchoscopy – budding – buffalo hump – bugchasing and giftgiving – Burkitt's lymphoma",
+            "score": 160.78121948242188
+        },
+        {
+            "id": "wiki20220301en613_3738",
+            "title": "Lila Elveback",
+            "content": "Lillian Rose (Lila) Elveback (December 5, 1915 – April 30, 2004) was an American biostatistician, a professor of biostatistics at the Mayo Clinic Graduate School of Biomedical Sciences, a textbook author, a Fellow of the American Statistical Association, and a founder of the American College of Epidemiology. Life Elveback was born on December 5, 1915 in Sidney, Montana. She graduated from the University of Minnesota in 1941, earned a master's degree at Columbia University in 1948, and returned to the University of Minnesota for a doctorate, which she completed in 1955. Her dissertation was Some Aspects of Estimation Problems in Follow-Up Studies in Chronic Disease, and was supervised by Joseph Berkson.",
+            "score": 161.40228271484375
+        },
+        {
+            "id": "wiki20220301en428_12351",
+            "title": "Flow cytometry bioinformatics",
+            "content": "a low number of subjects or parameters. However, recently several more complex clinical datasets have been released including a dataset of 466 HIV-infected subjects, which provides both 14 parameter assays and sufficient clinical information for survival analysis.",
+            "score": 161.67422485351562
+        },
+        {
+            "id": "wiki20220301en428_12350",
+            "title": "Flow cytometry bioinformatics",
+            "content": "In 2012, the flow cytometry community has started to release a set of publicly available datasets. A subset of these datasets representing the existing data analysis challenges is described below. For comparison against manual gating, the FlowCAP-I project has released five datasets, manually gated by human analysts, and two of them gated by eight independent analysts. The FlowCAP-II project included three datasets for binary classification and also reported several algorithms that were able to classify these samples perfectly. FlowCAP-III included two larger datasets for comparison against manual gates as well as one more challenging sample classification dataset. As of March 2013, public release of FlowCAP-III was still in progress. The datasets used in FlowCAP-I, II, and III either have a low number of subjects or parameters. However, recently several more complex clinical datasets have been released including a dataset of 466 HIV-infected subjects, which provides both 14 parameter",
+            "score": 161.7430419921875
+        },
+        {
+            "id": "wiki20220301en615_17377",
+            "title": "GRAIL (company)",
+            "content": "GRAIL's first clinical trial for the Galleri test is the 'Circulating Cell-free Genome Atlas Study'. The study looked at more than 50 distinctive cancer types in blood and tumour tissue samples from 15,254 people from 142 locations in North America, including people with new cancer and blood samples from people without a cancer diagnosis. Subsequently the Galleri test entered into a further three trials; STRIVE, SUMMIT, and PATHFINDER studies. NHS On 27 November 2020 GRAIL announced a commercial partnership with the United Kingdom's (UK) National Health Service (NHS), to trial the 'Galleri test'. The NHS England pilot will include two groups of participants; a group of 140,000 people identified through NHS records and aged 50 to 79 who have no symptoms, who will have a yearly blood test over three years, and a second group of 25,000 people with possible cancer symptoms. The pilot is due to begin in mid-2021. Response to the news of the pilot has come from several scientists.",
+            "score": 162.70294189453125
+        },
+        {
+            "id": "wiki20220301en217_10004",
+            "title": "Analysis of clinical trials",
+            "content": "Multiple imputation methods The National Academy of Sciences advisory panel instead recommended methods that provide valid type I error rates under explicitly stated assumptions taking missing data status into account, and the use of multiple imputation methods based on all the data available in the model. It recommended more widespread use of Bootstrap and Generalized estimating equation methods whenever the assumptions underlying them, such as Missing at Random for GEE methods, can be justified. It advised collecting auxiliary data believed to be associated with dropouts to provide more robust and reliable models, collecting information about reason for drop-out; and, if possible, following up on drop-outs and obtaining efficacy outcome data. Finally, it recommended sensitivity analyses as part of clinical trial reporting to assess the sensitivity of the results to the assumptions about the missing data mechanism.",
+            "score": 163.4998321533203
+        },
+        {
+            "id": "wiki20220301en217_10000",
+            "title": "Analysis of clinical trials",
+            "content": "The LOCF method allows for the analysis of the data. However, recent research shows that this method gives a biased estimate of the treatment effect and underestimates the variability of the estimated result. As an example, assume that there are 8 weekly assessments after the baseline observation. If a patient drops out of the study after the third week, then this value is \"carried forward\" and assumed to be his or her score for the 5 missing data points. The assumption is that the patients improve gradually from the start of the study until the end, so that carrying forward an intermediate value is a conservative estimate of how well the person would have done had he or she remained in the study. The advantages to the LOCF approach are that: It minimises the number of the subjects who are eliminated from the analysis, and It allows the analysis to examine the trends over time, rather than focusing simply on the endpoint.",
+            "score": 164.88241577148438
+        },
+        {
+            "id": "wiki20220301en522_29375",
+            "title": "Margaret T. May",
+            "content": "May, M, Emond, A & Crawley, E, 2010, ‘Phenotypes of Chronic Fatigue Syndrome in Children and Young People’. Archives of Disease in Childhood, vol 95., pp. 245 – 249 Sterne, J, May, M, Costagliola, D, Wolf, Fd, Phillips, A, Harris, R, Funk, M, Geskus, R, Gill, J, Dabis, F, Miro, J, Justice, A, Ledergerber, B, Fatkenheuer, G, Hogg, R, Monforte, Ad, Saag, M, Smith, C, Staszewski, S, Egger, M, Cole, S & , 2009, ‘Timing of initiation of antiretroviral therapy in AIDS-free HIV-1-infected patients: a collaborative analysis of 18 HIV cohort studies’. The Lancet, vol 373., pp. 1352 – 1363 Taffe, P & May, M, 2008, ‘A joint back calculation model for the imputation of the date of HIV infection in a prevalent cohort’. Stat Med, vol 27 (23)., pp. 4835 – 4853",
+            "score": 164.92581176757812
+        },
+        {
+            "id": "wiki20220301en470_13919",
+            "title": "Eftilagimod alpha",
+            "content": "Increase in relevant cell numbers. There was a sustained increase in the number of monocytes, NK cells, and activated CD8+ T cells in the patients' blood samples when compared with baseline data, with the increase at the six-month mark having a statistical significance in each case. Also, the percentage of PBMCs represented by dendritic cells and terminally differentiated effector memory T cells increased, again with statistical significance.",
+            "score": 165.6807861328125
+        },
+        {
+            "id": "wiki20220301en217_10003",
+            "title": "Analysis of clinical trials",
+            "content": "In addition, even when they do not add inappropriate bias, simple imputation methods overestimate the precision and reliability of the estimates and the power of the trial to assess the treatment. When data is missing, the sample size on which estimates are based is lowered. Simple imputation methods fail to account for this decrease in sample size, and hence tend to underestimate the variability of the results. Multiple imputation methods",
+            "score": 165.706298828125
+        },
+        {
+            "id": "wiki20220301en244_26719",
+            "title": "Ann Gleeson",
+            "content": "Health Gleeson received successful treatment for Non-Hodgkin lymphoma. References External links Blog Year of birth missing (living people) Living people Irish bloggers People from Nenagh Today FM presenters Alumni of Dublin Business School",
+            "score": 165.76284790039062
+        },
+        {
+            "id": "wiki20220301en568_18822",
+            "title": "Barbara Tilley",
+            "content": "Recognition In 1992, Tilley was elected as a Fellow of the American Statistical Association. She became a fellow of the Society for Clinical Trials in 2012. Tilley was president of the Statistics Section of the American Public Health Association in 1991, and president of the Caucus for Women in Statistics for the 1993 term. References Year of birth missing (living people) Living people American statisticians Women statisticians Biostatisticians California State University, Northridge alumni University of Washington alumni UTHealth School of Public Health alumni Case Western Reserve University faculty Medical University of South Carolina faculty Fellows of the American Statistical Association",
+            "score": 165.8915252685547
+        },
+        {
+            "id": "wiki20220301en012_148458",
+            "title": "Hazard ratio",
+            "content": "Interpretation In its simplest form, the hazard ratio can be interpreted as the chance of an event occurring in the treatment arm divided by the chance of the event occurring in the control arm, or vice versa, of a study. The resolution of these endpoints are usually depicted using Kaplan–Meier survival curves. These curves relate the proportion of each group where the endpoint has not been reached. The endpoint could be any dependent variable associated with the covariate (independent variable), e.g. death, remission of disease or contraction of disease. The curve represents the odds of an endpoint having occurred at each point in time (the hazard). The hazard ratio is simply the relationship between the instantaneous hazards in the two groups and represents, in a single number, the magnitude of distance between the Kaplan–Meier plots.",
+            "score": 166.05172729492188
+        },
+        {
+            "id": "wiki20220301en099_45875",
+            "title": "Intention-to-treat analysis",
+            "content": "Missing data An important problem is the occurrence of missing data for participants in a clinical trial. This can happen when patients are lost to follow-up (for instance, by withdrawal due to adverse effects of the intervention) and no response is obtainable for these patients. However, full application of ITT analysis can only be performed where there is complete outcome data for all randomized subjects. In order to include such participants in an analysis, outcome data could be imputed which involves making assumptions about the outcomes in the lost participants. Another approach would be efficacy subset analysis which selects the subset of the patients who received the treatment of interest—regardless of initial randomization—and who have not dropped out for any reason. This approach can introduce biases to the statistical analysis. It can also inflate the chance of a false positive; this effect is greater the larger the trial.",
+            "score": 166.10977172851562
+        },
+        {
+            "id": "wiki20220301en622_5210",
+            "title": "Penny Brohn UK",
+            "content": "Early Struggles and Recovery In 1990, a flawed report called the Chilvers Report nearly closed the BCHC for good. The report claimed a higher death rate for patients that attended to the BCHC's methods compared to those that did more conventional treatments alone. As a result of the bad publicity, classes closed and donations dried up until the Bristol program actually suspended in 1991. This devastated morale until Dr. Catherine Zollman discredited the report for using unfair comparisons based on wide age differences, as well as disease progression differences. The Way Forward",
+            "score": 166.15078735351562
+        },
+        {
+            "id": "wiki20220301en028_15409",
+            "title": "Regression analysis",
+            "content": "Power and sample size calculations There are no generally agreed methods for relating the number of observations versus the number of independent variables in the model. One method conjectured by Good and Hardin is , where is the sample size, is the number of independent variables and is the number of observations needed to reach the desired precision if the model had only one independent variable. For example, a researcher is building a linear regression model using a dataset that contains 1000 patients (). If the researcher decides that five observations are needed to precisely define a straight line (), then the maximum number of independent variables the model can support is 4, because",
+            "score": 166.25930786132812
+        },
+        {
+            "id": "wiki20220301en499_816",
+            "title": "James H. Ware",
+            "content": "Gao P, Ware JH. Assessing non-inferiority: a combination approach. Stat Med. 2008 Feb 10; 27(3):392-406. . Ware JH, Cai T. Comments on 'Evaluating the added predictive ability of a new marker: From area under the ROC curve to reclassification and beyond' by M. J. Pencina et al., Statistics in Medicine (DOI: 10.1002/sim.2929). Stat Med. 2008 Jan 30; 27(2):185-7. . Gao P, Ware JH, Mehta C. Sample size re-estimation for adaptive sequential design in clinical trials. J Biopharm Stat. 2008; 18(6):1184-96. . Chen A, Dietrich KN, Ware JH, Radcliffe J, Rogan WJ. IQ and blood lead from 2 to 7 years of age: are the effects in older children the residual of high blood lead concentrations in 2-year-olds? Environ Health Perspect. 2005 May; 113(5):597-601. ; . Glass TA, Berkman LF, Hiltunen EF, Furie K, Glymour MM, Fay ME, Ware J. The Families In Recovery From Stroke Trial (FIRST): primary study results. Psychosom. Med. 2004 Nov-Dec; 66(6):889-97. .",
+            "score": 166.4256134033203
+        },
+        {
+            "id": "wiki20220301en395_25979",
+            "title": "STAR*D",
+            "content": "Only 7% of subjects in remission remained stable and stayed in the study until the end. This represents only 3% of subjects according to the original inclusion and exclusion criteria (108 out of 3,671). This has not been specified. The research contract also provided the evaluation of the level of functioning, patient satisfaction, quality of life, side-effect burden, health care utilization and cost of care, health status, work productivity, and personal income. These data have never been published. This is a publication bias.",
+            "score": 166.93275451660156
+        },
+        {
+            "id": "wiki20220301en619_26048",
+            "title": "Donanemab",
+            "content": "to 8 per month and increasing the dosage of patients at 0.1 mg/kg to 0.3 mg/kg. The change in dosages was in conjunction with the decrease in participants 37 documented volunteers to 9 participants with results available to the public.",
+            "score": 166.9477081298828
+        }
+    ],
+    "ground_truth": "D"
+}

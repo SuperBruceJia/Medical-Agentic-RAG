@@ -1,0 +1,17 @@
+{
+    "background": "A 65-year-old man presents with left-sided numbness, diplopia, and blurring of vision. The diplopia is more prominent on his left-side lateral gaze. He denies having fever, headache, ocular pain, lacrimation, changes in color vision, or limb weakness. He has a past medical history of type-2 diabetes mellitus, hypertension, hypercholesterolemia, and ischemic heart disease. In addition, he had an ischemic stroke 9 years ago, from which he recovered completely with physiotherapy and rehabilitation. He has a history of a 56-pack-year cigarette smoking habit. His medications include aspirin, atorvastatin, glimepiride, metformin, metoprolol, and ramipril. The mental status examination is unremarkable. His muscle strength is normal in all 4 limbs. His sensations are decreased on his left side, including his face. The examination of extraocular movements is shown in the image. A lesion in which of the following locations explains the findings during eye examination?",
+    "option": "\nA. Cavernous sinus \nB. Corticospinal tract before pyramidal decussation \nC. Frontal eye field \nD. Medial longitudinal fasciculus\n",
+    "ground_truth": "D",
+    "prediction": "C",
+    "document": [
+        "ID: PMC4143418, Content: A 78-year-old-male presented with acute onset left sided weakness and dysarthria. Past medical history included low back pain, hyperlipidemia (HLD), hypertension (HTN), and atrial fibrillation. Upon presentation, he was afebrile and complained of a mild persistent headache. Neurologic examination revealed dysarthria, left lower facial weakness, left upper and lower extremity weakness in an upper motor neuron distribution. No meningeal signs were noted. Initial work up was notable for a mild leukocytosis. Magnetic resonance imaging (MRI) of the brain showed a small vessel (lacunar) ischemic infarct of the right anterior superior pons/lower midbrain (Figure 1). Magnetic resonance angiography (MRA) of the head and neck, and transthoracic echocardiogram (TTE) were unremarkable. On hospital day 3, the patient had an exacerbation of left sided weakness."
+    ],
+    "response": {
+        "content": " <final_result>C</final_result> The patient's presentation is consistent with a lateral medullary syndrome, also known as Wallenberg syndrome. The lesion is located in the pons and medulla, which explains the patient's symptoms of left-sided numbness, diplopia, and blurring of vision. The patient's history of a 56-pack-year cigarette smoking habit, ischemic heart disease, and a previous ischemic stroke supports the diagnosis of atherosclerotic embolism as the cause of the patient's",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

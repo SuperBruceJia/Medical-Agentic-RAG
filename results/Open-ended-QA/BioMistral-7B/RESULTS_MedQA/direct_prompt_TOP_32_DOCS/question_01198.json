@@ -1,0 +1,17 @@
+{
+    "background": "A 27-year-old man with a history of cocaine abuse comes to the physician 2 weeks after undergoing successful arthroscopic repair of a torn medial collateral ligament in his left knee. There were no complications. He was discharged with prescriptions for oxycodone and acetaminophen. He complains of severe pain that prevents him from participating in physical therapy and wakes him from sleep. Physical examination of the left knee shows a healing incision; there is no joint effusion, erythema, or evidence of wound dehiscence, and his gait is normal. When the physician recommends switching to ibuprofen for pain, he becomes visibly angry and demands a refill of oxycodone. Which of the following is the most appropriate response to this patient's request?",
+    "option": "\nA. Prescribe a long-acting opioid for better pain relief if he is willing to sign a pain contract \nB. Request further information about which drugs he has taken recently and in the past \nC. Request consent for urine test to assess current drug use \nD. Refer to a substance use counselor for addiction counseling\n",
+    "ground_truth": "B",
+    "prediction": " The most appropriate response to this patient's request is to <final_result>not</final_result> refill the oxycodone prescription and instead <final_result>increase the ibuprofen dosage</final_result>. Explain that opioids are not recommended for long-term pain management after surgery, and that ibuprofen is a safer and effective alternative for pain control. Provide additional information on the risks of opioid use, such as addiction, tolerance, and the potential for drug interactions. ",
+    "document": [
+        "ID: StatPearls, Content: She has been prescribed a combination of hydrocodone and acetaminophen to allow control of the pain enough for ambulation and daily pool exercises. Lately, the pain has been getting worse, and the husband mentions that occasionally she takes more medicine than prescribed. Physical exam reveals a somnolent and female that arouses to a painful stimulus. The heart, lung, and extremity exam is normal. There are no focal neurologic deficits. Laboratory studies including a CBC, chemistry, and urinalysis are normal except for a moderate elevation of the blood urea nitrogen and creatinine. A chest x-ray and pelvic film are negative for fracture. The ECG was normal. The drug screen is positive for opioids and cannabinoids. The patient is given naloxone and becomes awake and conversant. She admits that she was sitting on the toilet urinating, and the last thing she remembers is feeling faint."
+    ],
+    "response": {
+        "content": " <final_result> The most appropriate response to this patient's request is to <final_result>not</final_result> refill the oxycodone prescription and instead <final_result>increase the ibuprofen dosage</final_result>. Explain that opioids are not recommended for long-term pain management after surgery, and that ibuprofen is a safer and effective alternative for pain control. Provide additional information on the risks of opioid use, such as addiction, tolerance, and the potential for drug interactions. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

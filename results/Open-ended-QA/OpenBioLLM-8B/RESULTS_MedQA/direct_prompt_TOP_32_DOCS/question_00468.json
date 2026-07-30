@@ -1,0 +1,19 @@
+{
+    "background": "A 24-year-old man is brought in to the emergency department by his parents who found him in his room barely responsive and with slurring speech. The patients’ parents say that a bottle of oxycodone was found at his bedside and was missing 15 pills. On physical examination, the patient appears drowsy and lethargic and is minimally responsive to stimuli. His respiratory rate is 8/min and shallow, blood pressure is 130/90 mm Hg, and pulse is 60/min. On physical examination, miosis is present, and the pupils appear pinpoint. The patient is given a drug to improve his symptoms. Which of the following is the mechanism of action of the drug that was most likely administered?",
+    "option": "\nA. μ, κ, and ẟ receptor antagonist \nB. μ receptor agonist \nC. к receptor agonist and μ receptor antagonist \nD. μ receptor partial agonist and к receptor agonist\n",
+    "ground_truth": "A",
+    "prediction": "{'content': 'The drug most likely administered to the patient is naloxone. Naloxone is an opioid antagonist that works by blocking the mu, kappa, and delta opioid receptors. It is used to reverse the effects of opioid overdose, which can include respiratory depression, miosis, and decreased level of consciousness. The mechanism of action of naloxone is the antagonism of the mu opioid receptor.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc2107355, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802830, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100272, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The drug most likely administered to the patient is naloxone. Naloxone is an opioid antagonist that works by blocking the mu, kappa, and delta opioid receptors. It is used to reverse the effects of opioid overdose, which can include respiratory depression, miosis, and decreased level of consciousness. The mechanism of action of naloxone is the antagonism of the mu opioid receptor.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 68-year-old woman presents to the emergency room with chest pain. She reports sudden severe and crushing substernal chest pain that started 1 hour ago. Her past medical history is notable for hypertension, hyperlipidemia, diabetes mellitus, obesity, and a prior myocardial infarction requiring a coronary artery bypass graft 2 years ago. She takes aspirin, metoprolol, lisinopril, spironolactone, atorvastatin, and insulin. She is retired and lives a sedentary lifestyle at home. Her temperature is 98.8\u00b0F (37.1\u00b0C), blood pressure is 109/68 mmHg, pulse is 118/min, and respirations are 24/min. Before being able to start the physical examination, the patient loses consciousness. Her pulse is palpable but weak. Her blood pressure is now 88/50 mmHg and pulse is 130/min. Her skin is pale, cold, and clammy. An electrocardiogram demonstrates ST elevations in leads I, aVL, V3, V4, V5, and V6. A medication that primarily stimulates which of the following receptors would be most appropriate to improve the hemodynamic status of this patient?",
+    "option": "\nA. Alpha-2 adrenergic receptor \nB. Beta-1 adrenergic receptor \nC. Beta-2 adrenergic receptor \nD. D2 receptor\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: PMC10111903, Content: A man in his 60s was found collapsed on the floor at home, awake, but unresponsive by family and brought in by emergency medical services to the hospital emergency department (ED) for evaluation. The field ECG (figure 1) demonstrated inferior ST segment elevations and Q waves with lateral ST depressions consistent with an acute inferior myocardial infarction. The patient denied any symptoms of chest pain or shortness of breath. The patient\u2019s medical history was notable for coronary artery disease (CAD) status post coronary artery bypass graft (CABG) 6 years prior and ischaemic cardiomyopathy with an ejection fraction of 25%\u201330%. His medications included aspirin 81 mg daily, clopidogrel 75 mg daily, carvedilol 12.5 mg two times per day, atorvastatin 40 mg daily and lisinopril 10 mg daily. The patient\u2019s social and family histories were unremarkable. On physical examination, blood pressure was 110/80 mm Hg with a heart rate of 75 beats per minute."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result>The beta-1 adrenergic receptor is primarily stimulated by epinephrine, which would improve the patient\u2019s hemodynamic status.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 40-year-old female presents to your office complaining of a tender neck and general lethargy. Upon further questioning, she reports decreased appetite, fatigue, constipation, and jaw pain. Her pulse is 60 bpm and her blood pressure is 130/110 mm Hg. Biopsy of her thyroid reveals granulomatous inflammation and multinucleate giant cells surrounding fragmented colloid. Which of the following likely precipitated the patient\u2019s condition:",
+    "option": "\nA. Iodine deficiency \nB. Thryoglossal duct cyst \nC. Infection \nD. Chronic renal disease\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: wiki20220301en090, Content: Patients will experience a hyperthyroid period as the cellular lining of colloid spaces fails, allowing abundant colloid into the circulation, with neck pain and fever. Patients typically then become hypothyroid as the pituitary reduces TSH production and the inappropriately released colloid is depleted before resolving to euthyroid. The symptoms are those of hyperthyroidism and hypothyroidism. In addition, patients may suffer from painful dysphagia. There are multi-nucleated giant cells on histology. Thyroid antibodies can be present in some cases. The clinical presentation during the hyperthyroid phase can mimic those of Diffuse Toxic Goiter or Graves' disease. In such cases, a radionuclide thyroid uptake and scan can be helpful, since subacute thyroiditis will result in decreased isotope uptake, while Graves' disease will generally result in increased uptake."
+    ],
+    "response": {
+        "content": " <final_result>C</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "Current recommendations state that a single hemoglobin A1c value of greater than 6.5% is diagnostic of diabetes mellitus. If this 6.5% cut-off is to be increased to 7.0%, which of the following would be true?",
+    "option": "\nA. Increase in false negative test results \nB. Increase in false positive test results \nC. Decrease in true negative test results \nD. Increase in true positive test results\n",
+    "ground_truth": "A",
+    "prediction": "D",
+    "document": [
+        "ID: Health, United States, 2016, Content: Hemoglobin A1c was recommended as a component in diagnosing diabetes because recent improvements in assay standardization make A1c results more reliable. In addition, research has provided evidence linking elevated A1c levels with diabetic complications, thus allowing for a threshold to be set above which patients would be diagnosed as having diabetes. Although the ADA recommends using hemoglobin A1c greater than or equal to 6.5% as an indicator of undiagnosed diabetes, it cautions that A1c may be misleading in individuals with certain blood disorders (including sickle cell trait), which may have specific ethnic or geographic distributions. Therefore, clinicians may use other criteria and tests to diagnose a specific patient. For more information, see: Diagnosis and classification of diabetes mellitus. Diabetes Care 2015;38(suppl 1):S8\u2013S16; Standards of medical care in diabetes\u20142010."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> Increase in true positive test results",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

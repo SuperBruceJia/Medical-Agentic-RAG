@@ -1,0 +1,19 @@
+{
+    "background": "A 36-year-old woman presents with increased tiredness and lethargy for the past 4 weeks. Investigations show her hemoglobin level to be 8.6 gm/dL and serum creatinine of 4.6 mg/dL. The serum is negative for antinuclear antibodies (ANA) and positive for C3 nephritic factor. Urinalysis shows a 3+ proteinuria. The renal biopsy demonstrates hypercellular glomerulus with electron dense deposits along the glomerular basement membrane. What is the most likely cause?",
+    "option": "\nA. Membrano proliferative glomerulonephritis (MPGN) \nB. Rapidly progressive glomerulonephritis (RPGN) \nC. Minimal change disease \nD. Membranous glomerulonephritis (MGN)\n",
+    "ground_truth": "A",
+    "prediction": "Most Likely Cause",
+    "document": [
+        "ID: PMC11800071, Content: Her renal function continued to worsen, and a thorough workup was performed (table 2). Serologies were remarkable for positive antinuclear antibody (ANA) and low complement components (C3, 49 mg/dL; C4, 17 mg/dL), whereas anti-double-stranded DNA, anti-Smith antibody and ANCA were negative (table 2). A renal biopsy was performed, and on hospital day 7, renal pathology findings resulted. Light microscopy revealed cellular crescents and fibrinoid necrosis in 2 out of 16 glomeruli and 5%\u201310% tubulointerstitial fibrosis without immune complex deposits, segmental glomerulosclerosis, endocapillary proliferation or acute tubular necrosis. There were scattered red blood cell casts. The arterioles were unremarkable. The interlobular arteries and large-sized arteries showed mild intimal fibrosis (figure 2). Immunofluorescence showed trace irregular mesangial staining for C3 but no staining for IgA, IgG, IgM, C4, C1q, fibrinogen, albumin, kappa or lambda.",
+        "ID: StatPearls, Content: It presents with the characteristic crescents in the Bowman space on the H&E stain. Crescents are an extra capillary proliferation of macrophages, fibroblasts, and epithelial cells, as well as fibrin deposition due to a rupture of the glomerular membrane, indicating a severe injury to the glomerular capillary wall. The differential diagnosis is possible through histologic immunofluorescence patterns on renal biopsy. Immunofluorescence patterns help identify the etiology. Linear pattern: caused by anti-basement membrane antibodies, as is characteristic of Goodpasture syndrome. Granular pattern: caused by immune complex deposition. This pattern can occur in post-streptococcal glomerulonephritis or diffuse proliferative glomerulonephritis. Negative immunofluorescence: in some diseases, such as Wegener granulomatosis, microscopic polyangiitis, and Churg-Strauss syndrome, the tissue is negative to immunofluorescence.",
+        "ID: wiki20220301en146, Content: Diagnosis Serum analysis often aids in the diagnosis of a specific underlying disease. The presence of anti-glomerular basement membrane (GBM) antibodies suggests type I RPGN; antinuclear antibodies (ANA) may support a diagnosis of systemic lupus erythematosus and type II RPGN; and type III and idiopathic RPGN are frequently associated with anti-neutrophil cytoplasmic antibodies (ANCA)-positive serum. Impaired kidney function in an individual who has had the condition for fewer than three months is characteristic of RPGN. An ultrasonographic examination of the abdomen should be obtained. Although the presence of sediment in the urine on examination can indicate proliferative glomerulonephritis, many cases of rapidly progressive glomerulonephritis need a renal biopsy to make a diagnosis."
+    ],
+    "response": {
+        "content": "<final_result>Most Likely Cause</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "background": "A post-mortem lung examination of a 68-year-old male overweight male with evidence of chronic lower extremity edema, a 60 pack-year smoking history and daily productive cough would be most likely to reveal:",
+    "option": "\nA. Hypereosinophilia \nB. Reid Index > 50% \nC. Non-caseating granulomas \nD. Evidence of a necrotizing infection\n",
+    "ground_truth": "B",
+    "prediction": "Chronic Bronchitis and Emphysema, characteristic of Chronic Obstructive Pulmonary Disease (COPD)",
+    "document": [
+        "ID: PMC9477212, Content: ",
+        "ID: NEJMicm2211399, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC9477212, Content: ",
+        "ID: pubmed23n0399, Content: We report a case of pulmonary eosinophilic granuloma with the latest onset ever reported in Japan. A 72-year-old woman, a current smoker, developed dyspnea and dry cough in late January 2001. Chest radiography and CT examinations revealed numerous small nodular lesions and multiple cysts in both upper lung fields. A thoracoscopic lung biopsy revealed a granulomatous lesion composed of eosinophils and large histiocytic cells with pale eosinophilic cytoplasms and large cleaved nuclei. These cells gave a positive reaction for S-100 protein. These findings led to a diagnosis of pulmonary eosinophilic granuloma. This disease is generally reported in much younger subjects, and few cases are known in those over 60-years old. No Japanese report of histologically confirmed pulmonary eosinophilic granuloma in an older patient has previously appeared, but it may now be prudent to take this disease into consideration when diagnosing pulmonary disease in older subjects.",
+        "ID: PMC9477212, Content: ",
+        "ID: NEJMcpc2201234, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100283, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201234, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Chronic Bronchitis and Emphysema, characteristic of Chronic Obstructive Pulmonary Disease (COPD)</final_result>\n\nThe patient's history of a 60 pack-year smoking history and daily productive cough are key indicators of Chronic Obstructive Pulmonary Disease (COPD), which encompasses both chronic bronchitis and emphysema. Chronic bronchitis is defined by a chronic cough with mucus production, which aligns with the patient's symptoms. Emphysema, another component of COPD, involves the destruction of lung tissue, leading to shortness of breath. The patient's overweight status and evidence of chronic lower extremity edema may also suggest right heart failure, a potential complication of severe COPD, known as cor pulmonale. However, the most direct and likely findings from a post-mortem lung examination, given the provided history, would be changes consistent with chronic bronchitis and emphysema.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

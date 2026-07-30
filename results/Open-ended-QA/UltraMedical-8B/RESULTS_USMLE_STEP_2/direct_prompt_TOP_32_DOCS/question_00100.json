@@ -1,0 +1,19 @@
+{
+    "background": "A 32-year-old man comes to the office because of a 2-day history of redness of the right eye. He has not had sensitivity to light or the sensation of a foreign body in the eye. He has no history of serious illness and takes no medications. Examination of the right eye shows erythema and clear discharge. Examination of the left eye shows no abnormalities. The physician prescribes ketorolac ophthalmic solution. Which of the following is the most appropriate way for the physician to write the prescription?",
+    "option": "\nA. Ketorolac 0.5% solution, 1 drop in right eye, four times daily \nB. Ketorolac .5% solution, 1 drop in right eye QID \nC. Ketorolac 0.5% solution, 1 drop OD four times daily \nD. Ketorolac 0.5% solution, 1 drop OD, QID\n",
+    "ground_truth": "A",
+    "prediction": " Ketorolac ophthalmic solution, 0.4% ",
+    "document": [
+        "ID: wiki20220301en046, Content: For systemic use, ketorolac can be administered orally, under the tongue, by intramuscular injection, intravenously, and by nasal spray. Usually, it is initially administered by intramuscular injection or intravenously, with oral therapy used as a continuation after the initial IM or IV dose. Ketorolac is also used as an eye drop. It can be given during eye surgery to help with pain, and is effective in treating ocular itching. The eye drops are associated with decreased development of macular edema after cataract surgery. Ketorolac eye drops have also been used to manage pain from corneal abrasions. During treatment with ketorolac, clinicians monitor for the manifestation of adverse effects. Lab tests, such as liver function tests, bleeding time, BUN, serum creatinine and electrolyte levels are often used and help to identify potential complications.",
+        "ID: NEJMcpc2211511, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1807503, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Ketorolac ophthalmic solution, 0.4% </final_result>\n\nThe patient's presentation is consistent with a mild, uncomplicated bacterial conjunctivitis, which is often self-limiting but can be treated with topical antibiotics or anti-inflammatory agents to alleviate symptoms and shorten the course of the disease. Ketorolac is a nonsteroidal anti-inflammatory drug (NSAID) that can be used to reduce inflammation and pain in the eye.\n\nWhen prescribing ketorolac ophthalmic solution, the physician should write the prescription to include the active ingredient, concentration, and dosage instructions. The concentration of the ketorolac solution prescribed is 0.4%, which is a standard concentration for ophthalmic use. The physician should also instruct the patient on how to use the medication, typically 1 to 2 drops in the affected eye(s) four times a day for a few days, or as directed by the physician.\n\nThe prescription should not include the brand name (which may vary by region) but should specify the active ingredient and concentration. The physician should also provide instructions on how to properly use the medication to ensure the best therapeutic outcome and to minimize the risk of side effects, such as transient stinging or burning upon application.\n\nIt is important to note that the use of ketorolac in the eye is off-label, as it is not FDA-approved for ophthalmic use. However, it is commonly used in clinical practice for its anti-inflammatory properties in the eye. Always ensure that the patient is informed about the potential risks and benefits of the medication, as well as any alternative treatments.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

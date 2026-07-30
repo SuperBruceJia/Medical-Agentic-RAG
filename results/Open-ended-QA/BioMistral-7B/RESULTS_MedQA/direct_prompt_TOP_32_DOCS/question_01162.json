@@ -1,0 +1,17 @@
+{
+    "background": "A 51-year-old Asian woman presents to her primary care provider with abdominal pain. On examination, she is found to have rebound tenderness in the lower right quadrant of her abdomen. Further workup suggests ovarian cancer, which is confirmed later in the week to be stage 4 with confirmed distant metastases in the lungs and brain. Which of the following routes describes the most likely lymphatic route for this malignancy to have metastasized to the brain?",
+    "option": "\nA. Sentinel node - left lumbar trunk - cisterna chyli - right bronchomediastinal trunk - right lymphatic duct - right subclavian vein - systemic circulation \nB. Sentinel node - left lumbar trunk - cisterna chyli - thoracic duct - left subclavian vein - systemic circulation \nC. Sentinel node - right lumbar trunk - cisterna chyli - right bronchomediastinal trunk - right lymphatic duct - right subclavian vein - systemic circulation \nD. Sentinel node - right lumbar trunk - cisterna chyli - thoracic duct - left subclavian vein - systemic circulation\n",
+    "ground_truth": "D",
+    "prediction": "Right inguinal lymph node",
+    "document": [
+        "ID: StatPearls, Content: Common presentations include thoracic ducts and corresponding cisterna chyli that present on the anatomic left, which drain into the left venous angle; thoracic ducts and their corresponding cisterna chyli that present on the anatomic right, which drain into the right venous angle; plexiform presentation; proximal and distal partial duplications of the thoracic duct; and nonexistent cisterna chyli. Mediastinal lymph node sampling is critical to the initial diagnosis and staging of lung and esophageal cancers and lymphoma. Additionally, it is essential for detecting primary or recurrent nodal metastases in extrathoracic malignancies. This can be done by a variety of techniques employed by a variety of specialists with the technique usually guided by the location of nodal disease. Cardiothoracic surgeons may employ mediastinoscopy for the sampling of stations 1, 2R/L, 3, 4R/L, and 7."
+    ],
+    "response": {
+        "content": " <final_result>Right inguinal lymph node</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

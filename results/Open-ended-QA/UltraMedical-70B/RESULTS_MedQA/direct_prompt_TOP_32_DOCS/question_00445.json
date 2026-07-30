@@ -1,0 +1,24 @@
+{
+    "background": "Three days after undergoing a laparoscopic Whipple's procedure, a 43-year-old woman has swelling of her right leg. She does not have pain. She has nausea but has not vomited. She was diagnosed with pancreatic cancer 1 month ago. She has been using an incentive spirometer every 6 hours since recovering from her surgery. Prior to admission, her only medications were a multivitamin and an herbal weight-loss preparation. She appears uncomfortable. Her temperature is 38°C (100.4°F), pulse is 90/min, and blood pressure is 118/78 mm Hg. Examination shows mild swelling of the right thigh to the ankle; there is no erythema or pitting edema. Homan's sign is negative. The abdomen is soft and shows diffuse tenderness to palpation. There are five abdominal laparoscopic incisions with no erythema or discharge. The lungs are clear to auscultation. The remainder of the examination shows no abnormalities. Which of the following is the most appropriate next step in management?",
+    "option": "\nA. CT pulmonary angiography \nB. Compression ultrasonography \nC. D-dimer level \nD. 2 sets of blood cultures\n\"\n",
+    "ground_truth": "B",
+    "prediction": "D-dimer assay",
+    "document": [
+        "ID: NEJMcpc2027087, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100278, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616023, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2309500, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100282, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616023, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211367, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900423, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>D-dimer assay</final_result>\n\nThe patient presents with unilateral leg swelling and a fever three days after a major surgical procedure, which are concerning for a possible deep vein thrombosis (DVT). Although she does not have pain, which is often associated with DVT, the absence of pain does not rule out the diagnosis. The absence of erythema or pitting edema and a negative Homan's sign also do not exclude DVT. Given her recent surgery, she is at an increased risk for thromboembolic events. The first step in evaluating a suspected DVT is to perform a D-dimer assay, which is a blood test that measures a substance released when a blood clot breaks up. D-dimer levels are typically elevated in patients with recent thrombosis. If the D-dimer assay is positive, further imaging, such as a Doppler ultrasound of the leg, would be indicated to confirm the diagnosis of DVT. If the D-dimer assay is negative and the clinical suspicion remains high, further imaging may still be warranted.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

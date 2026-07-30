@@ -1,0 +1,17 @@
+{
+    "background": "A 58-year-old man with a 6-year history of hypertension consults for poor blood pressure control despite treatment with an angiotensin-converting enzyme inhibitor, a diuretic and a calcium antagonist. On consultation she presented with blood pressure of 149/100 mmHg. Laboratory tests: creatinine 1.2 mg/dl, potassium 2.2 mEq/l and compensated metabolic alkalosis; the rest of the biochemical study, blood count, coagulation and urinary sediment were normal. Point out the correct statement:",
+    "option": "\nA. The origin of hypertension in this case is excessive secretion of aldosterone caused by autonomic hyperfunction of the adrenal medulla \nB. In most cases the anatomical substrate is a bilateral hyperplasia of the adrenal cortex \nC. CT scan is part of the diagnostic study in case of biochemical confirmation \nD. Spironolactone is contraindicated in the management of this pathology\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcpc1802825, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>B. In most cases the anatomical substrate is a bilateral hyperplasia of the adrenal cortex</final_result>The patient presented with hypertension that is poorly controlled despite treatment with three different antihypertensive drugs, which indicates the need to investigate the possibility of secondary hypertension. The patient's medical history is relevant for hypertension and dyspnea on exertion. The laboratory tests showed compensated metabolic alkalosis, which is a rare complication of hypertension and usually indicates the presence of aldosterone excess.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

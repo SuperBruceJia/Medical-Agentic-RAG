@@ -1,0 +1,19 @@
+{
+    "background": "A 6-year-old boy is brought to the physician by his mother because of a 6-month history of mild episodic abdominal pain. The episodes occur every 1–2 months and last for a few hours. The pain is located in the epigastrium, radiates to his back, and is occasionally associated with mild nausea. His mother is concerned that his condition might be hereditary because his older sister was diagnosed with congenital heart disease. He is otherwise healthy and has met all developmental milestones. He is at the 75th percentile for height and the 65th percentile for weight. Physical examination shows no abdominal distention, guarding, or rebound tenderness. Which of the following congenital conditions would best explain this patient's symptoms?",
+    "option": "\nA. Hypertrophic pyloric stenosis \nB. Biliary cyst \nC. Intestinal malrotation \nD. Pancreas divisum\n",
+    "ground_truth": "D",
+    "prediction": "Pyloric stenosis",
+    "document": [
+        "ID: NEJMcpc1413305, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402499, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1408597, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Pyloric stenosis</final_result>\n\nPyloric stenosis is a condition in which the pylorus, the outlet of the stomach, becomes hypertrophied, leading to obstruction. This can cause episodic, postprandial abdominal pain that may radiate to the back, as well as vomiting. The pain described by the mother, occurring every 1–2 months and lasting for a few hours, could be consistent with the intermittent obstruction seen in pyloric stenosis. Although pyloric stenosis is more common in younger infants, it is not impossible in a 6-year-old, especially if there is a congenital anomaly or a late presentation.\n\nThe fact that the mother is concerned about hereditary factors because of her sister's congenital heart disease is less likely to be directly relevant to pyloric stenosis. However, congenital anomalies can be part of broader syndromes, and a detailed family history could reveal relevant information. The physical examination findings of no abdominal distention, guarding, or rebound tenderness do not rule out pyloric stenosis, as these signs are more indicative of acute abdomen conditions.\n\nOther congenital conditions that could cause episodic abdominal pain include biliary atresia, midgut volvulus, and Meckel's diverticulum. However, these conditions are less likely to present with episodic pain without other signs of acute distress or failure to thrive. Pyloric stenosis remains the most likely congenital condition to explain the intermittent nature of the pain described, despite the unusual age for diagnosis. Further investigation, such as an upper gastrointestinal series, would be warranted to confirm the diagnosis and rule out other causes.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

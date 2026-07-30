@@ -1,0 +1,19 @@
+{
+    "background": "An unidentified surgical specimen is received for histopathologic analysis. A portion of the specimen is cut and stained with hematoxylin and eosin. The remainder is analyzed and is found to contains type II collagen and chondroitin sulfate. Which of the following structures is most likely the origin of this surgical specimen?",
+    "option": "\nA. Blood vessel \nB. Pinna \nC. Lens \nD. Larynx\n",
+    "ground_truth": "D",
+    "prediction": "Meniscus or articular cartilage",
+    "document": [
+        "ID: NEJMcpc1900421, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC3893145, Content: Endoscopy and OCT imaging were performed on rabbits in days 0, 3, 7, 14, 21, and 42. Histologic images correlate with the day that the rabbit was killed. b Rabbits in this arm were also imaged with endoscopy and OCT on post–brush injury day 35.",
+        "ID: NEJMcpc1900421, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Meniscus or articular cartilage</final_result>\n\nType II collagen is the main collagen found in cartilaginous tissues, including the meniscus, articular cartilage, and the hyaline cartilage of the nose and trachea. Chondroitin sulfate is a glycosaminoglycan that is abundant in the extracellular matrix of cartilage. Given that the surgical specimen contains type II collagen and chondroitin sulfate, it is most likely from a cartilaginous structure. Between the meniscus and articular cartilage, the meniscus is often submitted for histopathologic analysis when there is suspicion of a meniscal tear or degeneration, which could be associated with knee injuries or conditions. Articular cartilage is also a possibility, but it is less commonly biopsied or removed surgically unless there is a specific indication such as a diagnostic procedure for osteoarthritis. However, without additional clinical information, both the meniscus and articular cartilage are potential origins of the specimen.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

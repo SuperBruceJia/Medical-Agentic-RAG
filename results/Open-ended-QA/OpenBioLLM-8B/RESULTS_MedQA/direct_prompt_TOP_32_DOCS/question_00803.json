@@ -1,0 +1,19 @@
+{
+    "background": "A 75-year-old woman presents to the emergency department with 30 minutes of slurred speech and arm weakness. On the drive over to the hospital, her symptoms have resolved completely. The patient has a past medical history of hypertension, atrial fibrillation, diabetes, morbid obesity, gout, and vascular claudication. Her temperature is 99.0°F (37.2°C), blood pressure is 184/111 mmHg, pulse is 88/min, respirations are 15/min, and oxygen saturation is 98% on room air. Physical exam reveals cranial nerves II-XII as grossly intact with normal strength and sensation in the patient's upper and lower extremities. The patient's memory is intact and her speech seems normal and fluent. Her gait is stable with no ataxia. An initial head CT demonstrates diffuse atrophy which is consistent with previous head CT scans. Which of the following is the best next step in management?",
+    "option": "\nA. CT angiogram \nB. Echocardiogram \nC. Heparin \nD. MRI\n",
+    "ground_truth": "A",
+    "prediction": "{'content': 'The best next step in management for this patient is to perform an MRI of the brain.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc2115855, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC4143418, Content: A 78-year-old-male presented with acute onset left sided weakness and dysarthria. Past medical history included low back pain, hyperlipidemia (HLD), hypertension (HTN), and atrial fibrillation. Upon presentation, he was afebrile and complained of a mild persistent headache. Neurologic examination revealed dysarthria, left lower facial weakness, left upper and lower extremity weakness in an upper motor neuron distribution. No meningeal signs were noted. Initial work up was notable for a mild leukocytosis. Magnetic resonance imaging (MRI) of the brain showed a small vessel (lacunar) ischemic infarct of the right anterior superior pons/lower midbrain (Figure 1). Magnetic resonance angiography (MRA) of the head and neck, and transthoracic echocardiogram (TTE) were unremarkable. On hospital day 3, the patient had an exacerbation of left sided weakness.",
+        "ID: NEJMcpc2312734, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The best next step in management for this patient is to perform an MRI of the brain.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

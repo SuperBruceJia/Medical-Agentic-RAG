@@ -1,0 +1,51 @@
+{
+    "background": "A 25-year-old female presents to her primary care physician complaining of double vision. She first started seeing double after a long day at her work as a radiation technologist. Since then, her vision has appeared to worsen in the evenings. She has also felt worsening fatigue despite no change in her work hours or sleep habits. She has a history of type I diabetes mellitus and her most recent hemoglobin A1c was 7.4%. Her family history is notable for Sjogren’s syndrome in her mother and hypertension, hyperlipidemia, and carotid dissection in her father. Her temperature is 98.9°F (37.2°C), blood pressure is 105/70 mmHg, pulse is 75/min, and respirations are 16/min. On examination, her pupils are equally round and reactive to light. Extraocular movements are intact. Mild ptosis is noted bilaterally but worse on the left. A visual acuity test reveals no abnormalities. Which of the following medications is most appropriate in the management of this patient?",
+    "option": "\nA. Pyridostigmine \nB. Physostigmine \nC. Hydrocortisone \nD. Azathioprine\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: NEJMcps1812367, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1701763, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2309726, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC5527998, Content: A woman in her 30s with no significant medical history presented with a 1-month history of worsening “bulging,” redness, and mild pain in her right eye. She also reported intermittent, binocular diplopia. Results from a review of systems were otherwise negative, and she had not experienced recent trauma. She was started on topical antihypertensive drugs for elevated intraocular pressure (IOP) in the affected eye (30mmHg) and referred to our institution. On examination, visual acuity was 20/20in both eyes with subjective red desaturation OD. Pupils were equal and without afferent pupillary defect. Confrontation visual fields were full. Intraocular pressures were 24 mm Hg OD and 12 mm Hg OS. Hertel exophthalmometry showed 4.5 mm of relative proptosis OD. She had limitation of her extraocular muscles in nearly all fields of gaze OD, with the most obvious limitation occurring in abduction. She had decreased sensation to light touch in the right cheek (cranial nerve V2).",
+        "ID: NEJMcpc1900597, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2002416, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900141, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 25-year-old female presents to her primary care physician complaining of double vision. She first started seeing double after a long day at her work as a radiation technologist. Since then, her vision has appeared to worsen in the evenings. She has also felt worsening fatigue despite no change in her work hours or sleep habits. She has a history of type I diabetes mellitus and her most recent hemoglobin A1c was 7.4%. Her family history is notable for Sjogren’s syndrome in her mother and hypertension, hyperlipidemia, and carotid dissection in her father. Her temperature is 98.9°F (37.2°C), blood pressure is 105/70 mmHg, pulse is 75/min, and respirations are 16/min. On examination, her pupils are equally round and reactive to light. Extraocular movements are intact. Mild ptosis is noted bilaterally but worse on the left. A visual acuity test reveals no abnormalities. Which of the following medications is most appropriate in the management of this patient?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Pyridostigmine \nB. Physostigmine \nC. Hydrocortisone \nD. Azathioprine\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-c4d97dd50c9c41b1a24bd1a70783ac88",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Pyridostigmine: This medication is an anticholinesterase inhibitor used in the treatment of myasthenia gravis, a condition characterized by muscle weakness and fatigue, which can affect the extraocular muscles and cause diplopia and ptosis. The patient's symptoms of worsening double vision and fatigue, especially in the evenings, are consistent with myasthenia gravis.\\nB. Physostigmine: This is also an anticholinesterase inhibitor but is more commonly used in the treatment of anticholinergic toxicity and as a diagnostic agent. It is not typically used for the long-term management of myasthenia gravis.\\nC. Hydrocortisone: This is a corticosteroid used to reduce inflammation and treat autoimmune conditions. While it can be used in the management of myasthenia gravis, it is not the first-line treatment for acute symptoms.\\nD. Azathioprine: This is an immunosuppressive agent used in the long-term management of autoimmune conditions, including myasthenia gravis. However, it is not typically used as a first-line treatment for acute symptoms.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the patient's symptoms of worsening double vision and fatigue, especially in the evenings, and the presence of mild ptosis, the most likely diagnosis is myasthenia gravis. Among the options provided, **Pyridostigmine** (Option A) is the most appropriate initial treatment for managing the symptoms of myasthenia gravis.\n\n<final_result>A</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 25-year-old man presents to his primary care physician for pain in his back. The patient describes the pain as feeling worse in the morning. He says it is a general stiffness that improves when he goes to the gym and lifts weights. He also states that his symptoms seem to improve when he leans forward or when he is cycling. The patient is a current smoker and is sexually active. He admits to having unprotected sex with many different partners this past year. The patient has no significant past medical history and is not currently taking any medications. On physical exam, the patient demonstrates notable kyphosis of the thoracic spine and decreased mobility of the back in all 4 directions. The patient’s strength is 5/5 in his upper and lower extremities. The rest of his physical exam is within normal limits. Which of the following findings is associated with this patient’s presentation?",
+    "option": "\nA. Diminished pulses in the lower extremity \nB. Narrowing of the spinal canal when standing upright \nC. Pain with elevation of his leg while laying down \nD. Punctate bleeding spots when dermatologic scales are removed\n",
+    "ground_truth": "D",
+    "prediction": "HLA-B27",
+    "document": [
+        "ID: NEJMcps1813698, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1813698, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1607608, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>HLA-B27</final_result>\n\nThe patient's symptoms of back pain that is worse in the morning and improves with exercise, as well as the improvement when leaning forward or cycling, are suggestive of an inflammatory back pain. The absence of trauma and the presence of stiffness that improves with exercise and activity are characteristic of spondyloarthropathies, which include ankylosing spondylitis (AS).\n\nThe presence of notable kyphosis of the thoracic spine and decreased mobility of the back in all directions further supports this diagnosis. Ankylosing spondylitis is a chronic inflammatory disease that primarily affects the axial skeleton, including the sacroiliac joints and the spine. It is more common in men and typically presents in the second or third decade of life.\n\nThe patient's history of smoking and unprotected sex with multiple partners are risk factors for other conditions, but they are not directly associated with the patient's presentation of inflammatory back pain. However, the patient's sexual history could be relevant if considering the risk of sexually transmitted infections, which could cause reactive arthritis, another type of spondyloarthritis. Reactive arthritis can also present with inflammatory back pain, but it is often associated with conjunctivitis, urethritis, and other systemic symptoms.\n\nHLA-B27 is a genetic marker that is strongly associated with ankylosing spondylitis and other spondyloarthropathies. While not diagnostic on its own, the presence of HLA-B27 in a patient with clinical features suggestive of AS would support the diagnosis and could be used to guide further investigation and management.\n\nIn summary, the clinical presentation of this patient is most consistent with ankylosing spondylitis, and HLA-B27 positivity would be associated with this presentation. It is important to note that a definitive diagnosis would require further evaluation, including imaging studies such as X-rays or MRI of the spine, and possibly additional laboratory tests.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

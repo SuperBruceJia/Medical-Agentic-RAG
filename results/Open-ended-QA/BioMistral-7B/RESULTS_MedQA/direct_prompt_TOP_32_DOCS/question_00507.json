@@ -1,0 +1,17 @@
+{
+    "background": "A 68-year-old man comes to the emergency department because of a cough, dyspnea, and fever for 1 day. The cough is productive of small amounts of green phlegm. He has metastatic colon cancer and has received three cycles of chemotherapy with 5-fluorouracil, leucovorin, and oxaliplatin; his last chemotherapy session was 2.5 months ago. He has chronic obstructive pulmonary disease and has been treated with antibiotics and prednisolone for acute exacerbations three times in the past year. His medications include a fluticasone-salmeterol inhaler and a tiotropium bromide inhaler. He has smoked one pack of cigarettes daily for 48 years. His temperature is 39.1°C (103.1°F), pulse is 112/min, respirations are 32/min, and blood pressure is 88/69 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 88%. Pulmonary examination shows diffuse crackles and rhonchi. An x-ray of the chest shows a left upper-lobe infiltrate of the lung. Two sets of blood cultures are obtained. Endotracheal aspirate Gram stain shows gram-negative rods. Two large bore cannulas are inserted and intravenous fluids are administered. Which of the following is the most appropriate pharmacotherapy?",
+    "option": "\nA. Ceftriaxone and azithromycin \nB. Ertapenem \nC. Colistin \nD. Cefepime and levofloxacin\n",
+    "ground_truth": "D",
+    "prediction": "Ceftriaxone plus azithromycin or ceftriaxone plus levofloxacin",
+    "document": [
+        "ID: NEJMcpc2201234, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>Ceftriaxone plus azithromycin or ceftriaxone plus levofloxacin</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 28-year-old man comes to the office for an annual health maintenance examination. He says he has been generally healthy. Three months ago he began walking three times weekly for at least 30 minutes, and he has eliminated salt from his diet after a blood pressure measurement at a local pharmacy was 160/96 mm Hg. Medical history is unremarkable and he takes no medications. Family history is remarkable for hyperlipidemia, hypertension, type 2 diabetes mellitus, and coronary artery disease. The patient is 188 cm (6 ft 2 in) tall and weighs 135 kg (298 lb); BMI is 38 kg/m\u00b2. Vital signs are temperature 36.8\u00b0C (98.2\u00b0F), pulse 102/min, respirations 18/min, and blood pressure 156/98 mm Hg. The abdomen is protuberant with no masses. The remainder of the physical examination discloses no abnormalities. Results of fasting laboratory studies are shown: Serum Cholesterol Total - 202 mg/dL HDL - 33 mg/dL LDL - 137 mg/dL Triglycerides - 158 mg/dL Glucose - 104 mg/dL Blood Hematocrit - 46% Hemoglobin - 15.6 g/dL WBC - 9800/mm\u00b3 Pharmacotherapy should be directed toward which of the following?",
+    "option": "\nA. Aiding with metabolism of glucose \nB. Decreasing pulse rate \nC. Decreasing serum LDL-cholesterol concentration \nD. Lowering blood pressure \nE. Suppressing appetite\n",
+    "ground_truth": "D",
+    "prediction": "C",
+    "document": [
+        "ID: Therapeutics Letter, Content: He has been healthy, except for an occasional upper respiratory tract infection. He has no history of heart disease or stroke. Family history reveals that his mother died of a stroke age 79, and father died of colon cancer age 75. He is a non-smoker, drinks 2 ounces of scotch daily and does no regular exercise. He is 5\u20328\u2033 (173 cm) tall and weighs 200 lb (91 kg). His general physical examination is normal, except for resting BP, which averaged 150/98 mmHg on repeated measurements in the sitting position. On review of his chart you discover that BP was 138/88 mmHg 1 year ago. You recommend an exercise program and a reduced calorie, no added salt diet. Laboratory investigations: CBC, creatinine, electrolytes, FBS, urinalysis, and EKG are normal. Over the next 6 months you repeat the BP measurements during three office visits. He is reducing calories and exercising, his weight has decreased by 5 lbs and his average seated BP is 146/94."
+    ],
+    "response": {
+        "content": " <final_result>C. Decreasing serum LDL-cholesterol concentration</final_result>The patient's case involves a 28-year-old man with a history of high blood pressure and hyperlipidemia who is at increased risk for cardiovascular disease. The patient's family history is significant for hyperlipidemia, hypertension, type 2 diabetes mellitus, and coronary artery disease. The patient is obese with a body mass index (BMI) of 38 kg/m2. He has been taking",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

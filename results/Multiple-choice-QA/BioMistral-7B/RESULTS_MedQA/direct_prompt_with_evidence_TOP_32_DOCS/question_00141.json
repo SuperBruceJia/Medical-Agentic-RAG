@@ -1,0 +1,17 @@
+{
+    "background": "A 25-year-old woman presents to her physician with a four month history of fatigue and weakness. The weakness has been progressive to the point where she cannot climb stairs and stand from a sitting position. She has only had one menstrual period in the last four months and has never been pregnant. She smokes a pack of cigarettes every day and does not take any medications. Her temperature is 98\u00b0F (36.7\u00b0C), blood pressure is 160/100 mmHg, pulse is 70/min, and respirations are 15/min. She is obese with a significant pannus. Abdominal striae are present. Her laboratory workup is notable for the following:\n\nSerum:\nNa+: 142 mEq/L\nCl-: 102 mEq/L\nK+: 3.9 mEq/L\nHCO3-: 25 mEq/L\nBUN: 20 mg/dL\nGlucose: 314 mg/dL\nCreatinine: 1.1 mg/dL\nCa2+: 10.1 mg/dL\nAST: 9 U/L\nALT: 8 U/L\n24-hour urinary cortisol: 470 \u00b5g (< 300 \u00b5g)\nSerum cortisol 30 \u00b5g/mL (5-23 \u00b5g/dL)\nSerum adrenocorticotropin-releasing hormone (ACTH) 2 pg/mL (> 5 pg/mL)\n\nA 48-hour high dose dexamethasone suppression trial shows that her serum cortisol levels do not decrease. What is the best next step in management?",
+    "option": "\nA. MRI of the adrenal glands \nB. MRI of the chest \nC. Low dose dexamethasone suppression test \nD. Inferior petrosal sinus sampling\n",
+    "ground_truth": "A",
+    "prediction": "D",
+    "document": [
+        "ID: PMC8176458, Content: Additional laboratory test results were obtained after the patient presented to the emergency department. The patient\u2019s basic metabolic panel showed a decreased blood sodium level (113 mmol per liter; normal range, 135 to 145) and an elevated potassium level (5.5 mmol per liter; normal range, 3.4 to 5.0), findings that, in this clinical context, were suggestive of a mineralocorticoid deficiency. Plasma renin activity measured a few hours later, when the sodium level had risen to 116 mmol per liter, was elevated at 44 ng per milliliter per hour (normal range, 0.9 to 2.9); these findings were also consistent with mineralocorticoid deficiency."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> The best next step in management is Inferior petrosal sinus sampling.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

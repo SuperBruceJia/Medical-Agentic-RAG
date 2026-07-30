@@ -1,0 +1,17 @@
+{
+    "background": "A 7-year-old boy is brought to your office with complaints of wheezing and dyspnea. Laboratory work reveals eosinophilia and positive skin tests for allergens. Which of the following types of drugs would be an effective treatment in this patient?",
+    "option": "\nA. Beta-2 antagonist \nB. Histone deacetylase inhibitor \nC. Muscarinic antagonist \nD. Anticoagulant\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: StatPearls, Content: The most common medications used are short-acting beta-agonists, long-acting beta-agonists, muscarinic antagonists, and inhaled and systemic glucocorticoids The idea behind a beta-agonist is to try to bronchodilate the patient\u2019s lungs when they become constricted during an asthma attack. The mechanism behind beta-agonists is that they are G protein receptors that activate cAMP. cAMP then activates smooth muscle relaxation by a mechanism not fully understood. Also, a glucocorticoid may be used to decrease the inflammation and remodeling of the lungs. The primary mechanism of a glucocorticoid is to increase the production of IL-10. IL-10 inhibits inflammatory cytokines, T-cell activation, and different white cells such as mast cells and eosinophils. These effects decrease inflammation and help the patient breathe better in the short and long term."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result> Histone deacetylase inhibitor is an effective treatment in this patient.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

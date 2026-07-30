@@ -1,0 +1,19 @@
+{
+    "background": "A 10-year-old girl comes for a health check-up. Physical examination is normal with weight and height in the 50th percentile and BP 109/65. A routine urinalysis shows a specific gravity of 1035 pH6 blood 2+ with no protein. Urine sediment shows 5-10 red blood cells per field. What would be the most appropriate course of action?",
+    "option": "\nA. Determination of creatinine and nitrogen in blood \nB. Refer the child for cystoscopy \nC. Determine antinuclear antibodies and complement \nD. Repeat urine sediment in 15 days \nE. Abdominal computed axial tomography\n",
+    "ground_truth": "D",
+    "prediction": "Return the best answer directly here.",
+    "document": [
+        "ID: StatPearls, Content: A complete physical examination can contribute to making a valid differential diagnosis. Important signs to look for include: : Urinalysis is the initial and most useful test to perform. Although urine dipstick is widely available and can be performed quickly, it can give false-positive or false-negative results and warrants urinalysis and urine microscopy to establish the diagnosis. The presence of \u22653 RBC per high power field (HPF) on urine sediments is defined as microscopic hematuria, although there is no \"safe\" lower limit of hematuria. Urine appearance, pH, the presence of proteins, WBCs, nitrites, leukocyte esterase, crystals, and casts are helpful. A dirty urine specimen with significant white blood cells, positive nitrites, and leukocyte esterase suggests a urinary tract infection and a likely cause of hematuria. The presence of excessive proteins with hematuria favors glomerulonephritis.",
+        "ID: StatPearls, Content: Evaluation of a patient suspected of having nephrolithiasis should invariably commence with a comprehensive history and physical exam. The next recommended step in management is a urinalysis, which includes a urinary dipstick and microscopic examination of the urine for blood and crystals. The dipstick urinalysis will also measure the urinary pH. It can also suggest an underlying infection and should be followed by a microscopic urinalysis, urine culture and sensitivity if the dipstick or microscopic urinalysis shows pus cells in urine. Positive nitrites is also suggestive of an infection. The presence of hematuria is suggestive but not diagnosis of nephrolithiasis. The microscopic urinalysis can also identify urinary crystals which are not apparent on dipstick examinations. The presence of diamond or barrel-shaped crystals of uric acid stones.",
+        "ID: wiki20220301en001, Content: Diagnosis History and physical examination are central to the diagnostic workup in nephrology. The history typically includes the present illness, family history, general medical history, diet, medication use, drug use and occupation. The physical examination typically includes an assessment of volume state, blood pressure, heart, lungs, peripheral arteries, joints, abdomen and flank. A rash may be relevant too, especially as an indicator of autoimmune disease. Examination of the urine (urinalysis) allows a direct assessment for possible kidney problems, which may be suggested by appearance of blood in the urine (hematuria), protein in the urine (proteinuria), pus cells in the urine (pyuria) or cancer cells in the urine. A 24-hour urine collection used to be used to quantify daily protein loss (see proteinuria), urine output, creatinine clearance or electrolyte handling by the renal tubules. It is now more common to measure protein loss from a small random sample of urine."
+    ],
+    "response": {
+        "content": "<final_result>Return the best answer directly here.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,51 @@
+{
+    "background": "A 78-year-old right-handed man is brought to the emergency department by his daughter for sudden onset speech changes. The patient lives with his daughter and was chatting with her when suddenly his speech became distorted with random and disconnected words that made no sense. He seems to be physically frustrated that no one understands him. Physical examination demonstrates weakness of the right arm. Damage to which location would best explain this patient’s symptoms?",
+    "option": "\nA. Left frontal lobe \nB. Left temporal lobe \nC. Right frontal lobe \nD. Right temporal lobe\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: NEJMcpc1916252, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107358, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616022, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC8719119, Content: He was last seen well at 10:00 but was found at 12:40 ‘confused’, with speech disturbance associated with a right-sided facial droop and right-sided weakness. He arrived at 13:40 and the stroke team were contacted at 13:50, at which point his National Institutes of Health Stroke Scale (NIHSS) was 19: although he was conscious, he had severe aphasia (and therefore was unable to answer questions about the month and his age), he struggled to obey two commands, had visual inattention, significantly reduced power in both the right arm and leg, near unintelligible speech and severe hemi-inattention.",
+        "ID: StatPearls, Content: Also, other features can be apathy, aggressiveness, confusion, seizures, and psychosis. Subacute features can be depression, ataxia, apraxia, agraphia, anomia, dysarthria, visual dyslexia. Some of these can be a part of an interhemispheric disconnection syndrome with a unilateral presentation. Chronic forms can present as progressive severe global dementia, visual hallucinations, auditory delusions, and behavioral abnormalities. Also, there can be signs of interhemispheric disconnection syndrome. Another pattern of classification, according to clinical status and brain injury detectable by magnetic resonance, can be: Evaluation relies heavily on imaging findings and correlation with a thorough history and physical exam: Neurological function can be evaluated by the Modified Oxford Handicap Scale (MOHS) and the modified Rankin Scale (mRS).",
+        "ID: PMC4365870, Content: Twenty-four months after onset, his Mini-Mental State Examination score was 24. The neurological examination revealed impairments of word finding, repetition, and comprehension of longer utterances, with occasionally paragrammatic language, likely due to word-finding deficits. Confrontation naming for objects and famous people was impaired, although person knowledge was spared. Phonological paraphasias were evident on repetition of multisyllabic words. Impairment of comprehension and of repetition of sentences was consistent with verbal working memory deficits. Reading of regular and exception words (eg, knight), as well as pseudowords, was largely spared. There was no dysarthria or speech apraxia.",
+        "ID: PMC6768346, Content: On initial assessment at ED, he appeared confused. He demonstrated loss of ability to speak or read English, though he did not display visual agnosia when prompted in Thai (translated by his family). He exhibited severe slurring of speech, dysgraphia and ataxic gait. There was no facial asymmetry. Extraocular movements were intact. He was slow to obeying commands and demonstrated loss of ability to perform complex tasks such as drawing a full clock, though he was able to perform one-command tasks when prompted in Thai. Full cranial nerve examination revealed left-sided visual neglect. He had grossly normal tone, power, sensation and reflexes. Babinski reflexes were absent. He could only mobilise with one assist on seat-walker due to ataxic gait. No myoclonic jerks were identified.",
+        "ID: StatPearls, Content: Damage to the supplementary motor area correlates with these disorders. Another speech disorder found is transcortical mixed aphasia. Bilateral ACA infarction is rare. One study involving 48 patients with ACA infarction had only 2 cases, with a mean age at presentation of 40. The most consistent findings in one study including patients with bilateral ACA infarction were frontal disinhibition signs such as enhanced glabellar tap, utilization behavior, forced grasping, snout, and other primitive reflexes. The prefrontal cortex was not always affected in these cases. Paraparesis and akinetic mutism were also documented in the context of bilateral ACA stroke. One case report documented a presentation consisting of right hemiballismus and involuntary left-hand masturbation."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 78-year-old right-handed man is brought to the emergency department by his daughter for sudden onset speech changes. The patient lives with his daughter and was chatting with her when suddenly his speech became distorted with random and disconnected words that made no sense. He seems to be physically frustrated that no one understands him. Physical examination demonstrates weakness of the right arm. Damage to which location would best explain this patient’s symptoms?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Left frontal lobe \nB. Left temporal lobe \nC. Right frontal lobe \nD. Right temporal lobe\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-6a80f263c0db43acb25db20590b7417f",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Left frontal lobe: The left frontal lobe is associated with motor function and speech production (Broca's area). The patient's symptoms of distorted speech and right arm weakness suggest a lesion in the left hemisphere, as the left side of the brain controls the right side of the body. This option is highly relevant.\\nB. Left temporal lobe: The left temporal lobe is involved in language comprehension (Wernicke's area). The patient's speech is described as distorted and not making sense, which could indicate a receptive aphasia. However, the presence of right arm weakness points more towards a motor issue, making this option less likely.\\nC. Right frontal lobe: The right frontal lobe is not typically associated with speech production or motor function of the right arm. This option is less relevant.\\nD. Right temporal lobe: The right temporal lobe is not primarily involved in speech or motor function. This option is less relevant.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the analysis of the patient's symptoms and the functions of the brain regions, the best explanation for the patient's speech changes and right arm weakness is a lesion in the left frontal lobe, which includes Broca's area responsible for speech production and motor control of the right side of the body.\n\n<final_result>A. Left frontal lobe</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

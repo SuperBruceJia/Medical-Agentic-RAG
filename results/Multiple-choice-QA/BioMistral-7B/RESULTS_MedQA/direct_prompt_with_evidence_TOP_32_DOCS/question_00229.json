@@ -1,0 +1,17 @@
+{
+    "background": "Three days after admission to the intensive care unit for septic shock and bacteremia from a urinary tract infection, a 34-year-old woman has persistent hypotension. Her blood cultures are positive for Escherichia coli, for which she has been receiving appropriate antibiotics since admission. She has no history of any serious illness. She does not use illicit drugs. Current medications include norepinephrine, ceftriaxone, and acetaminophen. She appears well. Her temperature is 37.5\u00b0C (99.5\u00b0F), heart rate is 96/min, and blood pressure is 85/55 mm Hg. Examination of the back shows costovertebral tenderness bilaterally. Examination of the thyroid gland shows no abnormalities. Laboratory studies show:\n  Hospital day 1 Hospital day 3\nLeukocyte count 18,500/mm3 10,300/mm3\nHemoglobin 14.1 mg/dL 13.4 mg/dL\nSerum\nCreatinine 1.4 mg/dL 0.9 mg/dL\nFasting glucose 95 mg/dL 100 mg/dL\nTSH   1.8 \u00b5U/mL\nT3, free   0.1 ng/dL\nT4, free   0.9 ng/dL\nRepeat blood cultures are negative. A chest X-ray shows no abnormalities. Which of the following is the most appropriate treatment?",
+    "option": "\nA. Bromocriptine \nB. Levothyroxine \nC. Removing toxic drugs \nD. Treating the underlying illness\n",
+    "ground_truth": "D",
+    "prediction": "B",
+    "document": [
+        "ID: PMC11029423, Content: Approximately 20 hours after the placement of the new catheter, the patient began to experience headache, fevers up to 38.8\u00b0C and chills. She presented to our hospital\u2019s advanced nutrition clinic and experienced a syncopal event when standing to be weighed. She was promptly taken to the ED and was hypotensive with systolic blood pressures in the 70s (mm Hg). Physical examination was notable only for dry mucous membranes and a Hickman catheter without surrounding erythema. Laboratory studies showed a lactate of 2.8 mmol/L (reference range 0.5\u20131.8 mmol/L), a WBC count of 19 100/mm3 (78% neutrophils), a C reactive protein of 8.7 mg/dL (reference range 0\u20131.0 mg/dL), a creatinine of 1.51 mg/dL (reference range 0.67\u20131.17 mg/dL) and a blood urea nitrogen (BUN) of 43 mg/dL (reference range 10\u201320 mg/dL). Her chest X-ray and urinalysis were normal. Two sets of blood cultures, one from the catheter and one from a peripheral venipuncture, were obtained prior to administration of antibiotics."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result> Levothyroxine is the most appropriate treatment for this patient. <explanation>The patient is hypotensive, and her blood pressure is 85/55 mm Hg. This is a significant drop in blood pressure from the normal range (120/80 mm Hg). The patient's temperature is normal, and she does not have a fever. She has no history of any serious illness. She does not use illicit drugs. She is currently on norepinephrine, ceftriaxone, and ac",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

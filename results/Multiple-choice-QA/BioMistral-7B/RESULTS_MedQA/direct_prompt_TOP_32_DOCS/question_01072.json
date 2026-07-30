@@ -1,0 +1,17 @@
+{
+    "background": "A 27-year-old male presents to the psychiatrist requesting help with his compulsions as they are interfering with his life. He explains that he has this fear that something terrible will happen to his house if he does not check every appliance, outlet, window and door lock, faucet, and light fixture before he leaves. He states that he must check everything 7 times in a specific order and if he goes out of order he must start from the beginning and perform it all over. He has recently been fired from his job because he is always late and lost his fiancee as she could not deal with his habits anymore. The physician explained that cognitive-behavioral therapy may be of assistance and also prescribed clomipramine. Which of the following is the mechanism of reaction of clomipramine?",
+    "option": "\nA. Decreases the degradation of norepinephrine and serotonin \nB. Increases the release of norepinephrine and serotonin by alpha 2 receptor antagonism \nC. Blocks only norepinephrine reuptake \nD. Blocks reuptake of norepinephrine and serotonin\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: pubmed23n0073, Content: Clomipramine hydrochloride, a chlorinated analog of imipramine, is a widely used antidepressant recently approved for use in the U.S. for the treatment of obsessive-compulsive disorder (OCD), a potentially incapacitating affliction. Its primary pharmacologic action is blockade of the reuptake of the neurotransmitter serotonin. Its metabolite, desmethylclomipramine, is a potent norepinephrine reuptake inhibitor. Significant first-pass metabolism reduces oral bioavailability to less than 62 percent. The drug is widely distributed throughout the body (volume of distribution 9-25 L/kg) and is 90-98 percent protein-bound. Clomipramine follows first-order elimination pharmacokinetics, with a plasma half-life of 20-24 hours. Recent double-blind controlled clinical trials have demonstrated the drug's effectiveness in the treatment of OCD. Response is most often associated with doses greater than 75 mg/d, with 250 mg the maximum recommended daily dose. Relapse upon withdrawal is frequently reported. The adverse effect profile of clomipramine is similar to other tricyclic antidepressants, with anticholinergic, cardiovascular, sexual, and central nervous system effects the most prominent."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> Clomipramine blocks the reuptake of norepinephrine and serotonin.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

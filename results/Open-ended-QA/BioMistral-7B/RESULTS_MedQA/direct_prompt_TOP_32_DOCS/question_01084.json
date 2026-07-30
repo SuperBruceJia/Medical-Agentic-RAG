@@ -1,0 +1,17 @@
+{
+    "background": "Thirty minutes after delivery, a 3600-g (7-lb 15-oz) newborn has noisy breathing, bluish discoloration of her lips, and intermittent respiratory distress. She was born at 38 weeks' gestation and required bag-mask resuscitation immediately after delivery. Pregnancy was uncomplicated. Her mother has noticed the bluish lip discoloration worsen when she fed and improve when she cried. The patient's pulse is 163/min, respirations are 62/min, and blood pressure is 60/30 mm Hg. The crying infant's lungs are clear to auscultation. Further evaluation of this patient is most likely to show which of the following?",
+    "option": "\nA. Diffuse reticulogranular densities on chest x-ray \nB. Boot-shaped heart on chest x-ray \nC. Passage of a gastric catheter through the mouth not possible \nD. Passage of a catheter through the nasal cavity not possible\n",
+    "ground_truth": "D",
+    "prediction": "The patient is most likely to have a patent foramen ovale (PFO).",
+    "document": [
+        "ID: StatPearls, Content: The next step would be cardiac auscultation, making a note of the rate, rhythm, and quality of sounds. Heart sounds should have a single first heart sound and a second split heart sound. Neonatal murmurs on the first day of life are common and are usually transient. All infants with a murmur should have blood pressure taken in the upper and lower extremities to assess for coarctation of the aorta. If there is an upper and lower pressure gradient difference greater than 20 mm Hg or abnormal femoral pulses, transthoracic echocardiography should be done to evaluate for coarctation of the aorta. Congenital heart disease is screened with pulse oximetry prior to discharge. During respiratory auscultation, breath sounds should be clear and equal bilaterally. Diminished breath sounds on one side can signify pneumothorax, pleural effusion, or diaphragmatic hernia and should prompt for imaging with chest ultrasound."
+    ],
+    "response": {
+        "content": " <final_result>The patient is most likely to have a patent foramen ovale (PFO).</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

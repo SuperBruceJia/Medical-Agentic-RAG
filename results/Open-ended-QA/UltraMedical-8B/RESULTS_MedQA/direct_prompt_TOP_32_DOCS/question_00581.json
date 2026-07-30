@@ -1,0 +1,19 @@
+{
+    "background": "A 58-year-old woman presents to the emergency department with difficulty breathing and a sensation that her heart was racing for the past 3 days. She adds that she has lost weight over the last 7 weeks, despite a good appetite, and is anxious most of the time with difficulty sleeping at night. She has smoked 10 cigarettes per day for the past 15 years. Her blood pressure is 100/55 mmHg, temperature is 36.5°C (97.7°F), and pulse is irregular with a rate of 140–150/min. On physical examination she is thin, frail, and appears anxious. Her palms are sweaty and there are fine tremors on extension of both hands. She has a palpable smooth thyroid mass. Examination of the eyes reveals bilateral exophthalmos. An electrocardiogram is obtained and shown in the picture. Which of the following has a strong positive correlation with this patient’s heart rhythm?",
+    "option": "\nA. Digoxin blood level \nB. PR interval \nC. Age \nD. Amiodarone blood level\n",
+    "ground_truth": "C",
+    "prediction": "T3 levels",
+    "document": [
+        "ID: NEJMcpc2312734, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1601838, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904041, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>T3 levels</final_result>\n\nThe patient's presentation is suggestive of hyperthyroidism, possibly due to Graves' disease, which is an autoimmune disorder. The symptoms of weight loss despite a good appetite, anxiety, difficulty sleeping, tachycardia with an irregular pulse, and a palpable thyroid mass are all consistent with this diagnosis. The presence of bilateral exophthalmos (protrusion of the eyes) further supports the diagnosis of Graves' disease, as this is one of its hallmark signs.\n\nThe electrocardiogram (ECG) likely shows evidence of atrial fibrillation or another supraventricular tachycardia, which are common cardiac manifestations of hyperthyroidism. In hyperthyroidism, there is an increase in the levels of thyroid hormones, including triiodothyronine (T3), which can have a strong positive correlation with the patient's heart rhythm. Elevated T3 levels can lead to increased sympathetic nervous system activity, which can cause tachycardia and arrhythmias.\n\nThyroid-stimulating immunoglobulins (TSIs) are also associated with Graves' disease and can have a positive correlation with heart rhythm abnormalities, but the question specifically asks for a thyroid hormone level, and T3 is the one most directly associated with the symptoms and signs described in the patient's presentation.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 48-year-old man is admitted to the hospital 2 hours after the onset of severe abdominal pain, nausea, and vomiting. The pain radiates to the back but improves when he bends forward. He has no history of serious illness and takes no medications. He does not smoke cigarettes. He drinks two 12-oz beers weekly. He appears restless. He is 173 cm (5 ft 8 in) tall and weighs 90 kg (198 lb); BMI is 30 kg/m² . Temperature is 38.0°C (100.4°F), pulse is 110/min, respirations are 20/min, and blood pressure is 110/60 mm Hg. On pulmonary examination, decreased breath sounds are heard at the lung bases; there is dullness to percussion. Abdominal examination shows distention and severe tenderness to palpation of the epigastrium and left upper quadrant. Laboratory studies show: Hemoglobin: 13.5 g/dL Serum Urea nitrogen: 30 mg/dL Glucose: 120 mg/dL Creatinine: 1.2 mg/dL Cholesterol: 300 mg/dL Triglycerides: 1500 mg/dL Total bilirubin: 1.1 mg/dL Amylase: 300 U/L Administration of intravenous fluids and analgesics is begun. The patient’s abdominal pain, nausea, and vomiting decrease. Which of the following is the most appropriate next step in management? Choose one among the choices below.",
+    "option": "\nA. Apheresis \nB. Ezetimibe therapy \nC. Gemfibrozil therapy \nD. Metformin therapy \nE. Recommendation for weight loss\n",
+    "ground_truth": "C",
+    "prediction": "{'content': \"The most appropriate next step in management for this patient is an abdominal CT scan. This imaging study is particularly useful for visualizing the pancreas and can help confirm the diagnosis of pancreatitis, which is suggested by the patient's symptoms and elevated serum amylase level.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc2027094, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115850, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC4098700, Content: On physical examination, the patient appeared anxious. His temperature was 98.9°F, his pulse 110 beats per minute and regular, and his blood pressure 138/90 mm Hg without postural changes. The results of cardiac, pulmonary, abdominal, prostate, thyroid, and skin examinations were normal. There was no flank tenderness. A guaiac test of a stool specimen was negative. The blood glucose level, as measured with a fingerstick test, was 101 mg per deciliter (5.6 mmol per liter). The sodium level was 140 mmol per liter, potassium 4.4 mmol per liter (17 mg per deciliter), chloride 103 mmol per liter, bicarbonate 27 mmol per liter, blood urea nitrogen 44 mg per deciliter (16 mmol per liter), and creatinine 3.1 mg per deciliter (274 μmol per liter); 9 months earlier the baseline creatinine level was 1.1 mg per deciliter (97 μmol per liter). The white-cell count was 10,400 per cubic millimeter, the hematocrit 46.2%, and the platelet count 308,000 per cubic millimeter."
+    ],
+    "response": {
+        "content": "The most appropriate next step in management for this patient is an abdominal CT scan. This imaging study is particularly useful for visualizing the pancreas and can help confirm the diagnosis of pancreatitis, which is suggested by the patient's symptoms and elevated serum amylase level.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

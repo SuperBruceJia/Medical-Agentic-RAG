@@ -1,0 +1,19 @@
+{
+    "background": "A 36-year-old G3P2 woman with no significant past medical history delivers a 3.7 kg (8 lb, 3 oz) baby boy following an uncomplicated pregnancy. On physical examination in the delivery room, the pediatrician notes that the baby has upslanting palpebral fissures, epicanthal folds, a flat facial profile, small ears, a single palmar crease, and hypotonia. When discussing the diagnosis with the parents, which of the following is this baby at an increased risk for having?",
+    "option": "\nA. Tetralogy of Fallot \nB. Omphalocele \nC. Congenital cataracts \nD. Cleft lip\n",
+    "ground_truth": "B",
+    "prediction": "Down syndrome",
+    "document": [
+        "ID: wiki20220301en301, Content: Ramsing et al. (2000) described 2 sibships with 4 fetuses and 1 preterm baby of 31 weeks' gestation affected by a multiple congenital disorder suggestive of Fryns syndrome. In addition to the diaphragmatic defects and distal limb anomalies, they presented with fetal hydrops, cystic hygroma, and multiple pterygias. Two affected fetuses in 1 family showed severe craniofacial abnormalities with bilateral cleft lip and palate and cardiovascular malformation. Arnold et al. (2003) reported a male fetus with Fryns syndrome and additional abnormalities, in particular, multiple midline developmental defects including gastroschisis, central nervous system defects with left arrhinencephaly and cerebellar hypoplasia, midline cleft of the upper lip, alveolar ridge, and maxillary bone, and cleft nose with bilateral choanal atresia.",
+        "ID: StatPearls, Content: Antenatal integration of a multidisciplinary team should merit consideration to improve outcomes on both integral maternal health and the viability of the gestation. The evaluation team should include an obstetrician, fetal concerns center nurse, genetic counselor, neonatologist, and social worker. Educating the patient should include the mode of inheritance of the disease, the complications of choosing to continue to pregnancy, and the value associated interventions of postnatal care. Trisomy 13 is the third most common nondisjunction meiotic triploidy followed by Edwards and Down syndrome. The three genetic presentations are complete nondisjunction trisomy 13, a Robertsonian translocation, and mosaicism. The most common cause of holoprosencephaly is related to trisomy 13.",
+        "ID: NEJMcpc1613465, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Down syndrome</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

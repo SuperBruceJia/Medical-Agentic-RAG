@@ -1,0 +1,17 @@
+{
+    "background": "A routine newborn screening test for phenylketonuria in a male neonate shows a serum phenylalanine concentration of 44 mg/dL (N < 20). He is started on a special diet and the hyperphenylalaninemia resolves. At a routine well-child examination 4 months later, the physician notices that he has persistent head lag. On examination, he has blue eyes, pale skin, blonde hair, and generalized hypotonia. His serum prolactin level is markedly elevated. Supplementation of which of the following substances is most likely to prevent further complications of this patient's condition?",
+    "option": "\nA. Tyrosine \nB. Pyridoxine \nC. Thiamine \nD. Tetrahydrobiopterin\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: wiki20220301en277, Content: Less frequently, DHPR activity is normal but a defect in the biosynthesis of THB exists. In either case, dietary therapy corrects the hyperphenylalaninemia. However, THB is also a cofactor for two other hydroxylation reactions required in the syntheses of neurotransmitters in the brain: the hydroxylation of tryptophan to 5-hydroxytryptophan and of tyrosine to L-dopa. It has been suggested that the resulting deficit in the CNS neurotransmitter activity is, at least in part, responsible for the neurologic manifestations and eventual death of these patients. Hyperphenylalaninemia most is commonly diagnosed by newborn screening and must be distinguished from classic PKU by confirmatory testing at an experienced center. Some cases in adult women have been detected using maternal screening programs or following birth of children with birth defects. Elevated phenylalanine levels are associated with neuropsychological effects."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> The most likely cause of this patient's condition is a deficiency in the synthesis of tetrahydrobiopterin (BH4), which is a cofactor for the enzymes phenylalanine hydroxylase (PAH), tryptophan hydroxylase, and tyrosine hydroxylase. Therefore, the most appropriate option is D. Tetrahydrobiopterin.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

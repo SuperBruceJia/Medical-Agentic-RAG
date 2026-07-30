@@ -1,0 +1,17 @@
+{
+    "background": "A 28-year-old man comes to the office because he would like to quit smoking cigarettes. He says, \"I cannot go more than a day without cigarettes because I get so anxious and irritable. I even wake up at night to smoke.\" The patient began smoking cigarettes at age 12 years; he was smoking two packs of cigarettes daily by age 17 years, and he has not curtailed his use since that time. He does not drink alcoholic beverages or use illicit drugs. Medical history is remarkable for childhood febrile seizures. He takes no medications. Vital signs are normal. The patient is interested in using a nicotine patch and bupropion therapy because he says his friend found the treatments to be helpful. In combining these two therapies, this patient is at greatest risk for which of the following?",
+    "option": "\nA. Cold intolerance \nB. Hypertension \nC. Polyuria \nD. Renal insufficiency \nE. The patient is at no increased risk\n",
+    "ground_truth": "E",
+    "prediction": "D",
+    "document": [
+        "ID: PMC2959114, Content: A 57-year-old man with a 60-pack-year history visits his primary care provider because he wants to quit smoking. He has a history of stable coronary artery disease, peripheral vascular disease, and hypertension. He also has severe obstructive lung disease (forced expiratory volume in 1 second, 39% of the predicted value) with a progressive increase in dyspnea. He has quit smoking and has had numerous relapses; the longest duration of abstinence from smoking was 7 months. Each relapse involved casual smoking to \u201ctest himself.\u201d During previous attempts to quit, he has used a nicotine patch, a nicotine inhaler, and sustained-release bupropion. He feels motivated to quit smoking because he recently heard about a new medication to aid in quitting, and he wants to improve his health. The patient and his physician discuss the therapeutic options and agree that varenicline (Chantix) may be an option."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result>The patient is at greatest risk for renal insufficiency when combining a nicotine patch and bupropion therapy.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

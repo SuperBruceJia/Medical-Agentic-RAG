@@ -1,0 +1,19 @@
+{
+    "background": "A 24-year-old man comes to the emergency department because of right lower quadrant abdominal pain and nausea that began suddenly 6 hours ago. He rates the pain as a 6 on a 10-point scale and asks for pain medication. Medical history is unremarkable. He takes only a multivitamin. Vital signs on arrival are temperature 38.7°C (101.6°F), pulse 105/min, respirations 16/min, and blood pressure 110/85 mm Hg. Physical examination discloses exquisite tenderness in the right lower quadrant of the abdomen. The remainder of the examination discloses no abnormalities. The surgical consultant cannot evaluate the patient for 2 hours. Which of the following is the most appropriate next step?",
+    "option": "\nA. Administer acetaminophen \nB. Administer gabapentin \nC. Administer lorazepam \nD. Administer morphine \nE. Explain to the patient that analgesics would interfere with the surgical examination\n",
+    "ground_truth": "D",
+    "prediction": " Administer intravenous fluids and obtain an abdominal ultrasound. If the ultrasound is inconclusive, perform serial abdominal exams and reassess after the surgical consultant is available. If the patient's condition worsens or if there is suspicion of appendicitis, proceed with a computed tomography (CT) scan or appendicitis protocol MRI, and consult surgery urgently. ",
+    "document": [
+        "ID: NEJMcpc1810391, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1501306, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402499, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Administer intravenous fluids and obtain an abdominal ultrasound. If the ultrasound is inconclusive, perform serial abdominal exams and reassess after the surgical consultant is available. If the patient's condition worsens or if there is suspicion of appendicitis, proceed with a computed tomography (CT) scan or appendicitis protocol MRI, and consult surgery urgently. </final_result>\n\nThe patient presents with classic symptoms of acute appendicitis: sudden onset of right lower quadrant abdominal pain, nausea, fever, and elevated pulse rate. Immediate management should focus on supportive care and diagnostic evaluation. Administering intravenous fluids is important to maintain hydration and electrolyte balance. An abdominal ultrasound is a good initial diagnostic tool for suspected appendicitis, especially in younger patients and pregnant women, as it avoids radiation exposure. If the ultrasound is inconclusive or unavailable, serial abdominal exams and reassessment are appropriate. However, if the patient's condition deteriorates or if there is a high clinical suspicion of appendicitis, a CT scan or appendicitis protocol MRI should be performed promptly to confirm the diagnosis and guide surgical intervention. The surgical consultant should be updated on the patient's status and the results of the diagnostic tests, and the patient should be evaluated by the surgeon as soon as possible.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

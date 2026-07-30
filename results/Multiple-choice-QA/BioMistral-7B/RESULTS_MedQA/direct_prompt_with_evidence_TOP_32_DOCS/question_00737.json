@@ -1,0 +1,17 @@
+{
+    "background": "A 55-year-old male presents to the emergency department with dyspnea and palpitations. He does not smoke cigarettes or consume alcohol, and past medical history is insignificant. Blood pressure is 115/75 mmHG and heart rate is 125/min. Heart rhythm is irregularly irregular. After initial treatment with IV digoxin the patient's heart rate drops to 85/min and remains irregular. Which of the following best explains the effect of digoxin in this patient?",
+    "option": "\nA. Blockade of beta-adrenergic receptors \nB. Calcium channel blockade \nC. Vagal stimulation \nD. Increased ventricular contractility\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: Bidirectional ventricular tachycardia, though rare, is highly suggestive of digoxin toxicity and is characterized by beat-to-beat alternation in the QRS axis. For life-threatening hyperkalemia, treatment should be initiated with glucose and insulin. Activated charcoal may be administered in cases of acute overdose to reduce the elimination half-life of digoxin. Ventricular arrhythmias can be treated with lidocaine or phenytoin. In the event of an overdose, digoxin immune fab is the recommended reversal agent. Serum digoxin concentration greater than 15 ng/mL at any time or above 10 ng/mL 6 hours post-ingestion Chronic elevation of serum digoxin concentration with altered mental status, dysrhythmias, or severe gastrointestinal symptoms An overdose of digoxin can lead to severe arrhythmias and malignant hyperkalemia."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

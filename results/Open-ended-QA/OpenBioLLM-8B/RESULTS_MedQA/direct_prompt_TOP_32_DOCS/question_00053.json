@@ -1,0 +1,19 @@
+{
+    "background": "A 72-year-old woman is brought to the physician by her daughter because of a 6-month history of worsening short-term memory deficits and social withdrawal. Treatment with galantamine is initiated. Two weeks later, the patient develops vomiting, mild crampy abdominal pain, and watery, nonbloody diarrhea. Which of the following is the most appropriate pharmacotherapy?",
+    "option": "\nA. Bethanechol \nB. Metoclopramide \nC. Atropine \nD. Oxybutynin\n",
+    "ground_truth": "C",
+    "prediction": "{'content': \"The patient's symptoms suggest a possible adverse effect of galantamine, which is known to cause gastrointestinal side effects such as nausea, vomiting, and diarrhea. The most appropriate pharmacotherapy would be to discontinue galantamine and initiate supportive care to manage the symptoms.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NCT00077727, Content: Adverse events that might be related to the medications are also monitored using the Simpson-Angus Extrapyramidal Side Effects Scale (SAS), the Barnes Akathisia Rating Scale (BARS), and the Abnormal Involuntary Movement Scale (AIMS). Extended-release galantamine hydrobromide or matching placebo capsules for once-daily dosing. Patients take 8 milligrams (mg) per day during Week 1, 16 mg per day during Week 2, and 16 mg or 24 mg per day (depending on randomization) during Weeks 3 to 8. Treatment groups are placebo capsule, 16 mg capsule, 24 mg capsule. Conditions module details: Conditions includes Schizophrenia. Keywords includes Schizophrenia, cognitive impairment, galantamine, acetylcholinesterase inhibitors, antipsychotic drugs, BACS. Design module details: Study type is INTERVENTIONAL. Phases includes PHASE3.",
+        "ID: NCT00077727, Content: Exclusion Criteria: * Previously enrolled in a galantamine hydrobromide study * Any clinically significant uncontrolled medical illness (such as peptic ulcer disease * urinary tract obstruction * or neurologic, cardiac, hepatic, renal, metabolic, or endocrine disturbances) * History of severe asthma * Any history of epilepsy or convulsions, except for febrile convulsions during childhood * History of cancer within the past year, except for treated basal cell carcinoma, or any history of prolactin-dependent breast cancer. Healthy volunteers is False. Sex is ALL. Minimum age is 18 Years. Maximum age is 55 Years. Std ages includes ADULT.",
+        "ID: StatPearls, Content: Physical exam findings include hyperthermia, hyperreflexia, and myoclonus. Treatment includes stopping the offending drug, cooling methods, and administering cyproheptadine, a 5HT-2 receptor antagonist. develops from using neuroleptics (dopamine antagonists), with signs and symptoms typically occurring within the first few weeks of treatment. Physical exam findings include hyperthermia, lead pipe rigidity, and hyporeflexia. Treatment includes stopping the offending drug, cooling methods, and administering a D2 agonist (bromocriptine). is caused by ingesting medications with anticholinergic properties, including antihistamines, antidepressants, Parkinson drugs, mydriatics, antispasmodics, and antipsychotics. Physical exam findings include hyperthermia, flushing, anhidrosis, dry mucous membranes, mydriasis, urinary retention, and altered mental status."
+    ],
+    "response": {
+        "content": "The patient's symptoms suggest a possible adverse effect of galantamine, which is known to cause gastrointestinal side effects such as nausea, vomiting, and diarrhea. The most appropriate pharmacotherapy would be to discontinue galantamine and initiate supportive care to manage the symptoms.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

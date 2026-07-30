@@ -1,0 +1,17 @@
+{
+    "background": "A 57-year-old man presents to his primary care physician for follow-up of his diabetes. He was diagnosed with type 2 diabetes 3 months ago and has been started on metformin and lifestyle modifications. The patient does not have any current complaints except for occasional numbness in both hands and feet. His HbA1C is 8.5% and serum glucose is 240 mg/dL. Which of the following is the best next step in this patient\u2019s condition?",
+    "option": "\nA. Start basal-bolus insulin \nB. Continue metformin monotherapy \nC. Add a sulfonylurea \nD. Add a thiazolidinedione\n",
+    "ground_truth": "C",
+    "prediction": "A",
+    "document": [
+        "ID: Endotext, Content: The guidelines start with metformin (MET) as initial therapy for all patients who have no contraindications. MET is initiated at diagnosis in patients who failed to achieve, or is unlikely to achieve, glycemic target with lifestyle intervention alone. Patients with baseline A1C \u22659% are unlikely to achieve glycemic target with MET monotherapy. In such cases, it is justified to start a combination of 2 non-insulin agents or insulin. Insulin as initial therapy should be considered in patients who present with significant hyperglycemia (glucose >300-350 mg/dL or A1C \u226510-12%) and in patients with catabolic features. Once hyperglycemic symptoms are relieved and glucotoxicity resolved, insulin may be tapered and patient tried on a non-insulin agent alone or in combination with insulin."
+    ],
+    "response": {
+        "content": " <final_result>A. Start basal-bolus insulin</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

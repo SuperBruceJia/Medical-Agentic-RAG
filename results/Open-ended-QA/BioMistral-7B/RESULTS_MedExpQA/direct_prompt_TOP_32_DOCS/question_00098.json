@@ -1,0 +1,17 @@
+{
+    "background": "A 75-year-old woman brought for consultation by her family because they have been finding her depressed and with memory lapses for months. They are concerned that she may have Alzheimer's disease. The patient refers that she does not think anything is wrong with her and that she is as usual. In what order do the following symptoms generally occur in the progression of Alzheimer's disease:",
+    "option": "\nA. Mood changes, behavioral symptoms, cognitive deficits \nB. Behavioral symptoms, motor symptoms, decline of functional independence \nC. Mood changes, cognitive deficit, decline of functional independence \nD. Behavioral symptoms, mood changes, motor symptoms\n",
+    "ground_truth": "C",
+    "prediction": "The symptoms of Alzheimer's disease generally occur in the following order: forgetting names of close friends, getting lost in a familiar place, forgetting events that have just happened, difficulty driving, misplacing objects, forgetting appointments, difficulty with personal care, difficulty with planning and problem-solving, paranoia and hallucinations, wandering at night, and repetitive behavior",
+    "document": [
+        "ID: Recognition and Initial Assessment of Alzheimer's Disease and Related Dementias, Content: To structure care that is appropriate to each patient's current condition, it is important that functional performance be assessed with some regularity. Scheduled followup visits can help in this process of monitoring patients over time. provides a list of national resources for patients, family members, and health care professionals to assist in some of these planning issues. Behavioral disturbances are prevalent in mild Alzheimer's disease; other dementing disorders are also marked by a number of behavioral symptoms. These include personality changes, agitation, and symptoms of psychopathology such as mood disturbances, delusions, hallucinations, and misidentifications. Some of the behavioral disturbances such as agitation and psychotic symptoms usually are not found in early Alzheimer's disease but may be prominent in frontal lobe dementia syndromes."
+    ],
+    "response": {
+        "content": " <final_result>The symptoms of Alzheimer's disease generally occur in the following order: forgetting names of close friends, getting lost in a familiar place, forgetting events that have just happened, difficulty driving, misplacing objects, forgetting appointments, difficulty with personal care, difficulty with planning and problem-solving, paranoia and hallucinations, wandering at night, and repetitive behavior</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

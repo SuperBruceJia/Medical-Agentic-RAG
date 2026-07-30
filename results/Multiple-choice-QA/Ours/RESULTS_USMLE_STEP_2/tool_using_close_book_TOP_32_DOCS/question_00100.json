@@ -1,0 +1,51 @@
+{
+    "background": "A 32-year-old man comes to the office because of a 2-day history of redness of the right eye. He has not had sensitivity to light or the sensation of a foreign body in the eye. He has no history of serious illness and takes no medications. Examination of the right eye shows erythema and clear discharge. Examination of the left eye shows no abnormalities. The physician prescribes ketorolac ophthalmic solution. Which of the following is the most appropriate way for the physician to write the prescription?",
+    "option": "\nA. Ketorolac 0.5% solution, 1 drop in right eye, four times daily \nB. Ketorolac .5% solution, 1 drop in right eye QID \nC. Ketorolac 0.5% solution, 1 drop OD four times daily \nD. Ketorolac 0.5% solution, 1 drop OD, QID\n",
+    "ground_truth": "A",
+    "prediction": "B",
+    "document": [
+        "ID: wiki20220301en046, Content: For systemic use, ketorolac can be administered orally, under the tongue, by intramuscular injection, intravenously, and by nasal spray. Usually, it is initially administered by intramuscular injection or intravenously, with oral therapy used as a continuation after the initial IM or IV dose. Ketorolac is also used as an eye drop. It can be given during eye surgery to help with pain, and is effective in treating ocular itching. The eye drops are associated with decreased development of macular edema after cataract surgery. Ketorolac eye drops have also been used to manage pain from corneal abrasions. During treatment with ketorolac, clinicians monitor for the manifestation of adverse effects. Lab tests, such as liver function tests, bleeding time, BUN, serum creatinine and electrolyte levels are often used and help to identify potential complications.",
+        "ID: NEJMcpc2211511, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1807503, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027089, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1600611, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201235, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC3815613, Content: His medications include three inhalers: albuterol 90 mcg 1–2 puffs every 6 hours as needed; formoterol 12 mcg twice daily; and mometasone 220 mcg twice daily. Mr. V also takes eleven oral medications: aspirin 81 mg daily; lisinopril 10 mg daily; metformin 500 mg twice daily; simvastatin 40 mg orally nightly; omeprazole 20 mg twice daily; cholecalciferol 1000 international units daily; buspirone 15 mg daily; sertraline 200 mg daily; mirtazapine 30 mg nightly, triazolam 0.125 mg nightly as needed, oxycodone/acetaminophen 10/650 mg every 6 hours as needed; and three eye drops: carboxymethylcellulose 1 drop 4 times daily; dorzolamide 2% solution 1 drop twice daily, travoprost 0.004% solution 1 drop at bedtime.",
+        "ID: NEJMcpc1810395, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 32-year-old man comes to the office because of a 2-day history of redness of the right eye. He has not had sensitivity to light or the sensation of a foreign body in the eye. He has no history of serious illness and takes no medications. Examination of the right eye shows erythema and clear discharge. Examination of the left eye shows no abnormalities. The physician prescribes ketorolac ophthalmic solution. Which of the following is the most appropriate way for the physician to write the prescription?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Ketorolac 0.5% solution, 1 drop in right eye, four times daily \nB. Ketorolac .5% solution, 1 drop in right eye QID \nC. Ketorolac 0.5% solution, 1 drop OD four times daily \nD. Ketorolac 0.5% solution, 1 drop OD, QID\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-fed7af62ee554d408de7ee5942968cdb",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Ketorolac 0.5% solution, 1 drop in right eye, four times daily - This option is clear and specific, using 'right eye' to indicate the affected side. B. Ketorolac .5% solution, 1 drop in right eye QID - This option uses 'QID' (quater in die) which is a common medical abbreviation for four times daily, and it also specifies the right eye. C. Ketorolac 0.5% solution, 1 drop OD four times daily - 'OD' (oculus dexter) is a Latin abbreviation for the right eye, which is correct but may not be as easily understood by all patients. D. Ketorolac 0.5% solution, 1 drop OD, QID - This option combines the Latin abbreviation 'OD' with 'QID', which is correct but might be less clear for some patients.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the comparisons, the best option is one that is both medically accurate and clear to the patient. Option B uses the abbreviation 'QID' which is a standard medical term for 'four times daily' and specifies the right eye, making it clear and concise.\n\n<final_result>B</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

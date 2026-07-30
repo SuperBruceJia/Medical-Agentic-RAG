@@ -1,0 +1,17 @@
+{
+    "background": "A 15-year-old girl comes to the physician because of episodic pelvic pain radiating to her back and thighs for 4 months. The pain occurs a few hours before her menstrual period and lasts for 2 days. She has been taking ibuprofen, which has provided some relief. Menses have occurred at regular 28-day intervals since menarche at the age of 12 years and last for 5 to 6 days. She is sexually active with two male partners and uses condoms inconsistently. Vital signs are within normal limits. Physical examination shows no abnormalities. Which of the following is the most likely cause of this patient's symptoms?",
+    "option": "\nA. Endometrial sloughing and uterine contractions mediated by prostaglandin \nB. Ascending infection of the uterus, fallopian tubes, ovaries, or surrounding tissue \nC. Fluid-filled sac within the ovary \nD. Hormone-sensitive smooth muscle tumor of the myometrium\n",
+    "ground_truth": "A",
+    "prediction": "Endometriosis",
+    "document": [
+        "ID: StatPearls, Content: Vaginal discharge that is whitish gray, mucopurulent, or has a foul odor (pelvic inflammatory disease concern) Dysuria, dyspareunia, vaginismus, dyschezia, infertility, palpable nodularity, adnexal masses, or tenderness on pelvic exam Obstructive anatomical abnormalities or history of other congenital anomalies (concern for M\u00fcllerian anomaly) Primary dysmenorrhea may be diagnosed based on the typical history alone. Pain begins just before or at the start of menstrual bleeding. It is cyclic and begins with the onset of ovulatory cycles, usually within 2 years of menarche. Pain peaks at 23 to 48 hours after the onset of bleeding and usually lasts no more than 72 hours. A pelvic examination is important for evaluating dysmenorrhea if the history of onset and duration of lower abdominal pain suggests secondary dysmenorrhoea or if the dysmenorrhea is not responding to medical treatment."
+    ],
+    "response": {
+        "content": " <final_result>Endometriosis</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

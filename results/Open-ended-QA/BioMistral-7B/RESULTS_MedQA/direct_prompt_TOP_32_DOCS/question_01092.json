@@ -1,0 +1,17 @@
+{
+    "background": "A 69-year-old man presents to his primary care physician for trouble sleeping. The patient states that he recently retired from working the day shift at a cemetery. When the patient retired, his goal was to finally be able to go out with his wife; however, he finds that he is unable to stay awake past 6 pm in the evening. His inability to stay awake has been straining his marriage as his wife is disappointed that they cannot do any activities in the evening together. The patient has tried drinking caffeine but finds that it does not help. The patient\u2019s wife claims that the patient seems to sleep peacefully, and the patient states he feels rested when he awakes. The patient has a past medical history of irritable bowel syndrome which is managed with fiber supplements. The patient\u2019s neurological exam is within normal limits. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Obstructive sleep apnea \nB. Advanced sleep phase disorder \nC. Chronic insomnia \nD. Normal aging\n",
+    "ground_truth": "B",
+    "prediction": "Delayed Sleep-Wake Phase Syndrome",
+    "document": [
+        "ID: wiki20220301en001, Content: Aging and sleep People over age 60 with prolonged sleep (8\u201310 hours or more; average sleep duration of 7\u20138 hours in the elderly) have a 33% increased risk of all-cause mortality and 43% increased risk of cardiovascular diseases, while those with short sleep (less than 7 hours) have a 6% increased risk of all-cause mortality. Sleep disorders, including sleep apnea, insomnia, or periodic limb movements, occur more commonly in the elderly, each possibly impacting sleep quality and duration. A 2017 review indicated that older adults do not need less sleep, but rather have an impaired ability to obtain their sleep needs, and may be able to deal with sleepiness better than younger adults. Various practices are recommended to mitigate sleep disturbances in the elderly, such as having a light bedtime snack, avoidance of caffeine, daytime naps, excessive evening stimulation, and tobacco products, and using regular bedtime and wake schedules."
+    ],
+    "response": {
+        "content": " <final_result>Delayed Sleep-Wake Phase Syndrome</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

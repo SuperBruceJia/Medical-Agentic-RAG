@@ -1,0 +1,51 @@
+{
+    "background": "A prominent male politician has secret homosexual desires. However, rather than engaging in homosexual behavior, he holds rallies against gay rights and regularly criticizes gay people. The politician is displaying which of the following defense mechanisms?",
+    "option": "\nA. Repression \nB. Reaction formation \nC. Denial \nD. Displacement\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: pubmed23n0296, Content: This paper presents a description and analysis of military policy excluding lesbians and gay men. First, we discuss the current policy, review its official rationale, and outline the various criticisms that have been made against it. Next, we suggest an alternative framework for the policy's persistence. Drawing on work in feminist theory, we argue that the military's restrictions on the service of lesbians and gay men reflects an institutional and cultural privileging of a heterosexual masculine ideal. We conclude by speculating on the interests that lie behind the perpetuation of this ideal of soldiering.",
+        "ID: pubmed23n1015, Content: The term homophobia is widely used to describe negative attitudes toward homosexuality. As with some concepts in the social sciences, different researchers apply the term to widely different forms of discrimination against gay men and lesbians. Existing research provides some general classifications of different spheres in which homophobia operate, but these typologies are too broad to serve as frameworks for in-depth analyses of discourses and manifestations of homophobia. This article reviews different conceptualizations associated with the term homophobia in academic literature and synthesizes these diverse positions into a comprehensive framework-a taxonomy of homophobia-that can facilitate analysis of homophobia in a given context and enhance comparisons between contexts. The proposed homophobia framework postulates that negative attitudes toward gay men and lesbians can manifest in seven distinct, yet interrelated shades, namely radical, prohibitionist, denialist, avoidance, morbidity, tepid, and veiled.",
+        "ID: pubmed23n0306, Content: This article explores the ideology that underpins the recent upsurge of gay-baiting. Its central thesis is that in identifying the homosexual as the demonic \"other\" the cultural Right is offering us another form of ersatz Christianity masquerading as tradition but actually infected with the virus of modernity. The paper classifies homophobia as an essentially secular phenomenon, reminiscent of other ideologies which have arisen as a substitute for religion.",
+        "ID: pubmed23n0541, Content: Since 1895, when Oscar Wilde was put on trial, almost 80 years passed until the beginning of the process that led to delete homosexuality from DSM (APA) and contributed to its despenalization. Over that period, moral and legal persecution and mass killings in concentrations camps gave way to gay pride. Here we analyze this process in relation to DSM and we search for answers to the question of why homosexuality between consenting adults was far more persecuted than sexual behaviors that clearly affects the rights of other persons as paedophilia or rape.",
+        "ID: wiki20220301en002, Content: In 1928, the Nazi Party responded negatively to a questionnaire about their view of Paragraph 175, saying: \"Anyone who even thinks of homosexual love is our enemy\". Nazi politicians regularly railed against homosexuality, saying it was a Jewish conspiracy to undermine the German people. In 1931 and 1932, the Social Democrats publicized the homosexuality of Ernst R\u00f6hm, a prominent Nazi politician, in an attempt to discredit the Nazis. The R\u00f6hm scandal fueled the long-lasting but false idea the Nazi Party was dominated by homosexuals, a recurring theme in 1930s left-wing propaganda. The Nazi Party temporarily tolerated a few known homosexuals, including R\u00f6hm, but never adopted such tolerance as a general principle or changed its views on homosexuality. There is no evidence that homosexuals were over-represented in the Nazi Party.",
+        "ID: wiki20220301en099, Content: In the United States, attitudes about people who are homosexual may vary on the basis of partisan identification. Republicans are far more likely than Democrats to have negative attitudes about people who are gay and lesbian, according to surveys conducted by the National Election Studies from 2000 through 2004. This disparity is shown in the graph on the right, which is from a book published in 2008 by Joseph Fried. The tendency of Republicans to view gay and lesbian people negatively could be based on homophobia, religious beliefs, or conservatism with respect to the traditional family. Homophobia also varies by region; statistics show that the Southern United States has more reports of anti-gay prejudice than any other region in the US.",
+        "ID: pubmed23n0927, Content: This study investigated the relationship between sexual orientations and the protest actions of adults in the United States. Drawing from General Social Survey data from 1996 to 2004, we found that lesbians, gays, and bisexuals were more than twice as likely to protest as heterosexuals. To account for this sexuality gap, we used Patrick Egan's (2008) political distinctiveness theories to identify possible underlying causes of these protesting differences. After running several regressions, we found that sexuality and protesting relationships were moderated by issues of educational attainment, marital statuses, metropolitan residencies, political partisanships, governmental grievances, and gender role expectations.",
+        "ID: PMC7812802, Content: For example, in recent years, there has been an increased visibility and prevalence of immigrant detention practices, as well as increased incidences of hate crimes toward gay men and transgender women in the wake of lesbian, gay, bisexual, and transgender civil rights gains (77)."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA prominent male politician has secret homosexual desires. However, rather than engaging in homosexual behavior, he holds rallies against gay rights and regularly criticizes gay people. The politician is displaying which of the following defense mechanisms?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Repression \nB. Reaction formation \nC. Denial \nD. Displacement\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-590103d696da48f9a993d92c217a3c62",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Repression: This involves pushing distressing thoughts or feelings into the unconscious. While the politician may be repressing his homosexual desires, the key behavior described (actively criticizing and rallying against gay rights) suggests a more active form of defense mechanism.\\\\nB. Reaction formation: This involves converting unconscious wishes or impulses that are perceived as negative or harmful into their opposites. The politician's active opposition to gay rights and criticism of gay people align with reaction formation, as he is expressing the opposite of his true desires.\\\\nC. Denial: This involves refusing to accept reality or facts. While the politician might be in denial about his homosexual desires, the active behavior of opposing gay rights is more indicative of a different mechanism.\\\\nD. Displacement: This involves redirecting emotions from the original source to a safer or more acceptable substitute. The politician's actions do not align with displacement, as he is not redirecting his emotions to a different target but rather expressing the opposite of his true feelings.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the analysis, the best answer is:\n\n<final_result>B. Reaction formation</final_result>\n\nThe politician's active opposition to gay rights and criticism of gay people align with reaction formation, as he is expressing the opposite of his true desires, which are his secret homosexual feelings. This defense mechanism allows him to manage his internal conflict by converting his unconscious wishes into their opposites.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

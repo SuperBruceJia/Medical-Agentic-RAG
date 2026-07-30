@@ -1,0 +1,17 @@
+{
+    "background": "A 48-year-old female presents with an enlargement of her anterior neck which made swallowing very difficult for 2 weeks now. She has had constipation for the past 6 weeks and overall fatigue. She also had heavy menstrual bleeding; and often feels extremely cold at home. On the other hand, she has well-controlled asthma and spring allergies. On examination, the thyroid is stony hard, tender and asymmetrically enlarged. There is also pain associated with swallowing. Laboratory studies show a serum T4 level of 4.4 \u03bcg/dL and a TSH level of 6.3 mU/L. A radionuclide thyroid scanning indicates that the nodule has low radioactive iodine uptake. Which of the following is the most likely pathology to be found in this patient?",
+    "option": "\nA. Anaplastic carcinoma \nB. Medullary carcinoma \nC. Reidel thyroiditis \nD. Silent thyroiditis\n",
+    "ground_truth": "C",
+    "prediction": "Thyroid cancer is the most likely pathology to be found in this patient.",
+    "document": [
+        "ID: Endotext, Content: Antithyroid antibodies were not detectable. The patient was examined by several observers who palpated the thyroid. One-half hour after leaving the clinic, the patient's neck gradually began to enlarge, and she developed pain in the area of the thyroid and a rasping hoarseness. She had no difficulty in swallowing or breathing. The pain was significant enough to keep her awake that night, and she returned to the hospital the next day. The patient was very anxious, and there was a 10 x 12-cm tender fluctuant swelling occupying the area of the thyroid. Inspiratory stridor was present, and there were a few rhonchi in the lungs. During the subsequent 3 days the pain in the neck gradually diminished, but the size of the mass remained more or less the same. Chest x-ray films revealed marked deviation of the trachea to the right. Operation was elected. A greatly enlarged left lobe of the thyroid was found, with hemorrhage into an adenoma."
+    ],
+    "response": {
+        "content": " <final_result>Thyroid cancer is the most likely pathology to be found in this patient.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 24-year-old woman presents to the emergency department after an episode of altered mental status. She was at a party when she suddenly fell to the floor. Her friends state that she was not responsive and was acting oddly. After the episode, the patient seemed confused and had no memory of the event. The patient has a past medical history of substance abuse, depression, and anxiety. Her temperature is 98.6°F (37.0°C), blood pressure is 117/69 mmHg, pulse is 80/min, respirations are 12/min, and oxygen saturation is 99% on room air. Physical exam reveals a girl who seems confused and responds to questions slowly. Her gait is stable, and she demonstrates 5/5 strength in her upper and lower extremities. Laboratory values and a urine dipstick test are performed as seen below:\n\nToxicology:\nBenzodiazepines: Positive\nMarijuana: Positive\nCocaine: Negative\nPhencyclidine: Negative\n\nUrine Dipstick:\nAppearance: Dark\nRed blood cells: Positive\nGlucose: Negative\n\nWhich of the following is the best next step in management?",
+    "option": "\nA. Diazepam \nB. IV fluids and mannitol \nC. Phenytoin \nD. Supportive therapy and observation\n",
+    "ground_truth": "B",
+    "prediction": "Flumazenil administration, with precautions for potential precipitated seizures due to the patient's unknown benzodiazepine tolerance and the possibility of mixed drug ingestion",
+    "document": [
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616024, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1600838, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Flumazenil administration, with precautions for potential precipitated seizures due to the patient's unknown benzodiazepine tolerance and the possibility of mixed drug ingestion</final_result>\n\nThe patient's presentation of altered mental status with subsequent confusion and amnesia, in the context of a positive toxicology screen for benzodiazepines, suggests that she may have experienced a benzodiazepine overdose or withdrawal, or a mixed overdose including benzodiazepines. Flumazenil is a benzodiazepine antagonist and can reverse the effects of benzodiazepines. However, it should be used with caution, particularly in patients with a history of benzodiazepine use due to the risk of precipitating seizures, especially if the patient has developed tolerance or dependence on benzodiazepines. Additionally, the presence of other substances, such as marijuana, may complicate the clinical picture and management. The patient's stable vital signs and lack of focal neurological deficits reduce the immediate concern for other causes of altered mental status, such as a stroke or infection, making flumazenil a reasonable next step in management after ensuring that the patient is monitored for potential adverse reactions, including seizures.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

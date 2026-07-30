@@ -1,0 +1,17 @@
+{
+    "background": "A 47-year-old executive schedules an appointment his physician for a routine medical check-up. He currently has no complaints and claims to be \u201cas fit as a fiddle.\u201d The physical examination findings are unremarkable, except for a mid-systolic murmur heard in the 2nd left intercostal space that radiates to the carotids on auscultation. The physician instructs the patient to stand from a supine position with the stethoscope still placed on his chest. Which of the following changes would occur with this maneuver?",
+    "option": "\nA. An increase in right atrial pressure \nB. An increase in pulmonary capillary wedge pressure \nC. A reduction in the slope of the pacemaker potential \nD. A reduction in diastolic filling time\n",
+    "ground_truth": "D",
+    "prediction": "B",
+    "document": [
+        "ID: StatPearls, Content: The most devastating presentation is sudden cardiac death. The physical exam does not provide a definitive diagnosis but should provide clues to increase clinical suspicion. Patients may present with a jugular venous pulse with prominent A wave, S4 heart sound, split-second heart sound (may paradoxically split in severe outflow tract obstruction), double carotid pulse, systolic ejection crescendo-decrescendo murmur, laterally displaced apical precordial impulse that may be abnormal forceful or enlarged, or a holosystolic murmur at the apex and axilla of mitral regurgitation with systolic anterior wall motion. The lung exam should be normal. The murmur and the gradient across the left ventricular outflow tract will decrease with an increase in preload (squatting) or afterload (handgrip). In addition, the gradient and the murmur will increase with a decrease in preload (Valsalva maneuver, diuretics, standing)."
+    ],
+    "response": {
+        "content": " <final_result>B. An increase in pulmonary capillary wedge pressure</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

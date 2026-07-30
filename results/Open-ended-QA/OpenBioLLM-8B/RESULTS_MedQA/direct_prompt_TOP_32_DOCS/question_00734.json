@@ -1,0 +1,19 @@
+{
+    "background": "A 10-year-old girl is brought to a clinic by her parents after 1 week of difficulty breathing, dry cough, and low-grade fevers. She has also developed shallow erythematous ulcers inside of her mouth. There is no history of chills, rigors, or headaches. Her appetite has decreased. The girl has been HIV-positive since birth and is being treated with HAART. Her baseline viral load is <50/mL. On general examination, the girl appears ill. Diffuse inspiratory crackles are heard on chest auscultation with normal heart sounds. No lymphadenopathy or hepatosplenomegaly is noted on physical examination. A blood sample is drawn, which shows a CD4 count of 100/mm3 and a viral load of 25,050/mL. What is the most likely mechanism responsible for the lack of responsiveness to therapy?",
+    "option": "\nA. Ineffective CD8 cytotoxicity \nB. env gene mutation \nC. pol gene mutation \nD. Decreased viral replication\n",
+    "ground_truth": "C",
+    "prediction": "{'content': 'The most likely mechanism responsible for the lack of responsiveness to therapy in this HIV-positive patient is a decrease in CD4 count.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: wiki20220301en063, Content: Category B: Moderately symptomatic Children who have symptomatic conditions other than those listed for Category A or C that are attributed to HIV infection.",
+        "ID: NEJMcpc2300910, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: The WHO's clinical staging for HIV can be used for clinical and surveillance purposes in resource-limited areas where CD4+ testing may be unavailable.[WHO. Advanced disease is defined as stage 3 or 4. Patients have 1 or more symptoms associated with acute HIV or a constellation of symptoms consistent with acute retroviral syndrome. In stage 1, patients are asymptomatic or have persistent generalized lymphadenopathy, defined as enlarged lymph nodes (>1 cm) in 2 or more non-contiguous sites (excluding inguinal nodes) not explained by any other cause. In this stage, patients show unexplained weight loss (moderate degree, <10% of body weight), recurrent respiratory tract infections, herpes zoster exacerbations (mild-to-moderate severity), angular cheilitis, recurrent oral ulcerations, papular pruritic eruptions, seborrhoeic dermatitis, or fungal fingernail infections."
+    ],
+    "response": {
+        "content": "The most likely mechanism responsible for the lack of responsiveness to therapy in this HIV-positive patient is a decrease in CD4 count.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

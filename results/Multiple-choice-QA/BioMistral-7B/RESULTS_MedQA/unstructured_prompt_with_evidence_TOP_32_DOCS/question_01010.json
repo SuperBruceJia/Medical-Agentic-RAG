@@ -1,0 +1,17 @@
+{
+    "background": "A 25-year-old woman presents to her primary care provider for evaluation of a \"painful mass in my left groin.\" She says that her symptoms began 4 days ago as a painful mass that slowly enlarged, ruptured, and ulcerated. However, she denies fever, chills, dysuria, or hematuria. Three weeks prior to her current symptoms she noted a small, painless ulcer on her labium majorum that resolved after a few days. She admits to having unprotected sex with a male partner a month ago while she was traveling in Southeast Asia. Temperature is 99°F (37.2°C), blood pressure is 139/84 mmHg, pulse is 76/min, and respirations are 18/min. Physical examination is significant for left-sided, tender, ulcerative lymph nodes with a dark discoloration. Which of the following is most likely to be seen in this patient's condition?",
+    "option": "\nA. Gram-negative rods in school of fish formation on Gram stain \nB. PCR positive for Chlamydia trachomatis \nC. Positive RPR, VDRL, and FTA-ABS \nD. Tzanck smear with multinucleated giant cells\n",
+    "ground_truth": "B",
+    "prediction": "D",
+    "document": [
+        "ID: NEJMcpc2100273, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result>The patient's symptoms of a painful mass in her groin that ruptured and ulcerated, along with her history of unprotected sex, suggest that she may have an STI. The positive RPR, VDRL, and FTA-ABS test results confirm that she has an STI. The Gram-negative rods on Gram stain, the positive PCR test for Chlamydia trachomatis, and the multinucleated giant cells on Tzanck smear are not relevant to the patient's condition.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

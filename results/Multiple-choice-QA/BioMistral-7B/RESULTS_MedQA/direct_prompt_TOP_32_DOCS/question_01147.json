@@ -1,0 +1,17 @@
+{
+    "background": "The parents of a 14-year-old patient are concerned and have questions about the use of insulin for their son\u2019s recently diagnosed type 1 diabetes. The patient has developed an upper respiratory infection while at school. He is coughing and has a runny nose. His temperature is 37.8\u00b0 C (100.2\u00b0 F) and vital signs are within normal limits. Physical examination is unremarkable. Which of the following modifications to his insulin regimen would you recommend to this patient and his parents?",
+    "option": "\nA. Increase the frequency of blood glucose checks. \nB. Reduce the insulin dose. \nC. Continue same regimen. \nD. Hold insulin until the patient gets better.\n",
+    "ground_truth": "A",
+    "prediction": "C",
+    "document": [
+        "ID: GeneReviews, Content: Successful treatment with subcutaneous insulin glargine has also been reported. Blood glucose concentration should be monitored and insulin doses changed accordingly as in the standard treatment for diabetes mellitus. Insulin can be discontinued when blood glucose concentrations stabilize. Once diabetes mellitus is in remission, parents need to be alerted to the possibility of recurrence of the diabetes mellitus, particularly during periods of illness. Symptoms such as excessive thirst, polyuria, and repeated bacterial infections should prompt measurement of blood glucose concentration. If diabetes mellitus recurs, treatment may require diet alone, oral agents, or insulin, although the doses of insulin needed tend to be less than those required in type 1 diabetes mellitus (i.e., some residual endogenous insulin remains). It should be noted that insulin is not always required even in the neonatal period."
+    ],
+    "response": {
+        "content": " <final_result>C</final_result> The patient should continue with the same insulin regimen. The patient should not discontinue his insulin therapy. He should continue his insulin regimen as usual. His blood glucose levels should be monitored closely, and the patient should be encouraged to drink fluids and stay hydrated.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

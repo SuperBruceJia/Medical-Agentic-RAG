@@ -1,0 +1,17 @@
+{
+    "background": "A 20-year-old man comes to the physician because of worsening gait unsteadiness and bilateral hearing loss for 1 month. He has had intermittent tingling sensations on both cheeks over this time period. He has no history of serious medical illness and takes no medications. Audiometry shows bilateral sensorineural hearing loss. Genetic evaluation shows a mutation of a tumor suppressor gene on chromosome 22 that encodes merlin. This patient is at increased risk for which of the following conditions?",
+    "option": "\nA. Renal cell carcinoma \nB. Meningioma \nC. Astrocytoma \nD. Vascular malformations\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: wiki20220301en032, Content: People with neurofibromatosis type 2 (NF-2) have a 50% chance of developing one or more meningiomata. Ninety-two percent of meningiomata are benign. Eight percent are either atypical or malignant. Genetics The most frequent genetic mutations (~50%) involved in meningiomata are inactivation mutations in the neurofibromatosis 2 gene (merlin) on chromosome 22q. TRAF7 mutations are present in about one-fourth of meningiomata. Mutations in the TRAF7, KLF4, AKT1, and SMO genes are commonly expressed in benign skull-base meningiomata. Mutations in NF2 are commonly expressed in meningiomata located in the cerebral and cerebellar hemispheres."
+    ],
+    "response": {
+        "content": " <final_result>B. Meningioma</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

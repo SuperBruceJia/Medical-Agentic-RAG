@@ -1,0 +1,24 @@
+{
+    "background": "A 25-year-old woman presents to her primary care provider for evaluation of a \"painful mass in my left groin.\" She says that her symptoms began 4 days ago as a painful mass that slowly enlarged, ruptured, and ulcerated. However, she denies fever, chills, dysuria, or hematuria. Three weeks prior to her current symptoms she noted a small, painless ulcer on her labium majorum that resolved after a few days. She admits to having unprotected sex with a male partner a month ago while she was traveling in Southeast Asia. Temperature is 99°F (37.2°C), blood pressure is 139/84 mmHg, pulse is 76/min, and respirations are 18/min. Physical examination is significant for left-sided, tender, ulcerative lymph nodes with a dark discoloration. Which of the following is most likely to be seen in this patient's condition?",
+    "option": "\nA. Gram-negative rods in school of fish formation on Gram stain \nB. PCR positive for Chlamydia trachomatis \nC. Positive RPR, VDRL, and FTA-ABS \nD. Tzanck smear with multinucleated giant cells\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcpc2100273, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100273, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1706108, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201244, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201244, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100273, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100273, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMicm2310965, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>B</final_result>\n\nThe patient's history and physical examination suggest a diagnosis of lymphogranuloma venereum (LGV), which is caused by specific serovars of Chlamydia trachomatis. The clinical presentation includes painful, ulcerative lymphadenopathy, often unilateral, and a history of a genital ulcer that may have resolved. The patient's recent travel and sexual history in Southeast Asia, along with the absence of systemic symptoms, further support this diagnosis. PCR testing for Chlamydia trachomatis is the most appropriate and specific diagnostic test for confirming LGV.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

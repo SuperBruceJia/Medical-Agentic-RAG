@@ -1,0 +1,51 @@
+{
+    "background": "A 26-year-old man presents to the office complaining of persistent epigastric pain for the past 2 months. He states that his pain is worse a few hours after he eats. His father had similar symptoms. Past medical history is insignificant. He is a non-smoker and does not drink alcohol. The vital signs include blood pressure 120/90 mm Hg, heart rate 83/min, and temperature 37.0°C (98.6°F). Physical examination is insignificant except for mild epigastric tenderness. A metabolic panel reveals the following:\nSerum sodium 136 mEq/L\nSerum potassium 4.2 mEq/L\nCalcium 13.2 mg/dL\nBicarbonate 26 mEq/L\nUpper gastrointestinal endoscopy reveals multiple duodenal ulcers. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Gastroesophageal reflux disease \nB. Gastric adenocarcinoma, intestinal type \nC. VIPoma \nD. MEN1\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: NEJMcpc2402499, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2412516, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC6157587, Content: Her review of systems was positive for decreased appetite, subjective fever with frequent rigours and sweats. She denied measuring her temperature at home. Social history was significant for intravenous cocaine and subcutaneous morphine abuse. Family history was positive for premature coronary artery disease in her brother and pancreatic cancer in her son. On physical examination, her vital signs were as follows: blood pressure 175/103 mm Hg, heart rate 113 beats per minute, temperature 36.7°C, respiratory rate 22 per minute and oxygen saturation 98% on room air. Her oral mucosa was dry. There was reproducible chest tenderness in the left lower side. Heart sounds S1 and S2 were heard without any murmurs, rubs or gallops. Lungs were clear to auscultation with good air entry bilaterally. Her abdomen appeared normal on gross inspection. Normal bowel sounds were heard in all four quadrants.",
+        "ID: NEJMcpc1913473, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMicm2203797, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC7839876, Content: Clinical case description An 18-year-old male patient with no medical history or sexual risk behaviour, non-smoker and not drinking alcohol was admitted to our hospital due to fever up to 39.4°C, muscle pain, heartburn, epigastric pain, dysphagia, and odynophagia. The fever had appeared 4 days prior to admission, while the upper gastrointestinal symptoms started on the day before admission. The clinical examination revealed a fit and slender young man, temperature 37.6°C, pulse 100, blood pressure 106/77 mm Hg, and with worsening of epigastric tenderness and heartburn at palpation of the epigastrium. The examination was otherwise normal and with no signs of pharyngitis, lymphadenopathy, hepatomegaly, or splenomegaly. Laboratory testings revealed normal complete blood counts including normal leucocytes and neutrophils, increased C-reactive protein of 49 mg/L, and normal liver biochemistry apart from a slightly increased international normalised ratio (INR) of 1.4.",
+        "ID: Endotext, Content: (range-41-53) but is reported in both children ( ,- ) and the elderly. There is a slight male predominance and in most series 20-35% of cases occur as part of the MEN1 syndrome. The main presenting symptoms are summarized in . Abdominal pain remains the most prominent symptom (>70%), and it is most frequently due to the presence of a duodenal ulcer, with a lesser subset presenting with pain due to gastro-esophageal reflux disease (GERD 20-44%%). Whereas, in the older literature the ulcer was frequently described as occurring in abnormal locations outside the duodenum or as multiple ulcers, at present, most ZES patients present with a typical duodenal ulcer that is indistinguishable form that seen in idiopathic peptic ulcer disease. Similarly, the pain at presentation is similar to that seen in patients with idiopathic gastro-esophageal peptic disease.",
+        "ID: NEJMcpc1802831, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 26-year-old man presents to the office complaining of persistent epigastric pain for the past 2 months. He states that his pain is worse a few hours after he eats. His father had similar symptoms. Past medical history is insignificant. He is a non-smoker and does not drink alcohol. The vital signs include blood pressure 120/90 mm Hg, heart rate 83/min, and temperature 37.0°C (98.6°F). Physical examination is insignificant except for mild epigastric tenderness. A metabolic panel reveals the following:\nSerum sodium 136 mEq/L\nSerum potassium 4.2 mEq/L\nCalcium 13.2 mg/dL\nBicarbonate 26 mEq/L\nUpper gastrointestinal endoscopy reveals multiple duodenal ulcers. Which of the following is the most likely diagnosis?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Gastroesophageal reflux disease \nB. Gastric adenocarcinoma, intestinal type \nC. VIPoma \nD. MEN1\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-fd43902a129348cbb6f7ee0f6264beda",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Gastroesophageal reflux disease (GERD) is a condition where stomach acid frequently flows back into the tube connecting your mouth and stomach (esophagus). This backwash (acid reflux) can irritate the lining of your esophagus. However, the patient's pain is worse after eating and located in the epigastric region, which is more characteristic of peptic ulcer disease rather than GERD. B. Gastric adenocarcinoma, intestinal type, is a type of stomach cancer that typically presents with weight loss, anemia, and early satiety. The patient's presentation and the finding of multiple duodenal ulcers on endoscopy do not support this diagnosis. C. VIPoma, a rare neuroendocrine tumor, typically causes the Verner-Morrison syndrome, characterized by severe watery diarrhea, hypokalemia, and achlorhydria. The patient's symptoms and lab results do not fit this picture. D. Multiple Endocrine Neoplasia type 1 (MEN1) is a genetic disorder that increases the risk of developing tumors in the endocrine glands, including the parathyroid glands, pituitary gland, and pancreas. Hyperparathyroidism, a common manifestation of MEN1, can present with hypercalcemia, which is seen in this patient. Additionally, MEN1 can be associated with Zollinger-Ellison syndrome, which causes multiple duodenal ulcers due to excessive gastrin production.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "<final_result>D. MEN1</final_result>\n\nThe patient's presentation, including the presence of multiple duodenal ulcers and hypercalcemia, is most consistent with Multiple Endocrine Neoplasia type 1 (MEN1). MEN1 can be associated with Zollinger-Ellison syndrome, which leads to excessive gastrin production and, consequently, multiple duodenal ulcers. The family history of similar symptoms also supports this diagnosis.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

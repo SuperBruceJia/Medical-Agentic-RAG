@@ -1,0 +1,24 @@
+{
+    "background": "A 29-year-old man presents to the emergency department due to central chest pain over the past 3 days which is constant and unrelated to exertion. The pain is sharp, severe, increases when lying down, and improves with leaning forward. The pain also radiates to his shoulders and neck. The patient has no past medical history. He has smoked 10 cigarettes per day for the past 7 years and occasionally drinks alcohol. He presents with vital signs: blood pressure 110/70 mm Hg, regular radial pulse of 95/min, and temperature 37.3°C (99.1°F). On physical exam, a scratching sound of to-and-from character is audible over the left sternal border at end-expiration with the patient leaning forward. His chest X-ray is normal and ECG is shown in the picture. Which of the following is the optimal therapy for this patient?",
+    "option": "\nA. Indomethacin +/- omeprazole \nB. Ibuprofen + colchicine +/- omeprazole \nC. Pericardiocentesis \nD. Pericardiectomy\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcpc1512452, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900423, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900419, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300906, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1800926, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1601838, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115845, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115845, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>B</final_result>\n\nThe patient's presentation, including the sharp, severe chest pain that increases when lying down and improves with leaning forward, along with the auscultation of a pericardial friction rub, strongly suggests acute pericarditis. The ECG changes, which are not shown but typically include diffuse ST-segment elevation and PR-segment depression, further support this diagnosis. \n\nThe optimal therapy for acute pericarditis, especially in a young patient without significant comorbidities, is anti-inflammatory treatment. Ibuprofen is a non-steroidal anti-inflammatory drug (NSAID) that is effective in reducing inflammation and pain. Colchicine, when added to an NSAID, has been shown to reduce the risk of recurrent pericarditis and is recommended in the guidelines for the treatment of acute pericarditis. Proton pump inhibitors (PPIs) like omeprazole can be used prophylactically to prevent gastrointestinal side effects from NSAIDs, especially in patients who are at higher risk for these complications. Therefore, option B (Ibuprofen + colchicine +/- omeprazole) is the most appropriate treatment for this patient.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

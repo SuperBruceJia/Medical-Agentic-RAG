@@ -1,0 +1,17 @@
+{
+    "background": "A 16-year-old boy presents to the emergency department with shortness of breath after prolonged exposure to cold air during a recent hike with his friends. He informs the physician that he is asthmatic, but does not use inhalers regularly because he does not like using medications. He is a non-smoker and occasionally drinks alcohol. On physical examination, the temperature is 37.0\u00b0C (98.6\u00b0F), the pulse is 120/min, the blood pressure is 114/76 mm Hg, and the respiratory rate is 32/min. Auscultation of the chest reveals bilateral wheezing. The physician asks the nurse to administer nebulized albuterol; however, the boy declines nebulized albuterol because of a history of palpitations that he experienced previously. The physician then prescribes nebulized ipratropium bromide, which results in significant clinical improvement. Which of the following second messenger systems is affected by the drug that improved the boy's symptoms?",
+    "option": "\nA. Cyclic guanosine monophosphate (cGMP) system \nB. Arachidonic acid system \nC. Phosphoinositol system \nD. Tyrosine kinase system\n",
+    "ground_truth": "C",
+    "prediction": "The drug that improved the boy's symptoms is ipratropium bromide, which acts on the G-protein system.",
+    "document": [
+        "ID: PMC5041533, Content: An 11-year-old boy with sickle-cell anaemia presented to the clinic with complaint of an acute body pain for 3 weeks with no relief after oxycodone at home. He had a diagnosis of asthma and was prescribed albuterol to use as needed. On presentation to clinic during his episode of pain, he was afebrile with haemoglobin oxygen saturation 94% in ambient room air, lower than his usual 97%. He was sent to have pulmonary function testing based on his previous history of asthma, even though examination demonstrated only tenderness to palpation of his back, chest, and extremities, with no wheeze. On spirometry, his forced expiratory volume in 1 s (FEV1) was 66% predicted and improved by 23% to 82% predicted after administration of albuterol via metered-dose-inhaler. His pain resolved after the administration of the albuterol."
+    ],
+    "response": {
+        "content": " <final_result>The drug that improved the boy's symptoms is ipratropium bromide, which acts on the G-protein system.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

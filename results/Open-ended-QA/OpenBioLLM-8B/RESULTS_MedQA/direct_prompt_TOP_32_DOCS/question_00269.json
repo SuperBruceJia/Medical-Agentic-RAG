@@ -1,0 +1,19 @@
+{
+    "background": "A 13-year-old boy is brought to the emergency department by his mother because of a 6-hour history of severe eye pain and blurry vision. He wears soft contact lenses and has not removed them for 2 days. Ophthalmologic examination shows a deep corneal ulcer, severe conjunctival injection, and purulent discharge on the right. Treatment with topical ciprofloxacin is initiated. A culture of the ocular discharge is most likely to show which of the following?",
+    "option": "\nA. Gram-negative, non-maltose fermenting diplococci \nB. Gram-negative, lactose-fermenting bacilli \nC. Gram-negative, oxidase-positive bacilli \nD. Gram-positive, optochin-sensitive diplococci\n\"\n",
+    "ground_truth": "C",
+    "prediction": "{'content': 'The best answer is: Gram-negative, oxidase-positive bacilli.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: PMC5106311, Content: Report of a Case A female nursing home resident in her 60s with a history of glaucoma, blepharitis, and recurrent corneal ulcers in the right eye presented to the Massachusetts Eye and Ear Infirmary (MEEI) with a central corneal ulcer in the same eye. Her previous ulcers were exacerbated by exposure keratopathy and led to perforation, requiring 2 penetrating keratoplasties. Previous culture samples had grown Pseudomonas aeruginosa and Bacteroides fragilis. Because of her history, she had continued to receive treatment with topical prednisolone acetate, 1%, erythromycin ointment, and moxifloxacin hydrochloride. She had been hospitalized elsewhere 2.5 months prior for severe pneumonia. A sputum culture sample grew ESBL-producing E coli, which was not retained.",
+        "ID: StatPearls, Content: The corneal lesions usually start at 10, 2, 4, and 8 o'clock positions, where the lid margin is in contact with the limbus. There is always a clear area between the limbus and the ulcerative lesion, unlike HSV marginal keratitis. The most common cause of Streptococcal keratitis is a blocked nasolacrimal duct. So, lacrimal duct patency or regurgitation on pressure over the lacrimal sac (ROPLAS) should be evaluated in corneal ulcer cases. In early-stages of Gram-positive infection, the cuff of cellular infiltration is noted around the corneal focus of infection and is not diffuse, unlike Pseudomonal keratitis. Pseudomonas keratitis: In early-stage, diffuse and dense corneal cellularity is noted much beyond the focus of infection. Pseudomonas is a gram-negative bacteria with predominantly greenish-yellow corneal infiltrate and extensive collagenolysis. The symptoms are more acute and rapidly progressive.",
+        "ID: NEJMicm1817678, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The best answer is: Gram-negative, oxidase-positive bacilli.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

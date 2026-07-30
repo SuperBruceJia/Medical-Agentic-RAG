@@ -1,0 +1,24 @@
+{
+    "background": "A 55-year-old woman is brought to the emergency department because of worsening upper abdominal pain for the past 8 hours. She reports that the pain radiates to her back and is associated with nausea. She has hypertension and hyperlipidemia, for which she takes enalapril, furosemide, and simvastatin. Her temperature is 37.5°C (99.5°F), blood pressure is 84/58 mm Hg, and pulse is 115/min. The lungs are clear to auscultation. Examination shows abdominal distention with epigastric tenderness and guarding. Bowel sounds are decreased. Extremities are warm. Laboratory studies show:\nHematocrit 48%\nLeukocyte count 13,800/mm3\nPlatelet count 175,000/mm3\nSerum  \nCalcium 8.0 mg/dL\nUrea nitrogen 32 mg/dL\nAmylase 250 U/L\nAn ECG shows sinus tachycardia. Which of the following is the most likely underlying cause of this patient's vital sign abnormalities?",
+    "option": "\nA. Abnormal coagulation and fibrinolysis \nB. Capillary leakage \nC. Decreased cardiac output \nD. Pseudocyst formation\n",
+    "ground_truth": "B",
+    "prediction": "\\nHypovolemic shock\\n",
+    "document": [
+        "ID: NEJMcpc2027094, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1609308, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027087, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802829, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913476, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402505, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100278, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1512458, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>\nHypovolemic shock\n</final_result>\n\nThe patient's presentation with severe upper abdominal pain radiating to the back, nausea, and the laboratory finding of elevated amylase suggest acute pancreatitis. The presence of hypotension (blood pressure of 84/58 mm Hg), tachycardia (pulse of 115/min), and signs of poor perfusion (abdominal distention with epigastric tenderness and guarding, decreased bowel sounds) are indicative of shock. Given the clinical context of acute pancreatitis, the shock state is likely due to hypovolemia, which can occur as a result of fluid sequestration in the retroperitoneal space and third spacing due to the inflammatory process in the pancreas. This can lead to a significant reduction in intravascular volume, resulting in hypovolemic shock. The patient's hematocrit is elevated, which can be a sign of hemoconcentration due to fluid loss into the interstitial space, further supporting the diagnosis of hypovolemic shock.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

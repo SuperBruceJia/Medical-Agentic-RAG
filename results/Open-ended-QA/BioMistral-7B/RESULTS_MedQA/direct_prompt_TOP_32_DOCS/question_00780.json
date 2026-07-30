@@ -1,0 +1,17 @@
+{
+    "background": "A 14-year-old teenager presents to his pediatrician complaining of frequent headaches and excessive fatigue during soccer practice. His mother notes that he seems to have gained a lot of weight despite the fact that he eats a healthy, well-balanced diet. His teachers have also become concerned because he leaves class to use the restroom frequently throughout the day. He has no medical problems and family history is insignificant. A physical exam is significant for a short, overweight child with nonpitting edema and decreased reflexes. His systolic blood pressure drops by 20 mm Hg when he stands. Fundoscopic exam is significant for papilledema and visual field exam is significant for bitemporal hemianopsia. Laboratory findings include:\nBUN 22 mg/dL N: 7–20 mg/dL\npCO2 32 mm Hg N: 35–45 mm Hg\nCreatinine 0.8 mg/dL N: 0.8–1.4 mg/dL\nGlucose 50 mg/dL N: 64–128 mg/dL\nSerum chloride 95 mmol/L N: 101–111 mmol/L\nSerum potassium 3.3 mEq/L N: 3.7–5.2 mEq/L\nSerum sodium 120 mEq/L N: 136–144 mEq/L\nBicarbonate (HCO3) 15 mmol/L N: 18–22 mmol/L\nThyroid-stimulating hormone (TSH) 0.1 mIU/L N: 0.5–5 mIU/L\nFree T4 6 pmol/L N: 10–20 pmol/L\nWhat is the necessary treatment?",
+    "option": "\nA. Chemotherapy, surgical resection and radiation \nB. Chemotherapy and radiation \nC. Surgical resection \nD. Hormone replacement therapy\n",
+    "ground_truth": "C",
+    "prediction": "The patient is diagnosed with SIADH. The appropriate treatment is fluid restriction and diuretics. SIADH: syndrome of inappropriate antidiuretic hormone secretion",
+    "document": [
+        "ID: NEJMcpc2027078, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>The patient is diagnosed with SIADH. The appropriate treatment is fluid restriction and diuretics. SIADH: syndrome of inappropriate antidiuretic hormone secretion</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

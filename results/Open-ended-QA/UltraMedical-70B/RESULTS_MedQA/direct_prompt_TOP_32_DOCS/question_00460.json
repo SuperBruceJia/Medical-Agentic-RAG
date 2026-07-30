@@ -1,0 +1,24 @@
+{
+    "background": "A 32-year-old man comes to the physician because of a progressive development of tender breast tissue over the past 18 months. He used to ride his bicycle for exercise 4 times a week but stopped after he had an accident and injured his left testicle 3 months ago. He has gained 5 kg (11 lb) during this period. For the last 10 years, he drinks one to two beers daily and sometimes more on weekends. He occasionally takes pantoprazole for heartburn. He is 171 cm (5 ft 7 in) tall and weighs 87 kg (192 lb); BMI is 30 kg/m2. Vital signs are within normal limits. Examination shows bilaterally symmetrical, mildly tender gynecomastia. A nontender 1.5-cm mass is palpated in the left testis; transillumination test is negative. The remainder of the examination shows no abnormalities. Which of the following is the most likely underlying cause of these findings?",
+    "option": "\nA. Leydig cell tumor \nB. Obesity \nC. Klinefelter syndrome \nD. Trauma to testis\n",
+    "ground_truth": "A",
+    "prediction": "\\nC. Testicular cancer\\n",
+    "document": [
+        "ID: NEJMcpc1610098, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211422, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1503831, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900592, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC3684238, Content: On physical examination, the patient appeared to be well. Her weight was 55 kg, body-mass index (the weight in kilograms divided by the square of the height in meters) 22.3, temperature 36.7°C, blood pressure 104/74 mm Hg, pulse 95 beats per minute, respiratory rate 16 breaths per minute, and oxygen saturation 100% while she was breathing ambient air. There was no adenopathy or thyromegaly, and there were no thyroid nodules. There was no galactorrhea. The results of respiratory, cardiac, and musculoskeletal examinations were normal. There was no abdominal tenderness or hepatosplenomegaly. External genital examination showed a normal-appearing clitoris and labia. Bimanual pelvic examination revealed no adnexal or uterine masses or tenderness. Speculum examination of the vaginal vault and cervix revealed no discharge or ulceration, and there was no cervical motion tenderness.",
+        "ID: NEJMcpc1610100, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1503831, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1501306, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>\nC. Testicular cancer\n</final_result>\n\nThe patient presents with gynecomastia, which is the benign enlargement of breast tissue in males. Gynecomastia can be caused by an imbalance between estrogen and androgen levels in the body. Several factors can contribute to this imbalance, including medications, alcohol use, obesity, and certain medical conditions.\n\nIn this case, the patient has a history of drinking one to two beers daily, which can contribute to gynecomastia due to the effects of alcohol on liver metabolism and hormone levels. However, the most concerning finding is the presence of a nontender mass in the left testis, which he discovered following a bicycle accident. The negative transillumination test suggests that the mass is solid rather than cystic, which raises the suspicion for testicular cancer.\n\nTesticular cancer can produce hormones that affect the balance of estrogen and androgen, leading to gynecomastia. Given the presence of a testicular mass and the development of gynecomastia, testicular cancer is the most likely underlying cause of these findings. It is important to note that while the patient's alcohol use and recent weight gain could also contribute to gynecomastia, the presence of a testicular mass is a significant red flag for a potential malignancy and warrants further investigation.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

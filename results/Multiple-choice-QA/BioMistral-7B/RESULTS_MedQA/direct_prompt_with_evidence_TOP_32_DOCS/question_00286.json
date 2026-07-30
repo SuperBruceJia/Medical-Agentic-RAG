@@ -1,0 +1,17 @@
+{
+    "background": "A 27-year-old HIV positive female gave birth to a 7lb 2oz (3.2 kg) baby girl. The obstetrician is worried that the child may have been infected due to the mother's haphazard use of her anti-retroviral medications. Which of the following assays would a hospital use detect the genetic material of HIV if the child had been infected?",
+    "option": "\nA. Enzyme-linked immunosorbent assay (ELISA) \nB. Rapid HIV antibody test \nC. Polymerase chain reaction \nD. Southern blot\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: StatPearls, Content: Women who have an unknown HIV status should be offered a rapid diagnostic test at the time of delivery. A definitive HIV diagnosis can be made in infants by the age of 4 to 6 months using virologic testing. Neonatal HIV diagnostics differs from that of adults and older children; it is not appropriate to test for HIV antibodies. The use of novel combination antigen/antibody immunoassays to confirm the diagnosis of HIV in neonates is not recommended as positive results confer passive transfer of maternal antibodies. Maternal HIV antibodies persist until 18 months. Using viral load assays or nucleic acid tests, which include qualitative RNA assays, quantitative HIV RNA assays, or deoxyribonucleic acid (DNA) polymerase chain reaction (PCR) assays, is more appropriate to confirm the diagnosis of HIV in neonates. The only FDA-approved qualitative RNA test is the APTIMA HIV-1 RNA Qualitative Assay."
+    ],
+    "response": {
+        "content": " <final_result>C</final_result> A Polymerase chain reaction (PCR) assay would be used to detect the genetic material of HIV if the child had been infected. The APTIMA HIV-1 RNA Qualitative Assay is the only FDA-approved qualitative RNA test.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

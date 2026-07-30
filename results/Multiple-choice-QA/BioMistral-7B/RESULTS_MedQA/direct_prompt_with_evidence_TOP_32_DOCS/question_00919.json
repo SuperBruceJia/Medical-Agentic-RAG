@@ -1,0 +1,17 @@
+{
+    "background": "A 69-year-old man presents to his primary care physician with hip and back pain. The patient states that this weekend he had a barbecue. When he was lifting a heavy object he suddenly felt pain in his lower back. He describes the pain as in his buttocks but states that at times it travels down his leg. The patient states that it feels, \"electrical.\" The patient has a past medical history of obesity, diabetes, depression, anxiety, diverticulosis, constipation, and a surgical repair of his anterior cruciate ligament. His current medications include metformin, insulin, lisinopril, fluoxetine, and sodium docusate. Which of the following is most likely to help confirm the diagnosis?",
+    "option": "\nA. Flexion, abduction, and external rotation of the thigh \nB. Straight leg raise \nC. Internal rotation of the extended hip \nD. Radiography\n",
+    "ground_truth": "B",
+    "prediction": "D",
+    "document": [
+        "ID: Low Back Pain, Content: In rare cases, such as hysteria, malingering, or somatization disorders are the primary diagnosis. Physical examination of the spine and hips allows the clinician to identify specific disorders. Patients presenting with low back pain who have physical examination findings of hip pathology typically have gait dysfunction and pain that often radiates into the groin, buttocks, and upper thighs. Patients with radicular pain are more likely to describe their pain as shooting or stabbing and that it radiates below the knee. Mechanical causes of back pain are typically worse with movement and improved with rest. Prolonged sitting or forward flexion may aggravate disc disorders. Pain from spinal stenosis is classically relieved with forward flexion (pushing the lawnmower or grocery cart) and worsened with extension."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> Internal rotation of the extended hip is most likely to help confirm the diagnosis of hip pathology. This is because patients with radicular pain are more likely to describe their pain as shooting or stabbing and that it radiates below the knee. Mechanical causes of back pain are typically worse with movement and improved with rest. Prolonged sitting or forward flexion may aggravate disc disorders. Pain from spinal stenosis is classically relieved with forward flexion (pushing the lawnmower or grocery cart) and worsened with extension.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

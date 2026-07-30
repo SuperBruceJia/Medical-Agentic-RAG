@@ -1,0 +1,17 @@
+{
+    "background": "A 37-year-old man with no significant past medical history is rear-ended in a motor vehicle accident. He reported significant neck pain to emergency responders, but otherwise denies weakness, numbness or tingling in his extremities. His vitals on presentation to the ED are HR 90, BP 140/80, RR 20, SpO2 98%. What is the most appropriate next step upon presentation to the emergency room?",
+    "option": "\nA. Lateral cervical film \nB. Cervical immobilization \nC. IV methylprednisolone \nD. Observation overnight\n",
+    "ground_truth": "B",
+    "prediction": "The most appropriate next step upon presentation to the emergency room is obtaining an MRI of the cervical spine to rule out cervical spinal cord injury. ",
+    "document": [
+        "ID: NCT01188447, Content: * \"Alert\" is defined as a Glasgow Coma Scale score of 15 (converses, fully oriented, and follows commands). * \"Stable\" refers to normal vital signs(systolic blood pressure 90 mm Hg or greater and respiratory rate between 10 and 24 breaths per minute). * \"Acute\" refers to injury within the past 4 hours."
+    ],
+    "response": {
+        "content": " <final_result>The most appropriate next step upon presentation to the emergency room is obtaining an MRI of the cervical spine to rule out cervical spinal cord injury. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

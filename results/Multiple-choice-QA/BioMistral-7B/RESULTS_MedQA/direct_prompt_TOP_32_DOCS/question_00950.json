@@ -1,0 +1,17 @@
+{
+    "background": "An investigator is studying cellular regeneration of epithelial cells. She has obtained a tissue sample from a normal thyroid gland for histopathologic examination. It shows follicles lined by a single layer of cube-like cells with large central nuclei. Which of the following parts of the female reproductive tract is also lined by this type of epithelium?",
+    "option": "\nA. Ovaries \nB. Vagina \nC. Fallopian tubes \nD. Vulva\n",
+    "ground_truth": "A",
+    "prediction": "C",
+    "document": [
+        "ID: wiki20220301en134, Content: The ovarian surface epithelium, also called the germinal epithelium of Waldeyer, or coelomic epithelium is a layer of simple squamous-to-cuboidal epithelial cells covering the ovary. The term germinal epithelium is a misnomer as it does not give rise to primary follicles. Composition These cells are derived from the mesoderm during embryonic development and are closely related to the mesothelium of the peritoneum. The germinal epithelium gives the ovary a dull gray color as compared with the shining smoothness of the peritoneum; and the transition between the mesothelium of the peritoneum and the cuboidal cells which cover the ovary is usually marked by a line around the anterior border of the ovary. Diseases Ovarian surface epithelium can give rise to surface epithelial-stromal tumor."
+    ],
+    "response": {
+        "content": " <final_result>C. Fallopian tubes</final_result>The fallopian tubes are lined with ciliated cuboidal epithelium, which is very similar to the epithelium found in the thyroid gland. This type of epithelium is not found in the ovaries, vagina, or vulva.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,51 @@
+{
+    "background": "A 45-year-old man presents to the physician because of a 1-day history of progressive pain and blurry vision in his right eye. He is struggling to open this eye because of the pain. His left eye is asymptomatic. He wears contact lenses. He has bronchial asthma treated with inhaled salbutamol. He works as a kindergarten teacher. The vital signs include: temperature 37.0°C (98.6°F), pulse 85/min, and blood pressure 135/75 mm Hg. The examination shows a visual acuity in the left eye of 20/25 and the ability to count fingers at 3 feet in the right eye. A photograph of the right eye is shown. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Angle-closure glaucoma \nB. Epidemic keratoconjunctivitis \nC. Herpes simplex keratitis \nD. Pseudomonas keratitis\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: NEJMcpc2211511, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201235, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1600611, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1600611, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115854, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027089, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107349, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2309726, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 45-year-old man presents to the physician because of a 1-day history of progressive pain and blurry vision in his right eye. He is struggling to open this eye because of the pain. His left eye is asymptomatic. He wears contact lenses. He has bronchial asthma treated with inhaled salbutamol. He works as a kindergarten teacher. The vital signs include: temperature 37.0°C (98.6°F), pulse 85/min, and blood pressure 135/75 mm Hg. The examination shows a visual acuity in the left eye of 20/25 and the ability to count fingers at 3 feet in the right eye. A photograph of the right eye is shown. Which of the following is the most likely diagnosis?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Angle-closure glaucoma \nB. Epidemic keratoconjunctivitis \nC. Herpes simplex keratitis \nD. Pseudomonas keratitis\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-96a386122d9542a5aa749eeefef84d7f",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Angle-closure glaucoma: This condition typically presents with severe eye pain, redness, blurred vision, and sometimes nausea and vomiting. The patient's symptoms of pain and blurry vision are consistent, but the absence of redness and other systemic symptoms makes this less likely. B. Epidemic keratoconjunctivitis: This is a highly contagious viral infection that causes redness, tearing, and discharge. The patient's symptoms do not include redness or discharge, making this less likely. C. Herpes simplex keratitis: This condition can present with pain, photophobia, and decreased vision. The patient's symptoms are consistent with this, and the history of contact lens use increases the risk. D. Pseudomonas keratitis: This is a severe and rapidly progressive corneal infection that can occur in contact lens wearers. The patient's symptoms and the rapid onset are consistent with this diagnosis, and the potential for severe complications makes this a serious consideration.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the patient's symptoms of progressive pain, blurry vision, and difficulty opening the right eye, along with the history of contact lens use, the most likely diagnosis is **D. Pseudomonas keratitis**. This condition is a severe and rapidly progressive corneal infection that can occur in contact lens wearers and requires prompt treatment to prevent serious complications.\n\n<final_result>D. Pseudomonas keratitis</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

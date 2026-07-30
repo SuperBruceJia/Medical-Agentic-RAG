@@ -1,0 +1,17 @@
+{
+    "background": "A 20-year-old healthy man is running on a treadmill for the last 30 minutes. He is in good shape and exercises 3 times per week. He takes no medications and denies smoking cigarettes, drinking alcohol, and illicit drug use. Prior to starting his run, his heart rate was 70/min, and the blood pressure was 114/74 mm Hg. Immediately after stopping his run, the heart rate is 130/min, and the blood pressure is 145/75 mm Hg. Which of the following is most likely responsible for the change in his heart rate and blood pressure?",
+    "option": "\nA. Baroreceptor reflex \nB. Increased activation of the vagal nuclei \nC. Sympathetic nervous system activation \nD. Vasopressin release from the pituitary\n",
+    "ground_truth": "C",
+    "prediction": "A",
+    "document": [
+        "ID: StatPearls, Content: It has been well documented that consistent aerobic training reduces blood pressure in both the long and short term - in some cases as quickly as a few hours following one bout of exercise. A meta-analysis by Carpio-Rivera et al. demonstrated an average reduction of systolic blood pressure (sBP) by -4.8 mmHg and diastolic blood pressure (dBP) by -3.2 mmHg following one exercise session and continued reductions of sBP by -3.2 mmHg and dBP by -1.8 mmHg up to 24 hours after exercise. The mechanism for this is likely due to aerobic exercise's effect on parasympathetic and sympathetic nervous activity, nitric oxide (NO), the prostanoid system, the renin-angiotensin system, and vascular remodeling. Immediately following exercise, the parasympathetic system (which was previously inactive before commencing exercise) reactivates, and the previously active sympathetic system inactivates."
+    ],
+    "response": {
+        "content": " <final_result>A. Baroreceptor reflex</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

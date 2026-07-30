@@ -1,0 +1,12 @@
+{
+    "background": "A 72-year-old anthropologist with long-standing hypertension visits your office for a routine exam. You notice an abnormality on his laboratory results caused by his regimen of captopril and triamterene. What abnormality did you most likely find?",
+    "option": "\nA. Hyperkalemia \nB. Hypernatremia \nC. Thrombocytopenia \nD. Anemia\n",
+    "ground_truth": "A",
+    "prediction": "Hyperkalemia",
+    "document": [
+        "ID: NEJMcps1404086, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: pubmed23n0319, Content: A 78-year-old woman with hypertension was hospitalized with acute bronchitis. However, she was also found to have hypernatremia, hypokalemia, and metabolic alkalosis. Detailed examination showed a low plasma renin activity and plasma aldosterone concentration. A provisional diagnosis of Liddle's syndrome was established and the patient was successfully treated with triamterene. Although Liddle's syndrome is generally considered an inherited hypertensive disease found in young people, a review of the literature indicated that muscle weakness is an important clinical finding in elderly patients with this disease. Liddle's syndrome should be considered in the differential diagnosis of hypertension even in elderly individuals.",
+        "ID: StatPearls, Content: Most of these cases are discovered incidentally on routine blood work, including potassium level and bicarbonate level and simple physical exam leading to a diagnosis of low blood pressure vs. high blood pressure. Further evaluation, as seen in the previous paragraphs, is necessary for the low blood pressure arm of the diagram. Urine calcium measurements will lead to the differential diagnosis between Bartter/ loop diuretic use or abuse (high calciuria) and Gittleman syndrome/thiazide use or misuse (hypocalciuria and hypomagnesemia). For the high blood pressure arm of the diagram, one must obtain the level of aldosterone and renin concomitantly, which will separate the three most common syndromes. High renin and high aldosterone is present in primary reninism."
+    ],
+    "response": "{'content': '<final_result>Hyperkalemia</final_result>', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

@@ -1,0 +1,17 @@
+{
+    "background": "35-year-old man admitted for severe chest trauma with multiple rib fractures. After responding favorably to treatment with analgesics and oxygen, he begins to present severe hypoxemia. Indicate the most probable cause of this deterioration:",
+    "option": "\nA. Chest wall instability due to multiple fractures \nB. Aspiration respiratory infection \nC. Alteration of gas exchange due to pulmonary contusion \nD. Post-traumatic hypovolemia\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: pubmed23n0211, Content: Multiple injury is often associated with an unstable serial rib fracture and a pulmonary contusion under the contact area which both lead to respiratory insufficiency. This has to be treated at an ICU by respirator with IMV and PEEP from the beginning. With this method the time of respirator treatment has been lowered to nearly one half and tracheostomy is seldom needed. Also, the required oxygen concentration is less (35%) which decreases the risk of toxic pulmonary injury. The prognosis is poorer with head injury or other concomitant injury, especially severe trauma causing bleeding in parenchymatous organs of the abdomen."
+    ],
+    "response": {
+        "content": " <final_result>C</final_result> Pulmonary contusion alters gas exchange.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 76-year-old woman, who is receiving home hospice care because of end-stage metastatic lung cancer diagnosed 1 month ago, is examined at home at the request of her family because of a 3-hour history of labored breathing despite receiving 100% oxygen at 5 L/min via face mask. Pulse is 92/min, respirations are 18/min, and blood pressure is 105/62 mm Hg. Pulse oximetry on 100% oxygen via face mask shows an oxygen saturation of 85%. The patient appears cachectic and is in mild distress, showing increased work of breathing with prominent sternocleidomastoid muscles and intermittent agonal respirations. Which of the following is the most appropriate next step in management?",
+    "option": "\nA. Administer intravenous morphine \nB. Admit the patient to the hospital for further evaluation \nC. Initiate a propofol infusion \nD. Transition the patient to noninvasive positive pressure ventilation \nE. No further action is indicated\n",
+    "ground_truth": "A",
+    "prediction": "Intubation and mechanical ventilation",
+    "document": [
+        "ID: NEJMcpc2004974, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027093, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900598, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Intubation and mechanical ventilation</final_result>\n\nExplanation: The patient is exhibiting signs of terminal respiratory distress, also known as end-of-life or dying breaths. This is characterized by increasing work of breathing, use of accessory muscles, and agonal respirations. The goal of care at this stage is to ensure comfort and to relieve any distress. Intubation and mechanical ventilation may provide temporary relief of dyspnea, but it is a complex and invasive procedure that may not be appropriate given the patient's end-stage cancer diagnosis and the fact that she is already cachectic and in mild distress. However, if the patient's distress is not relieved with non-invasive measures and the family is requesting intervention, intubation may be considered to provide comfort and potentially extend the time the patient can spend with family. The decision to intubate should be made after a thorough discussion with the family, taking into account the patient's wishes, the goals of care, and the likelihood of benefit from the procedure. In this case, given the patient's advanced cancer and the nature of her symptoms, it is likely that the benefits of intubation would be limited, and the focus should be on ensuring comfort and quality of life. Palliative sedation may be considered if the patient continues to experience significant distress despite these measures.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

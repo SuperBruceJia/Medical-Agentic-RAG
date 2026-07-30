@@ -1,0 +1,19 @@
+{
+    "background": "An 18-year-old woman is brought to the emergency department because of lightheadedness and a feeling of dizziness. She has had nausea, occasional episodes of vomiting, myalgia, and a generalized rash for the past week. She also reports feeling lethargic. She has no shortness of breath. There is no family history of serious illness. She appears ill. Her temperature is 39.1°C (102.3°F), pulse is 118/min, and blood pressure is 94/60 mm Hg. Cardiac examination shows no abnormalities. There is a widespread erythematous rash on the trunk and extremities with skin peeling on the palms and soles. Laboratory studies show:\nHemoglobin 13.6 g/dL\nLeukocyte count 19,300/mm3\nPlatelet count 98,000/mm3\nSerum\nUrea nitrogen 47 mg/dL\nGlucose 88 mg/dL\nCreatinine 1.8 mg/dL\nTotal bilirubin 2.1 mg/dL\nAST 190 U/L\nALT 175 U/L\nUrinalysis shows no abnormalities. Further evaluation of this patient's history is most likely to reveal which of the following?\"",
+    "option": "\nA. Recent hiking trip \nB. Intravenous heroin abuse \nC. Exposure to a patient with mengingococcemia \nD. Currently menstruating\n",
+    "ground_truth": "D",
+    "prediction": "Recent travel to the Rocky Mountains",
+    "document": [
+        "ID: NEJMcps1902835, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1802664, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC4735427, Content: A 58-year-old Ethiopian man with no significant medical history presented to a university-affiliated county hospital emergency department (ED), with myalgias and fever for 2 days. He had not travelled recently and had lived in the USA for many years; he had no known recent infectious exposures. He had not been seen by a medical provider in over a decade. He presented to triage ambulatory and alert. His temperature was 38.9°C, heart rate 114 bpm and blood pressure 205/118 mm Hg. He was mildly tachypnoeic and his peripheral oxygen saturation (SpO2) was 99% on ambient air. General physical examination revealed mild abdominal tenderness on palpation of the bilateral upper quadrants. Initial venous lactate was 4.9 mmol/L (normal range 1.0 −1.8 mmol/L), white cell count (WCC) 14.2×109/L (normal range 4.5–10.0×109/L), haemoglobin (Hgb) 124 g/L (normal range 135–175 g/L), and haematocrit (Hct) 37% (normal range 38–50%)."
+    ],
+    "response": {
+        "content": "<final_result>Recent travel to the Rocky Mountains</final_result>\n\nThe patient's presentation with high fever, rash, hypotension, and the characteristic skin peeling on the palms and soles, along with leukocytosis and thrombocytopenia, is suggestive of Rocky Mountain spotted fever (RMSF), which is caused by Rickettsia rickettsii. RMSF is transmitted by tick bites, which are more common in areas where the patient has recently traveled. The widespread erythematous rash that spreads from the extremities to the trunk and the presence of skin peeling on the palms and soles (known as \"palm and sole desquamation\") are classic signs of RMSF. The laboratory findings of elevated liver enzymes (AST and ALT) and total bilirubin, along with renal impairment (elevated urea nitrogen and creatinine), support the diagnosis of a severe rickettsial infection. The absence of abnormalities in the urinalysis helps to rule out other potential causes of the patient's symptoms, such as a urinary tract infection or glomerulonephritis. Further evaluation of the patient's history, including travel history and outdoor activities, is likely to reveal recent travel to an endemic area such as the Rocky Mountains.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

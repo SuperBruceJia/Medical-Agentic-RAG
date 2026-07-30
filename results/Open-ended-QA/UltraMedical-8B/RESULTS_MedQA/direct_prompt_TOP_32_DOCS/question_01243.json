@@ -1,0 +1,19 @@
+{
+    "background": "A 26-year-old man presents to the office complaining of persistent epigastric pain for the past 2 months. He states that his pain is worse a few hours after he eats. His father had similar symptoms. Past medical history is insignificant. He is a non-smoker and does not drink alcohol. The vital signs include blood pressure 120/90 mm Hg, heart rate 83/min, and temperature 37.0°C (98.6°F). Physical examination is insignificant except for mild epigastric tenderness. A metabolic panel reveals the following:\nSerum sodium 136 mEq/L\nSerum potassium 4.2 mEq/L\nCalcium 13.2 mg/dL\nBicarbonate 26 mEq/L\nUpper gastrointestinal endoscopy reveals multiple duodenal ulcers. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Gastroesophageal reflux disease \nB. Gastric adenocarcinoma, intestinal type \nC. VIPoma \nD. MEN1\n",
+    "ground_truth": "D",
+    "prediction": "Hyperparathyroidism",
+    "document": [
+        "ID: NEJMcpc2402499, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2412516, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC6157587, Content: Her review of systems was positive for decreased appetite, subjective fever with frequent rigours and sweats. She denied measuring her temperature at home. Social history was significant for intravenous cocaine and subcutaneous morphine abuse. Family history was positive for premature coronary artery disease in her brother and pancreatic cancer in her son. On physical examination, her vital signs were as follows: blood pressure 175/103 mm Hg, heart rate 113 beats per minute, temperature 36.7°C, respiratory rate 22 per minute and oxygen saturation 98% on room air. Her oral mucosa was dry. There was reproducible chest tenderness in the left lower side. Heart sounds S1 and S2 were heard without any murmurs, rubs or gallops. Lungs were clear to auscultation with good air entry bilaterally. Her abdomen appeared normal on gross inspection. Normal bowel sounds were heard in all four quadrants."
+    ],
+    "response": {
+        "content": "<final_result>Hyperparathyroidism</final_result>\n\nThe patient's presentation of persistent epigastric pain that worsens a few hours after eating, along with a family history of similar symptoms, and the finding of multiple duodenal ulcers on upper gastrointestinal endoscopy, points towards a possible peptic ulcer disease. However, the key to this case is the elevated serum calcium level of 13.2 mg/dL, which is significantly above the normal range (typically 8.5 to 10.5 mg/dL). This hypercalcemia can lead to peptic ulcers due to increased gastric acid secretion and can also be associated with hyperparathyroidism, a condition where one or more of the parathyroid glands are overactive, resulting in the overproduction of parathyroid hormone (PTH).\n\nThe metabolic panel does not show any other abnormalities that would typically be associated with primary hyperparathyroidism, such as low serum phosphate or a high PTH level (which would require a specific test). However, the presence of hypercalcemia and the presence of multiple duodenal ulcers are suggestive of this condition. Given the patient's young age and the absence of other common causes of peptic ulcers (such as H. pylori infection or NSAID use), hyperparathyroidism is a likely underlying cause.\n\nFurther testing, including measuring serum PTH levels and possibly imaging studies of the parathyroid glands, would be warranted to confirm the diagnosis and to guide treatment.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

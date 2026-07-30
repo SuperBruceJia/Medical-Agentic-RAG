@@ -1,0 +1,17 @@
+{
+    "background": "While in the ICU, a 62-year-old male undergoes placement of a Swan-Ganz catheter to evaluate his right heart pressures. All pressures are found to be within normal limits, and the cardiology fellow records a pulmonary wedge pressure of 10 mmHg. Which of the following are normal values for the pressures that will be obtained from this patient's right ventricle?",
+    "option": "\nA. 25/10 mmHg \nB. 25/5 mmHg \nC. 10/0 mmHg \nD. 100/70 mmHg\n",
+    "ground_truth": "B",
+    "prediction": "A",
+    "document": [
+        "ID: wiki20220301en042, Content: Pulmonary artery catheterization (PAC), or right heart catheterization, is the insertion of a catheter into a pulmonary artery. Its purpose is diagnostic; it is used to detect heart failure or sepsis, monitor therapy, and evaluate the effects of drugs. The pulmonary artery catheter allows direct, simultaneous measurement of pressures in the right atrium, right ventricle, pulmonary artery, and the filling pressure (\"wedge\" pressure) of the left atrium. The pulmonary artery catheter is frequently referred to as a Swan-Ganz catheter, in honor of its inventors Jeremy Swan and William Ganz, from Cedars-Sinai Medical Center."
+    ],
+    "response": {
+        "content": " <final_result>A. 25/10 mmHg</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 67-year-old female patient on ticlopidine treatment comes to the emergency department with headache, asthenia and petechiae in the lower extremities. Laboratory tests showed hemoglobin 8.2 g/dL, MCV 100 fl, platelets 25000/ul and leukocytes 7500/ul with normal formula. The reticulocyte count was elevated and the blood smear showed numerous schistocytes. Coagulation studies (APTT, PT and fibrinogen) are normal. The biochemistry shows LDH 2700 IU/l and bilirubin 2.6 mg/dl. What is the most likely diagnosis?",
+    "option": "\nA. Autoimmune thrombocytopenic purpura \nB. Thrombotic thrombocytopenic purpura \nC. Bone marrow aplasia \nD. Drug-induced thrombopenia \nE. Disseminated intravascular coagulation\n",
+    "ground_truth": "B",
+    "prediction": "The most likely diagnosis is thrombotic thrombocytopenic purpura (TTP).",
+    "document": [
+        "ID: StatPearls, Content: Reference methods for determining the ADAMTS-13 activity are complex, and the results are not always readily available in an emergency setting. Thus, initial management should be started based on clinical presentation. Blood testing will likely show profound thrombocytopenia (counts <30x10 /L), microangiopathic hemolysis (schistocytes >1% in a blood smear), decreased ADAMTS-13 activity, and the presence of autoantibodies to ADAMTS-13. The direct Coombs test should be negative (except in some cases of SLE), and the coagulation test should not be prolonged. Other lab abnormalities include decreased haptoglobin, increased reticulocytes, elevated LDH, and elevated indirect bilirubin."
+    ],
+    "response": {
+        "content": " <final_result>The most likely diagnosis is thrombotic thrombocytopenic purpura (TTP).</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

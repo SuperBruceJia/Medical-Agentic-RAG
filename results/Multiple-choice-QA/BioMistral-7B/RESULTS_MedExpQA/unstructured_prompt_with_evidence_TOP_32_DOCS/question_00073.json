@@ -1,0 +1,17 @@
+{
+    "background": "A 42-year-old female patient reports pain with inflammatory features and swelling in both wrists, 2nd and 3rd metacarpophalangeal and proximal interphalangeal joints bilaterally and left ankle of 4 months of evolution accompanied by morning stiffness of more than one hour duration. Hand X-ray shows an erosion in the styloid process of the ulna in the right carpus. Laboratory tests showed Hb: 10 g/dL with ESR of 45 mm in the first hour, CRP 16 mg/L, rheumatoid factor 160 IU/ML. After 6 months of treatment with indomethacin and methotrexate, the patient persists with pain and swelling of both carpals, morning stiffness lasting 30 minutes and a CBC showing an ESR 30 mm in the first hour and a CRP 9 mg/dL. Regarding the attitude to take, which of the following is true:",
+    "option": "\nA. Suspend the prescribed treatment due to lack of response and initiate prednisone at high doses for symptom control only \nB. Maintain the therapeutic attitude taken since we have only been on it for 6 months and it would be necessary to wait a minimum of 9 months to evaluate therapeutic response \nC. If there is no medical contraindication, consider adding an anti-TNF alpha to the treatment \nD. Start a second disease-modifying drug as soon as possible, since it would not be possible to start treatment with biologic therapy alone after methotrexate \nE. Consider starting treatment with anti-CD20 therapy associated with methotrexate\n",
+    "ground_truth": "B",
+    "prediction": "E",
+    "document": [
+        "ID: pubmed23n0852, Content: An 85-year-old man was admitted to our hospital for swollen and painful bilateral lower legs and a high fever. He was initially diagnosed with acute cellulitis and treated with antibiotics. Several days after the improvement of his swollen legs, he complained of both shoulder and arm pain. The laboratory data at this time were as follow: C-reactive protein 10.7 mg/dL, uric acid 8.7 mg/dL, and creatinine 1.07 mg/dL. Both rheumatoid factor and anti-CCP antibody were negative. Whole-body gallium scintigraphy showed a high pathological accumulation in both the shoulders and left wrist. As polymyalgia rheumatica was suspected, oral prednisolone (PSL) of 10 mg/day was started. The patient's shoulder pain improved and he was discharged. However, he was hospitalized twice in the next month because of left shoulder, left knee, right arm, and right wrist pain. During the third hospitalization, we found a subcutaneous nodule on right toe. Aspiration material from the nodule was a white paste, showing acicular crystals under the microscope. According to these findings, the nodule was diagnosed as a tophaceous nodule, and recurrent episodes of polyarthritis were diagnosed as chronic tophaceous gout. Low-dose PSL was continued and febuxostat was added. This patient had multiple risk factors for chronic tophaceous gout: obesity, a habit of drinking, diabetes mellitus, hyperlipidemia, congestive heart failure, and interruption of allopurinol treatment. We herein discuss the clinical course of the patient, the interruption of allopurinol treatment and polypharmacy in elderly patients."
+    ],
+    "response": {
+        "content": " <final_result>E.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 2-year-old boy is brought to the physician because of failure to thrive. He also has had loose, fatty, foul-smelling stools and a cough during the past 2 weeks. He is at the 30th percentile for height and 10th percentile for weight. Physical examination shows no other abnormalities. Laboratory studies show steatorrhea and a sweat chloride concentration of 80 mmol/L. A chest x-ray shows hyperinflation. Sputum culture grows Haemophilus influenzae and Staphylococcus aureus. Secretion of which of the following substances is most likely to be decreased in this patient?",
+    "option": "\nA. Bicarbonate \nB. Gastric acid \nC. Glucagon \nD. Insulin \nE. Intrinsic factor\n",
+    "ground_truth": "A",
+    "prediction": " The best answer is Pancreatic enzyme. ",
+    "document": [
+        "ID: StatPearls, Content: ",
+        "ID: StatPearls, Content: Patients complain of weakness and fatigue, usually related to poor nutrition. Signs of anemia may be evident. Dermatitis herpetiformis, a pruritic papulovesicular rash involving the extensor surfaces of the extremities, trunk, and buttocks, may be noted. Enterokinase deficiency: Infants with this enzyme deficiency develop diarrhea from birth and fail to thrive. With the chronic malabsorption of protein, they are prone to develop hypoproteinemic edema. Oral administration of pancreatic extract results in expeditious control of symptoms and helps with growth acceleration. Inborn errors of metabolism: These disorders result in an accumulation of metabolites upstream of the defective enzyme (amino acids and/or ammonia), causing intoxication. The symptoms vary according to the enzymes affected. Toxic reactions to biogenic amines: Ingestion of some biogenic amines contribute to toxic reactions.",
+        "ID: Endotext, Content: Complete achlorhydria occurs in more than half of myxedematous patients . As many as 25 percent of patients with myxedema, like those with Hashimoto's thyroiditis, have circulating antibodies directed against the gastric parietal cells. This finding explains, at least in part, the frequency of achlorhydria and impaired absorption of vitamin B12. It is reported that up to 14 percent of patients with idiopathic myxedema have coincident pernicious anemia . Dysphagia or heartburn may be due to disordered esophageal motility . Dyspepsia, nausea or vomiting may be due to delayed gastric emptying. Abdominal discomfort, flatulence and bloating occur in patients with small intestinal bacterial overgrowth: its prevalence (as demonstrated by a positive hydrogen glucose breath test) in hypothroid patients is rather high (54% vs 5% in a control group) (4)."
+    ],
+    "response": {
+        "content": "<final_result> The best answer is Pancreatic enzyme. </final_result> The patient's symptoms of failure to thrive, loose, fatty, foul-smelling stools, and steatorrhea suggest malabsorption. The presence of hyperinflation on chest x-ray and respiratory symptoms indicate bronchiectasis. Bronchiectasis can lead to pancreatic insufficiency, which results in decreased secretion of pancreatic enzymes. This can cause malabsorption of dietary fats, leading to steatorrhea and failure to thrive. The sputum culture growing Haemophilus influenzae and Staphylococcus aureus may indicate respiratory tract infections that contribute to the bronchiectasis. Therefore, the most likely substance to be decreased in secretion in this patient is pancreatic enzyme.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

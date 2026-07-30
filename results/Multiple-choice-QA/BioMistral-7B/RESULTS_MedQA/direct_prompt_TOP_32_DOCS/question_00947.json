@@ -1,0 +1,17 @@
+{
+    "background": "A 7-year-old girl is brought to the physician by her mother for a well-child examination. The mother reports that she had her first menstrual period 1 week ago. She has no history of serious illness. Immunizations are up-to-date. Physical examination shows Tanner stage 3 breast development and pubic hair. Without treatment, this patient is at greatest risk for which of the following as an adult?",
+    "option": "\nA. Delayed skeletal maturity \nB. Short stature \nC. Genu varum \nD. Coarse facial features\n",
+    "ground_truth": "B",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: This condition is usually seen in girls younger than 6 to 8 years. Breast development in premature thelarche often does not progress beyond tanner stage 3. The presence of normal height velocity, normal bone age, and absence of other secondary sexual characteristics differentiate this condition from peripheral precocious puberty. is the isolated development of pubic and axillary hair before the age of 8 years in girls and 9 years in boys. This condition may be associated with a mild elevation in dehydroepiandrosterone sulfate and mild advancement in bone age. Patients with premature pubarche require close monitoring as it may be the initial sign of peripheral precocious puberty. Signs of virilization, growth acceleration, and significant advancement in bone age in these patients should prompt a workup for congenital adrenal hyperplasia or virilizing adrenal tumors."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result>This patient is at greatest risk for developing coarse facial features as an adult.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 47-year-old woman with metastatic breast cancer who is undergoing chemotherapy comes to the physician for a follow-up exam. She reports extreme fatigue since beginning her chemotherapy regimen. Her pulse is 98/min, respirations are 16/min, and blood pressure is 132/84 mm Hg. Her hemoglobin is 10.4 g/dL, leukocyte count is 800/mm3 with 5% monocytes, and platelet count is 50,000/mm3. The patient is started on a new medication. One week later, serum studies show a hemoglobin of 10.6 g/dL, a leukocyte count of 2,000/mm3 with 2% monocytes, and a platelet count of 56,000/mm3. Which of the following drugs is the most likely cause of these findings?",
+    "option": "\nA. Aldesleukin \nB. Interferon beta \nC. Filgrastim \nD. Romiplostim\n",
+    "ground_truth": "C",
+    "prediction": "{'content': \"The most likely cause of the patient's findings is drug A.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: PMC3947590, Content: A 55-year-old, previously healthy woman received a diagnosis of diffuse large-B-cell lymphoma after the evaluation of an enlarged left axillary lymph node obtained on biopsy. She had been asymptomatic except for the presence of enlarged axillary lymph nodes, which she had found while bathing. She was referred to an oncologist, who performed a staging evaluation. A complete blood count and test results for liver and renal function and serum lactate dehydrogenase were normal. Positron-emission tomography and computed tomography (PET–CT) identified enlarged lymph nodes with abnormal uptake in the left axilla, mediastinum, and retroperitoneum. Results on bone marrow biopsy were normal. The patient’s oncologist recommends treatment with six cycles of cyclophosphamide, doxorubicin, vincristine, and prednisone with rituximab (CHOP-R) at 21-day intervals. Is the administration of prophylactic granulocyte colony-stimulating factor (G-CSF) with the first cycle of chemotherapy indicated?",
+        "ID: NEJMcpc2309499, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC3448757, Content: A 66-year-old man with stage IVA nodal marginal zone B-cell lymphoma received first line rituximab, cyclophosphamide, vincristine, and prednisone (R-CVP) (12–14). After achieving a partial response, he was changed to a daily oral chemotherapy regimen of prednisone, etoposide, procarbazine and cyclophosphamide (PEP-C) (10,11). Three months after the initiation of PEP-C treatment, the patient developed atraumatic right-sided rib pain that increased in severity over the next few months and was accompanied by a headache and low-grade fever of 101° Fahrenheit. Physical examination revealed a tender soft tissue prominence over the right eighth rib. Laboratory values showed low total leukocyte (WBC 2.9 × 103/mm3) and absolute lymphocyte (ALC 0.37 × 103/mm3) counts, with a normal absolute neutrophil (ANC 2.2 × 103/mm3) count."
+    ],
+    "response": {
+        "content": "The most likely cause of the patient's findings is drug A.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

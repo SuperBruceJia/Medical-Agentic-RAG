@@ -1,0 +1,25 @@
+{
+    "background": "A 25-year-old man presents to the emergency department with altered mental status. He was found down in the middle of the street. His past medical history is unknown. His temperature is 99.0°F (37.2°C), blood pressure is 104/64 mmHg, pulse is 70/min, respirations are 5/min, and oxygen saturation is 91% on room air. The patient is being resuscitated in the trauma bay. Which of the following was most likely to be found on exam?",
+    "option": "\nA. Ataxia \nB. Conjunctival injection \nC. Miosis \nD. Nystagmus\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: NEJMcpc1509361, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201240, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201240, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027080, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1800340, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC9809300, Content: He did not have a high fever, but our initial observation revealed a temperature of 39.1°C. Other vital signs were a blood pressure of 198/94 mm Hg, heart rate of 115 bpm, respiration rate of 22/min and oxygen saturation was 95% on room air. An ECG showed 109 bpm, unregular rhythm and atrial fibrillation. A neurological examination revealed mild disturbance of consciousness (Japan Coma Scale I-1, Glasgow Coma Scale E4V4M6), dysarthria, kinetic tremor in both hands and a gait disorder. His manner of speaking was slightly unsmooth. He demonstrated inattentiveness and was also slightly hyperactive. He was able to follow commands mostly, but delirious behaviour, such as removing his oxygen mask was observed. He did not show any response to specific stimuli.",
+        "ID: NEJMcps1714950, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616024, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "\n\n<final_result>C</final_result>  \nThe patient's altered mental status, low respiratory rate (5/min), and hypoxia (91% saturation) suggest central nervous system (CNS) depression. **Miosis (C)** is a classic sign of opioid overdose, which can cause respiratory depression and altered consciousness. The other options are less likely:  \n- **Ataxia (A)** is more common with alcohol or sedative intoxication but not directly linked to respiratory depression.  \n- **Conjunctival injection (B)** is seen in stimulant use (e.g., cocaine) or conjunctivitis, which does not explain the respiratory findings.  \n- **Nystagmus (D)** may occur with certain toxins (e.g., PCP, alcohol) but is not specific to the presented clinical picture.  \nOpioid overdose is the most plausible cause here, making **miosis** the most likely exam finding.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning_content": "\nOkay, let's tackle this question. The patient is a 25-year-old man with altered mental status found in the street. His vital signs show a low respiratory rate (5/min) and oxygen saturation of 91% on room air. The key here is to figure out the most likely cause of his condition based on the exam findings.\n\nThe options are Ataxia, Conjunctival injection, Miosis, or Nystagmus. Let's break them down. \n\nMiosis (constricted pupils) is often associated with opioid overdose. Opioids can cause respiratory depression, which fits with his low respiratory rate. Since he was found down, maybe he used something like heroin or another opioid. \n\nConjunctival injection is red eyes, which can be from things like alcohol or other stimulants, but that doesn't fit with the low breathing rate. Ataxia is lack of coordination, which might be from alcohol or other toxins, but again, not sure how that connects here. Nystagmus is involuntary eye movement, which can be from certain drugs like PCP or alcohol, but again, the low respiratory rate points more towards something that depresses the CNS, like opioids. \n\nSo the most likely exam finding would be Miosis (C), given the possibility of opioid overdose leading to respiratory depression and altered mental status.\n"
+    }
+}

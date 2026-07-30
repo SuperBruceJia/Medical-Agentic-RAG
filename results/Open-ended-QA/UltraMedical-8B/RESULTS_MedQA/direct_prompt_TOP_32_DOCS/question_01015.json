@@ -1,0 +1,19 @@
+{
+    "background": "A 2-year-old girl is brought in to the office by her parents. They state that their daughter has recently been more irritable than usual, and she occasionally becomes pale and blue. Her parents note that she was diagnosed with a heart murmur, but it was never treated. Physical examination reveals a small child in distress. She is laying on the examination table with her knees drawn to her chest. Cardiac auscultation reveals a harsh, systolic ejection murmur that is best heard at the upper left sternal border. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Tetralogy of Fallot \nB. Transposition of great vessels \nC. Pulmonary hypoplasia \nD. Atrial septal defect\n",
+    "ground_truth": "A",
+    "prediction": " Tetralogy of Fallot ",
+    "document": [
+        "ID: wiki20220301en011, Content: Harsh holosystolic (pansystolic) murmur at the left lower sternal border Classic for a ventricular septal defect. It is in these children that the delayed-onset cyanotic heart disease occurs known as Eisenmenger syndrome, which is a reversal of the left-to-right heart shunt as the right ventricle hypertrophies, causing a right-to-left shunt and resulting cyanosis. Widely split fixed S2 and systolic ejection murmur at the left upper sternal border Classically due to a patent foramen ovale or atrial septal defect, which is lack of closure of the foramen ovale. This produces a left-to-right shunt initially, thus does not produce cyanosis, but causes pulmonary hypertension. Longstanding uncorrected atrial septal defects can also result in Eisenmenger's syndrome with resultant cyanosis.",
+        "ID: StatPearls, Content: It is best auscultated in the left infraclavicular area and associated with congenital rubella or prematurity. These spells mean that cyanosis may develop when a child is agitated. Upon physical exam, the patient will have a blue tint to their lips and around their mouth, their skin will be damp or warm, and breathing will be rapid. A child with pre-ductal coarctation of the aorta may present with differential cyanosis. There will only be lower extremity cyanosis because deoxygenated blood is not entering the branches of the aorta that go to the upper extremities. In post-ductal coarctation of the aorta, a child will not present with cyanosis because a PDA is not present.",
+        "ID: NEJMicm1912128, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Tetralogy of Fallot </final_result>\n\nThe clinical presentation of a 2-year-old girl with a history of an untreated heart murmur, episodes of cyanosis (pallor and blueness), and a harsh systolic ejection murmur best heard at the upper left sternal border is suggestive of Tetralogy of Fallot (TOF). TOF is a congenital heart defect that comprises four anatomical abnormalities: ventricular septal defect (VSD), pulmonary stenosis, right ventricular hypertrophy, and an overriding aorta. The murmur is due to the turbulent blood flow across the stenotic pulmonary valve. The episodes of cyanosis, known as \"Tet spells,\" occur due to the right-to-left shunting of blood through the VSD, which leads to systemic desaturation. The child's distress and the position of drawing knees to the chest may be a compensatory mechanism to increase systemic vascular resistance and decrease the right-to-left shunting, thus improving oxygenation. Early diagnosis and intervention are crucial for the management of TOF to prevent complications and improve survival.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

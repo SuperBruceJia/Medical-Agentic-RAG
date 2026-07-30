@@ -1,0 +1,17 @@
+{
+    "background": "A gunshot victim is brought to the Emergency Department and appears to be in shock. You note a penetrating wound at the level of L3. Assuming the bullet remained at this level, which vascular structure might have been injured?",
+    "option": "\nA. Inferior vena cava \nB. Internal iliac vein \nC. Renal artery \nD. Portal vein\n",
+    "ground_truth": "A",
+    "prediction": "B",
+    "document": [
+        "ID: wiki20220301en082, Content: A life-threatening concern is hemorrhage, which may result from damage to the aorta, iliac arteries or veins in the pelvis. The majority of bleeding due to pelvic trauma is due to injury to the veins. Fluid (often blood) may be detected in the pelvis via ultrasound during the FAST scan that is often performed following traumatic accidents. Should a patient appear hemodynamically unstable in the absence of obvious blood on the FAST scan, there may be concern for bleeding into the retroperitoneal space, known as retroperitoneal hematoma. Stopping the bleeding may require endovascular intervention or surgery, depending on the location and severity."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

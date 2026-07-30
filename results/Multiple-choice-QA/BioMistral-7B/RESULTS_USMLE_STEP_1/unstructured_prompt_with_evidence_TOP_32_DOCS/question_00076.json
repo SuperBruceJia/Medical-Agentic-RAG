@@ -1,0 +1,17 @@
+{
+    "background": "A 17-year-old boy is brought to the clinic for a follow-up examination. He has been evaluated for three episodes of full-body weakness at the ages of 13, 16, and 17 years. Each episode occurred when he lay down after playing in a football scrimmage. The weakness improved spontaneously during the next 6 hours; he was asymptomatic by the time he was evaluated by medical personnel. The patient attributes the episodes to eating \"a lot of pasta and salty foods\" prior to playing football. Results of a complete blood count and comprehensive metabolic profile following each episode have been within the reference ranges. He has no history of serious illness and takes no medications. Vital signs are within normal limits. Physical and neurologic examinations disclose no abnormalities. Which of the following serum concentrations is most likely to be abnormal if measured during one of this patient's episodes?",
+    "option": "\nA. Calcium \nB. Chloride \nC. Magnesium \nD. Potassium \nE. Sodium\n",
+    "ground_truth": "D",
+    "prediction": "C",
+    "document": [
+        "ID: GeneReviews, Content: The diagnosis of hyperPP is established in a proband with suggestive findings and a heterozygous pathogenic variant in identified by molecular genetic testing. In case of diagnostic uncertainty, a provocative test can be employed, although the availability of genetic testing and electrophysiologic studies largely obviates the need for such dangerous tests. At the onset of weakness, attacks may be prevented or aborted with mild exercise and/or oral ingestion of carbohydrates, intravenously injected glucocorticoids, inhalation of salbutamol, or intravenous calcium gluconate. Hyperkalemic attacks of weakness can be prevented by frequent meals rich in carbohydrates; continuous use of a thiazide diuretic or a carbonic anhydrase inhibitor; and avoidance of potassium-rich medications and foods, fasting, strenuous work, and exposure to cold."
+    ],
+    "response": {
+        "content": " <final_result>C. Magnesium</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 26-year-old woman comes to the clinic for an annual wellness examination. She is healthy with no prior history of significant illness. She exercises 3-4 times a week and eats a plant-based diet with no carbonated drinks. When asked if anything is bothering her, she reports that she has been having recurring episodes of sneezing, congestion, and itchy eyes for the past year. She denies any fever, sick contacts, cough, headaches, chest pain, urinary symptoms, or constipation/diarrhea during these episodes. She is told to take a medication to alleviate her symptoms as needed. What is the likely mechanism of action of the medication in question?",
+    "option": "\nA. Alpha-adrenergic agonist \nB. Competitive blockage of muscarinic receptors \nC. Disruption of disulfide bonds \nD. Short acting beta-2 agonist\n",
+    "ground_truth": "A",
+    "prediction": "Antihistamines or Nasal Corticosteroids",
+    "document": [
+        "ID: NEJMcpc1909628, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: At that time, she was diagnosed with acute bronchitis and treated with bronchodilators, empiric antibiotics, and a short course oral steroid taper. This management did not improve her symptoms, and she has gradually worsened over six months. She reports a 20-pound (9 kg) intentional weight loss over the past year. She denies camping, spelunking, or hunting activities. She denies any sick contacts. A brief review of systems is negative for fever, night sweats, palpitations, chest pain, nausea, vomiting, diarrhea, constipation, abdominal pain, neural sensation changes, muscular changes, and increased bruising or bleeding. She admits a cough, shortness of breath, and shortness of breath on exertion. Her tobacco use is 33 pack-years; however, she quit smoking shortly prior to the onset of symptoms, six months ago. She denies alcohol and illicit drug use.",
+        "ID: NEJMcpc2412513, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Antihistamines or Nasal Corticosteroids</final_result>\n\nThe patient's symptoms of sneezing, congestion, and itchy eyes are characteristic of allergic rhinitis. The likely medication prescribed to alleviate her symptoms would be either an antihistamine or a nasal corticosteroid.\n\nAntihistamines work by blocking the action of histamine, a substance in the body that causes allergic symptoms like sneezing, itching, watery eyes, and runny nose. They are available over-the-counter and can be taken as needed when symptoms occur.\n\nNasal corticosteroids are a class of medications that reduce inflammation in the nasal passages. They are applied directly to the nasal mucosa and are effective in treating symptoms of allergic rhinitis, including sneezing, congestion, and itchy eyes. They can also be used on a regular basis to prevent symptoms.\n\nBoth medications are appropriate for the management of allergic rhinitis, but nasal corticosteroids are generally considered more effective for the relief of nasal congestion and the prevention of symptom flare-ups. The choice of medication would depend on the specific symptoms the patient is experiencing, her preference, and any contraindications or side effects associated with each class of medication.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

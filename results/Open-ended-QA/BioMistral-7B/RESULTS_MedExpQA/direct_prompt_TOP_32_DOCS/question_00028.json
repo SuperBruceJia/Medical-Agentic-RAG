@@ -1,0 +1,17 @@
+{
+    "background": "75-year-old woman diagnosed 3 years ago with soft drusen in the fundus. She reports presenting, since 2 weeks ago, metamorphopsia and significant visual loss in her right eye that prevents her from reading. Indicate the most probable diagnosis:",
+    "option": "\nA. Macular epiretinal membrane \nB. Macular hole \nC. Thrombosis of the central retinal vein \nD. Senile macular degeneration \nE. Central serous chorioretinopathy\n",
+    "ground_truth": "D",
+    "prediction": "CSC",
+    "document": [
+        "ID: PMC2603424, Content: Figures Figure 1 Left eye of a patient with intermediate age-related macular degeneration with large drusen Figure 2 Geographic atrophy involving the centre of the fovea, with sharply demarcated loss of normal retinal pigment epithelial cells and evidence of deeper larger choroidal vessels Figure 3 Neovascular age-related macular degeneration, with retinal haemorrhage, lipids, or retinal hard exudate and subretinal fluid Figure 4 A typical large drusen (arrow) composed of hyaline deposits with granular ground substance from the inner aspect of Bruch\u2019s membrane The underlying retinal pigment epithelium cells are thin and compressed. Photoreceptors appear to be mildly atrophied in an age-related macular degeneration eye."
+    ],
+    "response": {
+        "content": " <final_result>CSC</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

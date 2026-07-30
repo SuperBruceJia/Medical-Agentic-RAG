@@ -1,0 +1,51 @@
+{
+    "background": "A 40-year-old woman consults for approximately 20 episodes per day of intense left periocular pain lasting 15 minutes, accompanied by intense tearing and rhinorrhea. Her examination and MRI are normal. His treatment of choice would be:",
+    "option": "\nA. Indomethacin \nB. Lamotrigine \nC. Verapamil \nD. Prednisone \nE. Lithium carbonate\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: pubmed23n0418, Content: A 62 year old woman has come to the practice complaining of an irritable, red eye (Figure 1). This has occurred intermittently over a number of years. The condition tends to resolve over a week or so with the help of a series of lid bathes and hot compresses. For mild to moderate episodes she has previously been prescribed Predsol steroid eye drops for which she has responded quickly. The patient feels that the episodes are increasing and the eye is remaining 'gritty' for longer. Vision in the right eye has become poorer than the left eye.",
+        "ID: pubmed23n0021, Content: A syndrome of acute periorbital pain, followed by the onset of ophthalmoplegia, has, in recent years, been recognised as a distinct entity. Six patients conforming to this clinical picture are presented from Zambia, and the characteristics of the syndrome is described. Attention is drawn to the existence of the condition in Arica and to its dramatic improvement with systemic steroid treatment. Particularly in those areas with limited investigatory facilities, the use of steroids can constitute a therapeutic test.",
+        "ID: pubmed23n1037, Content: A 70-year-old woman presented with new onset of left eye and facial pain. Ophthalmic and neurological examinations, magnetic resonance imaging brain, erythrocyte sedimentation rate, and C-reactive protein were unrevealing. A few days later, she developed vision loss in her left eye. Examination revealed decreased visual acuity with a relative afferent pupillary defect in the left eye and a diffuse mild swelling of the left optic nerve head. Repeat magnetic resonance imaging showed T2 hyperintensity and enhancement of the intraorbital optic nerve and surrounding tissues with no other intracranial abnormalities. Serum studies showed elevated myelin oligodendrocyte glycoprotein IgG titer. She was treated with IV methylprednisolone 1000 mg daily for 3 days and was discharged on prolonged prednisone taper with return of vision to baseline.",
+        "ID: pubmed23n0109, Content: A number of ocular and nonocular conditions may produce an acutely painful eye or orbit. A careful history and physical examination with special attention to the cornea, sclera, fundus, and cranial nerves will usually delineate the etiology of the pain. In particular, certain life- or vision-threatening conditions such as leaking internal carotid aneurysm, cavernous sinus thrombosis, orbital cellulitis, acute narrow-angle glaucoma, and temporal arteritis must be kept in mind.",
+        "ID: NEJMcpc2027089, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107349, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC4547451, Content: Treatment was started with eyedrops containing 1% prednisolone acetate four times daily and with ocular hypotensive agents including acetazolamide (at a dose of 500 mg orally twice daily), eyedrops containing 0.2% brimonidine twice daily, and eyedrops containing 2% dorzolamide and 0.5% timolol twice daily. Results of laboratory testing, including measurement of the erythrocyte sedimentation rate and C-reactive protein, were normal; rapid plasma reagin testing and serologic analysis for Toxoplasma gondii were negative.",
+        "ID: NEJMcpc1810395, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 40-year-old woman consults for approximately 20 episodes per day of intense left periocular pain lasting 15 minutes, accompanied by intense tearing and rhinorrhea. Her examination and MRI are normal. His treatment of choice would be:\n</background>\n\nThe available answer options are:\n<option>\n\nA. Indomethacin \nB. Lamotrigine \nC. Verapamil \nD. Prednisone \nE. Lithium carbonate\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-4f7299be7128404d908da8e840aa0692",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Indomethacin: Effective for paroxysmal hemicrania, which is characterized by short-lasting, severe, unilateral headaches with associated autonomic symptoms. B. Lamotrigine: Primarily used for epilepsy and bipolar disorder, not typically used for this type of headache. C. Verapamil: Used for cluster headaches, which can have similar symptoms but are typically more prolonged. D. Prednisone: Used for inflammatory conditions and not typically for this type of headache. E. Lithium carbonate: Used for bipolar disorder and not typically for this type of headache.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the patient's symptoms of intense left periocular pain, tearing, and rhinorrhea, the condition most closely resembles paroxysmal hemicrania. Indomethacin is the treatment of choice for paroxysmal hemicrania due to its high efficacy in treating these specific symptoms.\n\n<final_result>A. Indomethacin</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

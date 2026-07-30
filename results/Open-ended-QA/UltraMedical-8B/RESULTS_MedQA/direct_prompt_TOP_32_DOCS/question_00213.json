@@ -1,0 +1,19 @@
+{
+    "background": "A 67-year-old woman presents from home hospice with a change in her mental status. She has seemed more confused lately and is unable to verbalize her symptoms. Her temperature is 102°F (38.9°C), blood pressure is 117/65 mmHg, pulse is 110/min, respirations are 19/min, and oxygen saturation is 95% on room air. Physical exam is notable for a right upper quadrant mass that elicits discomfort when palpated. Ultrasound is notable for pericholecystic fluid and gallbladder wall thickening without any gallstones. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Acalculous cholecystitis \nB. Calculous cholescystitis \nC. Choledocholithiasis \nD. Emphysematous cholecystitis\n",
+    "ground_truth": "A",
+    "prediction": "Acute cholecystitis complicated by empyema or gangrenous cholecystitis",
+    "document": [
+        "ID: NEJMcpc1613467, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: The release of inflammatory byproducts also contributes to shock and susceptibility to sepsis. Mild acalculous cholecystitis may present similarly to calculous cholecystitis. Patients may have right upper quadrant abdominal pain, reproduced with deep palpation (Murphy's sign). Nausea, food intolerances, bloating, and belching may also be present. Signs of acute acalculous cholecystitis exhibit an abrupt onset of symptoms of severe right upper abdominal pain. There may be a palpable distended gallbladder. These patients present as being very ill, possibly septic and are in an ICU setting. Their white blood cell count is usually, but not always, elevated. Often they have been in the hospital for other significant illnesses or are recovering from major surgery. The test of choice for chronic acalculous cholecystitis is a cholescintigraphy nuclear scan (HIDA) with the administration of cholecystokinin (CCK).",
+        "ID: NEJMcpc1706111, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Acute cholecystitis complicated by empyema or gangrenous cholecystitis</final_result>\n\nExplanation:\nThe patient presents with fever, right upper quadrant pain, and altered mental status, which could be signs of an infection in the biliary system. The ultrasound findings of pericholecystic fluid and gallbladder wall thickening without any gallstones are suggestive of acute cholecystitis, which is an inflammation of the gallbladder often caused by obstruction of the cystic duct by gallstones (cholelithiasis). However, in this case, the absence of gallstones (acalculous cholecystitis) or the presence of a mass that could be a gallbladder carcinoma or an empyema complicating the picture is possible. The presence of a mass that elicits discomfort upon palpation could also indicate a more complicated or advanced condition such as gangrenous cholecystitis or empyema, where the gallbladder becomes infected and filled with pus.\n\nThe patient's altered mental status could be due to sepsis or hypoxia secondary to the infection, or possibly due to a biliary sepsis where the infection spreads to the bloodstream, causing systemic symptoms including confusion or delirium. The systemic inflammatory response could also explain the fever and tachycardia.\n\nIn conclusion, the most likely diagnosis is acute cholecystitis complicated by empyema or gangrenous cholecystitis, given the clinical presentation and ultrasound findings. Further management should include antibiotics, supportive care, and likely surgical intervention to address the gallbladder infection and prevent further complications.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

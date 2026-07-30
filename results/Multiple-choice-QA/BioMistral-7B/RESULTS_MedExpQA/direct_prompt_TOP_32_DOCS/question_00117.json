@@ -1,0 +1,17 @@
+{
+    "background": "A 10-year-old boy with brief episodes of distractions (< 1 minute) in which he does not respond to calls and blinks. An EEG shows spike-wave discharges at 3 cycles per second. First-line elective treatment would with:",
+    "option": "\nA. Valproate \nB. Carbamazepine \nC. Phenytoin \nD. Gabapentin \nE. Clonazepam\n",
+    "ground_truth": "A",
+    "prediction": "B",
+    "document": [
+        "ID: PMC10801864, Content: MRI of the brain at age 8 mo was unremarkable. No dysmorphic features were noted. Trials of the antiseizure medications oxcarbazepine, prednisolone, and topiramate were with limited response. By age 2 y, there was regression of previously acquired language, and the patient was noted to be nonverbal. Lamotrigine therapy was initiated, and seizure frequency decreased significantly; the patient remained seizure-free on lamotrigine monotherapy for 2 y, and repeat EEGs performed during this time were normal in wakefulness and sleep."
+    ],
+    "response": {
+        "content": " <final_result>B. Carbamazepine</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

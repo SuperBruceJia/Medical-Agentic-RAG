@@ -1,0 +1,17 @@
+{
+    "background": "A 3438-g (7-lb 9-oz) female newborn is delivered in the hospital at term to a 24-year-old primigravid woman after an uncomplicated pregnancy. Apgar scores are 8 and 9 at 1 and 5 minutes, respectively. Examination of the newborn shows ambiguous genitalia. Results of a blood analysis show markedly increased serum concentrations of 17- hydroxyprogesterone. Genetic analysis shows a karyotype of 46,XX. Further testing of this newborn is most likely to show a deficiency of which of the following enzymes?",
+    "option": "\nA. 11\u03b2-Hydroxylase \nB. 21\u03b1-Hydroxylase \nC. 3\u03b1-Hydroxysteroid dehydrogenase \nD. 3\u03b2-Hydroxysteroid dehydrogenase \nE. 5\u03b1-Reductase \nF. 17\u03b1-Reductase\n",
+    "ground_truth": "B",
+    "prediction": "5\u03b1-reductase",
+    "document": [
+        "ID: Endotext, Content: A flowchart for differential diagnosis is given in . Marked elevation of plasma 17-hydroxypregnenolone, 17-hydroxyprogesterone, 21-deoxycortisol and androstenedione, along with male-typical levels of testosterone, are characteristic of 21-hydroxylase deficiency. High values of corticosterone and 11-deoxycortisol, along with elevated androgens, indicate 11\u03b2-hydroxylase deficiency (biallelic mutations in ). In 3beta-HSD deficiency (biallelic mutations in ), calculation of ratios of delta-5 (pregnenolone, 17OH-pregnenolone, DHEA) over delta-4 (progesterone, 17OH-progesterone, androstenedione) steroid metabolites will point towards the genetic defect."
+    ],
+    "response": {
+        "content": " <final_result>5\u03b1-reductase</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

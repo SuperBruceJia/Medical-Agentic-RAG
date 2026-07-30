@@ -1,0 +1,12 @@
+{
+    "background": "A 24-year-old man comes to the emergency department because of right lower quadrant abdominal pain and nausea that began suddenly 6 hours ago. He rates the pain as a 6 on a 10-point scale and asks for pain medication. Medical history is unremarkable. He takes only a multivitamin. Vital signs on arrival are temperature 38.7°C (101.6°F), pulse 105/min, respirations 16/min, and blood pressure 110/85 mm Hg. Physical examination discloses exquisite tenderness in the right lower quadrant of the abdomen. The remainder of the examination discloses no abnormalities. The surgical consultant cannot evaluate the patient for 2 hours. Which of the following is the most appropriate next step?",
+    "option": "\nA. Administer acetaminophen \nB. Administer gabapentin \nC. Administer lorazepam \nD. Administer morphine \nE. Explain to the patient that analgesics would interfere with the surgical examination\n",
+    "ground_truth": "D",
+    "prediction": "Administer intravenous analgesic",
+    "document": [
+        "ID: NEJMcpc1810391, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1501306, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402499, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': \"<final_result>Administer intravenous analgesic</final_result>  The most appropriate next step in the management of this patient is to administer intravenous analgesic. This decision is based on the patient's significant pain rating and the need for immediate relief. The administration of analgesics is supported by evidence that suggests it can provide substantial pain relief in patients with suspected appendicitis. Additionally, the use of analgesics does not alter the clinical findings or delay the diagnosis of appendicitis. Therefore, providing pain relief is a priority while awaiting further evaluation by the surgical consultant.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

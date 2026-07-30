@@ -1,0 +1,19 @@
+{
+    "background": "A 62-year-old woman with a pancreatic insulinoma is being prepared for a laparoscopic enucleation of the tumor. After induction of general anesthesia, preparation of a sterile surgical field, and port placement, the surgeon needs to enter the space posterior to the stomach to access the pancreatic tumor. Which of the following ligaments must be cut in order to access this space?",
+    "option": "\nA. Phrenoesophageal ligament \nB. Gastrohepatic ligament \nC. Phrenicocolic ligament \nD. Ligamentum venosum\n",
+    "ground_truth": "B",
+    "prediction": " The ligament that must be cut to access the space posterior to the stomach for a pancreatic tumor enucleation is the gastrophrenic ligament. ",
+    "document": [
+        "ID: StatPearls, Content: The anterior surface of the SMV is gently separated from the pancreatic neck, creating a retropancreatic tunnel. This step is avoided if the SMV or PV is involved with the tumor. The cranial portion of the tunnel is created by separating the PV from the pancreatic neck and connecting it to the initial retropancreatic dissection over the SMV. The transverse colon is elevated to reveal the ligament of Treitz, where the jejunum is divided 10 to 15 cm distal to the ligament using a linear stapler. The jejunal mesentery is ligated toward the ligament of Treitz until the jejunal limb is free and can be passed into the supramesocolic compartment. After clearing the omentum from the stomach wall, the distal stomach is transected using a linear stapler. Stay sutures are placed at the superior and inferior borders of the pancreas on either side of the planned transection line.",
+        "ID: NEJMcpc1802828, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: An example is as follows: The patient is placed under general anesthesia and then positioned in a modified lithotomy position with the legs apart. The patient is then prepped and draped. The lead operating surgeon stands between the legs, and the monitor is positioned above the patient's head. The abdomen is accessed and insufflated. Several ports are inserted under direct visualization for the laparoscopic instruments and camera, typically 1 for the camera and 3 to 4 for the instruments. Adequate exposure of the gastroesophageal junction is essential, which can be facilitated by placing the patient in reverse Trendelenburg, retracting the left lobe of the liver away using a Nathanson retractor, and retracting the omentum inferiorly. Dissection begins at the angle of His to expose the left crus of the diaphragm and gastrohepatic ligament."
+    ],
+    "response": {
+        "content": "<final_result> The ligament that must be cut to access the space posterior to the stomach for a pancreatic tumor enucleation is the gastrophrenic ligament. </final_result>\n\nThe gastrophrenic ligament is a peritoneal structure that extends from the greater curvature of the stomach to the diaphragm. It is one of the ligaments that helps to suspend the stomach within the abdominal cavity. During a laparoscopic approach to the pancreas, the gastrophrenic ligament may need to be divided to provide adequate exposure of the posterior surface of the stomach and access to the pancreas.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

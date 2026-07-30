@@ -1,0 +1,19 @@
+{
+    "background": "A 55-year-old man with chronic hepatitis B virus infection comes to the physician because of generalized fatigue and a 5.4 kg (12 lb) weight loss over the past 4 months. Physical examination shows hepatomegaly. Laboratory studies show an α-fetoprotein concentration of 380 ng/ml (N < 10 ng/mL). A CT scan of the abdomen with contrast shows a solitary mass in the left lobe of the liver that enhances in the arterial phase. Which of the following is the most likely underlying pathogenesis of this patient's current condition?",
+    "option": "\nA. Overexpression of secretory hepatitis antigen \nB. Intracellular accumulation of misfolded protein \nC. Gain of function mutation of a proto-oncogene \nD. Integration of foreign DNA into host genome\n\"\n",
+    "ground_truth": "D",
+    "prediction": "{'content': \"The most likely underlying pathogenesis of this patient's current condition is integration of viral DNA into host genome.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: PMC10711845, Content: Case presentation An ECOG 0 man in his 60s was referred to our liver clinic by his general practitioner with abdominal pain, weight loss and fatigue. An ultrasound subsequently demonstrated a large (127×111×99 mm) heterogeneous mass in the right lobe of the liver. The patient had history of untreated chronic hepatitis B and was undergoing annual surveillance overseas for HCC. During initial consultation, there was no evidence of chronic liver disease on examination, but he had a palpable liver. Investigations Laboratory tests showed bilirubin <4 μmol/L, ALP 76 unit/L, GGT 88 unit/L, ALT 66 unit/L, AST 142 unit/L, alpha fetoprotein 4.6 ug/L, positive HBsAg and HbeAb and non-reactive HBsAb in keeping with chronic hepatitis B infection.",
+        "ID: NEJMcpc1900592, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: pubmed23n0518, Content: Aminotransferase levels do not always increase during acute hepatitis or during an acute flare-up of chronic hepatitis. Persistently increased levels of serum alpha-Fetoprotein in an adult with liver disease suggest not only the presence or progression of hepatocellular Carcinoma or its recurrence after hepatic resection or after other therapeutic approaches such as chemotherapy or chemoembolization, but also it suggests that there is an acute exacerbation of hepatitis or liver cirrhosis. We report here on two unusual cases of HBV- &amp; HCV-related liver cirrhosis with acute exacerbation of hepatitis in which there was an insignificant elevation of the aminotransferase levels, but there were markedly increased alpha-Fetoprotein levels observed. The levels of alpha-Fetoprotein decreased gradually in both cases since the beginning of antiviral therapy, which implies that the increased levels were due to aggravation of the accompanying hepatitis. These cases also emphasize that using only the measurement of alpha-Fetoprotein is not sufficient for the diagnosis of hepatocellular carcinoma, and that this diagnosis also requires a more specific measurement such as AFP L3 along with the standard imaging studies."
+    ],
+    "response": {
+        "content": "The most likely underlying pathogenesis of this patient's current condition is integration of viral DNA into host genome.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

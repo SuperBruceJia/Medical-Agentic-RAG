@@ -1,0 +1,17 @@
+{
+    "background": "A 10-year-old African American girl with known sickle cell disease becomes acutely anemic in the setting of underlying infection. Her mother denies any previous history of blood clots in her past, but she says that her mother has also had to be treated for pulmonary embolism in the recent past. The patient\u2019s past medical history is significant for a few episodes of acute pain crisis and a need for splenectomy 3 years ago. The vital signs upon arrival include: temperature 36.7\u00b0C (98.0\u00b0F), blood pressure 106/74 mm Hg, heart rate 111/min and regular, and respiratory rate 17/min. On physical examination, her pulses are bounding and fingernails are pale, but breath sounds remain clear. Oxygen saturation was initially 91% on room air and electrocardiogram (ECG) shows sinus tachycardia. A blood transfusion is initiated. Shortly after the transfusion has begun, the patient experiences fevers, chills, a burning sensation at the intravenous (IV) site, and sudden hypotension. What is the name of this reaction, and what is the best treatment?",
+    "option": "\nA. Nonhemolytic febrile reaction; administer antihistamines \nB. Minor allergic reaction; discontinue transfusion \nC. Hemolytic transfusion reaction; administer antihistamines \nD. Hemolytic transfusion reaction; discontinue transfusion\n",
+    "ground_truth": "D",
+    "prediction": "C",
+    "document": [
+        "ID: pubmed23n0820, Content: Sickle cell anemia (SCA) is characterized by chronic hemolytic anemia. Worsening of anemia after red blood cell (RBC) transfusion has been reported and is often referred to as hyperhemolysis syndrome (HS). HS is a severe transfusion reaction characterized by destruction of both donor and host RBCs. In this study we report the clinical findings and treatment of three adolescent patients with SCA who presented with HS. HS occurred after exchange transfusion in two cases and after RBC transfusion during vasoocclusive crises in one. A decrease of serum hemoglobin (Hb) levels was observed 5 to 7 days after transfusions and ranged from 2.5 to 5.7 g/dL. The direct antiglobulin test was positive in two patients who also presented with alloantibodies. Patient 3 received 2 additional RBC units after the onset of HS and experienced the lowest Hb values (2.5 g/dL) shortly after. Patients received intravenous steroids as the main specific treatment and also immunoglobulin and erythropoietin. Resolution of hemolysis was observed in all cases. Of note, spleen lesions were detected in two patients, one had a normal spleen size, and the other presented with enlarged spleen. Pathophysiologic implications of these findings were discussed. HS must be a well-recognized complication of SCA after RBC transfusion. Prompt initiation of treatment and avoiding further transfusions may contribute to reduce the mortality associated with HS. The presence of functional spleen on the pathophysiology of HS deserves further evaluation."
+    ],
+    "response": {
+        "content": " <final_result>C</final_result> Nonhemolytic febrile reaction; administer antihistamines",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

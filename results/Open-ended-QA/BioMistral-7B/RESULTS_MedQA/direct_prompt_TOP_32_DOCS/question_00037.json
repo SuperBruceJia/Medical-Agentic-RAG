@@ -1,0 +1,17 @@
+{
+    "background": "A 3-month-old boy presents to his pediatrician with persistent diarrhea, oral candidiasis, and signs and symptoms suggestive of respiratory syncytial virus (RSV) pneumonia. His weight is in the 10th percentile. He is being evaluated for an immunodeficiency disease. Laboratory results for the HIV are negative by PCR. Which of the following is the most likely cause of these findings in this patient?",
+    "option": "\nA. Defective T cell function \nB. Grossly reduced levels of B cells \nC. Defective isotype switching \nD. Selective IgA deficiency\n",
+    "ground_truth": "A",
+    "prediction": "The most likely cause of these findings in this patient is the deficiency of the adenosine deaminase (ADA) enzyme, due to a genetic mutation. This is a type of severe combined immunodeficiency (SCID).",
+    "document": [
+        "ID: GeneReviews, Content: CMV = cytomegalovirus; SIADH = syndrome of inappropriate antidiuretic hormone secretion; TREC = T cell receptor excision circle is characterized by severe hypogammaglobulinemia, clinical evidence of T-cell immunodeficiency with normal numbers of circulating T and B cells, absent lymph node germinal centers, and absent tissue plasma cells [ ,]. Bacterial and opportunistic infections including pneumonitis (PJP), mucocutaneous candidiasis, and enteroviral or cytomegalovirus infections occur. Presentation to medical care at about age two to six months is typically acute, with respiratory symptoms (often from PJP) and abdominal distention, followed by rapid clinical deterioration. There is, however, often a preexisting history of feeding difficulties and diarrhea, with associated weight loss and poor growth in the previous month(s)."
+    ],
+    "response": {
+        "content": " <final_result>The most likely cause of these findings in this patient is the deficiency of the adenosine deaminase (ADA) enzyme, due to a genetic mutation. This is a type of severe combined immunodeficiency (SCID).</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

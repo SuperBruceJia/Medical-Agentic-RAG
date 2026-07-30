@@ -1,0 +1,51 @@
+{
+    "background": "A 51-year-old man presents to his primary care provider for intermittent shaking of his hands. He reports that for the last several years he has noticed this \"shaking\" when he brushes his teeth and prepares a cup of coffee in the morning. The shaking then gradually improves over the course of the day. His past medical history is otherwise notable for hypertension and hyperlipidemia. His only home medication is pravastatin. The patient smokes half a pack per day of cigarettes and drinks 2-3 beers throughout the day. His family history is significant for Parkinson disease in his father. On physical exam, his blood pressure is 159/84, pulse is 74/min, and respirations are 12/min. He has a high frequency bilateral hand tremor elicited on finger-to-nose testing. His neurological exam is otherwise unremarkable. This patient should be started on which of the following medications?",
+    "option": "\nA. Alprazolam \nB. Primidone \nC. Propranolol \nD. Trihexyphenidyl\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: NEJMcpc1913477, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115844, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300973, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC11116358, Content: A man in his mid-80s with a medical history of hypertension, hyperlipidaemia, coronary artery disease, chronic kidney disease stage 4, renal cell carcinoma (status post partial nephrectomy) and uncontrolled DM type 2 (with a recent Hb A1c 9.2%) presented to the emergency department with generalised weakness, frequent falls, and a 1-day history of right-sided choreiform and flinging movements in his upper and lower extremity. He had no history of chorea and no family history of movement disorders. Family reported no unhealthy alcohol or substance use disorder. He is right-handed. His diabetic regimen at home consisted of sitagliptin 100 mg daily, though the patient reported inconsistent medication adherence over the preceding 3 months. He was also taking levothyroxine 125 µg daily, atenolol 50 mg daily and clopidogrel 75 mg daily. He had no fever, blood pressure was 141/72 mm Hg, heart rate 67, respiratory rate 18, oxygen saturation 99% while breathing room air.",
+        "ID: NEJMcpc2211356, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC10039991, Content: According to the patient, and per recent primary care notes, he had been experiencing significant anxiety in the preceding weeks but never had a panic attack before. He had a family history only of hypertension and stroke in his parents. He had last exercised using resistance bands at home 3 days prior to admission in a routine, not particularly strenuous workout. He had no recent illness, sick contacts, travel, atypical ingestions or notable supplement/drug use other than an energy drink and occasional marijuana from a legal local source. On presentation, he was tachycardic to 135 bpm, tachypneic with a respiratory rate of 29 breaths/min, his blood pressure was 110/60 mm Hg, his peripheral oxygen saturation was 96% on room air and his temperature was 37.1°C. Physical examination was significant only for an anxious appearance, diffuse flushing across the face and chest and normal and symmetric strength in all extremities.",
+        "ID: NEJMcpc1916252, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027078, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 51-year-old man presents to his primary care provider for intermittent shaking of his hands. He reports that for the last several years he has noticed this \"shaking\" when he brushes his teeth and prepares a cup of coffee in the morning. The shaking then gradually improves over the course of the day. His past medical history is otherwise notable for hypertension and hyperlipidemia. His only home medication is pravastatin. The patient smokes half a pack per day of cigarettes and drinks 2-3 beers throughout the day. His family history is significant for Parkinson disease in his father. On physical exam, his blood pressure is 159/84, pulse is 74/min, and respirations are 12/min. He has a high frequency bilateral hand tremor elicited on finger-to-nose testing. His neurological exam is otherwise unremarkable. This patient should be started on which of the following medications?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Alprazolam \nB. Primidone \nC. Propranolol \nD. Trihexyphenidyl\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-19fb0cee2f364041af2116aafed4486f",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Alprazolam - This is a benzodiazepine used primarily for anxiety disorders and can help with tremors that are anxiety-induced. However, the patient's tremor is not described as anxiety-related, and benzodiazepines can have significant side effects such as sedation and cognitive impairment, especially in the long term. B. Primidone - This is an anticonvulsant that is also used to treat essential tremor. It can be effective but has a higher side effect profile, including dizziness, nausea, and ataxia. C. Propranolol - This is a non-selective beta-blocker that is commonly used to treat essential tremor. It is effective and has a relatively low side effect profile, making it a first-line option for essential tremor. D. Trihexyphenidyl - This is an anticholinergic medication used primarily for tremors associated with Parkinson's disease. Given the family history of Parkinson's disease, this could be considered, but the tremor in this patient is more consistent with essential tremor, which is typically more responsive to beta-blockers or primidone.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the patient's history and physical examination, the tremor is most consistent with essential tremor, which is characterized by a high-frequency, low-amplitude tremor that improves over the course of the day. The patient's family history of Parkinson's disease is noted, but the clinical presentation does not strongly suggest Parkinson's disease at this time.\n\nThe best pharmacological treatment for essential tremor is typically a beta-blocker such as propranolol, which is effective and has a relatively low side effect profile. Therefore, the best option for this patient is:\n\n<final_result>C. Propranolol</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

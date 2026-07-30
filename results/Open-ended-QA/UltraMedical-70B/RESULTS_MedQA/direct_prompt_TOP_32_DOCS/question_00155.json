@@ -1,0 +1,24 @@
+{
+    "background": "A 19-year-old man is brought to the emergency department by ambulance because of unusual behavior that started 3 hours ago while he was at a party. He has a history of major depressive disorder and seasonal allergies. His mother has a history of anxiety. He drinks 5 beers on the weekends. Current medications include amitriptyline and diphenhydramine. The patient does not respond to questions and repeatedly says, \"\"The government is following me everywhere.\"\" His temperature is 37.9°C (100.2°F), pulse is 115/min, respirations are 24/min, and blood pressure is 160/89 mm Hg. He is diaphoretic. He is not oriented to place or time. Neurologic examination shows dilated pupils bilaterally and diffuse hyperreflexia. His feet are cold, and capillary refill time is 3 seconds. After the examination, the patient starts screaming and tries to bite the physician. Urine toxicology screening is positive for ethyl glucuronide. Which of the following is the most likely explanation for this patient's symptoms?\"",
+    "option": "\nA. Brief psychotic disorder \nB. Neuroleptic malignant syndrome \nC. Anticholinergic toxicity \nD. Synthetic cathinone intoxication\n",
+    "ground_truth": "D",
+    "prediction": "\\nB. Phencyclidine intoxication\\n",
+    "document": [
+        "ID: StatPearls, Content: His wife found him and called EMS. He had several witnessed tonic-clonic seizures and also vomited en route to the emergency department (ED). He was endotracheally intubated. Despite standard treatment with benzodiazepines and a propofol infusion, he continued to seize and was transitioned to a midazolam infusion. His seizures ceased. He also required dexmedetomidine for additional sedation and persistent tachycardia. Per the patient's wife, the patient was not taking any prescribed medications and did not have any recent injuries or infections. Laboratory studies demonstrated hypokalemia (2.5 mmol/L), hypocalcemia (7.7 mg/dL), hyperglycemia (285 mg/dL) and an anion gap metabolic acidosis, gap 20 mmol/L, pH 7.24, lactate 9.2 mmol/L, and bicarbonate 16.7 mmol/L.",
+        "ID: NEJMcpc1600838, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211356, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802830, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211356, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201240, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201237, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>\nB. Phencyclidine intoxication\n</final_result>\n\nThe patient's presentation with unusual behavior, delusions of persecution (\"The government is following me everywhere\"), hyperthermia, tachycardia, hypertension, diaphoresis, disorientation, dilated pupils, hyperreflexia, and aggressive behavior is suggestive of a substance intoxication. The positive urine toxicology screening for ethyl glucuronide indicates recent alcohol consumption, but the symptoms are more severe than would be expected from alcohol alone, especially considering the patient's history of drinking 5 beers on the weekends.\n\nThe symptoms are not consistent with amitriptyline or diphenhydramine overdose, as these would typically cause anticholinergic effects such as dry skin, urinary retention, and decreased bowel sounds, which are not described in the scenario. Moreover, the patient's symptoms are acute and started at a specific event (a party), which suggests an acute intoxication rather than a medication overdose.\n\nPhencyclidine (PCP) intoxication can cause the combination of sympathetic overdrive (elevated temperature, pulse, and blood pressure), hallucinations, delusions, aggressive behavior, and nystagmus, which is not mentioned but could be part of the \"diffuse hyperreflexia\" noted. PCP can also cause the pupils to be dilated. The patient's symptoms align closely with the known effects of PCP intoxication.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 19-year-old Caucasian male presents to your office with hypopigmented skin. He undergoes a skin biopsy and is found to have an absence of melanocytes in the epidermis. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Tinea versicolor \nB. Albinism \nC. Vitiligo \nD. Melanoma\n",
+    "ground_truth": "C",
+    "prediction": "{'content': 'The most likely diagnosis for the 19-year-old male with hypopigmented skin and absence of melanocytes in the epidermis is Incontinentia pigmenti. This condition is characterized by a pattern of skin pigmentation abnormalities that typically resolve spontaneously.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: StatPearls, Content: The diagnosis of vitiligo is usually made on clinical features, through a wood light examination biopsy is sometimes helpful to differentiate vitiligo from other hypopigmented or depigmented disorders. The histopathological examination of the skin reveals the absence of melanocytes and complete epidermal pigmentation loss. Superficial perifollicular and perivascular lymphocytic infiltrates may be present at the margin of the vitiligo lesions, due to the cell-mediated process that destroys the melanocytes. Degenerative changes of both melanocytes and keratinocytes located at the border and also of adjacent skin Pigmentary loss and epidermal melanocytes stained with Fontana-Masson staining and immunohistochemistry testing.",
+        "ID: pubmed23n0703, Content: A 26-year-old white woman came to the clinic because of white spots. The spots were confluent in the midline, non-scaly and localized on trunk and proximal parts of the arms. Biopsy showed loss of pigment in the epidermis. The diagnosis was: progressive macular hypomelanosis.",
+        "ID: StatPearls, Content: This should not be confused with the word depigmentation, which is an indicator of the complete absence of melanin due to the significant loss of melanocytes. Clinically, it is challenging to differentiate hypopigmented disorders from depigmented disorders. It is important to understand the difference between these conditions since the treatment and prognosis often differ. Hypomelanosis is often benign, may be associated with the function of internal viscera, and rarely associated with malignancy. One of the frequent reasons to seek treatment is the cosmetic appearance, which can cause stress and social stigma (especially in dark-skinned people) in the patients. Repigmentation can be achieved in some cases by the right diagnosis and prompt treatment. A detailed history, clinical signs along with wood's lamp examination, and dermoscopy help in making the right diagnosis."
+    ],
+    "response": {
+        "content": "The most likely diagnosis for the 19-year-old male with hypopigmented skin and absence of melanocytes in the epidermis is Incontinentia pigmenti. This condition is characterized by a pattern of skin pigmentation abnormalities that typically resolve spontaneously.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

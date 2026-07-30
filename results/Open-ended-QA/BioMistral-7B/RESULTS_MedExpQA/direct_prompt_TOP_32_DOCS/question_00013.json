@@ -1,0 +1,17 @@
+{
+    "background": "A 10-year-old girl comes for a health check-up. Physical examination is normal with weight and height in the 50th percentile and BP 109/65. A routine urinalysis shows a specific gravity of 1035 pH6 blood 2+ with no protein. Urine sediment shows 5-10 red blood cells per field. What would be the most appropriate course of action?",
+    "option": "\nA. Determination of creatinine and nitrogen in blood \nB. Refer the child for cystoscopy \nC. Determine antinuclear antibodies and complement \nD. Repeat urine sediment in 15 days \nE. Abdominal computed axial tomography\n",
+    "ground_truth": "D",
+    "prediction": "The patient should be referred to a nephrologist for further evaluation of microhematuria. The patient should also be instructed to increase fluid intake and avoid foods high in salt, sugar, and fat. The patient should also be advised to maintain a healthy weight and engage in regular physical activity. The patient should be encouraged to drink water to prevent dehydration and reduce the risk of kidney stones. The patient should be monitored for changes in kidney function and receive appropriate treatment if necessary.",
+    "document": [
+        "ID: StatPearls, Content: A complete physical examination can contribute to making a valid differential diagnosis. Important signs to look for include: : Urinalysis is the initial and most useful test to perform. Although urine dipstick is widely available and can be performed quickly, it can give false-positive or false-negative results and warrants urinalysis and urine microscopy to establish the diagnosis. The presence of \u22653 RBC per high power field (HPF) on urine sediments is defined as microscopic hematuria, although there is no \"safe\" lower limit of hematuria. Urine appearance, pH, the presence of proteins, WBCs, nitrites, leukocyte esterase, crystals, and casts are helpful. A dirty urine specimen with significant white blood cells, positive nitrites, and leukocyte esterase suggests a urinary tract infection and a likely cause of hematuria. The presence of excessive proteins with hematuria favors glomerulonephritis."
+    ],
+    "response": {
+        "content": " <final_result>The patient should be referred to a nephrologist for further evaluation of microhematuria. The patient should also be instructed to increase fluid intake and avoid foods high in salt, sugar, and fat. The patient should also be advised to maintain a healthy weight and engage in regular physical activity. The patient should be encouraged to drink water to prevent dehydration and reduce the risk of kidney stones. The patient should be monitored for changes in kidney function and receive appropriate treatment if necessary.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

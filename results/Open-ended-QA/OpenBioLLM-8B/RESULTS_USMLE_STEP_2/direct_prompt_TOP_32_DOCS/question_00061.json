@@ -1,0 +1,19 @@
+{
+    "background": "A 32-year-old woman comes to the emergency department because of a 1-day history of sharp, right-sided chest pain that worsens with coughing and sneezing. Four days ago, she had a mild sore throat and runny nose followed by nonproductive cough 1 day later. Over-the-counter decongestant and aspirin mildly relieved the symptoms. She has not had shortness of breath, blood-tinged sputum, fever, or chills. She has a long-standing history of recurrent aphthous ulcers. Her only medication is an oral contraceptive. Temperature is 37.2°C (99.0°F), pulse is 65/min, and respirations are 14/min. Pulse oximetry on room air shows an oxygen saturation of 99%. Splinting is observed over the right hemithorax with deep breathing. On cardiac examination, no abnormalities are heard. The remainder of the examination shows no abnormalities. Chest x-ray shows no abnormalities. Which of the following is the most appropriate next step in management?",
+    "option": "\nA. Azithromycin therapy \nB. CT angiography \nC. Electrocardiography \nD. Ibuprofen therapy \nE. Prednisone therapy \nF. Transthoracic echocardiography\n",
+    "ground_truth": "D",
+    "prediction": " The most appropriate next step in management is to perform a computed tomography (CT) of the chest. ",
+    "document": [
+        "ID: NEJMcpc1512452, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1707558, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1505680, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> The most appropriate next step in management is to perform a computed tomography (CT) of the chest. </final_result> The patient's presentation with sharp, right-sided chest pain that worsens with coughing and sneezing, along with splinting over the right hemithorax with deep breathing, suggests a possible pneumothorax. Pneumothorax is a condition where air accumulates in the pleural space, causing lung collapse. A chest x-ray is often the initial imaging modality used to diagnose pneumothorax; however, if there is suspicion of a tension pneumothorax or if the diagnosis remains unclear, further imaging with a CT of the chest is warranted. The CT can provide more detailed images of the pleural space, lung parenchyma, and other structures, helping to confirm the diagnosis and guide further management. Therefore, performing a CT of the chest is the most appropriate next step in management for this patient.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

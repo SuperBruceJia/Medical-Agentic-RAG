@@ -1,0 +1,17 @@
+{
+    "background": "A 25-year-old primigravida is admitted to the hospital at 36 weeks gestation after a generalized tonic-clonic seizure. She is conscious, but lethargic and complains of a headache that started 2 hours prior to the seizure. She denies alcohol intake or drug use. She has no history of convulsive disorders and the antepartum course has been unremarkable. She was compliant with the recommended prenatal care and her last prenatal visit was 2 weeks ago. She has gained 2 kg (4.4 lb) since her last visit. The blood pressure was 160/90 mm Hg, the heart rate was 79/min, the respiratory rate was 14/min, and the temperature was 37.0\u2103 (98.6\u2109). The physical examination shows leg and perineal edema. The neurologic examination is significant for symmetric upper and lower extremity hyperreflexia and ankle clonus. Which of the following laboratory findings would be most common in this patient?",
+    "option": "\nA. Elevated transaminases \nB. Leukocytosis \nC. Hyponatremia \nD. Proteinuria\n",
+    "ground_truth": "D",
+    "prediction": "The most common laboratory finding in this patient would be elevated creatinine level (1.5 mg/dL).",
+    "document": [
+        "ID: PMC11191011, Content: The patient is a gravida 1 para 0 female in her mid 20s at 16 weeks 5 days dated by 6 week ultrasound who presented to an outside emergency department with a 3 day history of progressive generalised abdominal worse in the epigastric region which \u2018felt like someone punched me\u2019 which radiated to her back, arms and shoulders. She has no significant risk factors for pre-eclampsia other than nulliparity. At the outside facility, the patient had multiple systolic blood pressures greater than 160 mm Hg and had a witnessed 30 s seizure which resolved with an intravenous (IV) injection of 2 mg of lorazepam and 4 g magnesium sulfate loading dose. She received a CT scan of her head which was negative for signs of mass effect or gross haemorrhage or ischaemia. She then received two doses of IV labetalol and was initiated on a magnesium sulfate infusion for seizure prophylaxis pending transfer to our institution."
+    ],
+    "response": {
+        "content": " <final_result>The most common laboratory finding in this patient would be elevated creatinine level (1.5 mg/dL).</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

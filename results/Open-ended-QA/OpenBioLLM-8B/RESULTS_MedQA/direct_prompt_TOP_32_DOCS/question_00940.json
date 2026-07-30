@@ -1,0 +1,19 @@
+{
+    "background": "A 66-year-old male with a history of myocardial infarction presents to your primary care office with complaints of dyspnea on exertion and swollen feet and ankles. On exam, you note an elevated JVP and 2+ pitting edema of bilateral lower extremities. What is the most likely explanation for this patient's lower extremity edema?",
+    "option": "\nA. Increase in capillary pressure \nB. Decrease in plasma proteins \nC. Increase in capillary permeability \nD. Increase in interstitial fluid pressure\n",
+    "ground_truth": "A",
+    "prediction": "{'content': \"The most likely explanation for this patient's lower extremity edema is right-sided heart failure.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: wiki20220301en340, Content: The extremities of the patient should be observed for the presence of edema (swelling, usually due to fluid collection). Pitting edema, where pressing the skin may leave indentation, suggests that intravascular fluid has leaked into the interstitial tissues. Nonpitting edema is more likely to be caused by a blockage in the lymphatic or circulatory systems. The ankle-brachial pressure index compares the systolic blood pressure of the ankle to the systolic blood pressure of the arm. A ratio that is outside of the range of 1-1.3 may indicate a disease of the vessels, such as peripheral arterial disease (the ankle-brachial index would be low).",
+        "ID: StatPearls, Content: Generally, edema presents as ankle swelling and may extend higher. Common causes include congestive cardiac failure, constrictive pericarditis, nephrotic syndromes, liver disease (cirrhosis), allergic reactions (urticaria or angioedema), malabsorption, protein calorie malnutrition, obstructive sleep apnea, pregnancy, or medication side effects. When there is unilateral or asymmetric edema, venous thrombosis is suspected. In the case of heart failure, the specific etiology is important when distinguishing the exact location of edema . For example, coronary heart disease, hypertension, or left-sided valvular disease, typically have pulmonary but not peripheral edema. In contrast, cor pulmonale, is initially pure right ventricular failure, and thus there is edema in the extremities. Cardiomyopathies produce equivalent involvement of right and left ventricles and often lead to simultaneous pulmonary and peripheral edema .",
+        "ID: Heart Failure Evaluation and Care of Patients with Left-Ventricular Systolic Dysfunction, Content: Rales in a patient with compatible symptoms and no known pulmonary disease are highly suggestive of heart failure. Lower extremity edema is a relatively nonspecific finding common in patients without heart failure. The most common cause of peripheral edema is venous insufficiency, not heart failure. Other causes of lower leg edema include lymphatic obstruction, conditions associated with hypoalbuminemia, deep venous thrombosis, and treatment with a calcium-channel blocker.,Leg edema is unlikely to be caused by heart failure if there is no elevation in the jugular venous pressure and no orthopnea, paroxysmal nocturnal dyspnea, or dyspnea on exertion. As mentioned, physical examination findings may not be highly sensitive indicators of heart failure."
+    ],
+    "response": {
+        "content": "The most likely explanation for this patient's lower extremity edema is right-sided heart failure.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

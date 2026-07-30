@@ -1,0 +1,19 @@
+{
+    "background": "A 47-year-old man with a history of HIV1 infection presents to his HIV clinic to discuss his antiretroviral medications. He is interested in including maraviroc in his maintenance regimen after seeing advertisements about the medication. On exam, his temperature is 98.8°F (37.1°C), blood pressure is 116/74 mmHg, pulse is 64/min, and respirations are 12/min. His viral load is undetectable on his current regimen, and his blood count, electrolytes, and liver function tests have all been within normal limits. In order to consider maraviroc for therapy, a tropism assay needs to be performed. Which of the following receptors is affected by the use of maraviroc?",
+    "option": "\nA. gp120 \nB. gp160 \nC. p24 \nD. Reverse transcriptase\n",
+    "ground_truth": "A",
+    "prediction": "{'content': 'Receptor affected by maraviroc', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: Medical Genetics Summaries, Content: In the United States, antiretroviral therapy (ART) is now recommended for all HIV-infected patients, regardless of their CD4 count or viral load, to keep viral loads at undetectable levels for as long as possible. In adults receiving optimized background treatment for infection with CCR5-tropic HIV-1, the addition of maraviroc leads to a greater increase in CD4 counts compared to the addition of placebo. HIV-1 most commonly uses either the CCR5 or CXCR4 co-receptors to enter its target cells. Maraviroc is an effective antiretroviral agent in individuals who only harbor the CCR5-tropic HIV-1 virus. It is incapable of inhibiting infection against viruses that do not use CCR5 (i.e., CXCR-using virus or dual/mixed virus). Maraviroc is metabolized by the cytochrome P450 system, mainly CYP3A, in the liver to inactive metabolites.",
+        "ID: NEJMcps2402893, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: Medical Genetics Summaries, Content: The FDA-approved drug label for maraviroc states that “prior to initiation of maraviroc, test all patients for CCR5 tropism using a highly sensitive tropism assay”. Maraviroc is the first FDA-approved drug in a class of HIV drugs called entry and fusion inhibitors. Maraviroc blocks the interaction between HIV-1 and CCR5 in healthy immune cells, preventing certain strains (CCR5-tropic) of HIV from entering and infecting the cell. Maraviroc must be taken twice daily and must always be used with other HIV drugs. Taken in combination with these drugs, maraviroc may lower the HIV virus load in the blood. Currently, maraviroc is the only CCR5 co-receptor inhibitor that has been approved for clinical use. It is used to treat HIV-1-infected patients who have a virus that uses CCR5 for entry, and either never received antiretroviral treatment before, or have experienced therapeutic failure following traditional antiretroviral therapies."
+    ],
+    "response": {
+        "content": "Receptor affected by maraviroc",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

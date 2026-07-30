@@ -1,0 +1,17 @@
+{
+    "background": "A 24-year-old Asian woman is admitted to the hospital at 30 weeks gestation with nausea, vomiting, and right upper quadrant pain. She is gravida 2 para 0 with a history of the same complaints in her last pregnancy which ended with a stillbirth at the 31st week. Her older sister had preeclampsia in both of her pregnancies. Currently, the patient is responsive but lethargic. The vital signs are as follows: blood pressure 150/90 mm Hg, heart rate 85/min, respiratory rate 15/min, and temperature 36.4\u00b0C (97.5\u00b0F). The physical examination shows jaundice, right upper quadrant tenderness, and 2+ pitting edema of the lower extremities. The patient\u2019s laboratory findings are as follows:\nErythrocyte count 2.7 million/mm3\nHemoglobin 10.1 g/dL\nHematocrit 0.56\nReticulocyte count 1.1%\nLeukocyte count 8,300/mm3\nThrombocyte count 190,000/mm3\nTotal bilirubin 5.3 mg/dL (91 \u00b5mol/L)\nConjugated bilirubin 4.2 mg/dL (72 \u00b5mol/L)\nAlanine Transaminase (ALT) 101 U/L\nAspartate Transaminase (AST) 99 U/L\nCreatinine 0.9 mg/dL (80 \u00b5mol/L)\nWhich of the following factors is a risk factor for this patient\u2019s condition?",
+    "option": "\nA. The patient\u2019s age \nB. Nulliparity \nC. History in the previous pregnancy \nD. History of preeclampsia in a sibling\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: PMC6887464, Content: We first saw this 31-year-old woman when she presented to the emergency room on 2 December 2018 with complaints of years of severe headaches and frequent vomiting and 2 days of left lower back pain. The patient was afebrile, with blood pressure of 194/112 mm Hg, pulse rate of 86 beats/min, respiratory rate of 14 breaths/min and O2 saturation of 99% on room air. She had pale conjunctiva and normal jugular venous pulse and no signs of overhydration, with clear breath sounds and no heart murmurs. Laboratory studies revealed a random blood glucose level of 140 mg/dL, white blood cell count of 11 600 cells/mm3, with 66.5% neutrophils, haemoglobin unit of 105 g/L and platelet count of 487 000/\u03bcL. Serum sodium was 134 mmol/L, with potassium of 3.2 mmol/L, urea of 200.3 mg/dL, uric acid of 10.1 mg/dL, creatinine of 8.58 mg/dL, estimated glomerular filtration rate (eGFR) of 5.8 mL/min, corrected calcium of 6.01 mg/dL and phosphorus of 6.53 mg/dL."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> The patient\u2019s history of preeclampsia in a sibling is a risk factor for her condition.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 32-year-old woman presents to the emergency department with abdominal pain and vaginal discharge. She gave birth to a healthy baby boy three days prior to presentation. Since then, she has been feeling sick, and she is concerned that she has been getting worse over time. On presentation, her temperature is 100.7°F (38.1°C), blood pressure is 115/78 mmHg, pulse is 105/min, and respirations are 14/min. Physical exam reveals abdominal discomfort with uterine tenderness, and laboratory results show elevated white blood cell count with many plasma cells. The most likely cause of this patient's disorder has which of the following characteristics?",
+    "option": "\nA. Alpha-hemolytic cocci in chains \nB. Beta-hemolytic cocci in chains \nC. Coagulase-positive cocci in clusters \nD. Gamma-hemolytic cocci in chains\n",
+    "ground_truth": "B",
+    "prediction": " Gram-negative rod, oxidase positive, lactose non-fermenter ",
+    "document": [
+        "ID: NEJMcpc2309500, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Gram-negative rod, oxidase positive, lactose non-fermenter </final_result>\n\nThe patient's presentation is consistent with postpartum endometritis, which is an infection of the uterine lining following childbirth. The symptoms of abdominal pain, fever, and uterine tenderness, along with laboratory findings of elevated white blood cell count and many plasma cells, support this diagnosis. The most common causative agents of endometritis are a mix of aerobic and anaerobic bacteria, but among the aerobes, E. coli is the most frequently isolated organism.\n\nIn the context of the question, which asks for the most likely cause of the patient's disorder and specifies the characteristics of the organism, we are looking for a bacterium that is commonly associated with postpartum infections and would fit the description given in the <final_result> tags.\n\nA Gram-negative rod that is oxidase positive and lactose non-fermenter is consistent with the characteristics of E. coli, which is a common cause of endometritis and can present with the described laboratory findings. Other organisms that fit this description include Klebsiella species and Enterobacter species, but E. coli is the most common. It is important to note that the definitive identification of the organism would require further laboratory testing, such as culture and sensitivity testing.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

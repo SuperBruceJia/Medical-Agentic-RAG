@@ -1,0 +1,17 @@
+{
+    "background": "A 31-year-old woman comes to the physician because of a 5-month history of intermittent flank pain. Over the past 2 years, she has had five urinary tract infections. Her blood pressure is 150/88 mm Hg. Physical examination shows bilateral, nontender upper abdominal masses. Serum studies show a urea nitrogen concentration of 29 mg/dL and a creatinine concentration of 1.4 mg/dL. Renal ultrasonography shows bilaterally enlarged kidneys with multiple parenchymal anechoic masses. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Medullary sponge kidney \nB. Autosomal dominant polycystic kidney disease \nC. Autosomal recessive polycystic kidney disease \nD. Obstructive cystic dysplasia\n",
+    "ground_truth": "B",
+    "prediction": "D",
+    "document": [
+        "ID: wiki20220301en244, Content: Diagnosis may be suspected from one, some, or all of the following: new onset flank pain or red urine; a positive family history; palpation of enlarged kidneys on physical exam; an incidental finding on abdominal sonogram; or an incidental finding of abnormal kidney function on routine lab work (BUN, serum creatinine, or eGFR). Definitive diagnosis is made by abdominal CT exam. Complications include hypertension due to the activation of the renin\u2013angiotensin\u2013aldosterone system (RAAS), frequent cyst infections, urinary bleeding, and declining renal function. Hypertension is treated with angiotensin converting enzyme inhibitors (ACEIs) or angiotensin receptor blockers (ARBs). Infections are treated with antibiotics. Declining renal function is treated with renal replacement therapy (RRT): dialysis and/or transplantation. Management from the time of the suspected or definitive diagnosis is by a board-certified nephrologist."
+    ],
+    "response": {
+        "content": " <final_result>D.</final_result> Autosomal recessive polycystic kidney disease is the most likely diagnosis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

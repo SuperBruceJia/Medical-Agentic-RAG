@@ -1,0 +1,19 @@
+{
+    "background": "A 61-year-old man presents to his primary care provider complaining of abdominal pain and constipation. He reports a 4-day history of steady right lower quadrant pain. He has had one small bowel movement in 4 days. Normally he has a bowel movement once a day. His medical history is notable for poorly controlled hypertension and hyperlipidemia. He takes enalapril, hydrochlorothiazide, aspirin, and atorvastatin. He has a 40 pack-year smoking history and drinks 3-4 beers per day. His diet consists primarily of fast food. His temperature is 101.8°F (38.8°C), blood pressure is 160/95 mmHg, pulse is 90/min, and respirations are 16/min. A review of the patient’s medical record reveals colonoscopy results from 1 year ago. Relevant findings included multiple small, pedunculated polyps which were removed, multiple colonic mucosal outpouchings, and no other masses. This patient’s condition is most strongly associated with which of the following disorders?",
+    "option": "\nA. Alpha-1-antitrypsin deficiency \nB. Autosomal recessive polycystic kidney disorder \nC. Ehlers-Danlos syndrome \nD. Goodpasture syndrome\n",
+    "ground_truth": "C",
+    "prediction": " Familial Adenomatous Polyposis (FAP) ",
+    "document": [
+        "ID: NEJMcpc2211360, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1503829, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1810391, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Familial Adenomatous Polyposis (FAP) </final_result>\n\nThe patient's presentation of abdominal pain and constipation, along with a history of multiple small, pedunculated polyps and multiple colonic mucosal outpouchings (which could be indicative of diverticula), raises suspicion for a hereditary colorectal cancer syndrome. The presence of multiple polyps, especially at a relatively young age, is a red flag for conditions like FAP or MUTYH-associated polyposis (MAP). FAP is an autosomal dominant disorder characterized by the development of hundreds to thousands of adenomatous polyps in the colon and rectum during the teenage years and early adulthood. If left untreated, individuals with FAP almost inevitably develop colorectal cancer by the age of 40.\n\nThe patient's history of poorly controlled hypertension and hyperlipidemia, as well as his lifestyle factors (smoking, alcohol consumption, and diet), are risk factors for cardiovascular disease but are less directly associated with his current colorectal findings. However, the presence of multiple polyps and the current symptoms could be related to a complication of the polyps, such as obstruction or inflammation, which could be consistent with a diagnosis of FAP.\n\nGiven the patient's history of multiple polyps and the current presentation, it is important to consider FAP as a possible underlying condition. Genetic counseling and testing for mutations in the APC gene (which is responsible for FAP) or other genes associated with hereditary colorectal cancer syndromes would be appropriate next steps in management.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

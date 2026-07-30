@@ -1,0 +1,51 @@
+{
+    "background": "A 39-year-old woman, with a history of thyroidectomy and primary hyperparathyroidism presents for surgical evaluation for a right adrenal mass. Preoperatively, which of the following medications should she receive to prevent a hypertensive emergency intraoperatively?",
+    "option": "\nA. Atenolol \nB. Labetolol \nC. Nifedipine \nD. Phenoxybenzamine\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: Endotext, Content: The definitive treatment of PHEO is surgical excision of the tumor. Laparoscopic surgery is commonly the technique of first choice for resection adrenal and extra-adrenal PHEOs when oncologic principles can be followed. Preparation of the patient for surgery requires adequate preoperative medical treatment to minimize operative and postoperative complications [18, 26, 104]. Exposure to high levels of circulating catecholamines during surgery may cause hypertensive crises and arrhythmias, which can occur even when patients are preoperatively normotensive and asymptomatic. All patients with PHEO should therefore receive appropriate preoperative medical management to block the effects of released catecholamines. Phenoxybenzamine (Dibenzyline), an α-adrenoceptor blocker, is most commonly used for preoperative control of blood pressure. The drug is administered orally at a dose of 10-20 mg twice daily for 2 weeks before surgery.",
+        "ID: wiki20220301en013, Content: Hypertension: In the pheochromocytoma patient, postoperative hypertension could indicate incomplete tumor resection or another tumor of unknown location. However, the traditional, non-specific causes of postoperative hypertension including pain, fluid overload, and essential hypertension must also be considered. A perioperative hypertensive crisis is first treated with a 5.0 milligram (mg) intravenous bolus of phentolamine, with additional 5.0 mg dose every ten minutes until the blood pressure falls within an acceptable range. If the blood pressure is only minimally elevated, the patient can resume their alpha and beta-adrenoceptor antagonist from prior to surgery.",
+        "ID: StatPearls, Content: Cloward prone positioner or gel rolls for retroperitoneal approach. Surgical bean bag positioner for a transabdominal approach. Collaboration between an experienced adrenal surgeon and an anesthesiologist is important in adrenal surgery, given the potential for abrupt changes in hemodynamics throughout the case. Preoperative preparation for the patients undergoing adrenalectomy is of the utmost importance. Workup should include biochemical workup to determine if a nodule or mass secreting aldosterone, cortisol, or catecholamines is present. In cases of increased catecholamine secretion (pheochromocytoma), patients should be initialed on alpha-blockade until orthostasis is achieved, with the addition of beta-blockade as needed. Preoperative hydration and electrolyte repletion should also be done through a high-sodium diet and increase fluid intake the week prior to surgery.",
+        "ID: NEJMcpc2027094, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps2018493, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Prior to unilateral or bilateral adrenalectomy, patients should be treated with alpha-blockade preoperatively; the patient should receive glucocorticoid stress coverage while awaiting transfer to the surgery. Primary hyperparathyroidism has only 10% to 25% association with MEN2A, and it does not occur at all in MEN2B families. Prophylactic parathyroidectomy is not recommended in asymptomatic patients as the disease is usually mild, appears late, and is often clinically obscure. Surgery is reserved for the patients who develop worsening hypercalcemia, bone loss, and renal impairment. So, instead of removing the gland, the patient is monitored with serum calcium, creatinine, and bone density every 1 or 2 years.",
+        "ID: wiki20220301en013, Content: Pre-operative management Arguably, the most important part of a pheochromocytoma surgical plan is an adequate pre-operative blockade. Excess catecholamines have been described as a dormant volcano, ready to erupt at any time, wreaking catastrophic havoc on the body. While an eruption can occur at any time, two of the most common triggers are anesthesia and direct tumor manipulation, making surgery one of the most dangerous times for a pheochromocytoma patient if not properly prepared. In order to help circumvent a catecholamine-crisis, the United States Endocrine Society recommends that all patients with functional (hormonally active) tumors be started on a pre-operative alpha-adrenoceptor blockade a minimum of seven days prior to surgery. There are several medication options depending on the clinical scenario, each with their own associated strengths and weaknesses.",
+        "ID: Endotext, Content: All patients diagnosed with PCC, including normotensive patients with “silent” tumors should receive preoperative α-adrenergic blockade for 7 to 14 days to prevent perioperative cardiovascular complications. Treatment should also include a high-sodium diet and fluid intake to reverse catecholamine-induced blood volume contraction preoperatively and prevent severe hypotension after tumor removal. Finally, patients diagnosed with PA and bilateral tumors or a unilateral AI (if older than 40 years of age) who seek a potential surgical cure, should be considered for adrenal venous sampling (AVS) before proceeding to surgery, to confirm lateralization of the source of the excessive aldosterone secretion."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 39-year-old woman, with a history of thyroidectomy and primary hyperparathyroidism presents for surgical evaluation for a right adrenal mass. Preoperatively, which of the following medications should she receive to prevent a hypertensive emergency intraoperatively?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Atenolol \nB. Labetolol \nC. Nifedipine \nD. Phenoxybenzamine\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-1dc71b38ff5e4f78bc5dc108153d1ee0",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Atenolol - A beta-blocker that can help manage hypertension but is not specific for pheochromocytoma.\\\\nB. Labetolol - A combined alpha and beta-blocker, useful in managing hypertension but not the first choice for pheochromocytoma.\\\\nC. Nifedipine - A calcium channel blocker that can be used for hypertension but is not the primary treatment for pheochromocytoma.\\\\nD. Phenoxybenzamine - An alpha-adrenergic blocker that is the preferred preoperative medication for patients with pheochromocytoma to prevent hypertensive crises.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the patient's history and the presence of a right adrenal mass, which is highly suggestive of pheochromocytoma, the best choice for preoperative management to prevent a hypertensive emergency is:\n\n<final_result>D. Phenoxybenzamine</final_result>\n\nPhenoxybenzamine is an alpha-adrenergic blocker that is the preferred preoperative medication for patients with pheochromocytoma. It helps to prevent hypertensive crises by blocking the effects of catecholamines released from the tumor. This is crucial for ensuring patient safety during surgery.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

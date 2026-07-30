@@ -1,0 +1,19 @@
+{
+    "background": "A 58-year-old male with a history of arterial hypertension of 6 years of evolution, who consults for poor control of blood pressure figures despite receiving treatment with an angiotensin-converting enzyme inhibitor, a diuretic and a calcium antagonist. On consultation she presented with blood pressure of 149/100 mmHg. Laboratory tests: creatinine 1.2 mg/dl, potassium 2.2 mEq/l and compensated metabolic alkalosis; the rest of the biochemical study, blood count, coagulation and urinary sediment were normal. Mark the correct statement:",
+    "option": "\nA. The origin of hypertension in this case is excessive aldosterone secretion caused by autonomic hyperfunction of the adrenal medulla \nB. In most cases the anatomical substrate is bilateral hyperplasia of the adrenal cortex \nC. CT scan is part of the diagnostic study in case of biochemical confirmation \nD. Spironolactone is contraindicated in the management of this pathology\n",
+    "ground_truth": "C",
+    "prediction": "{'content': 'The correct statement is: The patient has secondary hypertension due to metabolic alkalosis.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc1802825, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: pubmed23n0634, Content: A 39-year-old patient presented with normokalaemic therapy refractory arterial hypertension despite of four antihypertensive drugs for further diagnostics. Ultrasound displayed no evidence of renal artery stenosis. Furthermore, the kidneys were normal sized and morphologically without pathological findings. Renal function was normal. Free cortisol and catecholamine levels in a 24-hr-urine sample were within the normal range. Plasma renin activity was reduced and both the plasma aldosterone concentration and the aldosterone to renin ratio were elevated. A saline infusion test showed no suppression of the plasma aldosterone concentration, nor did an orthostatic testing show an increase. MRI revealed an adenoma of the right adrenal gland. The results were consistent with primary aldosteronism due to an aldosterone-producing adenoma of the adrenal gland. The patient underwent laparoscopic adrenalectomy. The histological findings confirmed an adenoma of the adrenal gland. Three months later, blood pressure was normal under a single treatment regimen with an AT(1) receptor blocker. Screening for endocrine causes of hypertension is recommended in young patients, therapy refractory hypertension, and in hypokalaemic hypertension. Normokalaemia does not exclude primary aldosteronism as the underlying cause of hypertension.",
+        "ID: NEJMcpc1802825, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The correct statement is: The patient has secondary hypertension due to metabolic alkalosis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 25-year-old, G2P2L2 woman presents with a complaint of missed menstrual cycle for 4 weeks. Her previous menstrual cycles were regular, occurring every 28\u201335 days consistently. The patient does not have any other complaints currently. Her past medical history reveals two uncomplicated and normal vaginal deliveries at term. She has a 2-year-old boy and a 6-month-old girl. The patient and her partner use the withdrawal method for contraception. The urine pregnancy test result is positive. The patient returns to the clinic after 1 week expressing her desire to discontinue with the pregnancy and inquires about the possibility of an elective abortion. Which of the following procedures is the most appropriate for elective termination of pregnancy in this patient?",
+    "option": "\nA. Dilatation and evacuation (D&E) \nB. Oxytocin-induced labor \nC. Manual uterine aspiration \nD. Oral mifepristone + misoprostol\n",
+    "ground_truth": "D",
+    "prediction": "Curettage",
+    "document": [
+        "ID: StatPearls, Content: Approximately 80% of women achieve complete passage of intrauterine contents within 8 weeks. Medical management can be used in the absence of contraindications, including severe anemia, bleeding disorders, or infection. Misoprostol, a prostaglandin analog, is given in 1 or 2 doses to achieve induced passage of intrauterine contents. Misoprostol can be taken in the oral form, sublingual, or as a vaginal suppository. Most women will achieve complete expulsion within 3 days, and very few need subsequent uterine curettage. Surgical evacuation is another option in the treatment of early pregnancy loss and is achieved either with sharp curettage or suction curettage. Surgical evacuation is preferred in women who present with hemorrhage, hemodynamic instability, or signs of infection because these conditions require urgent treatment."
+    ],
+    "response": {
+        "content": " <final_result>Curettage</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 24-year-old woman, primigestation, suffers a spontaneous abortion at 7 weeks gestation. The anatomopathological study of the abortive remains indicates molar disease. We should inform you that:",
+    "option": "\nA. The risk of a new molar gestation in a future pregnancy is 50% \nB. She should not become pregnant until periodic check-ups and after one year with negative BHCG levels \nC. Subsequent controls are not necessary if the evacuation of the trophoblastic tissue was complete \nD. Periodic check-ups are necessary since 40% of cases will develop gestational trophoblastic neoplasia\n",
+    "ground_truth": "B",
+    "prediction": "The patient has a molar pregnancy and she should undergo a hysterectomy. ",
+    "document": [
+        "ID: wiki20220301en032, Content: Prognosis More than 80% of hydatidiform moles are benign. The outcome after treatment is usually excellent. Close follow-up is essential to ensure that treatment has been successful. Highly effective means of contraception are recommended to avoid pregnancy for at least 6 to 12 months. Women who have had a prior partial or complete mole, have a slightly increased risk of a second hydatidiform mole in a subsequent pregnancy, meaning a future pregnancy will require an earlier ultrasound scan. In 10 to 15% of cases, hydatidiform moles may develop into invasive moles. This condition is named persistent trophoblastic disease (PTD). The moles may intrude so far into the uterine wall that hemorrhage or other complications develop. It is for this reason that a post-operative full abdominal and chest X-ray will often be requested."
+    ],
+    "response": {
+        "content": " <final_result>The patient has a molar pregnancy and she should undergo a hysterectomy. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

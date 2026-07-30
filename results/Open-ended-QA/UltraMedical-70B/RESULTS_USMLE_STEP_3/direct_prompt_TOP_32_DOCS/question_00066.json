@@ -1,0 +1,24 @@
+{
+    "background": "A 41-year-old woman is brought to the emergency department by her husband because of nausea and dizziness that began suddenly 4 hours ago. She says she feels like the room is spinning. She has not vomited. She recalls receiving a blow to the left side of her neck 1 week ago when her dog jumped on her, but she has had no ill effects from that incident. Medical history is unremarkable. She takes no medications. Vital signs are normal. Physical examination shows mild ptosis of the left eyelid. The right pupil measures 4 mm in diameter and the left pupil measures 2 mm in diameter. Both pupils are reactive to light. Ocular motility is full. Nystagmus is present in both eyes on left lateral gaze. Left corneal reflex is diminished. Sensation to pinprick and cold is reduced over the left side of the face, right side of the chest, abdomen, and right upper and lower extremities. Which of the following pathophysiologic processes most accurately explains this patient's left-sided ptosis and decreased pupil size?",
+    "option": "\nA. Parasympathetic overactivity \nB. Parasympathetic underactivity \nC. Postsynaptic neuromuscular junction defect \nD. Presynaptic neuromuscular junction defect \nE. Sympathetic overactivity \nF. Sympathetic underactivity\n",
+    "ground_truth": "F",
+    "prediction": "\\nDisruption of sympathetic innervation to the eye\\n",
+    "document": [
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913472, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1812367, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900589, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1509361, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC6060279, Content: On evaluation in the clinic, the temperature was 36.3°C, the blood pressure 139/81 mm Hg, the pulse 98 beats per minute, the respiratory rate 20 breaths per minute, and the oxygen saturation 98% while the patient was breathing ambient air. The weight was 124.3 kg. Purple ecchymoses were present on the left side of the face and left flank, and brown ecchymoses were present around the right eye. Two lower front teeth were absent (Fig. 1A). The first and second heart sounds were normal, without murmurs. The breath sounds were normal bilaterally, without wheezing or rhonchi. Bowel sounds were present, and the abdomen was soft, nondistended, and nontender on palpation. The edge of the liver was not palpable, and the spleen was not enlarged. Motor strength was 3 out of 5 bilaterally on hip flexion and 4 out of 5 bilaterally on hip extension; the patient could not rise from a seated position, even when he used his arms for assistance. The remainder of the motor examination was normal.",
+        "ID: NEJMcps1812367, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>\nDisruption of sympathetic innervation to the eye\n</final_result>\n\nThe patient's symptoms of ptosis (drooping of the eyelid) and miosis (constricted pupil) on the left side, along with the history of a recent neck injury, suggest a disruption of the sympathetic innervation to the eye, which is consistent with Horner's syndrome. Horner's syndrome is characterized by the triad of ptosis, miosis, and anhidrosis (lack of sweating), although the latter is not mentioned in the patient's presentation. The sympathetic pathway to the eye originates in the hypothalamus, descends through the brainstem and cervical spinal cord, and then ascends to the eye via the carotid plexus. A blow to the neck could have disrupted this pathway, leading to the observed symptoms. The presence of nystagmus and sensory deficits may indicate additional neurological involvement, but the question specifically asks about the pathophysiology of the ptosis and decreased pupil size, which is best explained by a disruption of sympathetic innervation.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

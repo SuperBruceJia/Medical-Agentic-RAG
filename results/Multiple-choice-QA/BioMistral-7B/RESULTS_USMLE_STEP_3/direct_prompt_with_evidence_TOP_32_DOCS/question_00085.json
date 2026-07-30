@@ -1,0 +1,17 @@
+{
+    "background": "A 29-year-old woman, gravida 3, para 3, comes to the office because of a 1-year history of recurrent low back pain. Rest and analgesics typically resolve the pain within 2 weeks. However, the pain recurs every 2 to 3 months. Medical history is remarkable for gestational diabetes during her pregnancies. She takes no medications except for an oral contraceptive. She walks 3 miles daily for exercise and works as a sales representative for a computer software company. She is 165 cm (5 ft 5 in) tall and weighs 100 kg (220 lb); BMI is 37 kg/m². Vital signs are normal, and physical examination discloses no abnormalities. Which of the following is the most appropriate next step?",
+    "option": "\nA. Administer an epidural injection of methylprednisolone \nB. Order MRI of the lumbosacral spine \nC. Order x-rays of the lumbosacral spine \nD. Recommend beginning a weight loss program \nE. Recommend decreasing physical activity\n",
+    "ground_truth": "D",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcpc1810387, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>B. Order MRI of the lumbosacral spine</final_result>The patient's history of recurrent low back pain and the physical examination findings suggest a possible lumbar disc herniation. The MRI of the lumbosacral spine will help to confirm the diagnosis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

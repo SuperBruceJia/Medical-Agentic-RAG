@@ -1,0 +1,17 @@
+{
+    "background": "An unidentified surgical specimen is received for histopathologic analysis. A portion of the specimen is cut and stained with hematoxylin and eosin. The remainder is analyzed and is found to contains type II collagen and chondroitin sulfate. Which of the following structures is most likely the origin of this surgical specimen?",
+    "option": "\nA. Blood vessel \nB. Pinna \nC. Lens \nD. Larynx\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: NEJMcpc1900421, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> The larynx is the most likely origin of the surgical specimen.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

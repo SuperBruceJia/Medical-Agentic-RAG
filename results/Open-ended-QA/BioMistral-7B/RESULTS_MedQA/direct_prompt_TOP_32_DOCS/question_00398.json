@@ -1,0 +1,17 @@
+{
+    "background": "A 65-year-old male presents to the emergency department from his home complaining of dyspnea. He is alert and oriented. The following arterial blood gas readings are drawn: pH: 7.33 (Normal: 7.35-7.45), pCO2: 70 mmHg (Normal: 35-45 mmHg), HCO3 33 (Normal: 21-26 mEq/L) Which of the following is most likely to have produced this patient\u2019s condition?",
+    "option": "\nA. Panic attack \nB. Mechanical ventilation \nC. Pulmonary embolus \nD. Chronic obstructive bronchitis\n",
+    "ground_truth": "D",
+    "prediction": "Metabolic acidosis is most likely to have produced the patient\u2019s condition",
+    "document": [
+        "ID: NCT02531542, Content: : systolic arterial pressure \\<90mmHg; or reduction \\>40mmHg or \\>30% of usual arterial pressure; or Mean Arterial Pressure \\<65mmHG. * Acute respiratory distress ie : Respiratory rate \\>30cpm, use of accessory respiratory muscles, SpO2 \\<90% when O2 therapy is required, impaired consciousness, * Presence of acute coronary syndrome on the ECG * Other obvious etiological diagnosis (pneumothorax, clinical and radiological manifestations of pneumonia) * Cardiological or respiratory medicine therapies initiated before the READ approach could be put in place (at patient's home, pre-hospital and/or in the emergency department) i.e."
+    ],
+    "response": {
+        "content": " <final_result>Metabolic acidosis is most likely to have produced the patient\u2019s condition</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

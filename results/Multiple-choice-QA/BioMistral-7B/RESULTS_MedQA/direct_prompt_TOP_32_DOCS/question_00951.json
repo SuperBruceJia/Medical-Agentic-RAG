@@ -1,0 +1,17 @@
+{
+    "background": "A 22-year-old woman comes to the physician for a routine health examination. She feels well but asks for advice about smoking cessation. She has smoked one pack of cigarettes daily for 7 years. She has tried to quit several times without success. During the previous attempts, she has been extremely nervous and also gained weight. She has also tried nicotine lozenges but stopped taking them because of severe headaches and insomnia. She has bulimia nervosa. She takes no medications. She is 168 cm (5 ft 6 in) tall and weighs 68 kg (150 lb); BMI is 24 kg/m2. Physical and neurologic examinations show no other abnormalities. Which of the following is the most appropriate next step in management?",
+    "option": "\nA. Diazepam \nB. Nicotine patch \nC. Varenicline \nD. Motivational interviewing\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: PMC2959114, Content: A 57-year-old man with a 60-pack-year history visits his primary care provider because he wants to quit smoking. He has a history of stable coronary artery disease, peripheral vascular disease, and hypertension. He also has severe obstructive lung disease (forced expiratory volume in 1 second, 39% of the predicted value) with a progressive increase in dyspnea. He has quit smoking and has had numerous relapses; the longest duration of abstinence from smoking was 7 months. Each relapse involved casual smoking to \u201ctest himself.\u201d During previous attempts to quit, he has used a nicotine patch, a nicotine inhaler, and sustained-release bupropion. He feels motivated to quit smoking because he recently heard about a new medication to aid in quitting, and he wants to improve his health. The patient and his physician discuss the therapeutic options and agree that varenicline (Chantix) may be an option."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> Motivational interviewing is the most appropriate next step in management.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

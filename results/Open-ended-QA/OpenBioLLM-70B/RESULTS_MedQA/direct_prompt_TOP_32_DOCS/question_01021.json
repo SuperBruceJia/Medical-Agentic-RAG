@@ -1,0 +1,12 @@
+{
+    "background": "Two hours following an elective cholecystectomy, a 43-year-old woman has fever and chills. The patient received cephalexin for antibiotic prophylaxis and one unit of packed red blood cells during the procedure. She underwent a hysterectomy 9 years ago for leiomyomata uteri. She has a 5-year history of hypertension treated with lisinopril. Her temperature is 39.5°C (102.3°F), pulse is 90/min, respirations are 18/min, and blood pressure is 125/90 mm Hg. Examination shows a mildly tender abdominal wound without erythema. The lungs are clear to auscultation. Cardiac examination shows no abnormalities. She had a Foley catheter and peripheral line access placed at the time of the procedure. Which of the following is the most likely cause of this patient's symptoms?",
+    "option": "\nA. Adverse effect of medication \nB. Malignant hyperthermia \nC. Urinary tract infection \nD. Transfusion reaction\n",
+    "ground_truth": "D",
+    "prediction": "The most likely cause of this patient's symptoms is a transfusion reaction.",
+    "document": [
+        "ID: NEJMcpc1501306, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1609308, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802829, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': \"<final_result>The most likely cause of this patient's symptoms is a transfusion reaction.</final_result> This is supported by the patient's symptoms of fever and chills occurring shortly after receiving a unit of packed red blood cells during the procedure. The absence of erythema or tenderness at the surgical site makes wound infection less likely. Additionally, the patient's stable vital signs and clear lung examination make atelectasis less probable. Transfusion reactions can cause symptoms such as fever, chills, and occasionally hypotension, which align with the patient's presentation.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

@@ -1,0 +1,17 @@
+{
+    "background": "An 87-year-old woman, gravida 6, para 6, is brought to the emergency department because of a 24-hour history of severe abdominal pain and an inability to void. She notes that for the past 2 months, she has had difficulty emptying her bladder, especially at the end of the day. Twenty years ago, she underwent mastectomy for breast cancer; she has been cancer-free since then. She has a 10-year history of osteoporosis. All of her children were delivered vaginally without complications. Her only medication is alendronate. Examination shows the cervix protruding 7.5 cm from the vagina. After the cervix is replaced into the vagina, a urinary catheter drains 700 mL of urine. Urinalysis shows no abnormalities. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Overactive bladder \nB. Overflow incontinence \nC. Stress incontinence \nD. Urinary retention \nE. Urinary tract infection\n",
+    "ground_truth": "D",
+    "prediction": "Cervical cancer",
+    "document": [
+        "ID: PMC10689383, Content: A woman in her 50s presented to the emergency department with acute urinary retention and paresis of the right inferior limb. In the last 3 days, she referred to an increased abdominal perimeter, anorexia and nausea. She had a previous episode of urinary retention, for 12 hours, 2 weeks earlier, solved spontaneously with micturition in dorsal decubitus followed by polyuria and pollakiuria on subsequent days. Since then, she mentioned voiding symptoms and that she had not been able to empty her bladder completely in a sitting position, but only in dorsal decubitus, requiring the use of diapers. At the emergency department, she was in anuria for 3 hours. A foley catheter was placed, and 1.5 litres of urine was drained, with no macroscopic findings. Her medical and surgical history was notable for regular menses and no previous deliveries. On neurological examination, a decrease in the right lower limb strength was observed."
+    ],
+    "response": {
+        "content": " <final_result>Cervical cancer</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

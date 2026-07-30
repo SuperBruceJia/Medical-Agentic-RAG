@@ -1,0 +1,17 @@
+{
+    "background": "A 73-year-old woman is brought to the physician by her daughter for evaluation of impaired memory and word-finding difficulties for 2 years. She was recently asked to step down from her position as volunteer accountant for a local charity organization because she was no longer able to coordinate her tasks. She reports that she has become unable to taste or smell her food. Two years later, the patient dies. At autopsy, examination of the brain shows generalized cortical atrophy. A photomicrograph of a section of the brain is shown. The inclusions indicated by the arrows are predominantly composed of which of the following substances?",
+    "option": "\nA. Alpha-synuclein \nB. Amyloid-\u03b2 \nC. Hyperphosphorylated tau \nD. Prion protein\n",
+    "ground_truth": "C",
+    "prediction": "A",
+    "document": [
+        "ID: GeneReviews, Content: The numbers of plaques and tangles must exceed those found in age-matched controls without dementia. Guidelines for the quantitative assessment of these changes exist. Aggregation of alpha-synuclein in the form of Lewy bodies may also be found in neurons in the amygdala; frequently there is accumulation of TDP-43 protein [,]. The clinical diagnosis of AD, based on clinical signs of slowly progressive dementia and neuroimaging findings of gross cerebral cortical atrophy, is correct approximately 80%-90% of the time. Greater precision can be obtained by use of more sophisticated studies such as amyloid PET imaging, CSF concentrations of amyloid and tau, and (in the near future) tau PET imaging and plasma concentration of \u03b2 amyloid [ ,]. including depression, chronic drug intoxication, chronic CNS infection, thyroid disease, vitamin deficiencies (especially B and thiamine), CNS angiitis, and normal-pressure hydrocephalus."
+    ],
+    "response": {
+        "content": " <final_result>A. Alpha-synuclein</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

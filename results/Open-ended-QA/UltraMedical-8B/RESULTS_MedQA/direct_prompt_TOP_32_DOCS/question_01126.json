@@ -1,0 +1,19 @@
+{
+    "background": "A 34-year-old woman is brought to the emergency department following a high-speed motor vehicle collision in which she was the restrained driver. On arrival, she has a cervical collar in place and is unresponsive. Her temperature is 36.7°C (98°F), pulse is 70/min, and blood pressure is 131/76 mm Hg. Her pupils are dilated and not reactive to light. She is unresponsive to noxious stimuli. She is intubated, and mechanical ventilation is begun. Serum concentrations of electrolytes, urea nitrogen, and creatinine are within the reference range. Toxicology screening is negative. A CT scan of the head without contrast shows a massive intracranial bleed and a cervical spine injury at the level of C3. Which of the following is the most appropriate next step in diagnosing brain death?",
+    "option": "\nA. Electroencephalography \nB. Magnetic resonance angiography \nC. Deep tendon reflex testing \nD. Corneal reflex test\n",
+    "ground_truth": "D",
+    "prediction": " Neuroimaging with diffusion-weighted MRI (DWI) ",
+    "document": [
+        "ID: NEJMcpc1909619, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1509361, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1509361, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Neuroimaging with diffusion-weighted MRI (DWI) </final_result>\n\nThe patient described has suffered a traumatic brain injury with a massive intracranial bleed and is unresponsive to noxious stimuli, with dilated pupils not reactive to light. Given the clinical context and the CT findings, the diagnosis of brain death is being considered. However, brain death diagnosis requires that there is no intracranial blood flow to rule out confounding factors that could mimic brain death.\n\nNeuroimaging with diffusion-weighted MRI (DWI) is particularly useful in this context because it can detect very small amounts of intracranial blood flow. If there is no evidence of blood flow on DWI, it supports the diagnosis of brain death, assuming other criteria are met (such as the absence of sedative drugs, hypothermia, and other confounding factors).\n\nThe American Academy of Neurology guidelines for the determination of brain death recommend that neuroimaging be performed to exclude confounding factors, such as intracranial blood flow, that could mimic brain death. In this case, the massive intracranial bleed seen on CT would typically preclude the diagnosis of brain death; however, if the CT scan did not clearly demonstrate ongoing intracranial blood flow, and the patient's clinical condition is consistent with brain death, then a DWI could be performed to confirm the absence of blood flow.\n\nIt is important to note that the diagnosis of brain death is complex and requires adherence to specific clinical criteria, which include the absence of all brainstem reflexes, unresponsiveness, and apnea. The patient's clinical presentation and history are critical to determining whether brain death criteria are met. The neuroimaging step is just one component of the overall assessment.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

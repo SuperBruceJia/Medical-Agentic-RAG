@@ -1,0 +1,17 @@
+{
+    "background": "A 34-year-old woman presents to the plastic surgery office 3 months following a rhinoplasty procedure. The patient has been recovering well. However, she has noticed a small whistling noise when she respires through her nose, which you appreciate on physical exam. Which of the following is the most likely cause of this phenomenon?",
+    "option": "\nA. Post-operative swelling \nB. A septal hematoma causing a perforation \nC. A deviated septum that is now straight, resulting in altered nasal airflow \nD. Excessive columellar show resulting in increased nasal airflow\n",
+    "ground_truth": "B",
+    "prediction": "Mixed sinusoidal turbulence",
+    "document": [
+        "ID: wiki20220301en027, Content: The nasal tissues should mostly stabilize within 3-6 months post-surgery, although shifting is still possible for up to and over a year afterwards. Complications of septoplasty Nasal septum perforation due to the bilateral trauma of the mucoperichondrial flaps opposite each other. Septal hematoma and septal abscess. Adhesions and synachiae between septal mucosa and lateral nasal wall. Saddle nose due to over-resection of the dorsal wall of the septal cartilage. Dropped nasal tip due to resection of the caudal margin."
+    ],
+    "response": {
+        "content": " <final_result>Mixed sinusoidal turbulence</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

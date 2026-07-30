@@ -1,0 +1,19 @@
+{
+    "background": "A previously healthy 45-year-old woman who works as a park ranger comes to the physician because of a 1-week history of shortness of breath, even at rest. She has lived in the mountains at 10,000 feet above sea level for 2 years; the physician’s office is located at sea level. Her pulse is 85/min, respirations are 18/min, and blood pressure is 125/90 mm Hg. Physical examination while sitting upright shows jugular venous distention and 2+ pedal edema. During the past 2 years, which of the following has most likely decreased in this patient?",
+    "option": "\nA. Height of P waves in lead I of the patient's ECG \nB. Height of R waves in lead V₁ of the patient's ECG \nC. Hematocrit \nD. Pulmonary vascular resistance \nE. Right ventricular diastolic compliance \nF. Right ventricular wall thickness\n",
+    "ground_truth": "E",
+    "prediction": "Arterial oxygen saturation (SaO2) and arterial oxygen content (CaO2)",
+    "document": [
+        "ID: NEJMcpc2300906, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300906, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300894, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Arterial oxygen saturation (SaO2) and arterial oxygen content (CaO2)</final_result>\n\nExplanation:\nThe patient is experiencing symptoms consistent with high-altitude pulmonary edema (HAPE), which is a form of non-cardiogenic pulmonary edema that occurs in otherwise healthy individuals after rapid ascent to high altitude. The symptoms include shortness of breath, cough, and signs of fluid overload such as jugular venous distention and pedal edema. These symptoms are likely to be more pronounced when the patient descends to a lower altitude, such as the physician's office at sea level, due to the increased partial pressure of oxygen at lower altitudes, which can lead to a rapid decrease in pulmonary artery pressure and subsequent fluid redistribution.\n\nOver time, at high altitudes, the body adapts to the lower oxygen availability by increasing red blood cell mass, which can lead to an increase in hematocrit and hemoglobin levels, as well as an increase in the total pulmonary arterial pressure. However, when the patient descends to sea level, the arterial oxygen saturation (SaO2) and arterial oxygen content (CaO2) will likely decrease due to the sudden increase in oxygen availability and the body's inability to immediately adjust to the lower altitude. This can lead to a rapid increase in pulmonary artery pressure and subsequent fluid redistribution, manifesting as pulmonary edema and the symptoms described.\n\nIn contrast, other parameters such as heart rate, respiratory rate, and blood pressure might not show a significant change or might even normalize upon descent, as the body's compensatory mechanisms are triggered. However, the question specifically asks for the parameter that has most likely decreased in the patient, and given the context of high-altitude adaptation, the decrease in arterial oxygen saturation and content is the most plausible answer.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,51 @@
+{
+    "background": "A 34-year-old man comes to the physician with a 2-month history of difficulty concentrating at work. He is worried he may lose his job due to poor performance. He feels constantly tired but attributes his fatigue to waking up early most mornings and being unable to fall back asleep. His wife has noticed that he has been speaking more slowly than usual and his appetite has decreased. He used to enjoy dance classes with her but has not been as interested in this recently. He is a veteran who returned from a deployment to Afghanistan 2 years ago. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Major depressive disorder \nB. Adjustment disorder \nC. Acute stress disorder \nD. Post traumatic stress disorder\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: NEJMcpc1802833, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2004981, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802833, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: wiki20220301en512, Content: Adjustment disorder A lesser known but not uncommon diagnosis among military personnel, adjustment disorder (sometimes referred to as situational depression) is characterized by an individual's inability to adjust to external stressors, or major life events. Although presentation will vary, it may include a combination of depressive, anxious, or post-traumatic stress symptoms that do not meet the clinical threshold for those related named disorders. Adjustment disorder often abates once a person is able to adapt to new circumstances. Military members and first responders may potentially face significant life changes in their careers, including geographic relocations, exposure to very different cultural norms, and potentially the life changing impact of injury or illness and the inability to continue with their career.",
+        "ID: NEJMcpc1802833, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802833, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802833, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2004981, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 34-year-old man comes to the physician with a 2-month history of difficulty concentrating at work. He is worried he may lose his job due to poor performance. He feels constantly tired but attributes his fatigue to waking up early most mornings and being unable to fall back asleep. His wife has noticed that he has been speaking more slowly than usual and his appetite has decreased. He used to enjoy dance classes with her but has not been as interested in this recently. He is a veteran who returned from a deployment to Afghanistan 2 years ago. Which of the following is the most likely diagnosis?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Major depressive disorder \nB. Adjustment disorder \nC. Acute stress disorder \nD. Post traumatic stress disorder\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-89fbe0429b334d2eb2affa028aba6197",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Major depressive disorder: The patient's symptoms of fatigue, difficulty concentrating, decreased appetite, and loss of interest in activities he once enjoyed (dance classes) align well with the diagnostic criteria for major depressive disorder (MDD). These symptoms have been present for over 2 months, which is longer than the 2-week minimum required for MDD.\\nB. Adjustment disorder: This diagnosis is typically made when a person develops emotional or behavioral symptoms in response to a stressful event. The symptoms usually occur within 3 months of the event and are out of proportion to what would be expected. The patient's symptoms have been ongoing for 2 months, but there is no clear precipitating event mentioned in the case.\\nC. Acute stress disorder: This is a time-limited condition that occurs immediately after a traumatic event and lasts for a maximum of 1 month. The patient's symptoms have been present for 2 months, which is longer than the duration for acute stress disorder.\\nD. Post traumatic stress disorder: PTSD can occur after exposure to a traumatic event, such as combat. The patient is a veteran who returned from a deployment 2 years ago, which could be a potential traumatic event. However, the symptoms described are more characteristic of depression rather than the re-experiencing, avoidance, and hyperarousal symptoms typical of PTSD.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the analysis, the most likely diagnosis is:\n\n<final_result>A. Major depressive disorder</final_result>\n\nThe patient's symptoms of fatigue, difficulty concentrating, decreased appetite, and loss of interest in activities he once enjoyed (dance classes) align well with the diagnostic criteria for major depressive disorder (MDD). These symptoms have been present for over 2 months, which is longer than the 2-week minimum required for MDD. While the patient is a veteran, the symptoms described are more characteristic of depression rather than the re-experiencing, avoidance, and hyperarousal symptoms typical of PTSD.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

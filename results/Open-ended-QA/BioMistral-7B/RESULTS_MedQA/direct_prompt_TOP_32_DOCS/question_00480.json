@@ -1,0 +1,17 @@
+{
+    "background": "A 17-year-old girl is brought to the pediatrician by her father for evaluation. He is concerned that she has not undergone puberty yet, while all of her classmates at school have. The patient herself feels well overall, with no specific complaints. Examination shows vital signs of T 98.9, HR 71, and BP 137/92. The physician notes undeveloped breasts and normal external and internal female genitalia in Tanner I stage of development. Her body mass index is within normal limits, she is in the 40th percentile for height, and she is agreeable and pleasant during the interview. Which of the following additional findings is likely present in this patient?",
+    "option": "\nA. Aromatase enzyme deficiency \nB. Hypokalemia \nC. XY karyotype \nD. Hypercortisolism\n",
+    "ground_truth": "B",
+    "prediction": "The patient is likely suffering from isolated growth hormone deficiency (IGHD).",
+    "document": [
+        "ID: PMC6119388, Content: Case presentation A 21-year-old woman presented at the endocrinology clinic complaining of short stature compared with her siblings and peers. She had a medical history of precocious puberty; her mother narrated that irregular menses started at the age of 3 years and only become regular when she was 9 years. Patients\u2019 breasts were also reported to develop since early childhood however galactorrhoea was not observed. There was no history of bone fractures. The rest of patient and social history was not significant. Physical examination revealed a young woman with short stature: height: 1.37 m, weight: 37 kg, temperature: 36.7\u00b0C, pulse rate: 86 beats per minute, blood pressure: 115/68 mm Hg, caf\u00e9-au-lait skin spots were found on the middle line of the back (figure 1) and lower abdomen. Both breasts were well developed (Tarner V), with adequate pubic hair distribution (Tarner IV), normal external female genitalia and normal clitoris. Visual fields and hearing were normal."
+    ],
+    "response": {
+        "content": " <final_result>The patient is likely suffering from isolated growth hormone deficiency (IGHD).</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

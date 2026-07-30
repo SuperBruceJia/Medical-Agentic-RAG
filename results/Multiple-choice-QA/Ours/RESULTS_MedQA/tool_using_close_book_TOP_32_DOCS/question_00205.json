@@ -1,0 +1,51 @@
+{
+    "background": "A 34-year-old woman is assaulted and suffers a number of stab wounds to her abdomen. Bystanders call paramedics and she is subsequently taken to the nearest hospital. On arrival to the emergency department, her vitals are T: 36 deg C, HR: 110 bpm, BP: 100/60, RR: 12, SaO2: 99%. A FAST and abdominal CT are promptly obtained which are demonstrated in Figures A and B, respectively. Her chart demonstrates no other medical problems and vaccinations/boosters up to date. The patient is diagnosed with a Grade V splenic laceration and is immediately brought to the OR for emergent splenectomy. The splenectomy is successfully performed with removal of the damaged spleen (Figure C). Following the operation, the patient should receive which of the following vaccines: (I) H. influenzae (II) Tetanus (III) N. meningitidis (IV) S. pneumoniae (V) Hepatitis B",
+    "option": "\nA. I, II \nB. I, III, IV \nC. I, V \nD. III, IV\n",
+    "ground_truth": "B",
+    "prediction": "D",
+    "document": [
+        "ID: pubmed23n0960, Content: Unlike penetrating abdominal injuries where the decision to operate is relatively straight forward, those combat casualties that sustain blunt abdominal trauma offer more of a diagnostic and clinical challenge. For unstable patients with a positive focused abdominal sonography in trauma or diagnostic peritoneal lavage, exploratory laparotomy should be undertaken immediately. All grade IV-V splenic injuries should undergo splenectomy, patients undergoing attempted splenic salvage should be monitored in the Role 3 facility and embolization of such splenic injuries may be considered if available. Patients who fail non-operative management of the spleen require splenectomy at the Role 3 prior to aeromedical evacuation. Overwhelming post-splenectomy infection is a serious disease that can progress from a mild flu-like illness to fulminant sepsis in a short period of time. Although relatively rare, it has a high mortality rate with delayed or inadequate treatment. All splenectomized patients and those deemed to be functionally asplenic should be vaccinated within 14 days from splenectomy and prior to aeromedical evacuation.",
+        "ID: StatPearls, Content: These vaccines include pneumococcal, type B, and meningococcal series by day 14 or upon discharge. Follow-up vaccinations for meningococcal are needed at 2-month intervals. Prophylactic antibiotics are also recommended. Children should receive penicillin V (250 mg/d) for at least 2 years, with life-long antibiotic therapy recommended for high-risk patients. Delayed spleen rupture can occur following minor trauma; patients should be informed of when to return, such as if experiencing left-sided abdominal pain. Spleen removal predisposes individuals to infection and is linked with a lifelong risk of sepsis. This risk arises from encapsulated organisms like ,and type B, with less common involvement of gram-negative organisms such as ,and . To prevent post-splenectomy infection, it is important to administer prophylactic antibiotics, provide immunization against encapsulated bacteria, and offer patient education. Yearly influenza immunization is also recommended.",
+        "ID: pubmed23n0631, Content: A 25-year-old man undergoing splenectomy at 3 years of age to treat idiopathic thrombocytopenic purpura but no history of Streptococcus pneumonia vaccination, and reporting high fever, nausea, and headache developed purpura, confusion, and hypotension the next day and was admitted. Detailed examination showed disseminated intravascular coagulation and multiple-organ dysfunction. Chest X-ray and computed tomography (CT) showed pneumonia and pleural effusion. Blood culture was positive for S. pneumoniae. Gram staining of sputa yielded numerous white blood cells and gram-negative rods, and sputa culture was positive for Pasteurella multocida and Haemophilus influenzae. The medical history and presence of these organisms yielded a diagnosis of overwhelming postsplenectomy infection (OPSI), and the patient responded to treatment with a combination of benzylpenicillin, cefotaxime, and meropenem. This case suggests that patients with a history of splenectomy may benefit from vaccination for S. pneumoniae and adequate education on OPSI.",
+        "ID: StatPearls, Content: Delayed splenic rupture, though rare, may manifest up to 10 days post-injury, often associated with subtle low-grade spleen injuries that may not have been detected in imaging studies. Post-splenectomy infection risk is highest within the first 2 years after splenectomy, but it can occur at any time Splenic infarction is the devascularization of more than 25% of the spleen, which may occur in up to 20% of patients after embolization. The loss of splenic tissue diminishes immune activity, leading to impaired responses to bacteremia. The effects of splenectomy include: Post-splenectomy patients should receive vaccinations against encapsulated bacteria before hospital discharge. These vaccines include pneumococcal, type B, and meningococcal series by day 14 or upon discharge. Follow-up vaccinations for meningococcal are needed at 2-month intervals.",
+        "ID: NEJMcpc2211363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1610099, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027091, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100273, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 34-year-old woman is assaulted and suffers a number of stab wounds to her abdomen. Bystanders call paramedics and she is subsequently taken to the nearest hospital. On arrival to the emergency department, her vitals are T: 36 deg C, HR: 110 bpm, BP: 100/60, RR: 12, SaO2: 99%. A FAST and abdominal CT are promptly obtained which are demonstrated in Figures A and B, respectively. Her chart demonstrates no other medical problems and vaccinations/boosters up to date. The patient is diagnosed with a Grade V splenic laceration and is immediately brought to the OR for emergent splenectomy. The splenectomy is successfully performed with removal of the damaged spleen (Figure C). Following the operation, the patient should receive which of the following vaccines: (I) H. influenzae (II) Tetanus (III) N. meningitidis (IV) S. pneumoniae (V) Hepatitis B\n</background>\n\nThe available answer options are:\n<option>\n\nA. I, II \nB. I, III, IV \nC. I, V \nD. III, IV\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-fe74fad9135b4581ae33d1bd2cad1bc8",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. I, II: H. influenzae and Tetanus - While Tetanus is important, H. influenzae is not the most critical post-splenectomy vaccine.\\\\nB. I, III, IV: H. influenzae, N. meningitidis, and S. pneumoniae - This option includes the key vaccines needed post-splenectomy to prevent encapsulated bacterial infections.\\\\nC. I, V: H. influenzae and Hepatitis B - Hepatitis B is important but not as critical as the vaccines against encapsulated bacteria post-splenectomy.\\\\nD. III, IV: N. meningitidis and S. pneumoniae - This option includes the key vaccines needed post-splenectomy to prevent encapsulated bacterial infections, but it lacks H. influenzae.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the comparisons, the best choice is option D, which includes N. meningitidis and S. pneumoniae. These vaccines are essential post-splenectomy to prevent infections from encapsulated bacteria, which are a significant risk following splenectomy. While H. influenzae is also important, the combination of N. meningitidis and S. pneumoniae is more critical for immediate post-splenectomy prophylaxis.\n\n<final_result>D</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "background": "A 50-year-old man presents to his primary care doctor following an inguinal hernia repair. The patient reports no pain in his lower abdomen or groin, no constipation, and states that he enjoys his usual diet. He denies any use of alcohol, tobacco, or illicit drugs. He has returned to work as a cruise ship attendant. Preoperative workup included chest radiography which demonstrated an opacification in his right middle lobe. The patient agrees to undergo computed tomography (CT) of his chest without contrast for further evaluation. The radiologist reports an 8 mm nodule in the patient's peripheral right middle lobe that has regular margins and appears calcified. One year later, the patient obtains another chest CT without contrast that reports the nodule size as 10 mm with similar characteristics. What is the most appropriate next step in management?",
+    "option": "\nA. CT chest without contrast in 24 months \nB. Positive emission tomography (PET) of chest now \nC. Right middle lobectomy now \nD. Bronchoscopy-guided biopsy now\n",
+    "ground_truth": "B",
+    "prediction": "Watchful waiting with repeat imaging in 2-3 years",
+    "document": [
+        "ID: NEJMcpc1610100, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201234, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1509455, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802831, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211354, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616023, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1610100, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616023, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Watchful waiting with repeat imaging in 2-3 years</final_result>\n\nThe patient's nodule has increased in size from 8 mm to 10 mm over a period of one year, which suggests potential growth. However, the nodule's characteristics, such as its regular margins and calcification, are more indicative of a benign lesion. The slow growth rate and benign appearance suggest a low likelihood of malignancy. According to the Fleischner Society guidelines, a 10 mm nodule with low suspicion of malignancy can be managed with watchful waiting and repeat imaging in 2-3 years to monitor for any further growth or changes. This approach balances the risk of missing a potential malignancy with the risks and costs associated with more aggressive diagnostic workup, such as biopsy or surgical excision.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

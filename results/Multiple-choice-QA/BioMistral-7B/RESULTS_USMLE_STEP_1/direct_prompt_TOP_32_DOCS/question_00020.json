@@ -1,0 +1,17 @@
+{
+    "background": "A healthy 30-year-old woman participates in a study of the relationship between cardiovascular function and posture. Placed in a room with a comfortable temperature (72\u00b0F) and humidity (40%), she moves from a standing to a supine position. Which of the following sets of changes is most likely in the reflex control of this woman's cardiovascular system?",
+    "option": "\nA. Carotid Sinus Baroreceptor Activity, Atrial Stretch Receptor Activity, and Vagal Efferent Activity to the Heart increase \nB. Carotid Sinus Baroreceptor Activity and Atrial Stretch Receptor Activity increase, while Vagal Efferent Activity to the Heart decrease \nC. Carotid Sinus Baroreceptor Activity and Vagal Efferent Activity to the Heart increase, while Atrial Stretch Receptor Activity decrease \nD. Carotid Sinus Baroreceptor Activity increase, while Atrial Stretch Receptor Activity and Vagal Efferent Activity to the Heart decrease \nE. Carotid Sinus Baroreceptor Activity decrease, while Atrial Stretch Receptor Activity and Vagal Efferent Activity to the Heart increase \nF. Carotid Sinus Baroreceptor Activity and Vagal Efferent Activity to the Heart decrease, while Atrial Stretch Receptor Activity increase \nG. Carotid Sinus Baroreceptor Activity and Atrial Stretch Receptor Activity decrease, while Vagal Efferent Activity to the Heart increase \nH. Carotid Sinus Baroreceptor Activity, Atrial Stretch Receptor Activity, and Vagal Efferent Activity to the Heart decrease\n",
+    "ground_truth": "A",
+    "prediction": "G",
+    "document": [
+        "ID: StatPearls, Content: Standing from the supine position leads to pooling of 500 to 1000 ml of blood in lower extremities and splanchnic circulation, which results in decreased venous return and a resultant decrease in cardiac output and blood pressure. The reduction in blood pressure leads to a decline in the stretching of the carotid sinus baroreceptor. This reflexly increases sympathetic outflow and decreases a parasympathetic outflow. Thus it increases the heart rate and blood pressure (due to vasoconstriction of systemic vessels). Therefore, changing the posture from supine to standing results in only a small fall in systolic and diastolic blood pressure (5 to 10 mmHg) and an increase in heart rate (10 to 25 bpm). Thus the failure of the baroreceptor reflex leads to a fall in blood pressure (more than 10 mmHg) with the assumption of upright posture, which is known as orthostatic hypotension."
+    ],
+    "response": {
+        "content": " <final_result>G</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

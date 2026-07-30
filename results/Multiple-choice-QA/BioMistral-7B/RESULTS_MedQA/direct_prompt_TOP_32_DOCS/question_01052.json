@@ -1,0 +1,17 @@
+{
+    "background": "A 7-day-old infant boy presents to an emergency department due to poor feeding. His parents are recent immigrants to the United States. He was born in a traditional home birth and has never seen a medical provider. Mom had no prenatal care, has no medical issues, and is unvaccinated. The baby had been breastfeeding well until 24 hours ago when mom noticed he started having trouble latching. In the last 12 hours, he has completely refused to feed. He has had a decreased number of wet diapers and has stooled twice in the last 24 hours. His temperature is 98.6\u00b0F (37.0\u00b0C), pulse is 180/min, respirations are 52/min, and blood pressure is 70/50 mmHg. On exam, the infant has increased tone, a clenched jaw, no head lag, and clenched hands. Initial screening bloodwork is normal. What is the most likely organism causing this infant's presentation?",
+    "option": "\nA. Clostridium botulinum \nB. Clostridium tetani \nC. Group B streptococcus \nD. Listeria monocytogenes\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: pubmed23n0851, Content: A 34-day-old previously healthy boy born full term presented to the emergency department with fever at home (38.1\u00b0C), fussiness, and decreased oral intake for 1 day. He was difficult to console at home. He had decreased oral intake without emesis, diarrhea, or a change in urine output. He did not have rhinorrhea, cough, or increased work of breathing noted by parents. He lived at home with his parents and 13-year-old brother, did not attend day care, and had no sick contacts. On examination, he was fussy but consolable. He was febrile to 39.3\u00b0C, tachycardic (180 beats per minute), and tachypneic (64 breaths per minute), with mottling and a capillary refill of 3 seconds. The remainder of his examination was normal, without an infectious focus for his fever. A complete blood cell count with differential revealed leukocytosis. A basic metabolic panel was normal. A catheter urinalysis was normal. Cerebrospinal fluid examination yielded pleocytosis, low glucose, and elevated protein. Blood cultures were persistently positive with methicillin-sensitive Staphylococcus aureus, but cerebrospinal fluid cultures remained negative. We present his case, management, and ultimate diagnosis."
+    ],
+    "response": {
+        "content": " <final_result>B. Clostridium tetani</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

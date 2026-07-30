@@ -1,0 +1,17 @@
+{
+    "background": "Indicate the clinical situation in relation to hepatitis B virus infection in a 5-year-old patient from Nigeria, with normal physical examination and the following serology for hepatitis B: HBsAg + / ANTI-HBs - / HbeAg - / ANTI-HBe + / ANTI-HBc IgM - / ANTI-HBc IgG + / DNA HBV +:",
+    "option": "\nA. Acute infection \nB. Chronic infection \nC. Vaccinated patient \nD. Asymptomatic carrier\n",
+    "ground_truth": "D",
+    "prediction": "B",
+    "document": [
+        "ID: StatPearls, Content: Once the IgM anti-HBc disappears within a few weeks, IgG anti-HBc, which usually remains present for life, is detected. Total assay for antibody to hepatitis B core antigen (anti-HBc) can detect both IgM and IgG antibodies and indicates that the patient has a history of infection with HBV at some time in the past, as it remains positive both in patients who clear the virus and those who have a persistent infection. Hepatitis B e antigen (HBeAg) is also present early in the infection and indicates that the virus is replicating. After the viral replication diminishes, HBeAg becomes undetectable, and antibodies to HBeAg (anti-HBe) appear and can persist in the blood indefinitely (see Interpretation of Hepatitis B Screening Results). Patients with chronic HBV infection will have a positive HBsAg. These patients may be inactive carriers of HBV or may have active chronic hepatitis. All patients with chronic HBV infection have the presence of anti-HBc."
+    ],
+    "response": {
+        "content": " <final_result>B. Chronic infection</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,51 @@
+{
+    "background": "A 35-year-old female is brought to the emergency department after being found unconscious. The patient is found to have a blood glucose level of 35 mg/dL. Hgb A1c was found to be 5.1%. C-peptide level was found to be decreased. The patient returned to her baseline after glucose replacement. She states that she has never had an episode like this before. She has no significant past medical history but reports a family history of diabetes in her mother. She states that she has been undergoing a difficult divorce over the past few months. What is the likely cause of this patient's condition?",
+    "option": "\nA. Insulinoma \nB. Factitious disorder \nC. Hypothyroidism \nD. Somatization disorder\n",
+    "ground_truth": "B",
+    "prediction": "A",
+    "document": [
+        "ID: NEJMcpc1802828, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802828, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC9330285, Content: Investigations Four years prior to her current admission, she presented with transient right arm weakness with a point-of-care (POC) glucose of 20 mg/dL. She had resolution of her symptoms with intravenous dextrose. A CT scan of the head without contrast did not show acute changes. With a serum glucose of 3.2 mmol/L (58 mg/dL), an estimated glomerular filtration rate (eGFR) of 30 mL/min/1.73 m2 and a serum creatinine of 229.9 µmol/L (2.6 mg/dL, similar to her baseline value), she had an insulin level of 18.5 µU/mL and a C peptide of 1.89 ng/mL. The patient’s glucose level rose by less than 1.4 mmol/L (25 mg/dL) following intravenous glucagon administration. Her home medications were methadone 115 mg daily and amlodipine 5 mg daily. She denied alcohol intake or illicit drug use.",
+        "ID: NEJMcpc1802828, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115858, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802828, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: Endotext, Content: Notably, however, hypoglycemia unawareness is common. This is because repeated and prolonged hypoglycemia episodes can both decrease the counter regulatory hormonal response to hypoglycemia and induce unawareness of the autonomic and neuroglycopenic symptoms of hypoglycemia (90). Consequently, delays in establishing the diagnosis and initial misdiagnosis with neurologic and psychiatric disorders are not uncommon (91). Suppressed beta-hydroxybutyrate, free fatty acids, and IGF-BP1, with inappropriately elevated proinsulin, insulin, and c-peptide levels at the time of hypoglycemia are consistent with the diagnosis. However, these biochemical findings do not differentiate insulinoma from sulfonylurea ingestion or congenital hyperinsulinism.",
+        "ID: NEJMcpc2312729, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 35-year-old female is brought to the emergency department after being found unconscious. The patient is found to have a blood glucose level of 35 mg/dL. Hgb A1c was found to be 5.1%. C-peptide level was found to be decreased. The patient returned to her baseline after glucose replacement. She states that she has never had an episode like this before. She has no significant past medical history but reports a family history of diabetes in her mother. She states that she has been undergoing a difficult divorce over the past few months. What is the likely cause of this patient's condition?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Insulinoma \nB. Factitious disorder \nC. Hypothyroidism \nD. Somatization disorder\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-3708facffbae407087f5dec79fe15b22",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Insulinoma: This condition is characterized by a tumor of the pancreas that produces excessive amounts of insulin, leading to hypoglycemia. The patient's low blood glucose level and decreased C-peptide level could suggest this diagnosis. However, the absence of prior episodes and the patient's recent stressful life event (divorce) may make this less likely. B. Factitious disorder: This is a mental health condition where a person acts as if they have an illness by deliberately producing or feigning symptoms. The patient's history of a recent stressful life event and the sudden, unexplained episode of hypoglycemia could suggest this diagnosis, but there is no direct evidence of deliberate self-harm or manipulation. C. Hypothyroidism: This condition can cause a variety of symptoms, including fatigue and weight gain, but it is not typically associated with severe hypoglycemia. The patient's blood glucose level and C-peptide level do not support this diagnosis. D. Somatization disorder: This is a condition where a person has multiple physical complaints that cannot be fully explained by a medical condition. The patient's single episode of hypoglycemia does not fit the pattern of multiple, unexplained symptoms typical of somatization disorder.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the provided information and the analysis of each option:\n\n- **Insulinoma**: The patient's low blood glucose level and decreased C-peptide level are consistent with this diagnosis. However, the absence of prior episodes and the patient's recent stressful life event (divorce) may make this less likely.\n- **Factitious disorder**: The patient's history of a recent stressful life event and the sudden, unexplained episode of hypoglycemia could suggest this diagnosis, but there is no direct evidence of deliberate self-harm or manipulation.\n- **Hypothyroidism**: This condition is not typically associated with severe hypoglycemia, and the patient's blood glucose level and C-peptide level do not support this diagnosis.\n- **Somatization disorder**: The patient's single episode of hypoglycemia does not fit the pattern of multiple, unexplained symptoms typical of somatization disorder.\n\nGiven the patient's low blood glucose level, decreased C-peptide level, and the absence of prior episodes, the most likely cause of the patient's condition is an **Insulinoma**.\n\n<final_result>A. Insulinoma</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

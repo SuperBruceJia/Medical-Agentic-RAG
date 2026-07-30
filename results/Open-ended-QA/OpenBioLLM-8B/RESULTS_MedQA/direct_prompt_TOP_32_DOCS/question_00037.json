@@ -1,0 +1,19 @@
+{
+    "background": "A 3-month-old boy presents to his pediatrician with persistent diarrhea, oral candidiasis, and signs and symptoms suggestive of respiratory syncytial virus (RSV) pneumonia. His weight is in the 10th percentile. He is being evaluated for an immunodeficiency disease. Laboratory results for the HIV are negative by PCR. Which of the following is the most likely cause of these findings in this patient?",
+    "option": "\nA. Defective T cell function \nB. Grossly reduced levels of B cells \nC. Defective isotype switching \nD. Selective IgA deficiency\n",
+    "ground_truth": "A",
+    "prediction": "{'content': 'The most likely cause of these findings in the patient is a genetic immunodeficiency disorder.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: GeneReviews, Content: CMV = cytomegalovirus; SIADH = syndrome of inappropriate antidiuretic hormone secretion; TREC = T cell receptor excision circle is characterized by severe hypogammaglobulinemia, clinical evidence of T-cell immunodeficiency with normal numbers of circulating T and B cells, absent lymph node germinal centers, and absent tissue plasma cells [ ,]. Bacterial and opportunistic infections including pneumonitis (PJP), mucocutaneous candidiasis, and enteroviral or cytomegalovirus infections occur. Presentation to medical care at about age two to six months is typically acute, with respiratory symptoms (often from PJP) and abdominal distention, followed by rapid clinical deterioration. There is, however, often a preexisting history of feeding difficulties and diarrhea, with associated weight loss and poor growth in the previous month(s).",
+        "ID: StatPearls, Content: Patients with this disorder usually have a normal T-cell mediated immunity to microorganisms other than Candida. This disorder is characterized by bacterial infections, including pneumonia, meningitis, otitis, among others that start in early childhood. The failure to interact with CD40 results in an inability of the B cell to switch from the production of IgM to the other classes of antibodies. Other problems are due to defective genes encoding ZAP-70, Janus kinase 3, and the genes involved in the DNA recombination of immune cells receptors: RAG1 and RAG2. Clinically characterized by a variety of infections, including those caused by opportunistic pathogens. This syndrome is associated with normal T-cell numbers with reduced functions, which get progressively worse.",
+        "ID: GeneReviews, Content: Respiratory failure is a common cause of death in these individuals. A reduced selective polysaccharide antibody response can also occur, mostly in individuals with deficiencies of both IgA and IgG2 [,]. Thymic hypoplasia causes T-cell deficiency. The most common deficiency in cellular immunity is lymphopenia with reduced numbers of CD4 and CD8 cells [,]. Despite the known immunodeficiencies in individuals with classic A-T, severe infections (bacterial, viral, and opportunistic) are uncommon. In contrast, mild sinopulmonary infections occur quite frequently and may aggravate pulmonary disease. These recurrent upper respiratory tract infections occur at all ages, unlike lower respiratory infections, which are more common in older individuals."
+    ],
+    "response": {
+        "content": "The most likely cause of these findings in the patient is a genetic immunodeficiency disorder.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

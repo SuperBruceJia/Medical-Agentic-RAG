@@ -1,0 +1,19 @@
+{
+    "background": "A 10-year-old boy is brought to his pediatrician after discovering a painless mass in the left testicle. Results from tumor markers and a biopsy are as follows:\nAFP 350 ng/mL (normal value < 10 ng/mL)\nhCG 0.4 IU/L (normal value < 0.5 IU/L)\nBiopsy: Presence of glomeruli-like structures with a central capillary within a mesodermal core, lined by flattened layers of germ cells.\nWhat is the most likely diagnosis in this patient?",
+    "option": "\nA. Classic seminoma \nB. Choriocarcinoma \nC. Teratoma \nD. Yolk sac tumor\n",
+    "ground_truth": "D",
+    "prediction": "Yolk sac tumor",
+    "document": [
+        "ID: StatPearls, Content: Patients with high levels of β-hCG should undergo cross-sectional CT imaging of the brain to identify possible metastatic lesions. Post-orchiectomy levels of serum tumor markers are necessary to help check the response to initial treatment and surveillance. Higher LDH levels can suggest a greater tumor burden. AFP and β-hCG evaluations are seen in many germ cell tumors. β-hCG is produced by the syncytiotrophoblast component within germ cell tumors and is most closely associated with seminomas, although it can present in both seminomatous and non-seminomatous malignancies. β-hCG is commonly expressed by the syncytiotrophoblasts found in choriocarcinoma and approximately 15% of seminomas. Yolk sac tumors, embryonal cell carcinomas, and some teratomas secrete alpha-fetoprotein (AFP).",
+        "ID: StatPearls, Content: Treatment often requires surgery. Pure yolk sac tumors (sometimes called endodermal sinus tumors) constitute a very small percentage of adult primary testicular and retroperitoneal germ cell tumors. They are most commonly found in mediastinal locations and the pediatric age group. They are the most common testicular malignancy in male children 3 years of age and younger, comprising about 30% of all testicular cancers in this age group. The median age at diagnosis is 18 months. Yolk sac tumors typically grow in a glandular, papillary, or micro-cystic pattern and often make alpha-fetoprotein. Children usually have pure yolk sac tumors, while in adults, it is found as part of a mixed germ cell malignancy. Most yolk sac tumors, up to 75%, will demonstrate Schiller-Duvall bodies which resemble glomeruli with a fibro-vascular core.",
+        "ID: NEJMcpc1610100, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Yolk sac tumor</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

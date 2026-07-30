@@ -1,0 +1,19 @@
+{
+    "background": "A 22-year-old woman from a rural area who recently discovered she was pregnant is referred for a cardiology consultation due to cyanosis, dyspnea, and a cardiac murmur revealed at the initial prenatal visit. She is gravida 1, para 0 with an estimated gestational age of 19 weeks. She says that the murmur was found in her childhood, and the doctor at that time placed her under observation only. However, she has been lost to follow-up and has not had proper follow up in years. Currently, she complains of dizziness and occasional dyspnea on exertion which has gradually increased during her pregnancy. Prior to her pregnancy, she did not have any symptoms. The vital signs are as follows: blood pressure 125/60 mm Hg, heart rate 81/min, respiratory rate 13/min, and temperature 36.7°C (98.0°F). Her examination is significant for acrocyanosis and a fixed splitting of S2 and grade 3/6 midsystolic murmur best heard over the left upper sternal border. Which of the following physiological pregnancy changes is causing the change in this patient’s condition?",
+    "option": "\nA. Increase in heart rate \nB. Decrease in systemic vascular resistance \nC. Increase in cardiac output \nD. Increase in blood volume\n",
+    "ground_truth": "B",
+    "prediction": " Increase in blood volume and cardiac output ",
+    "document": [
+        "ID: NEJMcpc2115855, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300906, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201230, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Increase in blood volume and cardiac output </final_result>\n\nDuring pregnancy, there are several physiological changes that occur to accommodate the growing fetus. These changes include an increase in blood volume and cardiac output, which can exacerbate underlying cardiac conditions. In the case of this patient, who has a congenital heart defect (likely an atrial septal defect given the fixed splitting of S2 and the midsystolic murmur), the increased blood volume and cardiac output associated with pregnancy can lead to a higher volume of blood shunting through the defect. This can result in more pronounced cyanosis and dyspnea, as well as an increase in the intensity of the murmur due to the increased flow across the defect.\n\nThe increase in blood volume and cardiac output can also lead to a decrease in systemic vascular resistance, which can affect the shunting dynamics in certain types of congenital heart disease. In the case of an atrial septal defect, for example, the increased blood flow through the defect can lead to more significant right-to-left shunting, causing more deoxygenated blood to enter the systemic circulation, which would explain the worsening cyanosis and dyspnea.\n\nThe patient's symptoms of dizziness and occasional dyspnea on exertion, which have gradually increased during her pregnancy, are consistent with the physiological changes of pregnancy exacerbating an underlying cardiac condition. The fact that she was asymptomatic prior to pregnancy and is now experiencing symptoms suggests that the increased cardiac output and blood volume are indeed causing a change in her condition.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

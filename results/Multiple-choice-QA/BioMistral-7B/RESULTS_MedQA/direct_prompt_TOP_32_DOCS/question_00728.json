@@ -1,0 +1,17 @@
+{
+    "background": "A 25-year-old woman comes to the physician for the evaluation of nausea for the last two weeks. During this period, she has had increased urinary frequency and fatigue. She also reports two episodes of non-bloody vomiting. There is no personal history of serious illness. Her last menstrual period was 6 weeks ago. Physical examination shows bilateral breast tenderness. The remainder of the examination shows no abnormalities. A urine pregnancy test is positive. Which of the following is the most accurate predictor of the gestational age?",
+    "option": "\nA. Ratio of head to abdominal circumference \nB. Femoral length \nC. Crown-rump length \nD. Biparietal length\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: StatPearls, Content: Follow-up scans are done weekly until the heart rate is no longer present or until it becomes normal. It is recommended that all pregnant women undergo a routine ultrasound at 10 to 13 weeks of gestation to determine an accurate gestational age. Getting an accurate gestational age is highly important and pertinent for the optimal assessment of fetal growth later in pregnancy. Ultrasound is the most reliable method for establishing a true gestational age by measurement of crown-rump length, which can be measured either transabdominally or transvaginally. CRL allows for an accurate determination of the day of conception +/- 5 days in 95% of pregnancies."
+    ],
+    "response": {
+        "content": " <final_result>C</final_result>Crown-rump length is the most accurate predictor of the gestational age.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

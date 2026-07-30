@@ -1,0 +1,19 @@
+{
+    "background": "A 70-year-old woman with a history of anorexia, weight loss, discomfort in the muscles and proximal joints and pain in the temporomandibular region who comes to the emergency department for unilateral loss of vision (hand movement), sudden and painless onset (afferent pupillary defect).what test would you request first for diagnostic purposes?",
+    "option": "\nA. Lumbar puncture \nB. C Reactive Protein \nC. Magnetic resonance angiography \nD. Carotid ultrasound\n",
+    "ground_truth": "B",
+    "prediction": "Optic Coherence Tomography (OCT) and Magnetic Resonance Imaging (MRI) of the brain, with and without contrast, focusing on the optic chiasm and posterior visual pathways, would be the first tests to request for diagnostic purposes.",
+    "document": [
+        "ID: NEJMcpc2002416, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC6040475, Content: Alongside his headaches, the patient developed bilateral jaw pain with claudication. He independently sought advice from his dentist and returned with a diagnosis of bruxism. Three days after the CT scan (3 months after initial presentation to healthcare), the patient visited ophthalmology for a routine glaucoma follow-up appointment. The ophthalmologist elicited episodes of diplopia, amaurosis fugax and significant weight loss in the preceding months. There was no history of scalp tenderness, fever or proximal muscle pain and stiffness. Examination revealed bilateral tender, nodular and weakly pulsatile temporal arteries. There was no relative afferent pupillary defect or anterior ischaemic optic neuropathy. In light of the ongoing headaches, jaw claudication, diplopia, amaurosis fugax and weight loss, a diagnosis of GCA was suspected. The patient was referred the same day to the rheumatology department for prompt review.",
+        "ID: NEJMcpc2211375, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Optic Coherence Tomography (OCT) and Magnetic Resonance Imaging (MRI) of the brain, with and without contrast, focusing on the optic chiasm and posterior visual pathways, would be the first tests to request for diagnostic purposes.</final_result>\n\nExplanation: The patient's symptoms suggest a possible acute visual loss with a neurological basis, such as a pituitary adenoma causing compression of the optic chiasm, leading to bitemporal hemianopsia, or a posterior cerebral artery stroke affecting the visual cortex or optic radiation. An afferent pupillary defect (APD) indicates a lesion in the optic nerve or pathway on the same side as the loss of vision. Given the patient's history of anorexia, weight loss, and discomfort in the muscles and proximal joints, along with pain in the temporomandibular region, there is also a possibility of giant cell arteritis (GCA), which can cause acute vision loss due to anterior ischemic optic neuropathy. While the question does not mention jaw claudication or other classic symptoms of GCA, it remains a differential diagnosis to consider, especially given the patient's age.\n\nAn MRI would be useful to visualize the brain and optic pathways, while an OCT would provide detailed images of the retina and optic nerve, which can help to rule out retinal causes of vision loss. If GCA is suspected, the patient would also need an ESR and CRP test, and possibly a temporal artery biopsy if the clinical suspicion remains high after initial testing. The patient's history and clinical presentation would guide further diagnostic testing and management.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

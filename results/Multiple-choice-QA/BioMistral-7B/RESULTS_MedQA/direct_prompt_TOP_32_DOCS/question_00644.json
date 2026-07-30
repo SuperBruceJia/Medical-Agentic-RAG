@@ -1,0 +1,17 @@
+{
+    "background": "An investigator is studying the effects of different gastrointestinal regulatory substances. A healthy subject is asked to eat a meal at hour 0, and the pH of stomach contents and rate of stomach acid secretions are measured over the next 4 hours. Results of the study are shown. Which of the following mechanisms most likely contributes to the changes seen at point D in the graph?",
+    "option": "\nA. Increased vagal stimulation \nB. Increased activity of D cells \nC. Increased activity of enterochromaffin-like cells \nD. Increased activity of I cells\n",
+    "ground_truth": "B",
+    "prediction": "C",
+    "document": [
+        "ID: wiki20220301en292, Content: All three of these stimulate parietal cells to secrete hydrochloric acid and intrinsic factor. The chief cells secrete pepsinogen in response to gastrin and especially Ach, and ACh also stimulates mucus secretion. Inhibitory pathway Low intragastric pH stimulates antral D cells to release somatostatin. Somatostatin inhibits gastrin release from G cells. Reduced gastrin secretion reduces acid secretion. Intestinal phase 5-10% of gastric secretion occurs during this phase. The intestinal phase is a stage in which the duodenum responds to arriving chyme and moderates gastric activity through hormones and nervous reflexes. The duodenum initially enhances gastric secretion, but soon inhibits it. Peptones stimulate duodenal G cells to secrete gastrin."
+    ],
+    "response": {
+        "content": " <final_result>C</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 32-year-old woman presents to the emergency department with complaints of a headache. The last menstrual period was 4 months ago. She also reports having a mild headache for 1 month. There has been a grape-like mass protruding from her vagina for the last 15 days. On examination, the fundus of the uterus is at the level of the umbilicus and no fetal heart sounds are heard. The vital signs are as follows: blood pressure 160/100 mm Hg, pulse rate 108/min. On USG examination, no fetal parts are seen. What will be the genotype of the substance which will be aspirated by dilation and evacuation?",
+    "option": "\nA. 69XXY \nB. 23XX \nC. 47XYY \nD. 46XX\n",
+    "ground_truth": "D",
+    "prediction": "46,XX or 46,XY, depending on the patient's chromosomal sex",
+    "document": [
+        "ID: NEJMcpc1904046, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1710566, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900596, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>46,XX or 46,XY, depending on the patient's chromosomal sex</final_result>\n\nThe patient's presentation suggests a molar pregnancy, which is a type of gestational trophoblastic disease. The grape-like mass protruding from the vagina, along with the elevated uterine fundus and the absence of fetal heart sounds, are indicative of a hydatidiform mole. In a complete hydatidiform mole, there is typically a diploid karyotype with either two X chromosomes (46,XX) or one X and one Y chromosome (46,XY), resulting from fertilization of an empty ovum by a single sperm that then duplicates its chromosomes or by two sperms. The absence of fetal parts on ultrasound further supports this diagnosis. In a partial mole, there would be an abnormal karyotype with both paternal and maternal genetic material, such as 69,XXY or 69,XYY. However, the description does not provide enough information to distinguish between a complete and partial mole based on the karyotype. Genetic testing or karyotyping of the molar tissue would be required to determine the exact genotype.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

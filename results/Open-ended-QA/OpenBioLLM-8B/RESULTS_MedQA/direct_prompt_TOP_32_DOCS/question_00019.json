@@ -1,0 +1,19 @@
+{
+    "background": "A 46-year-old man is brought to the emergency department for evaluation of altered mental status. He was found on the floor in front of his apartment. He is somnolent but responsive when aroused. His pulse is 64/min, respiratory rate is 15/min, and blood pressure is 120/75 mm Hg. On physical examination, an alcoholic smell and slurred speech are noted. Neurological exam shows diminished deep tendon reflexes bilaterally and an ataxic gait. His pupils are normal. Blood alcohol concentration is 0.04%. An ECG shows no abnormalities. Which of the following is the most likely cause of this patient's symptoms?",
+    "option": "\nA. Hypoglycemia \nB. Ethanol intoxication \nC. Cannabis intoxication \nD. Benzodiazepine intoxication\n\"\n",
+    "ground_truth": "D",
+    "prediction": "{'content': \"The most likely cause of this patient's symptoms is a vitamin B12 deficiency.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc1509361, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Hypotension is associated with a severe overdose and is related to a mortality rate of nearly 45%. On pupillary examination, miosis is the most common finding. Patients also may experience a loss of deep tendon and corneal reflexes and may experience an extensor reaction to plantar reflex testing. Patients suspected of toxic alcohol ingestion in which the toxic alcohol is unknown should undergo routine blood testing to include a complete blood count, basic metabolic profile, transaminases, pregnancy status, serum or urine ketones, lactate, ethanol, and acetaminophen and salicylate concentrations. An electrocardiogram should be obtained on all toxicological patients. Following acute, unknown ingestion, toxic alcohol concentrations would be the best tests to perform but have limited availability in most hospitals because gas chromatography measures these concentrations with mass-spectroscopy confirmation.",
+        "ID: NEJMcpc2201246, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The most likely cause of this patient's symptoms is a vitamin B12 deficiency.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

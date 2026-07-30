@@ -1,0 +1,19 @@
+{
+    "background": "A 24-year-old woman comes to the physician because of persistent fatigue for the past 4 months. She has no history of major medical illness. Her temperature is 36°C (96.8°F), pulse is 121/min, and blood pressure is 120/78 mm Hg. Physical examination shows pale conjunctivae. A peripheral blood smear is shown. Which of the following is the most likely cause of this patient's symptoms?",
+    "option": "\nA. Hereditary spherocytosis \nB. Vitamin B12 deficiency \nC. Iron deficiency \nD. β-thalassemia minor\n",
+    "ground_truth": "C",
+    "prediction": "Iron deficiency anemia",
+    "document": [
+        "ID: StatPearls, Content: Physical examination may reveal conjunctival pallor, pale skin, and tachycardia. Some affected individuals may have bronze-colored skin due to iron overload. In some cases, especially with severe chronic forms or in associated MDS, mild hepatosplenomegaly may be present due to extramedullary hematopoiesis. Patients with syndromic hereditary sideroblastic anemia may present with uncontrolled diabetes and deafness, such as the thiamine-responsive megaloblastic anemia type. Hereditary types will be seen in younger patients with a family history, while acquired sideroblastic anemia typically occurs in older patients with possible myelodysplastic syndrome. Sideroblastic anemia is primarily a laboratory diagnosis.",
+        "ID: StatPearls, Content: Certain medical conditions require at-risk medications. Review of dietary intake reveals excessive alcohol consumption or limited food choices (“tea and toast”). Physical exam may reveal nonspecific anemia findings (conjunctival pallor), neurologic deficits if vitamin B12 deficient (impaired proprioception or vibration, positive Romberg sign), and stigmata of underlying diseases (glossitis from autoimmune atrophic gastritis, hepatosplenomegaly from familial hemolytic anemias, hypopigmentation from vitiligo, or jaundice and spider angiomata from alcohol abuse). Initial evaluation of macrocytic anemia includes a thorough history and physical followed by limited labs (PBS, reticulocyte count, and serum B12). Pure RBC indices will underestimate the presence of macrocytosis by 30% because MCV represents the mean distribution curve of all RBCs and fails to identify smaller macrocytes.",
+        "ID: NEJMcps1900774, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Iron deficiency anemia</final_result>\n\nThe patient's persistent fatigue and pale conjunctivae suggest anemia. The elevated pulse rate (tachycardia) could be a compensatory mechanism for anemia. The blood smear would likely show microcytic (smaller than normal red blood cells) and hypochromic (cells with less hemoglobin than normal) red blood cells, which are characteristic of iron deficiency anemia. This condition is common in young women due to menstrual blood loss, which is a significant source of iron loss in the body. Additional laboratory findings would typically include low serum iron, low total iron-binding capacity (TIBC), and low ferritin levels, confirming the diagnosis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

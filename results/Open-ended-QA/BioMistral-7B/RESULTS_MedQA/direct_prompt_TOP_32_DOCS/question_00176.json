@@ -1,0 +1,17 @@
+{
+    "background": "A novel type of PET radiotracer is being developed to evaluate patients with Parkinson\u2019s disease. A clinical research study has enrolled 1,200 patients, half of whom have the disease. The scan is found to be positive in 590 of the 600 patients with known PD, and positive in 20 of the 600 patients without PD. What is the test\u2019s overall specificity?",
+    "option": "\nA. 580 / (20 + 590) \nB. 580 / (10 + 580) \nC. 590 / (590 + 10) \nD. 580 / (580 + 20)\n",
+    "ground_truth": "D",
+    "prediction": "0.958333333333333",
+    "document": [
+        "ID: PMC6252699, Content: Discussion Our study provides further evidence that 18F-AV-133 PET is a feasible adjunctive tool in the diagnosis of degenerative parkinsonism. The 3-year follow-up data validated the 50% binding reduction threshold and clinical diagnosis remained remarkably concordant with the results of the 18F-AV-133 PET scan (94% agreement rate) with an impressive sensitivity and specificity of 91% and 97%, respectively. This is highly comparable to the sensitivity (87%\u201398%) and specificity (80%\u2013100%) reported in the widely used 123I-FP-CIT SPECT scans (DaTSCAN).20\u201323 When a follow-up diagnosis had been made, the diagnosis was in agreement with the prescan diagnosis in only 67% of cases, but was in agreement with the postscan diagnosis made with the aid of the 18F-AV-133 PET scan in 97%, highlighting the diagnostic challenges in early PD."
+    ],
+    "response": {
+        "content": " <final_result>0.958333333333333</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 25-year-old woman comes to the physician for the evaluation of nausea for the last two weeks. During this period, she has had increased urinary frequency and fatigue. She also reports two episodes of non-bloody vomiting. There is no personal history of serious illness. Her last menstrual period was 6 weeks ago. Physical examination shows bilateral breast tenderness. The remainder of the examination shows no abnormalities. A urine pregnancy test is positive. Which of the following is the most accurate predictor of the gestational age?",
+    "option": "\nA. Ratio of head to abdominal circumference \nB. Femoral length \nC. Crown-rump length \nD. Biparietal length\n",
+    "ground_truth": "C",
+    "prediction": "{'content': 'The most accurate predictor of gestational age in this scenario is the crown-rump length on abdominal ultrasound.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: StatPearls, Content: Follow-up scans are done weekly until the heart rate is no longer present or until it becomes normal. It is recommended that all pregnant women undergo a routine ultrasound at 10 to 13 weeks of gestation to determine an accurate gestational age. Getting an accurate gestational age is highly important and pertinent for the optimal assessment of fetal growth later in pregnancy. Ultrasound is the most reliable method for establishing a true gestational age by measurement of crown-rump length, which can be measured either transabdominally or transvaginally. CRL allows for an accurate determination of the day of conception +/- 5 days in 95% of pregnancies.",
+        "ID: StatPearls, Content: Consent should be obtained from your patient before beginning. When performing a transvaginal ultrasound exam, an appropriate chaperone should be present. Patient comfort should be considered throughout the evaluation. Establish the date of the last menstrual period by obtaining a history from the patient. From this date, add 1 year and 7 days, then subtract 3 months. This will approximate the estimated delivery date. The date of the last known menstrual period will give the approximate start date for age of the fetus. The uterus has been described as a soft and globular pelvic organ. In pregnancy, the uterus increases in size to accommodate the developing fetus. At approximately 12 weeks gestation the uterus becomes large enough to be palpable just above the pubic symphysis. At 16 weeks gestation, the fundus of the uterus can be palpated at the midpoint between the umbilicus and the pubic symphysis.",
+        "ID: wiki20220301en022, Content: Gestational age is usually determined by the date of the woman's last menstrual period, and assuming ovulation occurred on day fourteen of the menstrual cycle. Sometimes a woman may be uncertain of the date of her last menstrual period, or there may be reason to suspect ovulation occurred significantly earlier or later than the fourteenth day of her cycle. Ultrasound scans offer an alternative method of estimating gestational age. The most accurate measurement for dating is the crown-rump length of the fetus, which can be done between 7 and 13 weeks of gestation. After 13 weeks of gestation, the fetal age may be estimated using the biparietal diameter (the transverse diameter of the head, across the two parietal bones), the head circumference, the length of the femur, the crown-heel length (head to heel), and other fetal parameters."
+    ],
+    "response": {
+        "content": "The most accurate predictor of gestational age in this scenario is the crown-rump length on abdominal ultrasound.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

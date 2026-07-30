@@ -1,0 +1,17 @@
+{
+    "background": "Given a direct trauma to the right side of the face after which the patient presents unilateral palpebral hematoma, diplopia in the vertical gaze and difficulty in opening the mouth, which of the following statements is true?",
+    "option": "\nA. We are with great probability in front of a Lefort I type fracture of the middle third of the face \nB. This is probably a unilateral orbitomalar fracture. The diagnosis would ideally be verified by CT (computed axial tomography) \nC. It is a fracture of the base of the skull at the level of the carotid foramen \nD. The probable diagnosis is fracture with dislocation of the mandibular condyle \nE. A mandibular fracture is probably associated with a Lefort I type midface fracture\n",
+    "ground_truth": "B",
+    "prediction": "The patient presents a palpebral hematoma and diplopia in the vertical gaze, which is suggestive of an orbital fracture. The difficulty in opening the mouth is suggestive of a fracture of the mandible. There is no evidence of facial bone fracture.",
+    "document": [
+        "ID: StatPearls, Content: The maxilla is often floppy and free-floating when the fracture is complete and easy to manipulate, and very obvious if the patient tries to talk. Lefort II fractures have a pyramidal shape fracture pattern, and patients may present with orbital involvement, including orbital hematoma, epistaxis, and possibly cerebral spinal fluid rhinorrhea. Often the inferior orbital rims are affected, and fractures of the orbits are present. Letort III fractures involve nasal bones, lateral orbital walls, pterygoid processes, and zygomatic arches. Patients may present with complete separation of the midface and the cranium or orbital complications. Patients who have sustained zygomatic-maxillary complex fractures may experience edema, subconjunctival hemorrhage, periorbital edema, and enophthalmos. Four percent to 12% of ZMC fractures result in major ocular injuries and minor ocular injuries are seen in 63% of patients."
+    ],
+    "response": {
+        "content": " <final_result>The patient presents a palpebral hematoma and diplopia in the vertical gaze, which is suggestive of an orbital fracture. The difficulty in opening the mouth is suggestive of a fracture of the mandible. There is no evidence of facial bone fracture.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

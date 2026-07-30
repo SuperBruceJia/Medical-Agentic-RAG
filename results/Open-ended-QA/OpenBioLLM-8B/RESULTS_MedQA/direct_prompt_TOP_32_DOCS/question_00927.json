@@ -1,0 +1,19 @@
+{
+    "background": "A 56-year-old man comes to the physician because of a 1-day history of sudden severe pain in his right great toe. Four months ago, he had an episode of severe joint pain involving his left knee that lasted several days and resolved with over-the-counter analgesics. He has a history of hypertension treated with hydrochlorothiazide and nephrolithiasis. Examination shows erythema, swelling, warmth, and tenderness of the right metatarsophalangeal joint; range of movement is limited by pain. His serum uric acid is 12 mg/dL. Arthrocentesis yields cloudy fluid with a leukocyte count of 18,500/mm3 (80% segmented neutrophils). Polarized light microscopy of the synovial fluid is shown. Which of the following is the mechanism of action of the most appropriate long-term pharmacotherapy for this patient's condition?",
+    "option": "\nA. Increased conversion of uric acid to allantoin \nB. Inhibition of phospholipase A \nC. Inhibition of xanthine oxidase \nD. Increased renal excretion of urate\n",
+    "ground_truth": "C",
+    "prediction": "Colchicine",
+    "document": [
+        "ID: NEJMicm2112548, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps2117782, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: With gout, there is evidence of an erythematous, warm, and swollen joint, most commonly affecting the big toe, but it can be present in any joint. Usually, gout affects only one joint at a time. Nephrolithiasis has no specific physical exam findings but may have reproducible costovertebral angle tenderness. Elevated serum uric acid—normal values are typically less than 6.8 mg/dL and may vary by gender. Readings of 8 mg/dL or more are diagnostic of hyperuricemia. If nephrolithiasis is present, urinalysis may show microscopic hematuria, uric acid crystals, and low urinary pH (<5.5). A 24-hour urine uric acid collection should be optimally less than 600 mg/day on a low-purine diet. A level greater than 800 mg/d identifies hyperuricosuria but does not designate whether the cause is related to increased production or decreased excretion of uric acid."
+    ],
+    "response": {
+        "content": "The best answer is: <final_result>Colchicine</final_result> Explanation: The patient's clinical presentation is suggestive of acute gouty arthritis, characterized by sudden onset of severe pain, swelling, and erythema in the metatarsophalangeal joint, along with a history of similar episodes. The elevated serum uric acid level and polarized light microscopy findings of negatively-birefringent, needle-shaped crystals in the synovial fluid further support this diagnosis. Colchicine is the most appropriate long-term pharmacotherapy for this condition. It acts by inhibiting leukocyte migration into the joint, thereby reducing inflammation and pain associated with gout. This mechanism of action makes it particularly effective in the treatment of acute gouty arthritis and as a long-term prophylactic therapy in patients with a history of recurrent gout attacks. In contrast, NSAIDs are more commonly used for acute gout but do not provide long-term prophylaxis. Allopurinol and uricosuric agents are used in chronic management of hyperuricemia and are not the first-line treatment for acute gouty arthritis. Therefore, colchicine is the correct choice for this patient's condition, given the acute presentation and history of recurrent symptoms.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

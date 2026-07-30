@@ -1,0 +1,17 @@
+{
+    "background": "A group of researchers conducted a study to determine whether there is an association between folic acid supplementation before pregnancy and autism spectrum disorder (ASD) in offspring. The researchers retrospectively surveyed 200 mothers with children diagnosed with ASD during the first 4 years of life and 200 mothers with healthy children. All participants were interviewed about their prenatal consumption of folic acid using standardized questionnaires. A 94% response rate was obtained from the surveys. The study ultimately found that folic acid supplementation was associated with lower rates of ASD in offspring (OR = 0.3, p < 0.01). Which of the following type of bias is most likely to have influenced these results?",
+    "option": "\nA. Interviewer bias \nB. Latency period \nC. Recall bias \nD. Survival bias\n",
+    "ground_truth": "C",
+    "prediction": "A",
+    "document": [
+        "ID: Folic Acid Supplementation to Prevent Neural Tube Defects A Limited Systematic Review Upda, Content: National Birth Cohort (DNBC), reported on the association between folic acid exposure and ASD. The database, comprising more than 100,000 pregnancies, collected data from 1996 to 2002. The study organizers changed the recruitment form midway through the study to allow greater specificity in exposure to supplements. The 2016 DNBC publication by Virk et al. selected 19,042 (total N with ASD, autism, or Asperger\u2019s syndrome were not reported) women with singleton offspring with exposure to folic acid or no exposure to supplements from 2000 to 2002. A later publication by Strom and colleagues, in 2018, took advantage of ongoing computerization of the early recruitment forms and selected 87,210 participants (1,234 with ASD and 312 with childhood autism) with singleton offspring who were born at 32 weeks or more and weighed 2,500 grams or more."
+    ],
+    "response": {
+        "content": " <final_result>A. Interviewer bias</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

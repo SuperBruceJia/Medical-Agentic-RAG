@@ -1,0 +1,19 @@
+{
+    "background": "A 60-year-old man with a long-standing history of chronic hepatitis C infection comes to the emergency department because of abdominal distention and scleral icterus for the past month. His heart rate is 76/min, respiratory rate is 14/min, temperature is 36.0°C (96.8°F), and blood pressure is 110/86 mm Hg. Physical examination show signs suggestive of liver cirrhosis. Which of the following signs is a direct result of hyperestrinism in cirrhotic patients?",
+    "option": "\nA. Coagulopathy \nB. Gynecomastia \nC. Jaundice \nD. Caput medusae\n",
+    "ground_truth": "B",
+    "prediction": " Gynecomastia ",
+    "document": [
+        "ID: NEJMcpc1900592, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: As in chronic liver disease, there is the destruction of liver parenchyma, and it does not conjugate bilirubin, which deposits in various tissues of the body. There is pruritus because of the accumulation of bile salts. It is one of the acute and painful complications of chronic liver disease. Bacteria seep through the gastrointestinal tract and infect the ascitic fluid. The infection spread through the fluid to the peritoneal membrane, causing inflammation. SBP presents with fever, generalized abdominal pain, tenderness, and absent bowel sounds. In chronic liver disease, the catabolism of estrogen becomes impaired, resulting in excess estrogen in the body. This manifests as palmar erythema, spider angiomas (dilated cutaneous arterioles with a central red spot and red extensions that radiate outward like a spider's web in the territory of SVC), gynecomastia (enlarged tender subareolar tissue), and testicular atrophy.",
+        "ID: PMC5144153, Content: A white woman in her 60s with undifferentiated connective tissue disease and longstanding pulmonary arterial hypertension presented for evaluation of new-onset ascites. The patient reported no alcohol or drug use and no personal or family history of liver disease. Medications included diltiazem and furosemide. On physical examination, her blood pressure was 108/54 mm Hg and pulse was 64/min. She was anicteric with mild bilateral temporal wasting and jugular venous distension. Further pertinent findings included regular heart rate and rhythm with an accentuated P2, grade 1/6 holosystolic murmur in the left lower sternal border, full bulging abdomen with flank dullness, and scattered spider angiomata on her chest. Doppler ultrasound revealed an irregular liver echo pattern without lesions, normal common bile duct, patent portal and hepatic vasculature, splenomegaly, and ascites. Laboratory results including diagnostic paracentesis are shown in Table 1."
+    ],
+    "response": {
+        "content": "<final_result> Gynecomastia </final_result>\n\nExplanation:\nIn patients with cirrhosis, particularly those with chronic hepatitis C infection, hyperestrinism can occur as a result of the liver's inability to metabolize estrogens effectively. This can lead to an increased estrogen to androgen ratio, which in turn can cause gynecomastia, the benign enlargement of breast tissue in males. Gynecomastia is a direct result of hyperestrinism in cirrhotic patients. The other signs suggestive of liver cirrhosis, such as ascites (abdominal distention), jaundice (scleral icterus), and spider angiomas, are also related to the liver's impaired function, but they are not direct results of hyperestrinism. Instead, they are due to the liver's inability to produce and clear various substances, leading to their accumulation in the body.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

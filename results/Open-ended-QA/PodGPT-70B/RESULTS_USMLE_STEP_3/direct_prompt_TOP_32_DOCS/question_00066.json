@@ -1,0 +1,24 @@
+{
+    "background": "A 41-year-old woman is brought to the emergency department by her husband because of nausea and dizziness that began suddenly 4 hours ago. She says she feels like the room is spinning. She has not vomited. She recalls receiving a blow to the left side of her neck 1 week ago when her dog jumped on her, but she has had no ill effects from that incident. Medical history is unremarkable. She takes no medications. Vital signs are normal. Physical examination shows mild ptosis of the left eyelid. The right pupil measures 4 mm in diameter and the left pupil measures 2 mm in diameter. Both pupils are reactive to light. Ocular motility is full. Nystagmus is present in both eyes on left lateral gaze. Left corneal reflex is diminished. Sensation to pinprick and cold is reduced over the left side of the face, right side of the chest, abdomen, and right upper and lower extremities. Which of the following pathophysiologic processes most accurately explains this patient's left-sided ptosis and decreased pupil size?",
+    "option": "\nA. Parasympathetic overactivity \nB. Parasympathetic underactivity \nC. Postsynaptic neuromuscular junction defect \nD. Presynaptic neuromuscular junction defect \nE. Sympathetic overactivity \nF. Sympathetic underactivity\n",
+    "ground_truth": "F",
+    "prediction": "Horner syndrome due to disruption of the sympathetic pathway",
+    "document": [
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913472, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1812367, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900589, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1509361, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC6060279, Content: On evaluation in the clinic, the temperature was 36.3°C, the blood pressure 139/81 mm Hg, the pulse 98 beats per minute, the respiratory rate 20 breaths per minute, and the oxygen saturation 98% while the patient was breathing ambient air. The weight was 124.3 kg. Purple ecchymoses were present on the left side of the face and left flank, and brown ecchymoses were present around the right eye. Two lower front teeth were absent (Fig. 1A). The first and second heart sounds were normal, without murmurs. The breath sounds were normal bilaterally, without wheezing or rhonchi. Bowel sounds were present, and the abdomen was soft, nondistended, and nontender on palpation. The edge of the liver was not palpable, and the spleen was not enlarged. Motor strength was 3 out of 5 bilaterally on hip flexion and 4 out of 5 bilaterally on hip extension; the patient could not rise from a seated position, even when he used his arms for assistance. The remainder of the motor examination was normal.",
+        "ID: NEJMcps1812367, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Horner syndrome due to disruption of the sympathetic pathway</final_result>\n\nThe patient's presentation of left-sided ptosis (drooping eyelid) and decreased pupil size (miosis) is consistent with Horner syndrome. This condition occurs when there is a disruption in the sympathetic nervous system pathway that controls the eye. The sympathetic pathway normally causes the eyelid to elevate and the pupil to dilate. When this pathway is disrupted, the parasympathetic nervous system, which causes the eyelid to droop and the pupil to constrict, becomes unopposed, resulting in ptosis and miosis. The history of a blow to the left side of the neck and the presence of other signs such as diminished corneal reflex and decreased sensation to pinprick and cold on the right side of the body suggest a lesion affecting the sympathetic pathway, likely at the level of the spinal cord or brainstem, given the crossed pattern of sensory findings. This pattern is indicative of a central cause of Horner syndrome, which could be due to various pathologies, including stroke, demyelinating diseases, or other space-occupying lesions. The exact cause would need to be determined through further diagnostic testing, such as imaging studies.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

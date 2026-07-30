@@ -1,0 +1,17 @@
+{
+    "background": "A 39-year-old woman, gravida 6, para 5, is admitted to the hospital at 39 weeks' gestation for a scheduled induction of labor for delivery of twins. Her prior pregnancies were uncomplicated. Her current pregnancy has been complicated by well- controlled gestational diabetes. Vital signs are temperature 36.7°C (98.1°F), pulse 80/min, respirations 16/min, and blood pressure 134/84 mm Hg. Uterine size is consistent with a 36-week gestation. The fetuses are estimated to weigh 1814 g (4 lb) each. The patient delivers healthy twins. After the delivery of the placenta, examination discloses decreased uterine tone, increased bleeding, and increased hypotension. Which of the following is the most appropriate initial pharmacotherapy?",
+    "option": "\nA. Ergonovine \nB. Intramuscular vitamin K \nC. 15-Methylprostaglandin F2α \nD. Misoprostol \nE. Oxytocin\n",
+    "ground_truth": "E",
+    "prediction": "A",
+    "document": [
+        "ID: NEJMcpc2211363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904046, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027086, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027086, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900596, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115855, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904046, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': '<final_result>E</final_result>\\n\\nThe patient is experiencing decreased uterine tone and increased bleeding after the delivery of the placenta, which are signs of uterine atony, a common cause of postpartum hemorrhage. The first-line pharmacotherapy for uterine atony is oxytocin, which is a uterotonic agent that stimulates uterine contractions to reduce bleeding. Ergonovine (option A) is contraindicated in patients with hypertension, which this patient has. Intramuscular vitamin K (option B) is not a treatment for uterine atony; it is used to prevent bleeding due to vitamin K deficiency, which is not indicated here. 15-Methylprostaglandin F2α (option C) is a second-line treatment for uterine atony if oxytocin is ineffective. Misoprostol (option D) is also a uterotonic agent but is typically used when oxytocin is not available or ineffective. Given that the patient has just delivered and is showing signs of uterine atony, the most appropriate initial pharmacotherapy is oxytocin (option E).<|eot_id|><|start_header_id|>assistant<|end_header_id|>\\n\\n', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

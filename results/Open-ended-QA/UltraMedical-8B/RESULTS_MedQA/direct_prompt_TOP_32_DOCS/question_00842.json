@@ -1,0 +1,19 @@
+{
+    "background": "A 20-year-old male college student presents to the emergency room at 4 AM in the morning with complaints of abdominal cramps, nausea, vomiting, and diarrhea for the past 2 hours. He was studying for his exams last night when he became hungry and ate some food from the afternoon after heating it for a while. He says that his symptoms began an hour after he ate the food. His temperature is 37°C (98.6°F), respiratory rate is 15/min, pulse is 106/min, and blood pressure is 90/78 mm Hg. A physical examination is within normal limits except for signs of dehydration. What is the most likely diagnosis?",
+    "option": "\nA. Cryptosporidiosis \nB. C. difficile colitis \nC. Bacillus cereus infection \nD. Norovirus infection\n",
+    "ground_truth": "C",
+    "prediction": "Staphylococcal food poisoning",
+    "document": [
+        "ID: NEJMcps1902741, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC10243137, Content: Patient 2 was a 4-year-old girl from Texas. On May 31, 2021, she presented to her pediatrician with a 3-day history of fever associated with decreased activity and appetite; this fever was preceded by vomiting for 1 day. She had no clinically significant medical history, and interviews with her parents revealed that she had never traveled outside the United States. Her physical examination was unremarkable except for a temperature of 38.1°C. She received a diagnosis of viral gastroenteritis. Two days later, she was taken to an urgent care clinic because of continued fever (39.5°C). A chest radiograph was normal, and the white-cell count was 17,700 per cubic millimeter. A urinary tract infection was diagnosed on the basis of a urinalysis, and she was discharged home with amoxicillin–clavulanic acid. Blood cultures showed no growth, and a urine culture grew E. coli.",
+        "ID: StatPearls, Content: As a result of nausea, vomiting, and profuse diarrhea, patients will often note dehydration, asthenia, and decreased urine output. Patient history should include assessment of risk factors including (1) consumption of raw or undercooked meats or dairy products, especially unpasteurized milk, (2) exposure to ruminant animals or petting zoos, and (3) exposure to other farm scenarios. Abdominal tenderness on physical examination reflects 0157: H7 Shiga toxin-induced intestinal vasculitis and inflammation. The abdominal discomfort from enterohemorrhagic generally manifests more severely than other forms of enteritis as a result of the hemorrhagic vasculitis. Systemic signs of dehydration such as dry mucous membranes, tachycardia, decreased skin turgor, slow capillary refill, cold extremities, and delirium, presage worsened morbidity, particularly in children."
+    ],
+    "response": {
+        "content": "<final_result>Staphylococcal food poisoning</final_result>\n\nThe patient's symptoms began an hour after eating food that was heated for a while, which is suggestive of a rapid-onset foodborne illness. Staphylococcal food poisoning is caused by ingestion of enterotoxins produced by Staphylococcus aureus, which can survive in improperly stored or handled food. The rapid onset of symptoms (within 1-6 hours) after ingestion of the contaminated food is characteristic of this condition. The patient's vital signs indicate mild tachycardia and hypotension, which are consistent with dehydration due to vomiting and diarrhea. The normal temperature and lack of bloody diarrhea further support this diagnosis over others like salmonellosis or shigellosis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

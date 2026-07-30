@@ -1,0 +1,19 @@
+{
+    "background": "A 16-year-old boy with VATER syndrome is brought to the physician because of 2-week history of harsh cough that began with a common cold. He receives no medications. Temperature is 37°C (98.6°F), pulse is 70/min, respirations are 20/min, and blood pressure is 112/64 mm Hg. Examination shows a harsh vibratory sound in the mid anterior chest with forced expiration. A systolic murmur is heard best at the lower left sternal border. There is mild scoliosis. Spirometry shows an FVC of 2.54 L (78% of predicted) and a slow vital capacity of 2.88 L (85% of predicted). A flow volume loop shows scooping on the expiratory limb. Which of the following is the most likely cause of the discrepancy between this patient’s forced and slow vital capacity measurements?",
+    "option": "\nA. Bronchospasm \nB. Laryngeal braking \nC. Subglottic mass \nD. Tracheal collapse \nE. Upper airway compression\n",
+    "ground_truth": "D",
+    "prediction": " Dynamic airway compression due to tracheobronchomalacia ",
+    "document": [
+        "ID: NEJMcpc2300906, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904041, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps2119930, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Dynamic airway compression due to tracheobronchomalacia </final_result>\n\nThe patient's symptoms and spirometry findings suggest a dynamic airway obstruction, which is common in patients with VATER syndrome (Vertebral defects, Anal atresia, Tracheo-Esophageal fistula, and Renal anomalies). The harsh vibratory sound in the mid anterior chest with forced expiration is indicative of tracheobronchial collapse or tracheobronchomalacia, where the tracheal or bronchial walls are weakened and collapse during increased respiratory effort, leading to airway obstruction.\n\nThe discrepancy between the forced vital capacity (FVC) and the slow vital capacity (SVC) can be explained by the dynamic nature of the airway compression. During forced expiration, as seen in spirometry, the intrathoracic pressure increases, which can exacerbate the collapse of the airways, leading to a significant reduction in the FVC. However, during the SVC measurement, which is performed slowly and with a relaxed breathing pattern, the increased time allows for the airways to remain open for a longer period, thus maintaining a higher SVC.\n\nThe flow volume loop showing scooping on the expiratory limb further supports the diagnosis of dynamic airway compression, as this pattern is characteristic of tracheobronchomalacia. The mild scoliosis noted on examination may also contribute to the respiratory symptoms by affecting the mechanics of breathing, but it is less likely to be the primary cause of the discrepancy between the FVC and SVC measurements.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

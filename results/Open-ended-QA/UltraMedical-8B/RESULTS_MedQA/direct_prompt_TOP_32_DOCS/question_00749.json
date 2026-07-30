@@ -1,0 +1,19 @@
+{
+    "background": "A 55-year-old man presents to the emergency department with a headache. He states that this is the worst headache he has ever had and that his symptoms have not been improving. The patient complains of pain in his jaw that is worse when he chews. He has a past medical history of insomnia and is currently taking alprazolam. His temperature is 98.2°F (36.8°C), blood pressure is 157/98 mmHg, pulse is 90/min, respirations are 15/min, and oxygen saturation is 98% on room air. Physical exam is notable for tenderness over the patient's scalp, jaw, and temporal area. Which of the following is the best next step in management?",
+    "option": "\nA. CT head \nB. Ibuprofen \nC. IV steroids \nD. Lumbar puncture\n",
+    "ground_truth": "C",
+    "prediction": " Temporal artery biopsy ",
+    "document": [
+        "ID: NEJMcpc1706099, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402484, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904042, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Temporal artery biopsy </final_result>\n\nThe patient's presentation with a severe, sudden-onset headache described as the \"worst headache of his life,\" along with jaw claudication and tenderness over the scalp, temporal area, and jaw, raises suspicion for giant cell arteritis (GCA), also known as temporal arteritis. GCA is a vasculitis of large and medium-sized arteries that predominantly affects the elderly population. The patient's symptoms are consistent with this diagnosis, and the high blood pressure may be a secondary effect of the arteritis. The use of alprazolam is noted, but it is not directly relevant to the management of GCA.\n\nThe best next step in management for suspected GCA is to start high-dose corticosteroids immediately to prevent further vascular damage and complications such as irreversible blindness due to involvement of the arteries supplying the optic nerve. However, to confirm the diagnosis, a temporal artery biopsy should be performed, which is the gold standard for diagnosing GCA. The biopsy should be done before starting corticosteroids if possible, to ensure that any histological findings are not confounded by the medication. In practice, however, given the high risk of complications from untreated GCA, high-dose corticosteroids are often started immediately, with the biopsy being performed as soon as possible thereafter.\n\nGiven the urgency of the situation and the high suspicion of GCA, the immediate management should focus on starting high-dose corticosteroids, with the biopsy serving as a confirmatory test. It is important to note that the patient's symptoms are concerning and warrant urgent intervention, and the patient should be managed as a high priority case.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 27-year-old woman presents to her primary care physician for a general checkup. She has been doing well in school and has no complaints. The patient has a past medical history of asthma which is controlled with albuterol. She is currently sexually active but states that she uses birth control. She has many friends and states that her mood is typically positive. The patient's last pap smear was 1 year ago. Her father died of colon cancer at the age of 68, and her mother was diagnosed with breast cancer at the age of 65. Her temperature is 98.7\u00b0F (37.1\u00b0C), blood pressure is 147/108 mmHg, pulse is 80/min, respirations are 15/min, and oxygen saturation is 99% on room air. The patient's BMI is 19 kg/m^2. Physical exam demonstrates a normal S1 and S2, normal breath sounds, and an abdominal exam that is within normal limits. Which of the following is the best next step in management?",
+    "option": "\nA. Colonoscopy \nB. Discontinue birth control and place an intrauterine device \nC. Pap smear \nD. Recommend weight loss\n",
+    "ground_truth": "B",
+    "prediction": "The best next step in management is to order a Pap smear, mammogram, and colonoscopy.",
+    "document": [
+        "ID: PMC7156307, Content: Your next patient, a 46-year-old African-American woman, is here today to establish primary care. A brief review of her electronic medical record reveals that she is seen annually by one of your obstetrics colleagues and has had negative cervical and breast cancer screenings that are up to date. She is not taking any medications. Before meeting her, you quickly scan the data the medical assistant has obtained today: blood pressure 136/91 mmHg, heart rate 67 bpm, height 5 feet 4 inches, weight 174 pounds, BMI 29.9 kg/m2 (overweight), and waist circumference 82 cm (increased). Upon entering the room, she tells you her older sister recently had a stroke at the age of 50 and she is very worried about her own risk for stroke. Similar to the majority of U.S. women, she utilizes her obstetrician/gynecologist as a primary care provider. She has not visited an internist or had her lipid profile checked since college."
+    ],
+    "response": {
+        "content": " <final_result>The best next step in management is to order a Pap smear, mammogram, and colonoscopy.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

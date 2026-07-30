@@ -1,0 +1,17 @@
+{
+    "background": "A 39-year-old woman presents with headaches, constipation, increased thirst, and increased urinary frequency. Her blood pressure is 160/100 mm Hg and pulse is 67/min. Blood tests reveal high blood glucose and low potassium level. Abdominal CT scan shows a well-circumscribed homogeneous mass in the left adrenal gland. The hormone excess responsible for her symptoms uses which of the following pathways to exert its action?",
+    "option": "\nA. Intracellular receptors \nB. cAMP pathway \nC. cGMP pathway \nD. JAK/STAT pathway\n",
+    "ground_truth": "A",
+    "prediction": "cortisol",
+    "document": [
+        "ID: PMC6954802, Content: Here we report a 58-year-old woman, assessed for hirsutism and 15-pound weight gain, with associated easy bruising and mood swings. On physical examination, she was hypertensive with central obesity. Laboratory work was significant for erythrocytosis, leukocytosis with lymphopenia and transaminitis. With this initial clinical picture, a provisional diagnosis of cortisol and androgen hypersecretion was suspected. Further investigations revealed non-suppressible early morning cortisol after low-dose dexamethasone, elevated 24 hours urinary-free cortisol and late night salivary cortisol. In addition, serum adrenocorticotropin hormone was low and androgens were elevated. These results supported the provisional diagnosis and imaging of the adrenals showed a large 10.4\u00d77.7\u00d75.2 cm right adrenal mass, consistent with adrenocortical carcinoma, for which she underwent surgical resection."
+    ],
+    "response": {
+        "content": " <final_result>cortisol</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 16-year-old boy with a seizure disorder and cognitive delay is brought to the physician because of progressively worsening right lower extremity weakness for the past 6 months. He does not make eye contact and sits very close to his mother. Physical examination shows a grade 3/6 holosystolic murmur at the cardiac apex. Neurological examination shows decreased strength in the right lower leg with normal strength in the other extremities. Fundoscopic examination shows several multinodular, calcified lesions in the retina bilaterally. A photograph of his skin findings is shown. This patient's condition is most likely due to a mutation in which of the following?",
+    "option": "\nA. NF1 gene on chromosome 17 \nB. NF2 gene on chromosome 22 \nC. TSC1 gene on chromosome 9 \nD. VHL gene on chromosome 3\n",
+    "ground_truth": "C",
+    "prediction": "The patient's condition is most likely due to a mutation in the MED13L gene.",
+    "document": [
+        "ID: GeneReviews, Content: Annual blood pressure; serum creatinine; and renal, liver, pancreas, and ovarian ultrasound for cystic disease beginning at age ten years. Assess developmental progress, educational needs, and behavioral manifestations at each visit. It is appropriate to evaluate the genetic status of apparently asymptomatic female relatives (even in the absence of oral, facial, and digital anomalies) to determine if they are at risk for renal disease. OFD1 is inherited in an X-linked manner with, typically, male lethality. The full OFD1 phenotype has not been described in males beyond the perinatal period."
+    ],
+    "response": {
+        "content": " <final_result>The patient's condition is most likely due to a mutation in the MED13L gene.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

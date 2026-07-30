@@ -1,0 +1,17 @@
+{
+    "background": "A 70-year-old hypertensive and hyperlipidemic woman comes to the emergency department with chief complaints of acute onset of impaired speech and comprehension with a right-sided weakness for the last 1.5 hours. The patient was on 2 antihypertensive medications and a statin, but she was not receiving any antiplatelet drugs. She has a blood pressure of 136/94, heart rate of 84/min, and respiratory rate of 15/min. Initial examination shows global aphasia, right homonymous hemianopia, and hemisensory loss. An acute ischemic stroke caused by distal left internal carotid artery occlusion with salvageable penumbral tissue is diagnosed based on a non-contrast CT scan, brain MRI, and catheter cerebral angiogram. Intravenous tissue plasminogen activator is given as treatment within 3 hours of presentation. Which of the following cellular processes is typical of the section of reversible injury noted in this patient?",
+    "option": "\nA. Mitochondrial permeability \nB. Caspase activation \nC. Lysosomal rupture \nD. Decreased ATP\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: PMC10228637, Content: The patient had no contraindications to thrombolysis (blood pressure, 163/84 mm Hg; platelet count, 256\u00d7103 per microliter; international normalized ratio, 1.0; fibrinogen level, 304 milligrams per deciliter) and was within the conventional time window for thrombolysis. After intravenous administration of an 8-mg t-PA bolus and 50 minutes into the t-PA infusion (when 65.7 mg of the total dose of 76 mg had been administered), hypertension suddenly developed (blood pressure, 250/111 mm Hg) and the t-PA infusion was stopped. A CT scan showed extensive, multifocal intraparenchymal hemorrhages. There was no systemic bleeding. Cryoprecipitate and tranexamic acid were administered. The patient had global aphasia and severe agitation; frequent, nonconvulsive seizures seen on electroencephalography were treated successfully with multiple antiseizure medications. Three days after presentation for the stroke, the patient underwent endotracheal intubation."
+    ],
+    "response": {
+        "content": " <final_result>D. Decreased ATP</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

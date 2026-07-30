@@ -1,0 +1,12 @@
+{
+    "background": "A 35-year-old man comes to the physician because of episodes of difficulty swallowing for the past 3 months. He feels solid food getting stuck in his chest behind the sternum when he eats. Drinking does not cause any difficulty swallowing. He has no coughing or nasal regurgitation. He has no hoarseness or weight loss. He has had heartburn for 2 years with no response to high-dose omeprazole. His past medical history is also significant for asthma and eczema. He takes no medications except for omeprazole. His vital signs are within normal limits. Physical examination shows no abnormal findings. Which of the following best explains these findings?",
+    "option": "\nA. Achalasia \nB. Diffuse esophageal spasm \nC. Eosinophilic esophagitis \nD. Esophageal reflux disease\n",
+    "ground_truth": "C",
+    "prediction": "Esophageal fibrosis",
+    "document": [
+        "ID: NEJMicm1911516, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1813093, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMicm1807124, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': \"<final_result>Esophageal fibrosis</final_result> This diagnosis is supported by the patient's symptoms of dysphagia with solid foods, the sensation of food getting stuck in the chest, and the lack of response to high-dose omeprazole. The absence of coughing, nasal regurgitation, hoarseness, or weight loss makes other conditions such as esophageal cancer or Zenker's diverticulum less likely. The patient's history of asthma and eczema suggests a possible link to eosinophilic esophagitis, which can lead to esophageal fibrosis and dysphagia. Further evaluation with endoscopy and biopsy would be necessary to confirm the diagnosis.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

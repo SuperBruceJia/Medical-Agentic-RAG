@@ -1,0 +1,17 @@
+{
+    "background": "A 12-year-old boy is brought to the emergency department for the evaluation of persistent bleeding from his nose over the past hour. The bleeding started spontaneously. He has no history of a similar episode. He takes no medications. There is no history of abnormal bleeding in the family. His vital signs are within normal limits. On examination, he is pressing a gauze against his left nostril while hyperextending his head. The gauze is stained with blood and upon withdrawal of the gauze blood slowly drips out of his left nostrils. There is no bleeding from the right nostril. The remainder of the physical examination shows no abnormalities. Which of the following is the most appropriate initial therapy?",
+    "option": "\nA. Anterior packing and topical antibiotics \nB. Oxymetazoline nasal spray \nC. Placement of an epinephrine gauze in the left nostril \nD. Squeezing the nostrils manually for 10 minutes with the head elevated\n",
+    "ground_truth": "D",
+    "prediction": "C",
+    "document": [
+        "ID: StatPearls, Content: Monitoring oxygen and hemodynamic stability is vital. Treatment for anterior bleeding can be started with direct pressure for at least 10 minutes. Have the patient apply constant direct pressure by pinching the nose over the cartilaginous tip (instead of over the bony areas) for a few minutes to control the bleeding. Vasoconstrictors such as oxymetazoline or thrombogenic foams or gels can be employed if that is ineffective. Remove all clots with suction before any attempt at treatment is made. The reasons are 2-fold: If topical treatments are unsuccessful, proceed with nasal examination to identify and cauterize the vessel with silver nitrate. If this is unsuccessful, anterior nasal packing is necessary. This can be performed with absorbable packing material such as surgical or fibrillar or with devices such as anterior epistaxis balloons or nasal tampons."
+    ],
+    "response": {
+        "content": " <final_result>C. Placement of an epinephrine gauze in the left nostril</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

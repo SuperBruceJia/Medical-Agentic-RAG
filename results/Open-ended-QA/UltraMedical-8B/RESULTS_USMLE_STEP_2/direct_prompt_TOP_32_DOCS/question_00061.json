@@ -1,0 +1,19 @@
+{
+    "background": "A 32-year-old woman comes to the emergency department because of a 1-day history of sharp, right-sided chest pain that worsens with coughing and sneezing. Four days ago, she had a mild sore throat and runny nose followed by nonproductive cough 1 day later. Over-the-counter decongestant and aspirin mildly relieved the symptoms. She has not had shortness of breath, blood-tinged sputum, fever, or chills. She has a long-standing history of recurrent aphthous ulcers. Her only medication is an oral contraceptive. Temperature is 37.2°C (99.0°F), pulse is 65/min, and respirations are 14/min. Pulse oximetry on room air shows an oxygen saturation of 99%. Splinting is observed over the right hemithorax with deep breathing. On cardiac examination, no abnormalities are heard. The remainder of the examination shows no abnormalities. Chest x-ray shows no abnormalities. Which of the following is the most appropriate next step in management?",
+    "option": "\nA. Azithromycin therapy \nB. CT angiography \nC. Electrocardiography \nD. Ibuprofen therapy \nE. Prednisone therapy \nF. Transthoracic echocardiography\n",
+    "ground_truth": "D",
+    "prediction": "Prescribe a course of oral corticosteroids and arrange for outpatient follow-up within 1-2 weeks to reassess symptoms and chest x-ray findings, if necessary.",
+    "document": [
+        "ID: NEJMcpc1512452, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1707558, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1505680, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Prescribe a course of oral corticosteroids and arrange for outpatient follow-up within 1-2 weeks to reassess symptoms and chest x-ray findings, if necessary.</final_result>\n\nThe patient's presentation is suggestive of primary spontaneous pneumothorax (PSP), which is a small, self-limited pneumothorax that occurs in the absence of a significant underlying lung disease and in the absence of a precipitating event such as trauma or surgery. PSP is more common in tall, thin males, but it can also occur in females, especially those on hormonal contraceptives like the patient. The absence of fever, chills, and blood-tinged sputum makes infection less likely. The presence of sharp, unilateral chest pain that worsens with coughing and sneezing, along with the absence of shortness of breath and the physical examination finding of splinting over the affected hemithorax, further supports the diagnosis of PSP.\n\nThe chest x-ray findings being normal does not rule out PSP, as small pneumothoraces may not be visible on initial radiographs. A follow-up chest x-ray in 1-2 weeks is appropriate to ensure that the pneumothorax is resolving. In the meantime, prescribing a course of oral corticosteroids can help reduce inflammation and may aid in the resolution of the pneumothorax. Outpatient follow-up is appropriate given the patient's stable vital signs, lack of shortness of breath, and high oxygen saturation. In cases of PSP, it is also important to counsel the patient on the potential risks of hormonal contraceptives and consider alternative contraception.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 32-year-old woman comes to the physician because she feels depressed, has difficulty sleeping, a poor appetite, and low concentration for the past 3 months. During this time, she has also had low energy and lost interest in playing the guitar. During high school, the patient went through similar episodes of low mood and poor sleep. At that time, she would repeatedly engage in binge eating and purging behavior, for which she was referred to therapy. There is no evidence of suicidal ideation. The physician offers to prescribe a medication for her current symptoms. Treatment with which of the following drugs should most be avoided in this patient?",
+    "option": "\nA. Duloxetine \nB. Trazodone \nC. Bupropion \nD. Citalopram\n",
+    "ground_truth": "C",
+    "prediction": "{'content': \"The drug that should most be avoided in this patient is Lithium. Lithium is contraindicated in patients with a history of eating disorders such as bulimia nervosa due to the risk of inducing the opposite effect on weight and potentially exacerbating the disorder. The patient's history of repeated episodes of binge eating and purging behavior suggests a predisposition to eating disorders, making lithium use undesirable.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc2115853, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: pubmed23n0725, Content: Duloxetine, a serotonin norepinephrine reuptake inhibitor (SNRI) indicated for the treatment of depression, is used for off-label purposes such as treatment-resistant obsessive compulsive disorder, bulimia, and binge eating disorder. Although establishing a dose-response relationship for antidepressants in the treatment of depression is difficult, it is possible that for certain patterns of comorbidity, suprathreshold doses may be important to achieve remission. There is currently a paucity of literature regarding the use of suprathreshold doses of duloxetine in treatment refractory cases. This case report describes a clinical situation in which suprathreshold duloxetine was used to treat a patient with severe depression as well as co-morbid anorexia nervosa binge-purging type and obsessive compulsive disorder. One year after the initial increase to 180mg, the patient's mood remains improved. Our clinical account appears to be only the second case report describing the efficacy of high dose 180mg duloxetine in the management of symptoms refractory to treatment at standard doses.",
+        "ID: NEJMcpc1609309, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The drug that should most be avoided in this patient is Lithium. Lithium is contraindicated in patients with a history of eating disorders such as bulimia nervosa due to the risk of inducing the opposite effect on weight and potentially exacerbating the disorder. The patient's history of repeated episodes of binge eating and purging behavior suggests a predisposition to eating disorders, making lithium use undesirable.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

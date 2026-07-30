@@ -1,0 +1,51 @@
+{
+    "background": "A 6-week-old girl is brought to the pediatrician for a post-natal visit. She was born at 38 weeks gestation to a 25-year-old woman via an uncomplicated spontaneous vaginal delivery. The mother reports that prenatal screening revealed no developmental abnormalities and that the baby has been gaining weight, feeding, stooling, and urinating appropriately. Physical exam of the infant is unremarkable. The mother has a history of polycystic ovarian syndrome and is curious about the development of her daughter's ovaries. Which of the following is true regarding the baby’s reproductive system at this time?",
+    "option": "\nA. The baby has not yet developed oocytes \nB. The baby’s oocytes are arrested in prophase \nC. The baby’s oocytes are arrested in interphase \nD. The baby’s oocytes are fully matured\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: pubmed23n0897, Content: Preterm ovarian hyperstimulation syndrome is a rare syndrome in which preterm infant girls have hypogastric, upper leg and labial swelling accompanied by elevated serum oestradiol levels and ovarian follicular cysts on ultrasound. Our case is an infant born at 23 weeks gestational age who at 30 weeks postconceptional age (PCA) developed elevated 17-hydroxyprogesterone on her newborn screen with associated clitoromegaly and a ventral groove on the inferior aspect of the erectile tissue. An initial pelvic ultrasound at 32 weeks PCA demonstrated a normal appearing uterus, but the ovaries were not visualised. At 39 weeks PCA, follicular ovarian cysts were noted bilaterally (31×26×21 mm on left and 38×25×36 mm on right). Without treatment, oestradiol and testosterone levels began normalising by 42 weeks PCA. After this point, the right ovarian cysts had resolved and the left ovarian cyst continued to diminish in size.",
+        "ID: NEJMcpc2402487, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1703512, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201243, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: wiki20220301en483, Content: Prepubertal anatomy The vaginal mucosa in prepubertal children is markedly different from that of postpubertal adolescents; it is thin and red colored. In neonates, the uterus is spade-shaped, contains fluid 25% of the time, and often has a visible endometrial stripe. This is normal and due to the hormones that have passed to the neonate across the placenta. The shape of the uterus is influenced by the anteroposterior diameter of the cervix, which is larger than the fundus at this age. By premenarchal age, the uterus is tubular, because the fundus and the cervix are the same diameter. The ovaries are small in neonates and grow throughout childhood to a volume of 2–4 cubic centimeters. On vaginoscopy, the prepubertal cervix is usually level with the proximal vagina.",
+        "ID: NEJMcpc1807497, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900593, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211422, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 6-week-old girl is brought to the pediatrician for a post-natal visit. She was born at 38 weeks gestation to a 25-year-old woman via an uncomplicated spontaneous vaginal delivery. The mother reports that prenatal screening revealed no developmental abnormalities and that the baby has been gaining weight, feeding, stooling, and urinating appropriately. Physical exam of the infant is unremarkable. The mother has a history of polycystic ovarian syndrome and is curious about the development of her daughter's ovaries. Which of the following is true regarding the baby’s reproductive system at this time?\n</background>\n\nThe available answer options are:\n<option>\n\nA. The baby has not yet developed oocytes \nB. The baby’s oocytes are arrested in prophase \nC. The baby’s oocytes are arrested in interphase \nD. The baby’s oocytes are fully matured\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-118cbc9d8f0f4c2b997fb3704084dc6b",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A: The baby has not yet developed oocytes - This is incorrect as oocytes begin to form during fetal development and are present at birth. B: The baby\\u2019s oocytes are arrested in prophase - This is correct as oocytes in a newborn female are arrested in prophase I of meiosis. C: The baby\\u2019s oocytes are arrested in interphase - This is incorrect as they are arrested in prophase I, not interphase. D: The baby\\u2019s oocytes are fully matured - This is incorrect as oocytes do not fully mature until puberty and ovulation.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "<final_result>B</final_result>\n\nThe best answer is B: The baby’s oocytes are arrested in prophase. This is accurate because, at birth, a female infant's oocytes are arrested in prophase I of meiosis, which is a key stage in their development and will remain so until puberty.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 12-year-old boy with sickle cell disease and type 1 diabetes mellitus is brought to the office by his mother for an initial visit. The family recently moved to the area. Type 1 diabetes mellitus was diagnosed in the patient 6 years ago. Since that time, he has been treated with insulin and dietary management. His insulin regimen has not changed during the past year; however, his mother says he has been only marginally compliant with his insulin and dietary regimens. His diabetic diary shows home fingerstick blood glucose concentrations ranging from 140\u2013200 mg/dL during the past 3 months. He admits to checking his glucose concentrations infrequently. Measurement of hemoglobin A1c obtained last week was 5.4%. The patient's vital signs are temperature 36.8\u00b0C (98.2\u00b0F), pulse 72/min, respirations 24/min, and blood pressure 110/64 mm Hg. Physical examination shows no abnormalities. Which of the following is the most likely explanation for the discrepancy between the patient's home fingerstick blood glucose concentrations and his hemoglobin A1c?",
+    "option": "\nA. He has iron deficiency anemia \nB. His daily glucose control is better than recorded \nC. His glucometer is reading falsely high and should be replaced \nD. His hemoglobin A1c is likely a result of laboratory error and should be repeated \nE. His sickle cell disease is affecting his hemoglobin A1c\n",
+    "ground_truth": "E",
+    "prediction": "D",
+    "document": [
+        "ID: pubmed23n0523, Content: To report a case of diabetes management in a patient with a hemoglobinopathy that caused her clinician to seek a different measure of glycemic control, fructosamine, rather than glycosylated hemoglobin (HbA1c). A 53-year-old African American woman presented with a past medical history of type 2 diabetes, hypertension, seizure disorder, rheumatoid arthritis, and sickle cell disease plus beta-thalassemia. She reported fasting blood glucose values ranging broadly from 50 to 320 mg/dL, yet her HbA1c result remained steady in a low range of &lt;6%. A measure of fructosamine returned elevated at 340 micromol/L (reference range 200-300). We believe that this patient's hemoglobinopathy resulted in falsely low levels of HbA1c, and we substantiate this interpretation with the patient's self-monitored blood glucose values from home that appeared higher and inconsistent with the HbA1c results. Although few reports on using the measure of fructosamine appear in the literature, this patient's high fructosamine result supports fructosamine as the more appropriate measure of glycemic control. Serum fructosamine levels may be considered as an appropriate laboratory measurement when monitoring long-term glycemic control in patients with type 2 diabetes mellitus and sickle cell disease."
+    ],
+    "response": {
+        "content": " <final_result>D. His hemoglobin A1c is likely a result of laboratory error and should be repeated</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

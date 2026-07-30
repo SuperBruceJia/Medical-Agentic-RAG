@@ -1,0 +1,17 @@
+{
+    "background": "A 28-year-old woman comes to the obstetrics and gynecology clinic because she has been unsuccessfully trying to conceive with her husband for the last 2 years. He has had 2 children from a previous marriage and has been tested for causes of male infertility. She has had prior abdominal surgery as well as a family history of endocrine abnormalities. Based on this history, a panel of tests are obtained and treatment is started. This treatment will be administered intermittently one week before her normal menstrual cycle. If the most likely drug prescribed in this case was administered in a different manner, which of the following conditions may also be treated by this drug?",
+    "option": "\nA. Diabetes \nB. Parkinson disease \nC. Polycystic ovarian syndrome \nD. Prostate cancer\n",
+    "ground_truth": "D",
+    "prediction": "A",
+    "document": [
+        "ID: Endotext, Content: Some physicians believe that only periodic observation of affected women is indicated, with barrier methods of contraception recommended for fertility control. Contraception is necessary for sexually active women with hypothalamic chronic anovulation because spontaneous ovulation may resume at any time (before menstrual bleeding) in these mildly affected individuals. Women who refuse sex steroid therapy should be encouraged to have spinal bone density evaluated at intervals to document that bone loss is not accelerated. Adequate calcium ingestion should be encouraged in all affected women. For women desiring pregnancy who do not ovulate spontaneously, clomiphene citrate (50-100 mg/d for 5 days beginning on the third to fifth day of withdrawal bleeding) can be used. However, clomiphene is frequently ineffective in these hypoestrogenic women."
+    ],
+    "response": {
+        "content": " <final_result>A</final_result> A. Diabetes",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

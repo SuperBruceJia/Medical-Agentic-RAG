@@ -1,0 +1,17 @@
+{
+    "background": "18-year-old young man with a history of asthma, allergy to pollens, mites and cat hair, comes to the emergency room referring sensation of food detention at retrosternal level with practical inability to swallow his own saliva. He refers similar episodes on other occasions that have subsided spontaneously within a few minutes. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Barrett's esophagus \nB. Distal esophageal ring (Schatzki) \nC. Infectious esophagitis \nD. Eosinophilic esophagitis\n",
+    "ground_truth": "D",
+    "prediction": "Balloon esophagitis",
+    "document": [
+        "ID: pubmed23n0542, Content: A 40-year-old white male with atopy presented to our department in March 2004 with a history of chronic heartburn and solid-food dysphagia since 1994. The patient was taking on-demand salbutamol for asthma and ranitidine for mild heartburn, occurring less than once per week. Eight years previously, he had undergone esophageal dilatation for a Schatzki's ring. Physical examination, laboratory investigations, video esophagram, upper endoscopy with mid-esophageal biopsies, and skin testing for a number of food and environmental allergens. Diagnosis Eosinophilic esophagitis. Topical steroids with a fluticasone 220 microg multiple-dose inhaler, four puffs swallowed twice a day for 6 weeks."
+    ],
+    "response": {
+        "content": " <final_result>Balloon esophagitis</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

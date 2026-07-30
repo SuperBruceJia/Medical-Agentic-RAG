@@ -1,0 +1,51 @@
+{
+    "background": "A 72-year-old woman is admitted to the hospital for treatment of unstable angina. Cardiac catheterization shows occlusion that has caused a 50% reduction in the diameter of the left circumflex artery. Resistance to blood flow in this vessel has increased by what factor relative to a vessel with no occlusion?",
+    "option": "\nA. 64 \nB. 16 \nC. 8 \nD. 4\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: Unstable Angina Diagnosis and Management, Content: The IABP produces a significant reduction in afterload with a consequent reduction in myocardial work and oxygen demand. It also increases the cardiac output by a modest amount (usually 10 to 20%, depending on the extent of LV dysfunction). Finally, the IABP increases thoracic aortic diastolic pressure with a consequent increase in coronary perfusion pressure. Whether this latter effect increases coronary blood flow distal to a critical coronary stenosis or decreases the likelihood of early progression to complete coronary occlusion remains controversial. Consecutive series of patients admitted to the hospital for unstable angina show the IABP to be required for symptom control in only about 1 percent of cases.",
+        "ID: PMC9055568, Content: Percutaneous coronary intervention was attempted but was ultimately aborted when the guidewire could not be advanced across the left anterior descending artery occlusion. Echocardiography showed borderline normal left ventricular wall thickness and cavity size. The mid-to-distal anterior wall, apex, and mid-to-distal inferior and septal walls were severely hypokinetic to akinetic; the estimated left ventricular ejection fraction was 25 to 30% (Video 4, available at NEJM.org). A second troponin I level, which was measured 4 hours after her arrival, was 3.5 ng per milliliter. Given the patient’s persistent chest pain, and to serve as a bridge to coronary-artery bypass grafting (CABG), an intraaortic balloon pump was placed, and the chest pain resolved.",
+        "ID: Unstable Angina Diagnosis and Management, Content: The goal of cardiac catheterization in patients with unstable angina is to provide detailed structural information necessary to assess prognosis and select an appropriate long-term management strategy. The procedure is usually helpful in choosing between medical therapy, percutaneous transluminal coronary angioplasty (PTCA), or coronary artery bypass graft (CABG) surgery in patients with unstable angina who remain at significant risk for future cardiac events. Patients with extensive comorbidity felt not to be suitable for revascularization and patients who do not wish to consider interventional therapy should not undergo diagnostic catheterization. Patients found at catheterization to have significant left main disease (>=50%) or significant (>=70%) three-vessel disease with depressed LV function (EF <=0.50) should undergo CABG to improve survival as well as relieve symptoms.",
+        "ID: Unstable Angina Diagnosis and Management, Content: The ratio appears to reverse between the ages of 75 to 84, and more women than men are hospitalized for unstable angina over the age of 85 ( This reversal in hospitalizations reflects the larger representation of women than men in advanced age populations and is not due to a change in the relative incidence of CAD diagnosis in men and women in this age group. Precipitating conditions for unstable angina may be those that increase myocardial oxygen demand (e.g., physical exertion) or reduce myocardial oxygen supply (e.g., anemia, development of a platelet-rich thrombus on a fissured plaque, or spasm of an epicardial coronary artery). Unstable angina most often results from disruption of an atherosclerotic plaque and a subsequent cascade of pathologic processes that decrease coronary blood flow. Most patients who die during unstable angina do so because of sudden death or an intervening MI.",
+        "ID: StatPearls, Content: An anomalous left coronary artery from the right sinus coursing between the pulmonary artery and the aorta is associated with sudden death during exercise. Coronary artery disease is uncommon in young people except in rare cases of homozygous familial hypercholesterolemia. Percutaneous coronary intervention (PCI) are non-surgical procedures that are recommended once a patient is diagnosed with unstable angina, non-ST elevated myocardial infarction, or ST-elevated myocardial infarction. The goal of this procedure is to relieve the narrowing or occlusion of the coronary artery. PCI includes procedures such as angiography, angioplasty, and stent placement and should be done within 90 minutes of the patient's arrival to the emergency department. These procedures are done in the cath lab to help visualize the obstruction and revascularize the heart.",
+        "ID: Unstable Angina Diagnosis and Management, Content: In most, but not all, patients these symptoms reflect myocardial ischemia resulting from significant underlying coronary artery disease (CAD). CAD is typically judged \"significant\" at coronary angiography if there is at least a 70 percent diameter stenosis of one or more major epicardial coronary segments or at least a 50 percent diameter stenosis of the left main coronary artery. The term \"significant CAD\" used in this guideline does not imply clinical significance but refers only to an angiographically significant stenosis. Nodular thickening or hardening of the layers in the wall of an artery; characterized by irregularly distributed lipid deposits in the intima of large and medium-sized arteries. A drug that blocks the effect of catecholamines, producing a decrease in heart rate and oxygen demand in the myocardium. A drug that blocks entry of calcium into cells and inhibits the contractility of smooth muscle.",
+        "ID: PMC9066474, Content: Case presentation The patient was a man in his 80s transferred to our hospital with chief complaint of chest pain. Interval of symptom onset to hospital arrival was 110 min. The patient reported a medical history of hypertension which was controlled by medication. On initial examination, his systolic blood pressure was 70 mm Hg, heart rate was 60 beats per minute and pulse oximetric oxygen saturation was 94% on room air. Investigations A 12-lead ECG revealed sinus rhythm and ST-segment elevation in leads II, III, aVF and ST-segment depression in leads I, aVL, V2-V5. Transthoracic echocardiogram illustrated hyokinesis in the inferolateral wall and left ventricular ejection fraction of 40%. Initial coronary angiography showed total occlusion of the proximal left circumflex artery (LCX) (figure 1A).",
+        "ID: NEJMicm2401157, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 72-year-old woman is admitted to the hospital for treatment of unstable angina. Cardiac catheterization shows occlusion that has caused a 50% reduction in the diameter of the left circumflex artery. Resistance to blood flow in this vessel has increased by what factor relative to a vessel with no occlusion?\n</background>\n\nThe available answer options are:\n<option>\n\nA. 64 \nB. 16 \nC. 8 \nD. 4\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-df9a4701c5904e429c0b7f084a8b427a",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. 64: This would imply a very significant increase in resistance, which is not likely for a 50% reduction in diameter. B. 16: This is a plausible increase in resistance, as it aligns with the Poiseuille's law, where resistance is proportional to the fourth power of the radius. C. 8: This is less likely, as it underestimates the impact of a 50% reduction in diameter. D. 4: This is also less likely, as it underestimates the impact of a 50% reduction in diameter.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the patient's condition and the principles of fluid dynamics, the resistance to blood flow in a vessel is proportional to the fourth power of the radius (Poiseuille's law). A 50% reduction in the diameter of the vessel corresponds to a 50% reduction in the radius. Therefore, the resistance would increase by a factor of (2^4) = 16.\n\n<final_result>B</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 29-year-old woman presents to her OB/GYN for a preconception visit. She wishes to become pregnant within the next several months. A thorough history reveals that the patient suffers from phenylketonuria (PKU). She recalls being instructed by prior physicians to follow a diet that avoids certain foods; however, she admits to not being complaint with these recommendations. Laboratory testing reveals a plasma phenylalanine level of 20.2 mg/dL (normal range <2 mg/dL). Which of the following is the most appropriate response to this patient?",
+    "option": "\nA. Improved PKU treatment will decrease the risks of spontaneous abortion and intrauterine fetal death \nB. 3 months prior to conception, begin a restricted diet to lower phenylalanine levels to below 6 mg/dL \nC. Begin a phenylalanine-restricted diet in your first trimester to reduce the risk of fetal morbidity \nD. Your current phenylalanine levels do not pose a risk to any future pregnancy\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: Adjuvant Treatment for Phenylketonuria Future Research Needs, Content: Abnormalities include intrauterine growth restriction, microcephaly, congenital heart defects, developmental delays, and intellectual disability in children born to women with poorly controlled PKU during pregnancy. The effects of uncontrolled maternal PKU occur regardless of whether the fetus has PKU. The Maternal PKU Collaborative Study, the largest study to prospectively follow women with PKU who were pregnant, followed 572 pregnancies with 412 live births from 1984 to 2002. \u2013 Results of this important study demonstrated that the best observed neonatal outcomes occurred when strict control of maternal blood Phe (120\u2013360 \u03bcmol/L) was initiated before pregnancy or by 8 weeks post conception. This level of strict compliance with a Phe-restricted diet during both preconception and periconception is challenging."
+    ],
+    "response": {
+        "content": " <final_result>B. 3 months prior to conception, begin a restricted diet to lower phenylalanine levels to below 6 mg/dL</final_result>The available answer options are:A. Improved PKU treatment will decrease the risks of spontaneous abortion and intrauterine fetal deathB. 3 months prior to conception, begin a restricted diet to lower phenylalanine levels to below 6 mg/dL",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

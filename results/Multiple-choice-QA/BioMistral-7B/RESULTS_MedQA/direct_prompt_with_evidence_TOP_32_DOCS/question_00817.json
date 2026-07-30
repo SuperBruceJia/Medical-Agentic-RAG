@@ -1,0 +1,17 @@
+{
+    "background": "A multi-specialty physician practice is meeting to determine which compensation scheme would best serve the practice and its patient population. Which of the following are true in regards to physician compensation?",
+    "option": "\nA. Capitation poses the least financial risk to physicians \nB. Fee-for-service pays physicians a set amount of money per unit time for every patient under their care \nC. Fee-for-service may incentivize physicians to increase healthcare utilization irrespective of quality \nD. Fee-for-service poses the most amount of financial risk to physicians\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: pubmed23n0337, Content: As managed care penetration increases, physician compensation plans need to reflect the current transition from fee-for-service to capitated payment. In choosing the compensation structure that will be most beneficial to the success of the group practice and secure physician buy-in, practices need to assess their mission, goals, and corporate culture. They also need to assess their percentage of capitation to total revenues and develop, when necessary, new compensation pools that reward physicians for a variety of behaviors, such as increased productivity and utilization control. Compensation plans should be fair, flexible, and simple to understand and administer."
+    ],
+    "response": {
+        "content": " <final_result>B.</final_result> Fee-for-service may incentivize physicians to increase healthcare utilization irrespective of quality.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

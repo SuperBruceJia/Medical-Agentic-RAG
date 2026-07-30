@@ -1,0 +1,24 @@
+{
+    "background": "A 35-year-old man comes to the physician because of itchy, watery eyes for the past week. He has also been sneezing multiple times a day during this period. He had a similar episode 1 year ago around springtime. He has iron deficiency anemia and ankylosing spondylitis. Current medications include ferrous sulfate, artificial tear drops, and indomethacin. He works as an elementary school teacher. His vital signs are within normal limits. Visual acuity is 20/20 without correction. Physical examination shows bilateral conjunctival injection with watery discharge. The pupils are 3 mm, equal, and reactive to light. Examination of the anterior chamber of the eye is unremarkable. Which of the following is the most appropriate treatment?",
+    "option": "\nA. Erythromycin ointment \nB. Ketotifen eye drops \nC. Warm compresses \nD. Fluorometholone eye drops\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcpc2211511, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC4398344, Content: A healthy 37 year old male complains of “shimmering” lights” and blurry vision in his right eye. He denies any other ocular discomfort. His best-corrected visual acuity is 20/30 OD and 20/20 OS. His pupils, intraocular pressure, motility and confrontational visual fields are normal OU. External examination and slit-lamp examination of the anterior segment of both eyes are unremarkable. Dilated fundus exam shows clear vitreous OU, and small yellow-white retinal lesions OD. The patient denies history of recent illnesses. [Image: Fundus photo, FA, 4 panels] What would you do next?",
+        "ID: NEJMcpc2115854, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1600611, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201235, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1810395, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201235, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1909623, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>B</final_result>\n\nThe patient's symptoms of itchy, watery eyes, and sneezing, especially with a history of a similar episode during springtime, suggest allergic conjunctivitis. Ketotifen eye drops are antihistamine and mast cell stabilizer, which are effective for treating allergic conjunctivitis. Erythromycin ointment is used for bacterial infections, warm compresses are more suitable for conditions like blepharitis or a stye, and fluorometholone is a corticosteroid that is generally reserved for more severe cases or when other treatments are ineffective due to the risk of side effects such as increased intraocular pressure and cataracts.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

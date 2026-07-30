@@ -1,0 +1,19 @@
+{
+    "background": "A 50-year-old woman with Systemic Lupus Erythematosus (SLE) presents to your clinic with complaints of left eye pain and reduced vision. She notes that she was in her usual state of health until 3 days prior to presentation when she noticed some mild tenderness around her left eye, unrelieved by any pain relievers. This morning when she woke up she was unable to see out of her left eye and made an appointment to come see you. Other than SLE, her medical history is unremarkable. She has had no additional symptoms other than pain and vision loss. Her vital signs are all within normal limits. On exam, she has no vision in her left eye, but 20/30 visual acuity in her right eye. When you shine a light in her left eye there is no response. What response would you expect when you shine a light in her right eye?",
+    "option": "\nA. Bilateral miosis \nB. Miosis of the right eye only \nC. Miosis of the left eye only \nD. Mydriasis of the left eye\n",
+    "ground_truth": "A",
+    "prediction": "{'content': 'The expected response when shining a light in the right eye would be a normal response, which includes a red reflex and pupillary constriction.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc1810395, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: pubmed23n1029, Content: Systemic lupus erythematosus (SLE) is a multisystem, chronic, autoimmune disease which can affect any organ system including the eye. About one-third of the patients can be diagnosed with SLE-related eye involvement which is usually indicative of disease activity. Retinopathy is one of the most vision-threatening complications that can be associated with the disease. An 11-year-old girl was hospitalized with complains of repeated swelling and pain in her extremities for 1 month, chest pain for 24 days, rash for 5 days and proteinuria for 1 day. On the morning of her fourth day in hospital, she suddenly complained of sudden, painless vision loss in the left eye. The ophthalmologist found that she had obstruction of central retinal vein and artery with diffuse retinal hemorrhages and macular edema. The patient was diagnosed with systemic lupus erythematosus, lupus nephritis, and lupus retinopathy through her clinical manifestations and laboratory tests. After diagnosis, she received steroid therapy, retinal laser photocoagulation, and intravitreal injection of dexamethasone (OZURDEX, Allergan Pharmaceuticals, Dublin, Ireland) early in her course. At the latest follow-up, her vision improved partially. However, she still has the possibility of subsequent neovascular glaucoma and bleeding in the future. An early diagnosis and the prompt therapeutic measures are necessary to prevent sight-threatening consequences, especially in pediatric patients with SLE.",
+        "ID: NEJMcpc2211355, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The expected response when shining a light in the right eye would be a normal response, which includes a red reflex and pupillary constriction.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

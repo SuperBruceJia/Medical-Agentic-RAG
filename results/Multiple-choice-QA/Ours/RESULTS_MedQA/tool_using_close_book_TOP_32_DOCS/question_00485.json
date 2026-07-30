@@ -1,0 +1,51 @@
+{
+    "background": "A 35-year-old woman presents to the physician because of episodes of difficulty swallowing for the past 3 months. She feels solid food getting stuck in her chest behind the sternum. She does not have any issues with liquids. She has no coughing or nasal regurgitation. She has no hoarseness or weight loss. She reports occasional heartburn that has lasted for about a year. Her past medical history is significant for asthma and eczema. She has no history of any serious illness and takes no medications. Her vital signs are within normal limits. Physical examination shows no abnormal findings. An endoscopic image of the esophagus is shown. Mucosal biopsy shows eosinophilic infiltration. Which of the following is the most appropriate pharmacotherapy at this time?",
+    "option": "\nA. Budesonide \nB. Fluconazole \nC. Nitroglycerin \nD. Omeprazole\n",
+    "ground_truth": "D",
+    "prediction": "A",
+    "document": [
+        "ID: StatPearls, Content: A history of various atopic conditions such as asthma, atopic dermatitis, seasonal allergy, food allergy, allergic rhinitis, and eczema may be present as well. A physical exam is less useful than the history in making the diagnosis of EoE. The most common finding is tenderness to palpation of the abdomen without signs of peritonitis. Clinicians should arrive at the diagnosis of EoE only after positive findings on clinical, endoscopic, and histopathologic examinations. Patients who present with food impaction, dysphagia, and history of atopy should undergo an upper endoscopy evaluation with esophageal biopsy to diagnose EoE. Upper endoscopy with esophageal biopsy also should be done on patients with a presumed diagnosis of GERD who are resistant to optimal proton pump inhibitor (PPI) dose (20 to 40 mg orally twice daily) and duration (8 to 12 weeks). Esophageal biopsies normally should be taken from the proximal, mid, and distal esophagus.",
+        "ID: StatPearls, Content: In patients with difficulty swallowing, parenteral nutrition for a short duration can be considered but usually is not needed. Medication-induced esophagitis is usually transient and improves in 1 to 2 weeks after discontinuing culprit medication. In a study, when patients were followed up after two days to 2 months with endoscopy, they showed normal esophageal findings or well-healed scars in the esophagus. Because retrosternal chest pain and dysphagia or odynophagia are common symptoms shared by many other diseases, differential diagnosis is usually broad. Usually, medication history is vital information in most cases, which helps in differentiating drug-induced esophagitis from other causes. Eosinophilic esophagitis: Eosinophilic infiltration presents in drug-induced esophagitis as well as eosinophilic esophagitis. The two are separated based on the clinical picture and pathological diagnostic criteria.",
+        "ID: StatPearls, Content: If the etiology is medication-induced esophagitis, the medication should be stopped if possible and if necessary then should be switched to any other alternatives. The patient should be instructed to take pills with 4 oz of water and remain upright for 30 min after taking the pills. For eosinophilic esophagitis treatment include acid suppression, topical or systemic steroids either topical budesonide or fluticasone and dietary modification if a food allergy is suspected. If etiology is infectious, target therapy is indicated. For,oral fluconazole is the drug of choice. For HSV esophagitis, treatment is oral or intravenous acyclovir and Foscarnet for those who are non-responders. CMV esophagitis is treated with Gancyclovir or Valganciclovir.",
+        "ID: StatPearls, Content: Oropharyngeal pathology typically presents with a history of difficulty initiating swallowing, feeling of food stuck in the pharynx, or coughing and choking during swallowing. The presence of these symptoms may indicate further evaluation of oropharyngeal dysfunction with a barium video-radiographic study. Esophageal dysfunction is further evaluated on the presence of intermittent or progressive symptoms and by dysphagia to solids, liquids, or both. Endoscopy is indicated to assess for the majority of esophageal causes of dysphagia. These can include obstructive pathology in the pharynx or esophagus, such as strictures or sphincters. Reflux is among the most common causes of strictures in the esophagus. Treatment involves balloon dilation and proton-pump inhibition to prevent a recurrence. A Zenker diverticulum is due to an outpouching of a weakened muscular wall in the posterior hypopharynx.",
+        "ID: NCT00880906, Content: Therefore, we are doing this study to compare the two methods of treatment. We will compare two groups: one group will have dilatation performed during the first endoscopy and one group will not have dilatation performed during endoscopy. We will see if dilatation helps prevent food impaction and improves swallowing. Another purpose of this study is to learn more about the causes of swallowing problems, thus extra biopsies will be taken of the esophagus and store them for future research. Detailed description is Eosinophilic esophagitis (EE) is an inflammatory condition of the esophagus found in the pediatric and adult population. It is characterized by an intense eosinophilic infiltration of the surface lining of the esophagus. EE is becoming an increasingly recognized diagnosis in individuals presenting with food bolus impaction and dysphagia.",
+        "ID: NEJMcpc1610714, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1813093, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300907, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 35-year-old woman presents to the physician because of episodes of difficulty swallowing for the past 3 months. She feels solid food getting stuck in her chest behind the sternum. She does not have any issues with liquids. She has no coughing or nasal regurgitation. She has no hoarseness or weight loss. She reports occasional heartburn that has lasted for about a year. Her past medical history is significant for asthma and eczema. She has no history of any serious illness and takes no medications. Her vital signs are within normal limits. Physical examination shows no abnormal findings. An endoscopic image of the esophagus is shown. Mucosal biopsy shows eosinophilic infiltration. Which of the following is the most appropriate pharmacotherapy at this time?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Budesonide \nB. Fluconazole \nC. Nitroglycerin \nD. Omeprazole\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-d10756abf70e4829ac39a6eef5513b46",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Budesonide: This is an inhaled corticosteroid that can also be used in an oral formulation to treat eosinophilic esophagitis (EoE). Given the patient's symptoms and the biopsy findings, this is a highly relevant option.\\\\nB. Fluconazole: This is an antifungal medication used to treat fungal infections. There is no evidence of a fungal infection in this case, making this option less relevant.\\\\nC. Nitroglycerin: This is a medication used primarily for angina and to relax smooth muscle. It is not typically used for the treatment of EoE or GERD.\\\\nD. Omeprazole: This is a proton pump inhibitor (PPI) used to treat gastroesophageal reflux disease (GERD) and other conditions involving excessive stomach acid. While the patient has occasional heartburn, the primary diagnosis is EoE, and PPIs are not the first-line treatment for EoE.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the patient's symptoms and the biopsy findings of eosinophilic infiltration, the most appropriate pharmacotherapy is:\n\n<final_result>A. Budesonide</final_result>\n\nBudesonide is an inhaled corticosteroid that can be used in an oral formulation to treat eosinophilic esophagitis (EoE). The patient's symptoms of difficulty swallowing solid food and the presence of eosinophilic infiltration in the esophageal biopsy strongly suggest EoE. Budesonide is the most appropriate choice for this condition.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

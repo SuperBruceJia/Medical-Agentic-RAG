@@ -1,0 +1,19 @@
+{
+    "background": "A 28-year-old man comes to the physician because of diarrhea and crampy abdominal pain for 5 weeks. He has had up to 4 bowel movements per day. Several times he noticed mucoid strings with the stool. He has abdominal bloating. Over the past month, has had a 3.2-kg (7-lb) weight loss. He has not had fever, cough, or bloody stools. He had a painful rash on his lower extremity 3 weeks ago that resolved spontaneously. He works as a pharmacy technician. His temperature is 37.3°C (98.8°F), pulse is 85/min, and blood pressure is 115/77 mm Hg. The abdomen is soft and nontender. His hemoglobin concentration is 11.9 g/dL, MCV is 79 fL, ferritin is 106 ng/dL, and platelet count is 410,000/mm3; serum concentrations of glucose, creatinine, and electrolytes are within the reference range. This patient's condition is most likely associated with which of the following findings?",
+    "option": "\nA. Increased serum VIP \nB. Stool leukocytes \nC. Melanosis coli \nD. Normal intestinal mucosa\n",
+    "ground_truth": "B",
+    "prediction": " Anti-endomysial antibodies ",
+    "document": [
+        "ID: NEJMcpc2211367, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1712223, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115849, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Anti-endomysial antibodies </final_result>\n\nThe patient's symptoms of diarrhea, abdominal pain, mucoid stools, and weight loss, along with the absence of fever and bloody stools, are suggestive of a malabsorption syndrome. The recent history of a painful rash on the lower extremity that resolved spontaneously could be consistent with dermatitis herpetiformis, which is associated with celiac disease. The absence of anemia (hemoglobin concentration of 11.9 g/dL is at the lower end of normal) and the normal ferritin level make iron deficiency anemia less likely. The normal platelet count and the absence of leukocytosis or thrombocytosis further argue against an inflammatory or infectious process.\n\nThe normal MCV (mean corpuscular volume) of 79 fL is at the lower end of the normal range, which could be seen in cases of mild chronic disease or in the early stages of celiac disease where iron absorption is affected but the anemia has not yet become macrocytic (high MCV). The normal serum concentrations of glucose, creatinine, and electrolytes are also consistent with a non-inflammatory, non-infectious process.\n\nGiven the clinical presentation and the laboratory findings, the most likely diagnosis is celiac disease, which is an autoimmune disorder triggered by the ingestion of gluten in genetically susceptible individuals. The presence of anti-endomysial antibodies would support this diagnosis, as these antibodies are highly specific for celiac disease.\n\nTherefore, the patient's condition is most likely associated with the presence of anti-endomysial antibodies, which would confirm the diagnosis of celiac disease. Further testing, such as a small bowel biopsy, may be warranted to establish the diagnosis and guide treatment.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

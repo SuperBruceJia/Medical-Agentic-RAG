@@ -1,0 +1,17 @@
+{
+    "background": "A 40-year-old woman consults for approximately 20 episodes per day of intense left periocular pain lasting 15 minutes, accompanied by intense tearing and rhinorrhea. Her examination and MRI are normal. His treatment of choice would be:",
+    "option": "\nA. Indomethacin \nB. Lamotrigine \nC. Verapamil \nD. Prednisone \nE. Lithium carbonate\n",
+    "ground_truth": "A",
+    "prediction": "Maxillary sinus irrigation",
+    "document": [
+        "ID: pubmed23n0418, Content: A 62 year old woman has come to the practice complaining of an irritable, red eye (Figure 1). This has occurred intermittently over a number of years. The condition tends to resolve over a week or so with the help of a series of lid bathes and hot compresses. For mild to moderate episodes she has previously been prescribed Predsol steroid eye drops for which she has responded quickly. The patient feels that the episodes are increasing and the eye is remaining 'gritty' for longer. Vision in the right eye has become poorer than the left eye."
+    ],
+    "response": {
+        "content": " <final_result>Maxillary sinus irrigation</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 12-year-old boy is brought to the office by his parents for genetic counseling because of a family history of genetic disorders. He has no symptoms or history of major medical illness. The patient\u2019s maternal grandfather died of Huntington disease at the age of 35 years. Genetic testing of the mother showed 19 triplet repeats on each huntingtin (HTT) allele (N=10\u201320). The patient\u2019s paternal grandfather had colon cancer at the age of 30 years, and the father had numerous colon polyps at the age of 20 years treated with a colectomy. Genetic testing of the father shows heterozygosity for a frame-shift mutation in the APC gene. Physical examination of the patient shows abnormalities. Based on this patient\u2019s risk for genetic disease, it is most appropriate for the physician to order which of the following genetic tests at this time?",
+    "option": "\nA. Analysis of triplet repeat sizes of HTT \nB. Full sequencing and rearrangement analysis of APC \nC. Full sequencing of HTT \nD. Specific testing for the APC frame-shift mutation \nE. It is not recommended to do predictive genetic testing on a minor\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: GeneReviews, Content: Family history consistent with autosomal dominant inheritance. Note, however, that family history may be unavailable or inaccurate. The diagnosis of Huntington disease-like 2 in a proband with the above and a heterozygous expansion of a CTG trinucleotide repeat in identified by molecular genetic testing. Six to 28 CTG repeats. The diagnosis can be excluded if neither allele has a repeat length greater than 28 CTG repeats. 29 to 39 CTG repeats; the pathogenicity of alleles in this range is unknown. Repeats in this range could be either of the following: Note: (1) A woman age 48 years with an atypical cerebellar disorder (rapid onset following hospitalization for out-of-control diabetes mellitus, little or no progression) had a CTG repeat length of 33 in one allele. Her son age 30 years had developed Cogan's syndrome, an autoimmune disease resulting in complete hearing loss, at age 25 years."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> It is recommended to perform predictive genetic testing on the patient. The patient's maternal grandfather died of Huntington disease at the age of 35 years. Genetic testing of the mother showed 19 triplet repeats on each huntingtin (HTT) allele (N=10\u201320). The patient's paternal grandfather had colon cancer at the age of 30 years, and the father had numerous colon polyps at the age of 20 years treated with a colectomy. Genetic testing of the",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

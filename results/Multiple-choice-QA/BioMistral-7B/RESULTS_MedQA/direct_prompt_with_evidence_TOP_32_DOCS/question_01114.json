@@ -1,0 +1,17 @@
+{
+    "background": "A 48-year-old woman comes to the emergency department because of a 1-day history of fever, vomiting, and abdominal pain. Two weeks ago, while visiting Guatemala, she had an emergency appendectomy under general inhalational anesthesia. During the surgery, she received a transfusion of 1 unit of packed red blood cells. Her temperature is 38.3\u00b0C (100.9\u00b0F) and blood pressure is 138/76 mm Hg. Examination shows jaundice and tender hepatomegaly. Serum studies show:\nAlkaline phosphatase 102 U/L\nAspartate aminotransferase 760 U/L\nBilirubin\nTotal 3.8 mg/dL\nDirect 3.1 mg/dL\nAnti-HAV IgG positive\nAnti-HAV IgM negative\nAnti-HBs positive\nHBsAg negative\nAnti-HCV antibodies negative\nAbdominal ultrasonography shows an enlarged liver. A biopsy of the liver shows massive centrilobular necrosis. Which of the following is the most likely underlying cause of this patient's condition?\"",
+    "option": "\nA. Acalculous inflammation of the gallbladder \nB. Virus-mediated hepatocellular injury \nC. Adverse effect of anesthetic \nD. Gram-negative bacteria in the bloodstream\n",
+    "ground_truth": "C",
+    "prediction": "None",
+    "document": [
+        "ID: LiverTox, Content: She had no other significant medical problems, and denied a history of liver disease, alcohol abuse or risk factors for viral hepatitis. On presentation, she was oriented but drowsy. Her vital signs included pulse of 125/min, BP 100/65, respirations 25/min and temperature 37 C. She was mildly jaundiced, but had no rash or signs of chronic liver disease. The total serum bilirubin level was 4.4 mg/dL, ALT 3,570 U/L, AST 7,377 U/L, and alkaline phosphatase 109 U/L (Table). A urine toxicology screen was positive for benzodiazepines and cocaine. Serum acetaminophen levels were 31 mcg/mL, and serum acetaminophen adducts were positive (23.8 nmol/mL). She was admitted to the intensive care unit and given intravenous N-acetylcysteine. Tests for hepatitis A, B and C were negative as were autoantibodies. Abdominal ultrasound showed no evidence of biliary obstruction."
+    ],
+    "response": {
+        "content": " 3. Analyze the relevance between each document and the patient\u2019s presentation, followed by a systematic search to locate relevant evidence applicable to the patient\u2019s case.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

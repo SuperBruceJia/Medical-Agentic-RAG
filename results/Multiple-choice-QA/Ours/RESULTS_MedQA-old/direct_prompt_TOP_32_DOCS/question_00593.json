@@ -1,0 +1,24 @@
+{
+    "background": "A 42-year-old male presents to his primary care physician complaining of fatigue. He has not been to the doctor since he was 22 years of age. He reports that over the past three months, he has felt tired and weak despite no changes in diet or exercise. He is otherwise healthy and takes no medications. Family history is notable for colorectal cancer in his father and paternal uncle, ovarian cancer in his paternal grandmother, and pancreatic cancer in his paternal uncle. Physical examination is notable for conjunctival pallor. A complete blood count reveals a hemoglobin of 9.1 g/dL and hematocrit of 31%. A stool sample is hemoccult positive and a colonoscopy reveals a fungating hemorrhagic mass in the ascending colon. Which of the following processes is most likely impaired in this patient?",
+    "option": "\nA. Base excision repair \nB. Nucleotide excision repair \nC. Mismatch repair \nD. Non-homologous end joining\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: NEJMcpc1408597, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1408597, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2412515, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1408597, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1408597, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201239, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1408597, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC4907641, Content: The patient reported bilateral hip pain when walking, fatigue, muscle weakness, intermittent wheezing with exercise, and mild chronic diarrhea that was attributed to phosphate supplements. He had no fever, sweats, weight loss, chest or abdominal pain, new intestinal symptoms, or hematuria. His stools were brown, without visible fat. He had had cutaneous mastocytosis for 30 years, asymptomatic nephrolithiasis noted on CT in the past 5 years, and a tonsillectomy as a child. Medications included calcitriol and a combination of potassium phosphate and sodium phosphate. He had no known allergies. He was married, lived with his wife and children, and worked in journalism. He had traveled to Europe, he drank alcohol in moderation, and he did not smoke or use illicit drugs. His parents were deceased; his mother had had lung cancer, his father had had prostate cancer, a brother had melanoma, and a sister was healthy."
+    ],
+    "response": {
+        "content": "<final_result>C. Mismatch repair</final_result>\n\nThe patient's family history of colorectal, ovarian, and pancreatic cancers, along with the presence of a colorectal mass, suggests a hereditary cancer syndrome. The most likely syndrome in this context is Lynch syndrome (hereditary non-polyposis colorectal cancer, HNPCC), which is characterized by defects in the mismatch repair (MMR) system. This genetic defect leads to microsatellite instability and an increased risk of developing various cancers, particularly colorectal and endometrial cancers, as well as others such as ovarian and pancreatic cancers. The presence of anemia and a positive stool hemoccult test further supports the diagnosis of colorectal cancer, which is a common manifestation of Lynch syndrome.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

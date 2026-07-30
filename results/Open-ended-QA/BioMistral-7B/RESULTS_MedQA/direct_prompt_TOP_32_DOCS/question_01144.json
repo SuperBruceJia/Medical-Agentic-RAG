@@ -1,0 +1,17 @@
+{
+    "background": "A 58-year-old Caucasian female presents to her primary care physician with concerns about several recent health changes. The patient has recently gained weight and can't seem to exercise like she used to. She also notes that her thinking seems slow. Physical examination shows thickened, dry skin. Serum analysis confirms the physician's suspicions. Which of the following findings was most helpful in the diagnosis?",
+    "option": "\nA. High T4 and T3 \nB. Low T4 and T3 \nC. High TSH \nD. Hypercholesterolemia\n",
+    "ground_truth": "C",
+    "prediction": "Low serum thyroid-stimulating hormone (TSH) levels was most helpful in the diagnosis of hypothyroidism in this patient",
+    "document": [
+        "ID: StatPearls, Content: Mild to moderate elevations in lipids are usually not clinically evident and can only be detected with laboratory evaluations. Patients may have coexisting obesity, diabetes mellitus, and premature coronary artery disease. Severe hypertriglyceridemia may present with acute pancreatitis or xanthomas. The cornerstone of the evaluation of thyroid function is the measurement of serum thyroid stimulating hormone (TSH) and free or total T and T . Primary hypothyroidism is characterized by an elevated TSH and low T,while primary hyperthyroidism is characterized by a low TSH and elevated T,T,or both. The TSH level is an unreliable diagnostic indicator in central or secondary hypothyroidism; this diagnosis can be made if the T is low in the proper clinical context."
+    ],
+    "response": {
+        "content": " <final_result>Low serum thyroid-stimulating hormone (TSH) levels was most helpful in the diagnosis of hypothyroidism in this patient</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

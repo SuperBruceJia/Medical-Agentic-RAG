@@ -1,0 +1,19 @@
+{
+    "background": "A 49-year-old man returns to the office for follow-up 2 weeks after he was evaluated for a 4-month history of intermittent diarrhea associated with cramping abdominal pain, urgency, and fecal incontinence. Since the onset of these symptoms, he has had four to five bowel movements daily that contain blood and mucus. Endoscopy done 1 week ago showed erythematous, inflamed mucosa of the rectum and sigmoid colon; there were no abnormalities of the ileum. He also had an episode of uveitis treated with intraocular corticosteroids 3 months ago. He takes no routine medications. He is 185 cm (6 ft 1 in) tall and weighs 77 kg (170 lb); BMI is 22 kg/m². Vital signs are temperature 37.3°C (99.2°F), pulse 88/min, respirations 18/min, and blood pressure 128/80 mm Hg. Skin examination shows raised, tender nodules that are 2 to 3 cm in diameter on the anterior surfaces of both lower extremities. Palpation of the abdomen discloses mild tenderness. Rectal examination discloses no fissures or ulcers. Test of the stool for occult blood is trace positive. This patient should be counseled that he is at greatest risk for which of the following?",
+    "option": "\nA. Adenocarcinoma of the colon \nB. Cholelithiasis \nC. Nephrolithiasis \nD. Primary biliary cirrhosis \nE. Spontaneous bacterial peritonitis\n",
+    "ground_truth": "A",
+    "prediction": "Chronic kidney disease and aortic aneurysm",
+    "document": [
+        "ID: NEJMcpc1913476, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211367, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1712223, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Chronic kidney disease and aortic aneurysm</final_result>\n\nExplanation:\nThe patient's presentation is suggestive of Crohn's disease, given the symptoms of intermittent diarrhea, abdominal pain, urgency, fecal incontinence, and the presence of blood and mucus in the stool. The endoscopy findings of erythematous, inflamed mucosa of the rectum and sigmoid colon, with no abnormalities of the ileum, also support this diagnosis, as Crohn's disease can affect any part of the gastrointestinal tract from the mouth to the anus. The presence of uveitis and the skin nodules described as raised, tender nodules on the anterior surfaces of both lower extremities could be erythema nodosum, which is associated with inflammatory bowel diseases like Crohn's disease.\n\nPatients with Crohn's disease, particularly those with perianal disease or those who have had the disease for more than 10 years, are at increased risk for chronic kidney disease due to the potential for long-term use of nephrotoxic medications and the systemic nature of the disease. Additionally, Crohn's disease is associated with an increased risk of aortic aneurysm, particularly in patients with a history of smoking or those who have had the disease for an extended period.\n\nThe combination of Crohn's disease and erythema nodosum also raises the possibility of an associated condition called IBD-associated arthritis, which can further complicate the disease course and management. It is important to counsel the patient on the chronic nature of Crohn's disease, the potential complications, and the need for regular follow-up and monitoring.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

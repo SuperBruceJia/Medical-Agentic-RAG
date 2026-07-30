@@ -1,0 +1,17 @@
+{
+    "background": "A 39-year-old man comes to the physician because of a 6-month history of progressive shortness of breath. He has had a cough productive of white sputum for 2 years. He smoked 1 pack of cigarettes daily for 16 years but quit 10 years ago. He is in mild respiratory distress with pursed lips and a barrel chest; he is using the accessory muscles of respiration. Breath sounds are distant and crackles are present in the lower lung fields bilaterally. Pulmonary function tests show a decreased FEV1:FVC ratio, increased residual volume, and decreased diffusion capacity. An x-ray of the chest shows hyperinflation and hypertranslucency of the lower lobes of both lungs. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Asthma \nB. Bronchiectasis \nC. Chronic pulmonary fibrosis \nD. Cystic fibrosis \nE. Emphysema\n",
+    "ground_truth": "E",
+    "prediction": "COPD",
+    "document": [
+        "ID: StatPearls, Content: Patients will often present with a productive cough, frequently called a \"smoker's cough,\" usually worse in the morning. If a patient presents later on in the disease's progression, they may complain of dyspnea with exertion or wheezing. Physical findings will often include barrel-shaped chest and an increased anterior-posterior diameter of the chest. There is often a loud P2 heart sound which is a sign of pulmonary hypertension. Finger clubbing may also be present. Edema may be a sign of decreased right ventricular output and cor pulmonale. Pulmonary function testing is the standard for emphysema evaluation. Forced expiratory volume in one second (FEV1)/forced vital capacity FVC) ratios will typically be <0.7. FVC decreases because of loss of elastic recoil of the lung. There will be an increase in total lung capacity, residual volume, and functional residual capacity, as well as a decrease in vital capacity."
+    ],
+    "response": {
+        "content": " <final_result>COPD</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

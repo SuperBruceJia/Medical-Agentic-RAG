@@ -1,0 +1,12 @@
+{
+    "background": "A 4-year-old child is rushed to the emergency department after developing sudden abdominal pain followed by nausea, vomiting, and dark, almost black-colored stool. Prior to the onset of symptoms, he was seen playing with his mother’s purse containing a bottle of vitamin supplements, which she takes for chronic microcytic anemia. Which of the following medications is the treatment for this patient's intoxication?",
+    "option": "\nA. Dimercaprol \nB. Deferoxamine \nC. Protamine \nD. Succimer\n",
+    "ground_truth": "B",
+    "prediction": "Deferoxamine",
+    "document": [
+        "ID: wiki20220301en012, Content: Management of acute iron poisoning involves providing a patient with respiratory support and intravenous deferoxamine. Patients exhibiting severe symptoms in the gastrointestinal phase should receive volume resuscitation to prevent hypovolemic shock from the loss of blood volume. Normal saline is administered intravenously to maintain adequate volume of fluid in the body. Deferoxamine is a drug that is used in cases of serious iron poisoning. It is a chelating agent and binds to free iron in the body in order to be eliminated by the kidneys into urine. Dosing of deferoxamine should be determined through consultation with a toxicologist but is typically continuously infused at 15 mg/kg to 35 mg/kg per hour and not exceeding the maximum daily dose of 6 grams for adults. In pediatric patients, doses should not exceed 15 mg/kg per hour. recommended duration of treatment is until symptoms have resolved which is usually 24 hours.",
+        "ID: NEJMcpc1616020, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616020, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': \"<final_result>Deferoxamine</final_result> Deferoxamine is the treatment of choice for iron intoxication, which is likely the cause of the patient's symptoms given the history of exposure to the mother's vitamin supplements.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

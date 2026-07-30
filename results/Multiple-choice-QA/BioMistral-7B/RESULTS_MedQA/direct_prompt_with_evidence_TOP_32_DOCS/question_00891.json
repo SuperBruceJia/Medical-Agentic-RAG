@@ -1,0 +1,17 @@
+{
+    "background": "A 33-year-old woman, gravida 2, para 1, at 26 weeks' gestation presents to the emergency department because of frequent contractions. The contractions last 40 seconds, occur every 2 minutes, and are increasing in intensity. She has a history of recurrent painful ulcers on her vulva, but she currently does not have them. Her first child was delivered by lower segment transverse cesarean section because of a non-reassuring fetal heart rate. Her current medications include acyclovir, folic acid, and a multivitamin. Her temperature is 36.9°C (98.4°F), heart rate is 88/min, and blood pressure is 126/76 mm Hg. Contractions are felt on the abdomen. The cervix is dilated to 5 cm, 70% effaced, and the station of the head is -2. A fetal ultrasound shows no abnormalities. Which of the following is the most appropriate next step in management?",
+    "option": "\nA. Allow vaginal delivery \nB. Initiate misoprostol therapy \nC. Initiate nifedipine therapy \nD. Perform dilation and evacuation\n",
+    "ground_truth": "A",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcpc1904046, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>B. Initiate misoprostol therapy</final_result> The patient's history of recurrent vulvar ulcers and previous non-reassuring fetal heart rate are concerning for preterm labor. Misoprostol can be used to prevent preterm labor and is associated with a lower risk of adverse effects when compared to other tocolytic agents.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

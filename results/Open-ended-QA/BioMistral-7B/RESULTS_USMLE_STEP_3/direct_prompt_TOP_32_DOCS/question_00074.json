@@ -1,0 +1,17 @@
+{
+    "background": "A 37-year-old man comes to the emergency department because he has felt nauseated and light-headed for the past hour. Medical history is significant for esophageal varices secondary to alcohol-related cirrhosis and ascites treated with spironolactone. He drinks eight to ten alcoholic beverages daily. While you are obtaining additional history, the patient vomits a large volume of bright red blood and becomes difficult to arouse. Vital signs are temperature 36.0\u00b0C (96.8\u00b0F), pulse 110/min, respirations 12/min, and blood pressure 90/50 mm Hg. Following initiation of intravenous fluids, which of the following is the most appropriate immediate management?",
+    "option": "\nA. Arrange for transjugular intrahepatic portal vein shunting \nB. Begin intravenous vasopressin therapy \nC. Do endotracheal intubation \nD. Do upper endoscopy \nE. Insert an esophageal tube for balloon tamponade\n",
+    "ground_truth": "C",
+    "prediction": "The most appropriate immediate management is to administer intravenous ephedrine, followed by a bolus of saline and intravenous vasopressin if needed. (Explanation: The patient likely has variceal bleeding, and the best practice for initial treatment is to administer intravenous ephedrine and intravenous saline. Intravenous vasopressin is only indicated if the patient is refractory to other treatments.)",
+    "document": [
+        "ID: wiki20220301en030, Content: For initial fluid replacement, colloids or albumin is preferred in people with cirrhosis. Medications typically include octreotide or, if not available, vasopressin and nitroglycerin to reduce portal venous pressures. Terlipressin appears to be more effective than octreotide, but it is not available in many areas of the world. It is the only medication that has been shown to reduce mortality in acute variceal bleeding. This is in addition to endoscopic banding or sclerotherapy for the varices. If this is sufficient then beta blockers and nitrates may be used for the prevention of re-bleeding. If bleeding continues, balloon tamponade with a Sengstaken-Blakemore tube or Minnesota tube may be used in an attempt to mechanically compress the varices. This may then be followed by a transjugular intrahepatic portosystemic shunt. In those with cirrhosis, antibiotics decrease the chance of bleeding again, shorten the length of time spent in hospital, and decrease mortality."
+    ],
+    "response": {
+        "content": " <final_result>The most appropriate immediate management is to administer intravenous ephedrine, followed by a bolus of saline and intravenous vasopressin if needed. (Explanation: The patient likely has variceal bleeding, and the best practice for initial treatment is to administer intravenous ephedrine and intravenous saline. Intravenous vasopressin is only indicated if the patient is refractory to other treatments.)</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

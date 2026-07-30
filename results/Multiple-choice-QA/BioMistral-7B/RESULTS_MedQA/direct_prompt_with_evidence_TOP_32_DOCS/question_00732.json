@@ -1,0 +1,17 @@
+{
+    "background": "A 45-year-old homeless man comes to the emergency department because of progressive neck pain for 3 days. He also reports headaches and numbness in both hands. Over the past 4 months, he has had intermittent lower back pain after waking up. The back pain improves with movement. He also has recurrent episodes of gout in the metatarsophalangeal joint of his right big toe. He has smoked one pack of cigarettes daily for 20 years and drinks four beers daily. The patient is a known user of intravenous heroin. He appears acutely ill. His temperature is 39°C (102.2°F), pulse is 110/min, and blood pressure is 140/85 mm Hg. There are several track marks on both forearms. Examination of the neck shows warmth, erythema, and limited range of motion. Gentle palpation over the midcervical spinal processes causes severe pain. Laboratory studies show:\nHemoglobin 11 g/dL\nLeukocyte count 14,200/mm3\nSegmented neutrophils 77%\nEosinophils 1%\nLymphocytes 20%\nMonocytes 2%\nPlatelet count 278,000/mm3\nErythrocyte sedimentation rate 54 mm/h\nBlood cultures are pending. An x-ray of the cervical spine shows no abnormalities. An MRI of the spine shows signs of inflammation. A bone biopsy confirms the diagnosis. Which of the following is the most appropriate next step in management?\"",
+    "option": "\nA. Lumbar puncture \nB. Intravenous ciprofloxacin and vancomycin therapy \nC. Oral indomethacin therapy \nD. Bone scintigraphy\n\"\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcps2117782, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result> The patient's history of smoking, intravenous heroin use, and gout suggests an increased risk for infectious spondylodiscitis. The MRI of the spine shows signs of inflammation, and the bone biopsy confirms the diagnosis of spondylodiscitis. The most appropriate next step in management would be to perform a lumbar puncture to assess for spread of infection to the cauda equina.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

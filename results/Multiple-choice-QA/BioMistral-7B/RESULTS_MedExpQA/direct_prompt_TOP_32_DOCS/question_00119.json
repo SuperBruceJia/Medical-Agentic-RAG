@@ -1,0 +1,17 @@
+{
+    "background": "A 25-year-old female patient with a history of skin rash after sun exposure and occasional polyarthritis in the joints of the hands, controlled with non-steroidal anti-inflammatory drugs, presents with general malaise, progressive feeling of generalized weakness and pallor for the last 15 days. Laboratory tests showed hemoglobin 7 g/dL, MCV 108 mm/h, 150,000 platelets/mm3, 3000 leukocytes/mm3, elevated LDH, undetectable haptoglobin. In the case of choosing a single diagnostic test indicate which of the following determinations should be performed first:",
+    "option": "\nA. Direct Coombs test \nB. Antinuclear antibodies (ANA) \nC. Vitamin B12 \nD. Ferritin \nE. Folic acid\n",
+    "ground_truth": "A",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcpc2309498, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result>The patient's clinical history of generalized weakness and pallor for the last 15 days, anemia with low MCV and undetectable haptoglobin, as well as the presence of positive antinuclear antibodies, suggest a diagnosis of autoimmune hemolytic anemia (AIHA).",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

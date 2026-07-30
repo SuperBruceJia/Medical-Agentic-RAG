@@ -1,0 +1,17 @@
+{
+    "background": "15-year-old female presenting with delayed menarche and short stature. She does not have intellectual disability. Which of the following genetic tests would be routinely used for the diagnosis of this patient:",
+    "option": "\nA. Massive sequencing (NGS) \nB. FISH \nC. DNA and/or RNA microarrays \nD. Karyotype\n",
+    "ground_truth": "D",
+    "prediction": "C",
+    "document": [
+        "ID: Endotext, Content: The microarray results found gain in a 1.5 Mb copy at 10p15.3. The Fragile X test was negative, it did not reveal FMR1 CGG repeat expansions. A genetic testing panel for skeletal dysplasia investigated twenty-nine genes associated with skeletal dysplasia and the results showed no mutations or deletions. Whole exome sequencing did not reveal any variant in disease genes possibly associated with a short stature phenotype. In this patient with height -3 SDS and low mid parental height, treatment with growth hormone resulted in modest gains in height SDS. shows this patient\u2019s growth before and after growth hormone therapy. Patient 3 growth chart: Longitudinal growth chart in patient 2 before and after growth hormone therapy. GH denotes growth hormone."
+    ],
+    "response": {
+        "content": " <final_result>C</final_result> The best option for the diagnosis of this patient is C. DNA and/or RNA microarrays.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

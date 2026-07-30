@@ -1,0 +1,24 @@
+{
+    "background": "A 42-year-old male presents to his primary care physician complaining of fatigue. He has not been to the doctor since he was 22 years of age. He reports that over the past three months, he has felt tired and weak despite no changes in diet or exercise. He is otherwise healthy and takes no medications. Family history is notable for colorectal cancer in his father and paternal uncle, ovarian cancer in his paternal grandmother, and pancreatic cancer in his paternal uncle. Physical examination is notable for conjunctival pallor. A complete blood count reveals a hemoglobin of 9.1 g/dL and hematocrit of 31%. A stool sample is hemoccult positive and a colonoscopy reveals a fungating hemorrhagic mass in the ascending colon. Which of the following processes is most likely impaired in this patient?",
+    "option": "\nA. Base excision repair \nB. Nucleotide excision repair \nC. Mismatch repair \nD. Non-homologous end joining\n",
+    "ground_truth": "C",
+    "prediction": "\\nDNA mismatch repair\\n",
+    "document": [
+        "ID: NEJMcpc1408597, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1408597, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2412515, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1408597, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1408597, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201239, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1408597, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC4907641, Content: The patient reported bilateral hip pain when walking, fatigue, muscle weakness, intermittent wheezing with exercise, and mild chronic diarrhea that was attributed to phosphate supplements. He had no fever, sweats, weight loss, chest or abdominal pain, new intestinal symptoms, or hematuria. His stools were brown, without visible fat. He had had cutaneous mastocytosis for 30 years, asymptomatic nephrolithiasis noted on CT in the past 5 years, and a tonsillectomy as a child. Medications included calcitriol and a combination of potassium phosphate and sodium phosphate. He had no known allergies. He was married, lived with his wife and children, and worked in journalism. He had traveled to Europe, he drank alcohol in moderation, and he did not smoke or use illicit drugs. His parents were deceased; his mother had had lung cancer, his father had had prostate cancer, a brother had melanoma, and a sister was healthy."
+    ],
+    "response": {
+        "content": "<final_result>\nDNA mismatch repair\n</final_result>\n\nThe patient's presentation of fatigue, conjunctival pallor, and a positive stool hemoccult test, along with the finding of a fungating hemorrhagic mass in the ascending colon, suggests colorectal cancer. The family history of colorectal cancer, ovarian cancer, and pancreatic cancer in close relatives raises suspicion for a hereditary cancer syndrome, such as Lynch syndrome (also known as hereditary nonpolyposis colorectal cancer, or HNPCC).\n\nLynch syndrome is caused by inherited mutations in the DNA mismatch repair (MMR) genes, which include MLH1, MSH2, MSH6, and PMS2. These genes are responsible for correcting errors that occur during DNA replication. When these genes are mutated, errors accumulate, leading to increased mutations throughout the genome, which can result in cancer development.\n\nGiven the family history and the patient's presentation, it is likely that the DNA mismatch repair process is impaired in this patient, leading to the development of colorectal cancer and potentially other associated cancers. Genetic testing for mutations in the MMR genes would be appropriate to confirm the diagnosis of Lynch syndrome.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

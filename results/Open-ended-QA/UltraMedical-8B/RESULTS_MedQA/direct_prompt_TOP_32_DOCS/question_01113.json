@@ -1,0 +1,19 @@
+{
+    "background": "A 15-year-old girl comes to the physician because of a 2-week history of genital lesions. She has no history of serious illness. She is sexually active with 2 male partners and uses condoms inconsistently. Vital signs are within normal limits. Pelvic examination shows multiple hyperkeratotic exophytic papules over the vulva. The lesions turn white on application of 3% acetic acid. Which of the following is most likely to have prevented this patient's condition?",
+    "option": "\nA. Condoms \nB. Anti-HIV prophylaxis \nC. Spermicidal foam \nD. Vaccination\n",
+    "ground_truth": "D",
+    "prediction": "Human papillomavirus (HPV) vaccination",
+    "document": [
+        "ID: NEJMicm2207538, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Physical exam: The chief complaint will guide the physical exam. The patient should have a thorough history and physical exam to rule out a broad differential diagnosis. Secondary and opportunistic infections are common, especially with AIDS. Signs and symptoms: Most complaints are cosmetic or incidental findings due to the asymptomatic nature of common HPV types 6 and 11. These are usually asymptomatic but are responsible for most (90%) venereal and anogenital warts. Patients may also present with ulcerative lesions secondary to oncogenic HPV types 16 and 18, which can progress to malignancies when triggered or stimulated by folate deficiency, ultraviolet light exposure, pregnancy, immunosuppression, or smoking. Physical exam: On exam, an exophytic lesion may be described as a cauliflower-like growth known as condylomata acuminata. Lesions can be observed over the external genital region, perineum, or perianal area.",
+        "ID: StatPearls, Content: Pap smears (cervical for females, anal Pap smear for males), HPV testing, and sexually transmitted infections. Associated symptoms, such as bleeding/spotting outside of menses, pelvic or genital pain, pain/bleeding during intercourse, and/or palpable lesions felt on the cervix. Cutaneous warts (verruca vulgaris, verruca plantaris): Examine hands and feet thoroughly, including between digits and the underside of the toes. Anogenital warts (condyloma acuminatum): Examine the anogenital region. Patients may additionally require a speculum examination of the vaginal walls and/or anus. Men may require an examination of the urethra, depending on signs and symptoms. Depending on the history of sexual practices, an oropharyngeal examination may be prudent. Cervical dysplasia (squamous and glandular): Perform a speculum examination of the cervix."
+    ],
+    "response": {
+        "content": "<final_result>Human papillomavirus (HPV) vaccination</final_result>\n\nThe patient's presentation is consistent with condyloma acuminata, which are genital warts caused by human papillomavirus (HPV) infection. HPV types 6 and 11 are most commonly associated with these lesions. The use of condoms inconsistently increases her risk of sexually transmitted infections, including HPV.\n\nHPV vaccination is the most likely intervention to have prevented this patient's condition. The vaccine is most effective when given before exposure to HPV, ideally before the onset of sexual activity. However, even after exposure, vaccination can still provide protection against other strains of HPV and reduce the risk of cervical cancer and other HPV-related cancers. The vaccine is recommended for both boys and girls, starting at age 11 or 12, but can be given as early as age 9.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

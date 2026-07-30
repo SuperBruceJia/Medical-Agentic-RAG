@@ -1,0 +1,17 @@
+{
+    "background": "A 40-year-old obese man presents to his primary care provider with a history of excessive daytime somnolence and easy fatigability. Upon further questioning, it is found that although his sleeping hours are adequate, he does not feel refreshed in the morning. His wife complains that he snores loudly all night. After ruling out common medical disorders and possible drug abuse, he is advised an overnight polysomnogram that records 12 episodes of apnea and 30 episodes of hypopnea during a 7-hour sleep. Which of the following statements best describes this patient\u2019s condition?",
+    "option": "\nA. This patient's apnea-hypopnea index (AHI) is more than 5. \nB. Episodes of apnea and hypopnea are more likely to occur during deeper stages of non-rapid eye movement sleep. \nC. Mouth opening during sleep breaks the seal between the tongue and the teeth and relieves airway obstruction. \nD. Gynoid obesity is associated with apnea and hypopnea more frequently as compared to android obesity.\n",
+    "ground_truth": "A",
+    "prediction": "The patient is most likely suffering from obstructive sleep apnea (OSA).",
+    "document": [
+        "ID: StatPearls, Content: A PSG is necessary to diagnose OSA accurately and to assess treatment benefit. The duration of the diagnostic study should be at least six hours. Patients may have a combination of apneas and hypopneas, or they may have one or the other exclusively. The apnea-hypopnea index (AHI) is derived from the total number of apneas and hypopneas divided by the total sleep time. Recommendations for cutoff levels on AHI include five-15 episodes per hour for mild, 15-30 episodes per hour for moderate, and more than 30 episodes per hour for severe. All patients with OSA should be counseled about the potential benefits of therapy and the hazards of going without treatment. Treatment depends in part on the severity of the sleep-disordered breathing (SDB)."
+    ],
+    "response": {
+        "content": " <final_result>The patient is most likely suffering from obstructive sleep apnea (OSA).</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

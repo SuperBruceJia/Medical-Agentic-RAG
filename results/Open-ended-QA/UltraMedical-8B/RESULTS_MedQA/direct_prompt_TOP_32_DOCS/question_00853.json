@@ -1,0 +1,19 @@
+{
+    "background": "A 22-year-old man is brought to the emergency department by police after he was found undressing himself outside in 110°F weather. The patient refuses to answer any questions as he suspects that his care team is spying on him. The patient recently started college and has presented to the emergency department once before for polysubstance intoxication. The patient attempts to assault a nurse, is restrained, and given diphenhydramine and haloperidol. When the patient is able to be examined, he is somnolent and non-responsive. His temperature is 104°F (40°C), blood pressure is 147/98 mmHg, pulse is 120/min, respirations are 17/min, and oxygen saturation is 98% on room air. He does not comply with any commands, and it is not possible to freely manipulate his extremities due to rigidity. His mucous membranes are dry. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Catatonic schizophrenia \nB. Heat stroke \nC. Neuroleptic malignant syndrome \nD. Oversedation\n",
+    "ground_truth": "C",
+    "prediction": "Naphthalene poisoning",
+    "document": [
+        "ID: NEJMcpc1710563, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201240, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211356, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Naphthalene poisoning</final_result>\n\nExplanation:\nThe clinical presentation of the patient suggests a severe anticholinergic syndrome, which is characterized by hyperthermia, hypertension, tachycardia, dry mucous membranes, altered mental status, and muscle rigidity. This syndrome can be caused by the ingestion of substances with anticholinergic properties, such as diphenhydramine, which was given to the patient, or other agents like atropine, scopolamine, or naphthalene.\n\nNaphthalene is an old-fashioned rodenticide and moth repellent that has been known to cause anticholinergic toxicity when ingested. It was once a common ingredient in mothballs. The symptoms of naphthalene poisoning include hyperthermia, agitation, hallucinations, hypertension, tachycardia, and dry mucous membranes, which are all consistent with the patient's presentation.\n\nWhile diphenhydramine could also cause anticholinergic toxicity, the patient's behavior of undressing himself in extreme heat and the history of recent college start-up (which could imply access to mothballs for laundry purposes) make naphthalene poisoning a more likely diagnosis. Additionally, the patient's previous presentation for polysubstance intoxication increases the possibility of exposure to multiple substances, including naphthalene.\n\nThe management of naphthalene poisoning involves supportive care, including hydration, cooling measures, and monitoring for complications. Seizure prophylaxis with benzodiazepines may be considered if seizures occur. Gastric decontamination with activated charcoal may be helpful if the patient presents early enough after ingestion. The use of haloperidol is contraindicated as it can exacerbate anticholinergic symptoms by blocking acetylcholine receptors. Diphenhydramine, which has antihistamine properties, can also worsen anticholinergic toxicity and should be avoided.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 35-year-old woman comes to the physician for genetic counseling prior to conception. Her younger brother has mild developmental delay, pale complexion, and has to limit his dietary intake of phenylalanine. She has no similar symptoms and is in good health. Her parents are healthy. Which of the following is the most appropriate assessment of her carrier status for the disease affecting her brother?",
+    "option": "\nA. 67% \nB. 100% \nC. 75% \nD. 50%\n",
+    "ground_truth": "A",
+    "prediction": "D",
+    "document": [
+        "ID: GeneReviews, Content: Search in the US and in Europe for access to information on clinical studies for a wide range of diseases and conditions. Note: There may not be clinical trials for this disorder. The parents of an affected child are typically heterozygotes (i.e., carriers of one pathogenic variant). In the (usual) instance in which both parents are carriers: at conception, each sib of an affected individual has a 25% chance of being affected, a 50% chance of being an asymptomatic carrier, and a 25% chance of being unaffected and not a carrier. Carrier testing for at-risk relatives requires prior identification of the pathogenic variants in the family. The optimal time for determination of genetic risk, clarification of carrier status, and discussion of the availability of prenatal/preimplantation genetic testing is before pregnancy."
+    ],
+    "response": {
+        "content": " The best option is D. 50% (<final_result>D. 50%</final_result>).",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

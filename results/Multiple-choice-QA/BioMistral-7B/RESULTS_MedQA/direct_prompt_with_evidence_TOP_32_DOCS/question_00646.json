@@ -1,0 +1,17 @@
+{
+    "background": "A 53-year-old female patient comes to the physician\u2019s office for her annual check-up visit. She has no complaints and her past medical history is notable for diabetes and hypertension. During this visit, the patient undergoes screening procedures per guidelines including a mammogram. On the screening mammogram a spiculated, irregular mass is found on the left breast. Further diagnostic mammography and biopsy reveal ductal adenocarcinoma of the breast in the upper outer quadrant of the left breast. Which of the following is the most important factor in determining this patient\u2019s prognosis?",
+    "option": "\nA. Tumor grade \nB. Tumor stage \nC. Age \nD. Location of the tumor on the breast\n",
+    "ground_truth": "B",
+    "prediction": "A",
+    "document": [
+        "ID: StatPearls, Content: These patients are treated according to their high-risk, pre-cancer, or cancerous lesions. Age is the most important factor in the incidence of fibroadenoma. Therefore, when obtaining a medical history, age is the most important factor which should be considered. A family history of breast cancer is also significant. Female patients who have first-degree relatives with breast cancer should be monitored and observed more carefully for malignant features than patients without this family history. Fibroadenoma most commonly occurs in the upper outer quadrant of the breast. On physical examination, it has the following features: After a thorough history and physical examination, the following imaging modalities are used to diagnose fibroadenomas. A mammogram uses X-rays to evaluate the suspicious masses in women above 35 years of age."
+    ],
+    "response": {
+        "content": " <final_result>A</final_result> The most important factor in determining this patient\u2019s prognosis is tumor stage.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

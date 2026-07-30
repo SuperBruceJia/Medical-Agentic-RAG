@@ -1,0 +1,19 @@
+{
+    "background": "A 38-year-old man is brought to the emergency room by his father because of altered mental status. According to the father, the patient was unable to get out of bed that morning and has become increasingly confused over the past several hours. The father also noticed it was “pretty cold” in his son's apartment because all of the windows were left open overnight. He has a history of hypothyroidism, schizoaffective disorder, type 2 diabetes mellitus, dyslipidemia, and hypertension for which he takes medication. Ten days ago, he was started on a new drug. He appears lethargic. His rectal temperature is 32°C (89.6°F), pulse is 54/min, respirations are 8/min, and blood pressure is 122/80 mm Hg. Examination shows weakness in the lower extremities with absent deep tendon reflexes. Deep tendon reflexes are 1+ in the upper extremities. The pupils are dilated and poorly reactive to light. Throughout the examination, the patient attempts to remove his clothing. Which of the following drugs is the most likely cause of these findings?",
+    "option": "\nA. Lisinopril \nB. Fluphenazine \nC. Levothyroxine \nD. Atorvastatin\n\"\n",
+    "ground_truth": "B",
+    "prediction": " Lithium ",
+    "document": [
+        "ID: NEJMcpc2115844, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2004976, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402492, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Lithium </final_result>\n\nExplanatory Context:\nThe clinical presentation of the patient suggests a severe hypothermic state, as evidenced by the low body temperature, bradycardia, hypoventilation, and altered mental status. The history of starting a new drug ten days ago is a critical piece of information, as it suggests a drug-induced condition. Among the listed conditions, lithium is known to cause hypothyroidism, which can lead to a decreased metabolic rate and hypothermia. Additionally, lithium toxicity can cause neurological symptoms, including altered mental status, muscle weakness, and the removal of clothing (a sign of lithium-induced choreoathetosis or agitation). The absence of deep tendon reflexes in the lower extremities and their reduced presence in the upper extremities, along with the dilated and poorly reactive pupils, are consistent with severe hypothyroidism or lithium toxicity affecting the peripheral nervous system and autonomic functions. The patient's history of hypothyroidism could have been exacerbated by the addition of lithium, leading to a hypothyroid crisis with severe hypothermia. The cold environment in the patient's apartment (windows left open) could have further contributed to the hypothermic state. It is essential to measure the serum lithium level and thyroid function tests to confirm the diagnosis and to initiate appropriate treatment, which may include the administration of calcium gluconate for lithium toxicity and thyroid hormone replacement for hypothyroidism.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

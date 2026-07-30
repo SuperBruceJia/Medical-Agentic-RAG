@@ -1,0 +1,17 @@
+{
+    "background": "A 46-year-old man with bipolar disorder is brought to the emergency department after an over-ingestion of lithium carbonate. Examination reveals severe tremor, ataxia, dysarthria, myoclonus and fasciculations. Lithemia is 4.1 mEq/L (toxicity > 1.6 mEq/L). Which of the following therapeutic options would be most indicated?",
+    "option": "\nA. Aminophylline associated with a cathartic \nB. Activated charcoal \nC. Hemodialysis \nD. Forced diuresis\n",
+    "ground_truth": "C",
+    "prediction": "A",
+    "document": [
+        "ID: pubmed23n0562, Content: A 64-year-old woman with bipolar disorder had received treatment with lithium for 33 years when she was admitted to the Department of Neurology with clinical signs and symptoms of an apoplectic insult. Her serum lithium level was 2.42 mmol/l. She was treated conservatively with electrolyte solutions and diuretics. Hemodialysis was judged unnecessary, and the patient recovered after 11 days. Patients given long-term lithium treatment should be instructed about risk factors, and their serum lithium and serum creatinine levels should be monitored regularly in order to prevent intoxication."
+    ],
+    "response": {
+        "content": " <final_result>A</final_result> <explanation>Lithium intoxication is a medical emergency. Aminophylline is a combination of xanthine and caffeine and is a first-line antidote for lithium intoxication. It acts by competitively blocking the lithium uptake into the cells. The cathartic effect of the caffeine component of aminophylline can also help with the elimination of lithium. Activated charcoal can also be used to reduce the absorption of lithium. Hemod",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

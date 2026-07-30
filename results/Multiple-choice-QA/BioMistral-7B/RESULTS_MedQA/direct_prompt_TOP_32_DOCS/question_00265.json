@@ -1,0 +1,17 @@
+{
+    "background": "A 76-year-old man with chronic obstructive pulmonary disease (COPD) presents complaining of 3 weeks of cough and progressive dyspnea on exertion in the setting of a 20 pound weight loss. He is a 60 pack-year smoker, worked as a shipbuilder 30 years ago, and recently traveled to Ohio to visit family. Chest radiograph shows increased bronchovascular markings, reticular parenchymal opacities, and multiple pleural plaques. Labs are unremarkable except for a slight anemia. Which of the following is the most likely finding on this patient's chest CT?",
+    "option": "\nA. Nodular mass spreading along pleural surfaces \nB. Honeycombing \nC. Air bronchogram \nD. Lower lobe cavitary mass\n",
+    "ground_truth": "D",
+    "prediction": "C",
+    "document": [
+        "ID: NEJMcpc1900143, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>C</final_result> <explanation>The patient has a history of COPD and is a former shipbuilder, so the most likely finding on chest CT is air bronchograms. Air bronchograms are a sign of pulmonary emphysema, which is characterized by airspace enlargement due to destruction of the lung parenchyma. This is a common finding in patients with COPD, especially those with a history of smoking. Air bronchograms can be seen on CT as areas of low attenuation surrounded by higher attenuation, which",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

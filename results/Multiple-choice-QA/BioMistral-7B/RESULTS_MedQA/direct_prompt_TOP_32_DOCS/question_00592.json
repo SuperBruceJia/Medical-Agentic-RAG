@@ -1,0 +1,17 @@
+{
+    "background": "A 44-year-old man comes to the clinic because of a 6-month history of progressive fatigue. He has a history of intravenous heroin use. Physical examination shows scleral icterus. A serum study is positive for hepatitis C RNA. Therapy with interferon-\u03b1 is initiated in combination with a second drug. The expected beneficial effect of the additional drug is most likely due to inhibition of which of the following enzymes?",
+    "option": "\nA. Inosine monophosphate dehydrogenase \nB. DNA-dependent RNA polymerase \nC. DNA gyrase \nD. Dihydroorotate dehydrogenase\n",
+    "ground_truth": "A",
+    "prediction": "D",
+    "document": [
+        "ID: Medical Genetics Summaries, Content: Initially, interferon (IFN) was used as monotherapy. This was followed by the addition of the antiviral agent ribavirin (a nucleoside analogue) to peginterferon. However, only about half of the HCV genotype 1-infected patients cleared their infection, and adverse effects were common and sometimes life-threatening. Treatment was also expensive and inconvenient, lasting up to 48 weeks. Direct-acting antivirals (DDAs) improved the effectiveness of peginterferon and ribavirin therapy. These agents target specific viral proteins required for viral replication and infection. HCV is a single-stranded RNA virus that encodes structural proteins (to encode the viral capsid and envelope) and non-structural proteins (required for viral replication). The DDAs target several of the non-structural proteins, the viral protease (NS3/NS4A), the viral RNA polymerase (NS5B), and a viral protein thought to regulate replication and viral assembly (NS5A)."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> The inhibition of dihydroorotate dehydrogenase enzyme will most likely lead to an increase in the concentration of orotic acid in the urine. This is a biomarker of antiviral activity of interferon-\u03b1.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

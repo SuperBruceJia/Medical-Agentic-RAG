@@ -1,0 +1,24 @@
+{
+    "background": "A 22-year-old man is brought to the emergency department by police after he was found undressing himself outside in 110°F weather. The patient refuses to answer any questions as he suspects that his care team is spying on him. The patient recently started college and has presented to the emergency department once before for polysubstance intoxication. The patient attempts to assault a nurse, is restrained, and given diphenhydramine and haloperidol. When the patient is able to be examined, he is somnolent and non-responsive. His temperature is 104°F (40°C), blood pressure is 147/98 mmHg, pulse is 120/min, respirations are 17/min, and oxygen saturation is 98% on room air. He does not comply with any commands, and it is not possible to freely manipulate his extremities due to rigidity. His mucous membranes are dry. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Catatonic schizophrenia \nB. Heat stroke \nC. Neuroleptic malignant syndrome \nD. Oversedation\n",
+    "ground_truth": "C",
+    "prediction": "Neuroleptic Malignant Syndrome (NMS)",
+    "document": [
+        "ID: NEJMcpc1710563, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201240, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211356, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: His wife found him and called EMS. He had several witnessed tonic-clonic seizures and also vomited en route to the emergency department (ED). He was endotracheally intubated. Despite standard treatment with benzodiazepines and a propofol infusion, he continued to seize and was transitioned to a midazolam infusion. His seizures ceased. He also required dexmedetomidine for additional sedation and persistent tachycardia. Per the patient's wife, the patient was not taking any prescribed medications and did not have any recent injuries or infections. Laboratory studies demonstrated hypokalemia (2.5 mmol/L), hypocalcemia (7.7 mg/dL), hyperglycemia (285 mg/dL) and an anion gap metabolic acidosis, gap 20 mmol/L, pH 7.24, lactate 9.2 mmol/L, and bicarbonate 16.7 mmol/L.",
+        "ID: NEJMcpc1913474, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201237, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1600838, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1509361, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Neuroleptic Malignant Syndrome (NMS)</final_result>\n\nThe patient's presentation of hyperthermia (elevated body temperature), autonomic dysfunction (elevated blood pressure, pulse, and respirations), and altered mental status (somnolence and non-responsiveness) are key indicators of Neuroleptic Malignant Syndrome (NMS). Additionally, the patient's rigidity and dry mucous membranes further support this diagnosis. NMS is a rare but life-threatening side effect associated with the use of neuroleptic medications, such as haloperidol, which the patient was given. The recent administration of haloperidol, a typical antipsychotic, in the context of the patient's symptoms, makes NMS the most likely diagnosis. Other considerations might include heat stroke, given the patient's initial presentation in high temperatures, but the combination of symptoms and the temporal relationship to the administration of haloperidol point more strongly towards NMS.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

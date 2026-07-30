@@ -1,0 +1,17 @@
+{
+    "background": "A 63-year-old woman comes to the physician because of a 6-month history of fatigue and shortness of breath on exertion in addition to a 1-month history of ankle swelling. She has a history of sleep apnea. Examination of the lower extremities shows bilateral pitting pedal and ankle edema. Cardiac examination shows a widely split S2 that varies with respiration. An ECG shows right bundle branch block. Which of the following is the most likely etiology of the patient's lower extremity edema?",
+    "option": "\nA. Localized lymphatic obstruction \nB. Thrombus formation in a deep vein \nC. Increased capillary hydrostatic pressure \nD. Decreased plasma oncotic pressure\n\"\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: Heart Failure Evaluation and Care of Patients with Left-Ventricular Systolic Dysfunction, Content: Rales in a patient with compatible symptoms and no known pulmonary disease are highly suggestive of heart failure. Lower extremity edema is a relatively nonspecific finding common in patients without heart failure. The most common cause of peripheral edema is venous insufficiency, not heart failure. Other causes of lower leg edema include lymphatic obstruction, conditions associated with hypoalbuminemia, deep venous thrombosis, and treatment with a calcium-channel blocker.,Leg edema is unlikely to be caused by heart failure if there is no elevation in the jugular venous pressure and no orthopnea, paroxysmal nocturnal dyspnea, or dyspnea on exertion. As mentioned, physical examination findings may not be highly sensitive indicators of heart failure."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "background": "A 49-year-old man returns to the office for follow-up 2 weeks after he was evaluated for a 4-month history of intermittent diarrhea associated with cramping abdominal pain, urgency, and fecal incontinence. Since the onset of these symptoms, he has had four to five bowel movements daily that contain blood and mucus. Endoscopy done 1 week ago showed erythematous, inflamed mucosa of the rectum and sigmoid colon; there were no abnormalities of the ileum. He also had an episode of uveitis treated with intraocular corticosteroids 3 months ago. He takes no routine medications. He is 185 cm (6 ft 1 in) tall and weighs 77 kg (170 lb); BMI is 22 kg/m². Vital signs are temperature 37.3°C (99.2°F), pulse 88/min, respirations 18/min, and blood pressure 128/80 mm Hg. Skin examination shows raised, tender nodules that are 2 to 3 cm in diameter on the anterior surfaces of both lower extremities. Palpation of the abdomen discloses mild tenderness. Rectal examination discloses no fissures or ulcers. Test of the stool for occult blood is trace positive. This patient should be counseled that he is at greatest risk for which of the following?",
+    "option": "\nA. Adenocarcinoma of the colon \nB. Cholelithiasis \nC. Nephrolithiasis \nD. Primary biliary cirrhosis \nE. Spontaneous bacterial peritonitis\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: NEJMcpc1913476, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211367, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1712223, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1404086, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300968, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC4098700, Content: On physical examination, the patient appeared anxious. His temperature was 98.9°F, his pulse 110 beats per minute and regular, and his blood pressure 138/90 mm Hg without postural changes. The results of cardiac, pulmonary, abdominal, prostate, thyroid, and skin examinations were normal. There was no flank tenderness. A guaiac test of a stool specimen was negative. The blood glucose level, as measured with a fingerstick test, was 101 mg per deciliter (5.6 mmol per liter). The sodium level was 140 mmol per liter, potassium 4.4 mmol per liter (17 mg per deciliter), chloride 103 mmol per liter, bicarbonate 27 mmol per liter, blood urea nitrogen 44 mg per deciliter (16 mmol per liter), and creatinine 3.1 mg per deciliter (274 μmol per liter); 9 months earlier the baseline creatinine level was 1.1 mg per deciliter (97 μmol per liter). The white-cell count was 10,400 per cubic millimeter, the hematocrit 46.2%, and the platelet count 308,000 per cubic millimeter.",
+        "ID: NEJMcpc1913476, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps2205021, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>A</final_result>\n\nThe patient's clinical presentation, including chronic diarrhea with blood and mucus, abdominal pain, and endoscopic findings of erythematous and inflamed mucosa in the rectum and sigmoid colon, strongly suggests inflammatory bowel disease (IBD), specifically ulcerative colitis. The presence of extraintestinal manifestations such as uveitis and erythema nodosum further supports this diagnosis. Patients with ulcerative colitis are at an increased risk for developing colorectal cancer, particularly if the disease is extensive and of long duration. Therefore, the greatest risk for this patient is adenocarcinoma of the colon.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

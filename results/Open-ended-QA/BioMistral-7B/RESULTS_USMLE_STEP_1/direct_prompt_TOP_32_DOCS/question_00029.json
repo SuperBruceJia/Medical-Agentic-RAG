@@ -1,0 +1,17 @@
+{
+    "background": "A 65-year-old man is admitted to the hospital because of a 12-hour history of chest pain. Physical examination shows no abnormalities. Serum studies show an increased troponin I concentration. The diagnosis of myocardial infarction is made. It is suspected that this patient's condition deteriorated as a result of ischemia-reperfusion injury. The increased serum troponin I concentration in this patient most likely occurred as a result of which of the following processes?",
+    "option": "\nA. Increased enzyme secretion \nB. Increased enzyme synthesis \nC. Karyolysis \nD. Lysis of the endoplasmic reticulum \nE. Lysis of the plasma membrane \nF. Mitochondrial swelling\n",
+    "ground_truth": "E",
+    "prediction": "Cellular necrosis",
+    "document": [
+        "ID: StatPearls, Content: Cardiac troponins (I and T) are components of the contractile apparatus of myocardial cells and expressed almost exclusively in the heart. Elevated serum levels of cardiac troponin are not specific to the underlying mode of injury (ischemic vs. tension) . The rising and/or falling pattern of cardiac troponins (cTn) values with at least one value above the 99 percentile of upper reference limit (URL) associated with symptoms of myocardial ischemia would indicate an acute MI. Serial testing of cTn values at 0 hours, 3 hours, and 6 hours would give a better perspective on the severity and time course of the myocardial injury. Depending on the baseline cTn value, the rising/falling pattern is interpreted. If the cTn baseline value is markedly elevated, a minimum change of greater than 20% in follow up testing is significant for myocardial ischemia."
+    ],
+    "response": {
+        "content": " <final_result>Cellular necrosis</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

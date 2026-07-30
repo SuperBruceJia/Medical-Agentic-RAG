@@ -1,0 +1,17 @@
+{
+    "background": "A 55-year-old man presents to the emergency department with complaints of nausea, vomiting, palpitations, and dizziness, which have lasted for the past 3 hours. He was diagnosed with heart failure 1 year ago. During his last visit to his primary care physician, he was doing well and the lab results were normal. He reports that he has been taking low-dose aspirin and digoxin regularly for 1 year, and verapamil was recently added to prevent his frequent migraine headaches. An electrocardiogram is performed urgently and shows paroxysmal atrial tachycardia with block. Suspecting digitalis toxicity, the emergency medicine physician sends blood to the lab for a serum digoxin level, which is 3.7 ng/mL (therapeutic range: 0.8\u20132 ng/mL). Which of the following mechanisms most likely explains the development of digitalis toxicity in this patient?",
+    "option": "\nA. Drug-induced hypokalemia \nB. Increased intestinal absorption of digoxin \nC. Inhibition of CYP 3A4 isoenzyme \nD. Inhibition of P-glycoprotein\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: Class IA drugs (eg, quinidine, procainamide, and disopyramide) in children, as syncope related to TdP can occur in up to 20% of cases. An electrocardiogram and heart rate monitoring are more useful during beta-blocker therapy than therapeutic drug monitoring. Digoxin has a narrow therapeutic index. The therapeutic serum digoxin levels range from 0.5 to 2 ng/mL. Serum concentrations of cardiac glycosides require monitoring closely to avoid digitalis toxicity. Amiodarone, verapamil, quinidine, and diltiazem increase the serum levels of digoxin and can lead to toxicity. The recommendation is to reduce the digoxin dose by 25% to 50%, closely monitoring digoxin levels weekly for several weeks. Periodic electrolyte evaluation is a recommendation. Hypokalemia may make the patient more susceptible to digitalis toxicity."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> Drug-induced hypokalemia",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

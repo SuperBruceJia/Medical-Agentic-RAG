@@ -1,0 +1,19 @@
+{
+    "background": "A 4-year-old boy presents to the pediatrician’s office. His mother complains that he has been sleeping poorly, and she has noticed that he often scratches his perianal area. A scotch tape test is found to be positive and mebendazole is prescribed. Into which of the following subsets have the naïve T cells (TH0) developed due to the infection in this patient?",
+    "option": "\nA. TH1 cells \nB. TH2 cells \nC. TH17 \nD. T0 cells\n",
+    "ground_truth": "B",
+    "prediction": "TH2",
+    "document": [
+        "ID: PMC11323209, Content: Patient 5 Patient 5 was an 11-year-old girl from Bosnia and Herzegovina who had severe autoimmune enteritis–associated constipation and abdominal pain and distention. She took multiple laxatives and enemas to facilitate a bowel movement, which culminated in numerous hospitalizations, totaling 23 days over a period of 6 months (Fig. S30O through S30R). This adversely affected her school attendance, recorded on 40% of open school days (Fig. S30S). She was malnourished (Fig. 5C and Fig. S30T and S30U) and had anti-histamine-refractory urticaria and recurrent oral candidiasis, with an average of three episodes per year treated with fluconazole. Endoscopy revealed gastric and duodenal T-cell infiltration, increased interferon-γ pathway signals, and reduced presence of enteroendocrine cells (Figs. S37 and S38).",
+        "ID: NEJMcpc1913473, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201248, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>TH2</final_result>\n\nExplanation:\nThe patient's symptoms and the positive scotch tape test suggest an infection with Enterobius vermicularis, commonly known as pinworm. This parasitic infection can cause itching and scratching, particularly around the perianal area. The immune response to parasitic infections, particularly helminths like pinworms, often involves a shift towards a TH2-type immune response.\n\nNaïve T helper (TH) cells can differentiate into various subsets, including TH1, TH2, TH17, and regulatory T cells (Tregs), among others, depending on the cytokine environment and the nature of the antigen. In the case of parasitic infections, especially those that are extracellular and can cause tissue damage, the immune system tends to favor a TH2 response. This response is characterized by the production of cytokines like IL-4, IL-5, IL-13, and IL-10, which help in the activation of eosinophils, B cells, and the production of IgE antibodies. IgE is particularly important in combating parasitic infections as it binds to the surface of mast cells and basophils, and upon antigen binding, triggers degranulation and release of histamine and other mediators that can help in expelling the parasites.\n\nMebendazole, an antihelminthic, is prescribed to the patient to treat the pinworm infection. The TH2 response is part of the immune system's strategy to combat such infections. Therefore, the naïve T cells (TH0) would have developed into TH2 cells due to the pinworm infection in this patient.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

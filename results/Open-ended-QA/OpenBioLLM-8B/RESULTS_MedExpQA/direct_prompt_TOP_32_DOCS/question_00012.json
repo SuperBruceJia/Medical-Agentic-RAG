@@ -1,0 +1,19 @@
+{
+    "background": "A 24-year-old woman, primigestation, suffers a spontaneous abortion at 7 weeks gestation. The anatomopathological study of the abortive remains indicates molar disease. We should inform you that:",
+    "option": "\nA. The risk of a new molar gestation in a future pregnancy is 50% \nB. She should not become pregnant until periodic check-ups and after one year with negative BHCG levels \nC. Subsequent controls are not necessary if the evacuation of the trophoblastic tissue was complete \nD. Periodic check-ups are necessary since 40% of cases will develop gestational trophoblastic neoplasia\n",
+    "ground_truth": "B",
+    "prediction": "Best Answer",
+    "document": [
+        "ID: wiki20220301en032, Content: Prognosis More than 80% of hydatidiform moles are benign. The outcome after treatment is usually excellent. Close follow-up is essential to ensure that treatment has been successful. Highly effective means of contraception are recommended to avoid pregnancy for at least 6 to 12 months. Women who have had a prior partial or complete mole, have a slightly increased risk of a second hydatidiform mole in a subsequent pregnancy, meaning a future pregnancy will require an earlier ultrasound scan. In 10 to 15% of cases, hydatidiform moles may develop into invasive moles. This condition is named persistent trophoblastic disease (PTD). The moles may intrude so far into the uterine wall that hemorrhage or other complications develop. It is for this reason that a post-operative full abdominal and chest X-ray will often be requested.",
+        "ID: pubmed23n0695, Content: Molar pregnancy has always been of interest to physicians because of the diagnostic and management challenges it presents. Its occurrence in patients older than 50 years of age is rare and misdiagnosis is common. A 51 year old black female presented to the gynecology emergency room with vaginal bleeding for twenty days. She was diagnosed with a molar pregnancy by a pelvic ultra-sound. Prior to presenting to the emergency room she had a negative work-up for hyperthyroidism, including a biopsy of a benign thyroid nodule and was also started on Inderal for new onset hypertension. She underwent a primary hysterectomy and subsequently required five courses of actinomycin D for plateauing of the BhCG. The different forms of presentation of gestational trophoblastic disease should be kept in mind so that the diagnosis can be made promptly and appropriate treatment started early, especially in patients with advanced age.",
+        "ID: wiki20220301en032, Content: Sometimes symptoms of hyperthyroidism are seen, due to the extremely high levels of hCG, which can mimic the effects of thyroid-stimulating hormone. Treatment Hydatidiform moles should be treated by evacuating the uterus by uterine suction or by surgical curettage as soon as possible after diagnosis, in order to avoid the risks of choriocarcinoma. Patients are followed up until their serum human chorionic gonadotrophin (hCG) level has fallen to an undetectable level. Invasive or metastatic moles (cancer) may require chemotherapy and often respond well to methotrexate. As they contain paternal antigens, the response to treatment is nearly 100%. Patients are advised not to conceive for half a year after hCG levels have normalized. The chances of having another molar pregnancy are approximately 1%. Management is more complicated when the mole occurs together with one or more normal fetuses."
+    ],
+    "response": {
+        "content": "<final_result>Best Answer</final_result>Explanation",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

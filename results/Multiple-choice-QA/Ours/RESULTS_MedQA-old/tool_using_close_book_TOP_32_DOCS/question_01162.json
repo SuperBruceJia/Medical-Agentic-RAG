@@ -1,0 +1,51 @@
+{
+    "background": "A 51-year-old Asian woman presents to her primary care provider with abdominal pain. On examination, she is found to have rebound tenderness in the lower right quadrant of her abdomen. Further workup suggests ovarian cancer, which is confirmed later in the week to be stage 4 with confirmed distant metastases in the lungs and brain. Which of the following routes describes the most likely lymphatic route for this malignancy to have metastasized to the brain?",
+    "option": "\nA. Sentinel node - left lumbar trunk - cisterna chyli - right bronchomediastinal trunk - right lymphatic duct - right subclavian vein - systemic circulation \nB. Sentinel node - left lumbar trunk - cisterna chyli - thoracic duct - left subclavian vein - systemic circulation \nC. Sentinel node - right lumbar trunk - cisterna chyli - right bronchomediastinal trunk - right lymphatic duct - right subclavian vein - systemic circulation \nD. Sentinel node - right lumbar trunk - cisterna chyli - thoracic duct - left subclavian vein - systemic circulation\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: Common presentations include thoracic ducts and corresponding cisterna chyli that present on the anatomic left, which drain into the left venous angle; thoracic ducts and their corresponding cisterna chyli that present on the anatomic right, which drain into the right venous angle; plexiform presentation; proximal and distal partial duplications of the thoracic duct; and nonexistent cisterna chyli. Mediastinal lymph node sampling is critical to the initial diagnosis and staging of lung and esophageal cancers and lymphoma. Additionally, it is essential for detecting primary or recurrent nodal metastases in extrathoracic malignancies. This can be done by a variety of techniques employed by a variety of specialists with the technique usually guided by the location of nodal disease. Cardiothoracic surgeons may employ mediastinoscopy for the sampling of stations 1, 2R/L, 3, 4R/L, and 7.",
+        "ID: NEJMcpc1616023, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Virchow's node is a lymph node and part of the lymphatic system. It is the thoracic duct end node. It receives afferent lymphatic drainage from the left head, neck, chest, abdomen, pelvis, and bilateral lower extremities, which eventually drains into the jugulo-subclavian venous junction via the thoracic duct. Numerous studies have shown Virchow's node to be clinically significant, especially concerning malignancies. Due to its lymphatic function, the Virchow's node is a potential seeding site for not only gastrointestinal malignancies but also pulmonary adenocarcinoma, prostate cancer, lymphoma, and ovarian cancer, among others.",
+        "ID: NEJMcpc1706099, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: The left-sided supraclavicular lymph node, also known as Virchow’s node, is supplied by lymph vessels originating from the abdominal cavity that pass through the thoracic duct to enter the venous circulation in the left subclavian vein. This lymph node is clinically important as it can be used to aid in the discovery and diagnosis of carcinomas originating from the abdomen. An enlarged, firm, non-tender Virchow’s node is known as Troisier’s sign and can be indicative of cancer originating commonly from the stomach, ovaries, testicles, and kidneys. The right-sided supraclavicular lymph node is also clinically relevant as it drains lymphatic fluid from the thorax. A firm, enlarged, non-tender right-sided supraclavicular lymph node can represent metastasis from lung or esophageal cancer, as well as Hodgkin’s lymphoma.",
+        "ID: NEJMcpc2100273, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Tumors arising from the left testis spread initially to the para-aortic lymph nodes, followed by the inter-aortocaval nodes. Retroperitoneal crossover from the right to the left side is common due to the natural pathway of lymphatics towards the cisterna chyle, but crossover from the left to the right side is rare unless it is associated with bulky nodal disease. Contrast-enhanced CT imaging of the abdomen and pelvis is important to identify retroperitoneal lymph node disease arising from primary testicular cancer. A chest CT is preferred over a simple chest X-ray to evaluate possible pulmonary metastases in NSGCT patients. All patients with testicular non-seminomatous germ cell tumors should undergo contrast-enhanced computed tomography of the abdomen and pelvis.",
+        "ID: NEJMcpc1706099, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 51-year-old Asian woman presents to her primary care provider with abdominal pain. On examination, she is found to have rebound tenderness in the lower right quadrant of her abdomen. Further workup suggests ovarian cancer, which is confirmed later in the week to be stage 4 with confirmed distant metastases in the lungs and brain. Which of the following routes describes the most likely lymphatic route for this malignancy to have metastasized to the brain?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Sentinel node - left lumbar trunk - cisterna chyli - right bronchomediastinal trunk - right lymphatic duct - right subclavian vein - systemic circulation \nB. Sentinel node - left lumbar trunk - cisterna chyli - thoracic duct - left subclavian vein - systemic circulation \nC. Sentinel node - right lumbar trunk - cisterna chyli - right bronchomediastinal trunk - right lymphatic duct - right subclavian vein - systemic circulation \nD. Sentinel node - right lumbar trunk - cisterna chyli - thoracic duct - left subclavian vein - systemic circulation\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-bc794f843c204059bacd01f3a1ad372a",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A: Sentinel node - left lumbar trunk - cisterna chyli - right bronchomediastinal trunk - right lymphatic duct - right subclavian vein - systemic circulation. B: Sentinel node - left lumbar trunk - cisterna chyli - thoracic duct - left subclavian vein - systemic circulation. C: Sentinel node - right lumbar trunk - cisterna chyli - right bronchomediastinal trunk - right lymphatic duct - right subclavian vein - systemic circulation. D: Sentinel node - right lumbar trunk - cisterna chyli - thoracic duct - left subclavian vein - systemic circulation.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the patient's clinical presentation and the stage 4 ovarian cancer with metastases to the lungs and brain, we need to consider the lymphatic drainage pathways from the ovaries to the brain. The ovaries primarily drain into the lumbar lymph nodes, which then connect to the cisterna chyli and subsequently the thoracic duct. The thoracic duct ultimately drains into the left subclavian vein, which enters the systemic circulation and can potentially lead to metastasis in distant organs, including the brain.\n\n- **Option A**: This route involves the left lumbar trunk draining into the right bronchomediastinal trunk, which is less likely because the primary drainage from the lumbar region is through the thoracic duct.\n- **Option B**: This route involves the left lumbar trunk draining into the thoracic duct, which then drains into the left subclavian vein. This is a plausible route.\n- **Option C**: This route involves the right lumbar trunk draining into the right bronchomediastinal trunk, which is less likely for the same reason as Option A.\n- **Option D**: This route involves the right lumbar trunk draining into the thoracic duct, which then drains into the left subclavian vein. This is also a plausible route.\n\nGiven that the thoracic duct is the primary lymphatic vessel draining the lower body and ultimately connecting to the left subclavian vein, the most likely route for metastasis to the brain is through the thoracic duct.\n\n<final_result>D</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 33-year-old man presents to the emergency department after a motor vehicle collision. He was the front seat unrestrained driver in a head-on collision. The patient has a Glasgow Coma Scale of 5 and is subsequently intubated. Physical exam is notable for subcutaneous emphysema in the clavicular area. Needle decompression and chest tube placement are performed, and the patient is stabilized after receiving 2 units of blood and 2 liters of fluid. Chest radiography demonstrates proper tube location and resolution of the pneumothorax. The patient is transferred to the trauma intensive care unit. On the unit, a repeat chest radiograph is notable for a recurrent pneumothorax with the chest tube in place. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Inappropriate chest tube placement \nB. Spontaneous pneumothorax \nC. Tension pneumothorax \nD. Tracheobronchial rupture\n",
+    "ground_truth": "D",
+    "prediction": "Barotrauma",
+    "document": [
+        "ID: PMC7449541, Content: We present a 76-year-old man with a medical history of severe chronic obstructive pulmonary disease (COPD) and right lower lobe lung resection due to non-squamous cell lung carcinoma who presented to the emergency department (ED) with shortness of breath. Five 5 prior, the patient experienced a mechanical fall from a standing height with right-side chest injury. The patient then noticed facial swelling and a worsening cough. Chest radiographs in the ED revealed acutely displaced right 9th and 10th rib fractures, small right-sided pneumothorax, and severe bilateral pneumomediastinal and subcutaneous air extending into the neck and face. The relatively small pneumothorax only involved 5% of the haemithorax. This may be related to the patient's delayed presentation to the hospital (5 days after fall), as the patient\u2019s pneumothorax was likely larger immediately after the injury."
+    ],
+    "response": {
+        "content": " <final_result>Barotrauma</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

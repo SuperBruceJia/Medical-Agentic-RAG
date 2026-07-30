@@ -1,0 +1,19 @@
+{
+    "background": "A 12-year-old boy is brought to the emergency department for the evaluation of persistent bleeding from his nose over the past hour. The bleeding started spontaneously. He has no history of a similar episode. He takes no medications. There is no history of abnormal bleeding in the family. His vital signs are within normal limits. On examination, he is pressing a gauze against his left nostril while hyperextending his head. The gauze is stained with blood and upon withdrawal of the gauze blood slowly drips out of his left nostrils. There is no bleeding from the right nostril. The remainder of the physical examination shows no abnormalities. Which of the following is the most appropriate initial therapy?",
+    "option": "\nA. Anterior packing and topical antibiotics \nB. Oxymetazoline nasal spray \nC. Placement of an epinephrine gauze in the left nostril \nD. Squeezing the nostrils manually for 10 minutes with the head elevated\n",
+    "ground_truth": "D",
+    "prediction": "{'content': 'The most appropriate initial therapy for a 12-year-old boy with persistent bleeding from his left nostril is to pinch the nares together for 5 minutes. This maneuver helps to compress the blood vessels in the nasal septum and can often stop the bleeding.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: StatPearls, Content: Monitoring oxygen and hemodynamic stability is vital. Treatment for anterior bleeding can be started with direct pressure for at least 10 minutes. Have the patient apply constant direct pressure by pinching the nose over the cartilaginous tip (instead of over the bony areas) for a few minutes to control the bleeding. Vasoconstrictors such as oxymetazoline or thrombogenic foams or gels can be employed if that is ineffective. Remove all clots with suction before any attempt at treatment is made. The reasons are 2-fold: If topical treatments are unsuccessful, proceed with nasal examination to identify and cauterize the vessel with silver nitrate. If this is unsuccessful, anterior nasal packing is necessary. This can be performed with absorbable packing material such as surgical or fibrillar or with devices such as anterior epistaxis balloons or nasal tampons.",
+        "ID: NEJMcpc1900590, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: pubmed23n0101, Content: Nosebleed in children can result from dryness and picking of the resultant crust over the anterior part of the nasal septum, trauma to the nose, juvenile angiofibroma, or disorders of hemostatic mechanisms. In most cases it is not difficult to treat; often the primary care physician can assist a patient by giving instructions over the telephone to a parent. In the office or hospital, the usual measures are firm pressure, placement of a piece of cotton dipped in a cocaine-epinephrine solution, taking of a brief history, application of petrolatum, and taping of the nose. If bleeding persists, anterior nasal packing and, rarely, posterior packing should be performed. Maxillary artery ligation is done in cases of severe epistaxis. Special care must be taken with children who have a bleeding disorder or who are recovering from adenoidectomy."
+    ],
+    "response": {
+        "content": "The most appropriate initial therapy for a 12-year-old boy with persistent bleeding from his left nostril is to pinch the nares together for 5 minutes. This maneuver helps to compress the blood vessels in the nasal septum and can often stop the bleeding.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "An investigator is studying the impact of glucocorticoids on leukocyte dynamics in an experimental animal model. After dexamethasone administration, the total number of circulating neutrophils increases. Most of the additional neutrophils in circulation are detached; these neutrophils were previously loosely adherent and rolling along the endothelium. The expression of which of the following cell adhesion molecules is most likely decreased in this animal model after dexamethasone administration?",
+    "option": "\nA. Cadherin \nB. Intercellular adhesion molecule-1 \nC. L-selectin \nD. MAC-1 \nE. Very late antigen-4\n",
+    "ground_truth": "C",
+    "prediction": "{'content': 'The cell adhesion molecule that is most likely decreased in this animal model after dexamethasone administration is P-selectin.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: wiki20220301en158, Content: Suppressed expression of some selectins results in a slower immune response. If L-selectin is not produced, the immune response may be ten times slower, as P-selectins (which can also be produced by leukocytes) bind to each other. P-selectins can bind each other with high affinity, but occur less frequently because the receptor-site density is lower than with the smaller E-selectin molecules. This increases the initial leukocyte rolling speed, prolonging the slow rolling phase. Integrins Integrins involved in cellular adhesion are primarily expressed on leukocytes. \u03b22 integrins on rolling leukocytes bind endothelial cellular adhesion molecules, arresting cell movement.",
+        "ID: pubmed23n0599, Content: Glucocorticoids are very effective inhibitors of both the acute and chronic inflammatory response. In this study the hypothesis that glucocorticoids inhibit an early component of the inflammatory response, neutrophil adhesion to endothelium, by down-regulation of adhesion molecules on neutrophils or endothelium was examined. No effect of dexamethasone on neutrophil adhesion to endothelium or of antigen expression by neutrophils or endothelium was found. The mechanism of action of glucocorticoids in the inflammatory response is probably not mediated by alterations in adhesion molecules.",
+        "ID: wiki20220301en003, Content: Leukocyte margination and endothelial adhesion: The white blood cells within the vessels which are generally centrally located move peripherally towards the walls of the vessels. Activated macrophages in the tissue release cytokines such as IL-1 and TNF\u03b1, which in turn leads to production of chemokines that bind to proteoglycans forming gradient in the inflamed tissue and along the endothelial wall. Inflammatory cytokines induce the immediate expression of P-selectin on endothelial cell surfaces and P-selectin binds weakly to carbohydrate ligands on the surface of leukocytes and causes them to \"roll\" along the endothelial surface as bonds are made and broken. Cytokines released from injured cells induce the expression of E-selectin on endothelial cells, which functions similarly to P-selectin. Cytokines also induce the expression of integrin ligands such as ICAM-1 and VCAM-1 on endothelial cells, which mediate the adhesion and further slow leukocytes down."
+    ],
+    "response": {
+        "content": "The cell adhesion molecule that is most likely decreased in this animal model after dexamethasone administration is P-selectin.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 25-year-old man with no past history of interest presents to the emergency department with fever, headache, myalgia, nausea, vomiting, abdominal pain, jaundice and conjunctival injection, 2 weeks after traveling to Thailand to participate in a freshwater regatta. What is the most likely diagnosis?",
+    "option": "\nA. Malaria \nB. Schistosomiasis \nC. Leptospirosis \nD. Rabies\n",
+    "ground_truth": "C",
+    "prediction": "Leptospirosis",
+    "document": [
+        "ID: PMC4655589, Content: Schistosomiasis Schistosomiasis is caused by Schistosoma species parasites. Infection occurs when the larval form penetrates the skin, typically when a person swims or bathes infresh water.43 Brazil is endemic for schistosomiasis, and outbreaks have been reported, including one in the 2014 World Cup site of Belo Horizonte.44 Patients with acute schistosomiasis (Katayama syndrome) may have fever, headache, myalgia, diarrhea, painful hepatomegaly or splenomegaly, and respiratory symptoms.45 Diagnosis is confirmed by microscopic identification of parasite eggs in stool or urine or by serological testing. Serological testing should be done at least 3 months following exposure."
+    ],
+    "response": {
+        "content": " <final_result>Leptospirosis</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "background": "A 2-week-old male newborn is brought to the office for a well-child examination. He was delivered following an uncomplicated, spontaneous vaginal delivery at 41 weeks' gestation. The mother has no history of serious illness and did not receive prenatal care. Her only medication is a prenatal vitamin. She has consumed large amounts of vodka nightly for 10 years. Which of the following examination findings is most likely to be present in this patient?",
+    "option": "\nA. Hypospadias \nB. Limb hypoplasia \nC. Neck webbing \nD. Short palpebral fissures \nE. Spasticity\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: NEJMcpc2309725, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC10759118, Content: Case presentation Case 1 Case 1 is a right-sided child in middle childhood with measured intelligence within the normal range, tall for his chronological age and overweight. Apgar score at birth was 9/9. In utero and after birth and breast feeding, he was exposed to a home environment in which cigarette smoking and alcohol intake was reported throughout the pregnancy. A history of low weight was reported during the first trimester and an ultrasound at 16 weeks gestational age (GA) revealed fetal hydrocephalus, which had resolved at 24 weeks GA. During the third trimester, a diagnosis of anaemia and urinary tract infection was made, and the mother received treatment with oral iron supplementation and antibiotics. A caesarean section with blood transfusion was performed at 39 weeks GA. Birth weight was 3700 g, and height 53 cm.",
+        "ID: NEJMcpc2100277, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201243, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1706106, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: pubmed23n0684, Content: Screening of the newborn begins in the case room with a search for gross congenital anomalies. Early detection of such anomalies may help to prevent serious consequences. Problems include spina bifida, cleft palate, orthopedic abnormalities, congenital heart disease, imperforate anus, and esophageal atresia. In the hospital nursery, tests for phenylketonuria, hypothyroidism, hearing impairment, strabismus, and congenital hip dislocation are performed. Studies indicate that five to six well-baby visits in the first two years of life provide adequate screening of healthy infants from intact homes. During well-baby visits the physician should monitor rate of growth and risk of child abuse, and take steps to prevent childhood injuries. Appropriate screening for these conditions in every Canadian child will improve the health of the population.",
+        "ID: NEJMcpc1703512, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100277, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>D</final_result>\n\nThe most likely examination finding in this patient, given the mother's history of chronic alcohol consumption, is short palpebral fissures, which is a characteristic feature of Fetal Alcohol Spectrum Disorders (FASD). This condition can result from maternal alcohol use during pregnancy and includes a range of physical and neurodevelopmental issues. Short palpebral fissures are one of the facial dysmorphologies associated with FASD.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

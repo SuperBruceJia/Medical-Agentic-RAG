@@ -1,0 +1,17 @@
+{
+    "background": "A 36-year-old man presents to his physician for a regular checkup, and he expresses an intent to quit smoking. He is a financial director with a 15-pack-year history of smoking who tried quitting several times. He tried different nicotine replacement products, none of which helped him. The patient has gastrointestinal reflux disease and takes omeprazole. The medical history is significant for a head trauma after which he had two seizure episodes. He does not have a history of any other disorders. Currently, he is not on any antiepileptic medication. He heard from his friend about an antidepressant that efficiently helps with smoking cessation. He would like to try this medication, and asks his physician for an advice. Which of the following statements regarding the use of the mentioned medication is correct?",
+    "option": "\nA. Omeprazole interferes with bupropion metabolism and should be taken one hour prior to omeprazole consumption. \nB. Bupropion is only effective when used together with nicotine replacement products. \nC. Bupropion lowers the seizure threshold and it should not be taken by patients with a history of seizure disorder. \nD. The physician may prescribe bupropion for this patient only after a full cardiac workup is performed.\n",
+    "ground_truth": "C",
+    "prediction": "The correct statement is: \u201cThe use of this medication is contraindicated in patients with a history of seizure or seizure disorders.\u201d",
+    "document": [
+        "ID: pubmed23n0498, Content: Bupropion hydrochloride (Zyban) is prescribed for smoking cessation. It is contraindicated in patients with seizure disorders. We report three patients with generalized tonic-clonic seizure that occurred a few days after the intake of this drug. The first two patients had no personal or family seizure history. They had generalized tonic-clonic seizure after taking bupropion (300 mg per day) for a few days. Acute symptomatic seizures were diagnosed in both cases. The third patient suffered from myoclonic jerks during adolescence, had a history of seizure after high dose codeine treatment and a family seizure history. She had generalized tonic-clonic seizure after taking bupropion 300 mg per day. EEG showed paroxystic generalized activity and photosensitivity, consistent with the diagnosis of juvenile myoclonic epilepsy. Bupropion can lower seizure threshold. The incidence of seizure at 300 mg per day is 1/1000 patients treated. Many commonly prescribed drugs can trigger epileptic seizure, bupropion is one of them. When prescribing this drug, this adverse effect must be acknowledged and health practitioners should be aware of this risk."
+    ],
+    "response": {
+        "content": " <final_result>The correct statement is: \u201cThe use of this medication is contraindicated in patients with a history of seizure or seizure disorders.\u201d</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

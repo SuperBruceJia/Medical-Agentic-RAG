@@ -1,0 +1,19 @@
+{
+    "background": "A 59-year-old man with a history of sickle cell disease presents to the emergency department for evaluation of his fever and night sweats. He is extremely lethargic and is unable to provide an adequate history to his physician. His wife noted that roughly 3 days ago, her husband mentioned that something bit him, but she cannot remember what exactly. The vital signs include blood pressure 85/67 mm Hg, pulse rate 107/min, and respiratory rate 35/min. Upon examination, the man is currently afebrile but is lethargic and pale. His spleen is surgically absent. There are some swollen bite marks on his right hand with red streaks extending to his elbow. Which of the following bites would be most concerning in this patient?",
+    "option": "\nA. Human bite \nB. Spider bite \nC. Fish bite \nD. Dog bite\n",
+    "ground_truth": "D",
+    "prediction": "{'content': 'The most concerning bite in this patient with sickle cell disease and no spleen is from a cat. Cat bites can transmit bartonella henselae, which causes cat scratch disease (CSD). In patients with compromised immune systems, such as those with sickle cell disease, CSD can lead to more severe complications.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc2027093, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1512458, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: They may also ask about any previous infections or episodes of fever, which can be more common in patients with functional asplenism. During the physical examination, the clinician checks for signs of an enlarged spleen, such as tenderness or a palpable mass in the left upper abdomen. They may also look for signs of infection, such as fever or an elevated white blood cell count. Other physical findings include jaundice (yellowing of the skin and eyes), anemia (low red blood cell count), and a low platelet count. Patients with asplenia or hyposplenism who are bitten by an animal, particularly a dog, should seek immediate medical care. These patients are at risk of developing fulminant sepsis from infection, which can be fatal."
+    ],
+    "response": {
+        "content": "The most concerning bite in this patient with sickle cell disease and no spleen is from a cat. Cat bites can transmit bartonella henselae, which causes cat scratch disease (CSD). In patients with compromised immune systems, such as those with sickle cell disease, CSD can lead to more severe complications.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

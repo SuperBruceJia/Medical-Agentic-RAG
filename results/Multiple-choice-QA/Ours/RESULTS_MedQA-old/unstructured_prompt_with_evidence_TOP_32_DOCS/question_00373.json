@@ -1,0 +1,24 @@
+{
+    "background": "A 45-year-old man presents to the physician because of a 1-day history of progressive pain and blurry vision in his right eye. He is struggling to open this eye because of the pain. His left eye is asymptomatic. He wears contact lenses. He has bronchial asthma treated with inhaled salbutamol. He works as a kindergarten teacher. The vital signs include: temperature 37.0°C (98.6°F), pulse 85/min, and blood pressure 135/75 mm Hg. The examination shows a visual acuity in the left eye of 20/25 and the ability to count fingers at 3 feet in the right eye. A photograph of the right eye is shown. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Angle-closure glaucoma \nB. Epidemic keratoconjunctivitis \nC. Herpes simplex keratitis \nD. Pseudomonas keratitis\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: NEJMcpc2211511, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201235, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1600611, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1600611, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115854, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027089, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107349, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2309726, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "To determine the most likely diagnosis for the 45-year-old man with progressive pain and blurry vision in his right eye, we need to analyze the symptoms and clinical findings in the context of the provided options.\n\n1. **Angle-closure glaucoma (Option A)**:\n   - Typically presents with severe eye pain, redness, and blurred vision.\n   - The patient may experience nausea and vomiting.\n   - Intraocular pressure (IOP) is usually elevated.\n   - However, the patient's IOP is not mentioned, and the pain did not decrease with proparacaine, which is typical in angle-closure glaucoma.\n\n2. **Epidemic keratoconjunctivitis (Option B)**:\n   - Characterized by redness, tearing, and a foreign body sensation.\n   - Often bilateral, but can start in one eye.\n   - The patient's symptoms are primarily in one eye, and there is no mention of redness or tearing.\n\n3. **Herpes simplex keratitis (Option C)**:\n   - Presents with pain, photophobia, and blurred vision.\n   - Can cause dendritic or geographic ulcers on the cornea.\n   - The patient's symptoms are consistent with this diagnosis, especially the progressive pain and blurry vision.\n\n4. **Pseudomonas keratitis (Option D)**:\n   - Rapid onset of severe pain, redness, and decreased vision.\n   - Often associated with contact lens use.\n   - Can lead to corneal ulcers and perforation.\n   - The patient wears contact lenses, which increases the risk of this condition.\n\nGiven the patient's symptoms of progressive pain, blurry vision, and difficulty opening the right eye, along with the fact that he wears contact lenses, **Pseudomonas keratitis** (Option D) is the most likely diagnosis. This condition is a serious and rapidly progressive infection that can lead to severe complications if not treated promptly.\n\n<final_result>D</final_result>\n\n**Explanation**: The patient's symptoms of progressive pain, blurry vision, and difficulty opening the right eye, combined with the fact that he wears contact lenses, strongly suggest **Pseudomonas keratitis**. This condition is a severe and rapidly progressive infection that can lead to significant complications, including corneal ulcers and perforation, making it the most likely diagnosis among the given options.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

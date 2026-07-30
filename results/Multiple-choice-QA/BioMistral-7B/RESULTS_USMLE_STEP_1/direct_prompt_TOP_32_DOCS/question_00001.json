@@ -1,0 +1,17 @@
+{
+    "background": "A 48-year-old man dies suddenly of a cardiac arrhythmia. Six weeks ago, he was resuscitated from a cardiac arrest caused by coronary artery disease and developed oliguric renal failure. Five weeks ago (1 week after being resuscitated), his serum urea nitrogen (BUN) concentration was 40 mg/dL, his serum creatinine concentration was 3.5 mg/dL, and his urine contained granular casts. Four weeks ago, his oliguria resolved, and his BUN and serum creatinine concentrations returned to normal. Examination of his kidneys at autopsy is most likely to show which of the following?",
+    "option": "\nA. Acute inflammation \nB. Fibrinous exudate \nC. Fibrous scar \nD. Granulation tissue \nE. Normal kidney\n",
+    "ground_truth": "E",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: Cholesterol emboli causing renal infarction are often associated with eosinophilia, eosinophiluria, and low serum complement in the acute phase. However, these findings dissipate after about 1 week from the time of the injury. Focal neurological defects, mental confusion, localized cyanosis, and retinal Hollenhorst plaques suggest atherosclerotic emboli. Atheroemboli also tend to produce a slow and often subacute decrease in renal function, which typically plateaus at 3 to 8 weeks. Clinical diagnosis of atheroembolic disease is often missed; renal biopsy can be necessary for a definitive diagnosis. Atheroemboli is detected in over 75% of cases. Intraluminal cholesterol crystals appear as biconvex, needle-shaped defects, or \"ghosts\" as the cholesterol dissolves during the fixation process. Significant vascular intimal inflammation and possibly eosinophilic infiltration. Focal glomerulosclerosis may also be seen."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> The patient developed acute kidney injury (AKI) due to cardiac arrest and resuscitation. The kidneys were oliguric and showed granular casts in the urine. The patient recovered from AKI and was discharged. However, he developed a second episode of AKI with oliguria and an elevated serum creatinine concentration. The patient was resuscitated again and was discharged after the AKI resolved. The patient developed a third episode of AKI with oliguria and an",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

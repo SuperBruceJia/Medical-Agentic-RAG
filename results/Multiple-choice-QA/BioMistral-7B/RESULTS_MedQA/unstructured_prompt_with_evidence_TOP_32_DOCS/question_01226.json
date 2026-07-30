@@ -1,0 +1,17 @@
+{
+    "background": "A 39-year-old woman, with a history of thyroidectomy and primary hyperparathyroidism presents for surgical evaluation for a right adrenal mass. Preoperatively, which of the following medications should she receive to prevent a hypertensive emergency intraoperatively?",
+    "option": "\nA. Atenolol \nB. Labetolol \nC. Nifedipine \nD. Phenoxybenzamine\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: Endotext, Content: The definitive treatment of PHEO is surgical excision of the tumor. Laparoscopic surgery is commonly the technique of first choice for resection adrenal and extra-adrenal PHEOs when oncologic principles can be followed. Preparation of the patient for surgery requires adequate preoperative medical treatment to minimize operative and postoperative complications [18, 26, 104]. Exposure to high levels of circulating catecholamines during surgery may cause hypertensive crises and arrhythmias, which can occur even when patients are preoperatively normotensive and asymptomatic. All patients with PHEO should therefore receive appropriate preoperative medical management to block the effects of released catecholamines. Phenoxybenzamine (Dibenzyline), an \u03b1-adrenoceptor blocker, is most commonly used for preoperative control of blood pressure. The drug is administered orally at a dose of 10-20 mg twice daily for 2 weeks before surgery."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> Phenoxybenzamine (Dibenzyline), an \u03b1-adrenoceptor blocker, is most commonly used for preoperative control of blood pressure. The drug is administered orally at a dose of 10-20 mg twice daily for 2 weeks before surgery.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

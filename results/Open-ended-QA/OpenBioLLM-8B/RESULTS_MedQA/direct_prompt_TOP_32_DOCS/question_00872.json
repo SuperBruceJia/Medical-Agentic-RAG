@@ -1,0 +1,19 @@
+{
+    "background": "An 18-year-old male presents to the emergency department trauma bay with a gunshot wound to the abdomen. The patient undergoes an exploratory laparotomy, during which, it is discovered that his splenic artery was damaged at its origin from the celiac trunk. The surgeon ligates the splenic artery at its origin. Which of the following arteries will now be hypoperfused as a result?",
+    "option": "\nA. Left gastric artery \nB. Gastroduodenal artery \nC. Left gastroepiploic artery \nD. Common hepatic artery\n",
+    "ground_truth": "C",
+    "prediction": "Superior mesenteric artery",
+    "document": [
+        "ID: StatPearls, Content: The common hepatic artery gives off the gastroduodenal artery which runs behind the first portion of the duodenum. The right gastric artery is a branch of the proper hepatic artery and joins the left gastric artery along the lesser curvature. The right gastroepiploic artery then branches from the gastroduodenal artery and runs in the gastrocolic ligament along the greater curvature to join the left gastroepiploic artery which is a branch of the splenic artery coursing along the greater curvature from lateral to medial. The splenic artery also gives off 3-5 short gastric arteries running in the gastrosplenic ligament to the gastric fundus. The indications for sleeve gastrectomy are mainly for bariatric procedures. The classic criteria for a patient to be a candidate for any bariatric surgery are: Recent updates have included patients with a BMI of as an indication for a laparoscopic sleeve gastrectomy.",
+        "ID: StatPearls, Content: Nutcracker syndrome is another example of compression involving the SMA, but in this case, the left renal vein is compressed by both the abdominal aorta and SMA. Symptoms of nutcracker syndrome include hematuria, anemia, and abdominal or pelvic pain. The IMA has significant anastomoses with the SMA called the marginal artery of Drummond and arc of Riolan. The marginal artery of Drummond is formed from a combination of the ileocolic, right and middle colic of the SMA, and sigmoid branches of the IMA. The arc of Riolan is formed between the middle colic branch of the SMA and left colic branch of the IMA. Of significance, the splenic flexure is a watershed area between the two arteries that is sensitive to systemic abdominal hypotension. The IMA also has clinical significance in cases of congenital disorder of the kidneys, known as horseshoe kidney. .",
+        "ID: NEJMcpc1909619, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Superior mesenteric artery</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

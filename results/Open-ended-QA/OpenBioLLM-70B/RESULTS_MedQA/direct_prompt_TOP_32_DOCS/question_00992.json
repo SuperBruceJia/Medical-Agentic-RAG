@@ -1,0 +1,12 @@
+{
+    "background": "A 55-year-old male with a history of stage I colon cancer status-post left hemicolectomy presents to your office for follow-up. You intend to discuss the results from his recent surveillance colonoscopy, which showed no remaining cancer, no polyps, and a well-healed anastmosis. During your meeting, you note that the patient is exhibiting the defense mechanism of suppression. Which of the following statements from the patient is consistent with your impression?",
+    "option": "\nA. \"Last week I volunteered for the local Cancer Society. Helping other cancer patients just makes me feel better.\" \nB. \"Oh, doctor, I'm just so grateful to be seeing you. I just know you've cured my cancer. I probably don't even need to check anymore.\" \nC. \"I'm sorry I was late today. I also didn't get any of the labs you asked for.\" \nD. \"I really haven't thought about the colonoscopy until today. Worrying before getting the results wasn't going to help anything.\"\n",
+    "ground_truth": "D",
+    "prediction": " I never think about the cancer anymore.",
+    "document": [
+        "ID: NEJMcpc2211360, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1817531, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802831, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': '<final_result> I never think about the cancer anymore.</final_result>', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

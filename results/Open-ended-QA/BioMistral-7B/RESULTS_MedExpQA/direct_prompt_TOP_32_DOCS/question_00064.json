@@ -1,0 +1,17 @@
+{
+    "background": "A 71-year-old woman with a history of rheumatoid arthritis on sulfasalazine, prednisone and etanercept. She goes to the emergency room for 72 hours of clinical manifestations compatible with facial herpes zoster affecting the right hemiface, auricular pavilion, respecting the forehead and conjunctival chemosis. What would be the appropriate treatment?",
+    "option": "\nA. Symptomatic treatment of pain only \nB. Topical treatment with acyclovir \nC. Outpatient treatment with acyclovir, valacyclovir or oral famciclovir \nD. Hospital admission and treatment with acyclovir or famciclovir iv \nE. Parenteral Ig and vaccination\n",
+    "ground_truth": "D",
+    "prediction": "The patient should be treated with antiviral therapy, preferably acyclovir. The patient should also be treated with corticosteroids and antipyretics to relieve pain. It is important to monitor the patient for complications, such as herpes zoster ophthalmicus, Ramsay Hunt syndrome and post-herpetic neuralgia. ",
+    "document": [
+        "ID: StatPearls, Content: Topical antibiotic creams like mupirocin or soframycin help to prevent secondary bacterial infection. Analgesics help to relieve the pain. Occasionally, severe pain may require an opioid medication. Topical lidocaine and nerve blocks may also reduce pain. Post-herpetic neuralgia commonly occurs in elderly patients, and once the lesions have crusted, they can use topical capsaicin and Emla cream. Shingles is a common infectious disorder in the elderly with significant morbidity. The condition has no cure but can be prevented in most patients via vaccination. When there is eye involvement, patients must be referred ASAP to an ophthalmologist."
+    ],
+    "response": {
+        "content": " <final_result>The patient should be treated with antiviral therapy, preferably acyclovir. The patient should also be treated with corticosteroids and antipyretics to relieve pain. It is important to monitor the patient for complications, such as herpes zoster ophthalmicus, Ramsay Hunt syndrome and post-herpetic neuralgia. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

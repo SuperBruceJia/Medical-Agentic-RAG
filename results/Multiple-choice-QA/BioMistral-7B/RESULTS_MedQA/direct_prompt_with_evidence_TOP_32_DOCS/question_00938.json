@@ -1,0 +1,17 @@
+{
+    "background": "A 44-year-old obese African-American male presents to clinic with complaints of 3 days of fatigue and dark urine. He has had several similar episodes since birth, all of which resolved spontaneously. He has a 5-year history of poorly controlled type II diabetes mellitus and was started on glipizide one week ago. Prior to the episode, he felt well without any upper respiratory or gastrointestinal symptoms. He predominantly eats fast food, although he tried a new Lebanese restaurant about one month ago. Which of the following is the most likely cause of this patient's symptoms?",
+    "option": "\nA. Bacterial Infection \nB. Food \nC. Medication \nD. Idiopathic\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: PMC4098700, Content: A 60-year-old man presented to an urgent care clinic with fatigue of 1 month\u2019s duration and increasing frequency of urination, nighttime urination, and increasing thirst over the previous week. He had earlier been told that he had prediabetes and was now concerned that his symptoms reflected progression to diabetes mellitus. He was otherwise in his usual state of health. He reported no dysuria, urgency, incomplete bladder emptying, straining to initiate urination, fevers, chills, arthralgias, or rash. It is reasonable for this patient with prediabetes to be concerned about progression to overt diabetes mellitus. Elevated levels of plasma glucose can lead to an osmotic diuresis when large quantities of filtered glucose exceed the reabsorptive capacity of the renal proximal tubule."
+    ],
+    "response": {
+        "content": " <final_result>B. Food</final_result> The patient's description of dark urine is suggestive of hematuria, which is the presence of red blood cells in the urine. Hematuria can be caused by various factors, including infections, kidney or bladder stones, and cancer. However, in this case, the patient's symptoms of fatigue and dark urine have resolved spontaneously in the past, and the patient has a history of poorly controlled type II diabetes mellitus. This indicates that the patient is at a high risk of developing diabetic keto",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

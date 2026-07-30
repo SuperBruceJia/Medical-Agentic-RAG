@@ -1,0 +1,17 @@
+{
+    "background": "A type of fatal adrenal cancer has an average survival rate of 3 years after the onset of clinically significant symptoms. It is determined that patients have a 4-year asymptomatic period prior to developing clinical symptoms from this adrenal cancer. A new screening test is developed, and the cancer can now be detected 2 years prior to developing clinical symptoms. A new observational case-control study of screened and unscreened patients measures the median 5-year survival of patients who decline medical and surgical treatment. The screened population has statistically better outcomes. Which step should be undertaken to prevent bias in these conclusions?",
+    "option": "\nA. Using survival rates in the analysis \nB. Using mortality rates in the analysis \nC. Increasing the number of screened individuals \nD. Decreasing the number of screened individuals\n",
+    "ground_truth": "B",
+    "prediction": "Return the best answer within the <final_result> tags, leave the explanation outside of the <final_result> tags.",
+    "document": [
+        "ID: Management of Clinically Inapparent Adrenal Mass, Content: II patients were alive at 5 years. Of nine patients at stage III, only one was alive at 5 years. Finally, of the 13 stage IV patients, only one survived for 1 year and none for 2 years. Management of adrenal incidentaloma is a complex decision-making process that involves considering a range of possible diagnoses, choosing additional diagnostic tests and interpreting their results, understanding the natural history of various adrenal pathologies, estimating the benefits and risks of interventions, and customizing therapy based on patient age and the size of the adrenal mass. Ideally one would like to have randomized trials of a sufficiently large number of patients to address this problem, but this might never be feasible given the heterogeneity of incidentaloma. Our evidence report on the management of clinically inapparent adrenal mass is based on a systematic review of the literature."
+    ],
+    "response": {
+        "content": " <final_result>Return the best answer within the <final_result> tags, leave the explanation outside of the <final_result> tags.</final_result>Avoid selection bias by ensuring that all patients are equally likely to be included in the study.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

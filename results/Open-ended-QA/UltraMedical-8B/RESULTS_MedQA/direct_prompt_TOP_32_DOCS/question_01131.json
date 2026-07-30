@@ -1,0 +1,19 @@
+{
+    "background": "A 78-year-old right-handed man is brought to the emergency department by his daughter for sudden onset speech changes. The patient lives with his daughter and was chatting with her when suddenly his speech became distorted with random and disconnected words that made no sense. He seems to be physically frustrated that no one understands him. Physical examination demonstrates weakness of the right arm. Damage to which location would best explain this patient’s symptoms?",
+    "option": "\nA. Left frontal lobe \nB. Left temporal lobe \nC. Right frontal lobe \nD. Right temporal lobe\n",
+    "ground_truth": "A",
+    "prediction": " Left middle cerebral artery ",
+    "document": [
+        "ID: NEJMcpc1916252, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107358, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616022, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Left middle cerebral artery </final_result>\n\nThe patient's symptoms of sudden onset speech changes, specifically with speech that is distorted and contains random and disconnected words (suggestive of aphasia), along with right-sided weakness, are indicative of a stroke affecting the left hemisphere of the brain, which is responsible for language in right-handed individuals. The left middle cerebral artery (MCA) is the most common site of ischemic stroke and supplies blood to the areas of the brain responsible for motor function and language in the left hemisphere. Damage to the left MCA territory would affect the Broca's area (involved in speech production) and the motor cortex (responsible for movement of the right side of the body), explaining both the speech changes and the right arm weakness.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

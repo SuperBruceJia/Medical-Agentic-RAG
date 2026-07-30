@@ -1,0 +1,17 @@
+{
+    "background": "The nurse at a local elementary school contacts you about 12 children he has seen in the past 2 weeks. All of the children had similar symptoms of nasal congestion, sneezing, nonproductive coughing, and eye irritation. None of the children had fevers. Several teachers and support staff have reported having the same symptoms. No similar outbreaks have been reported in the community. There was a fire in the school several weeks ago with significant smoke and water damage to classrooms, the cafeteria, and the school ventilation system. Repairs were quickly made and classes resumed. The most likely cause for the students' and teachers' symptoms is exposure to which of the following?",
+    "option": "\nA. Asbestos \nB. Legionella pneumophila \nC. Mold spores \nD. Mycoplasma pneumoniae \nE. Respiratory syncytial virus\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: Creating Healthy and Sustainable Buildings, Content: Tsai et al. evaluated the SBS symptoms among 111 office workers in August and November 2003. The most common symptoms of the five SBS groups were eye irritation, nonspecific and upper respiratory symptoms. They also proved that workers exposed to indoor CO levels greater than 800 ppm were likely to report eye irritation or upper respiratory symptoms more frequently. From the public health perspective, an important association was found between different sources of exposure to indoor air and health effects. The systematic review included eight studies that found associations between asthma and high levels of PM, VOC and endotoxins (Erklavec et al. ). Norb\u00e4ck et al. studied associations between ,and in schools in Malaysia (N = 462 pupils) and rhinitis, ocular, nasal and dermal symptoms, headache and fatigue among students."
+    ],
+    "response": {
+        "content": " <final_result>C. Mold spores</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 3-year-old boy is brought to the emergency room by his mother after she found him somnolent at home next to multiple open pill bottles. The boy had seemingly opened several different pill bottles that were in a cabinet in his parent\u2019s bathroom. The mother has brought the empty bottles to the emergency room, and they include aspirin, metoprolol, acetaminophen, levothyroxine, and lorazepam. The boy has no past medical history and takes no medications. His temperature is 98.6\u00b0F (37\u00b0C), blood pressure is 110/65 mmHg, pulse is 85/min, and respirations are 28/min. On exam, the boy is lethargic but responsive. He appears to be grasping at his ears and swaying from side-to-side when attempting to ambulate. He vomited once in the emergency room. Which of the following arterial blood gas readings is most likely to be found in this patient?",
+    "option": "\nA. pH 7.29, PCO2 47 mmHg, and HCO3- 22 mEq/L \nB. pH 7.35, PCO2 29 mmHg, and HCO3- 15 mEq/L \nC. pH 7.36, PCO2 22 mmHg, and HCO3- 16 mEq/L \nD. pH 7.47, PCO2 41 mmHg, and HCO3- 29 mEq/L\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: PMC6352754, Content: His ECG showed broad complex bradycardia. His blood pressure was recorded as 92/56 mm Hg (above 50th centile). His initial blood gas showed the following: pH 7.30 (7.35\u20137.45), HCO3 16.1 mmol/L (22\u201328 mmol/L), BE \u22129.0 mmol/L (\u22124.0 to +4.0 mmol/L), Na 112 mmol/L (135\u2013145 mmol/L), K 9.7 mmol/L (3.5\u20135.0 mmol/L), ionised Ca 1.16 mmol/L (1.0\u20131.3 mmol/L), glucose 3.9 mmol/L (3.0\u20136.5 mmol/L) and lactate of 3.3 mmol/L (<2 mmol/L). Treatment with intravenous cefotaxime (25 mg/kg) and intravenous amoxicillin (30 mg/kg) was commenced for suspected sepsis. However, the hyponatraemia and hyperkalaemia were out of proportion to his clinical condition. Following the results of the blood gas, his genitalia was examined and was noted to have normal male genitalia. The pigmentation of the genitalia was noted to be darker than the infant\u2019s skin tone. A probable diagnosis of CAH with salt-wasting crisis with arrhythmia was made and treatment was commenced."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> The patient is likely to have a pH of 7.36, PCO2 of 22 mmHg, and HCO3- of 16 mEq/L. This is because the patient is in a metabolic acidosis, which can be seen by the low pH and low HCO3-. The HCO3- is low because the patient is likely in a state of respiratory alkalosis due to vomiting, which will cause the HCO3- to be lower than normal. The PCO2 is",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

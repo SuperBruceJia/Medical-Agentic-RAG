@@ -1,0 +1,17 @@
+{
+    "background": "A 2-month-old infant with an upper respiratory tract cold of 3 days of evolution, who begins with moderate respiratory distress and pulmonary auscultation with expiratory wheezing. Oxygen saturation is 89 %. Respiratory syncytial virus is isolated in the nasopharyngeal exudate. Which of the following treatments do you consider more indicated for this condition?",
+    "option": "\nA. Oral rivabirin \nB. Nebulized salbutamol \nC. Supplemental oxygen \nD. Intravenous corticosteroids\n",
+    "ground_truth": "C",
+    "prediction": "The treatment of choice in this case is the use of inhaled epinephrine, in addition to the use of bronchodilators, systemic corticosteroids, and antibiotics in cases of superinfection. ",
+    "document": [
+        "ID: Management of Bronchiolitis in Infants and Children, Content: All these mechanisms obstruct the small airways. Clinically the disease is characterized by rhinitis, rapid breathing (tachypnea), wheezing, cough, crackles, use of accessory muscles, and/or nasal flaring. The disease can be classified as mild (managed as an outpatient), moderate (requiring hospitalization), or severe (resulting from respiratory failure requiring ventilatory support). Disease severity is directly related to an infant's age, size, the presence of other underlying diseases (e.g., prematurity, chronic lung disease [CLD] or bronchopulmonary dysplasia [BPD], congenital heart disease), multiple birth, siblings at home. Bronchiolitis is the most common lower respiratory tract infection in infants. Each year 21 percent of North American infants develop lower respiratory tract disease. Up to 3 percent of all children in their first year of life are hospitalized with bronchiolitis."
+    ],
+    "response": {
+        "content": " <final_result>The treatment of choice in this case is the use of inhaled epinephrine, in addition to the use of bronchodilators, systemic corticosteroids, and antibiotics in cases of superinfection. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

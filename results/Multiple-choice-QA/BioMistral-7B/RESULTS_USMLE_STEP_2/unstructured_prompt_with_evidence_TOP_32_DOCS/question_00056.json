@@ -1,0 +1,17 @@
+{
+    "background": "A 1-hour-old male newborn is examined in the hospital nursery. He was born at term to a 22-year-old woman, gravida 1, para 1, with HIV infection. The mother took antiretroviral therapy throughout her pregnancy, and her HIV viral load was consistently <1000 copies/mL. She received intravenous zidovudine (AZT) during labor. The patient\u2019s Apgar scores were 8 and 9 at 1 and 5 minutes, respectively. He is at the 50th percentile for length, weight, and head circumference. He appears well. Examination shows no abnormalities. In addition to administration of the hepatitis B vaccine, which of the following is the most appropriate pharmacotherapy for this newborn?",
+    "option": "\nA. Lopinavir-ritonavir and trimethoprim-sulfamethoxazole \nB. Lopinavir-ritonavir only \nC. Penicillin \nD. Trimethoprim-sulfamethoxazole only \nE. Zidovudine (AZT)\n",
+    "ground_truth": "E",
+    "prediction": "B",
+    "document": [
+        "ID: PMC3954754, Content: CASE REPORT An infant was born by spontaneous vaginal delivery at 35 weeks of gestation to a woman who had received no prenatal care. Rapid HIV-1 testing in the mother was positive during labor. Delivery occurred before antiretroviral prophylaxis was administered. Maternal HIV-1 infection was confirmed by means of Western blot testing. The mother\u2019s plasma viral load, CD4+ T-cell count, and HIV-1 subtype and genotype are summarized in Table 1. ART was initiated in the infant at 30 hours of age. A three-drug regimen of zidovudine (at a dose of 2 mg per kilogram of body weight every 6 hours), lamivudine (at a dose of 4 mg per kilogram twice daily), and nevirapine (at a dose of 2 mg per kilogram twice daily) was selected to provide prophylaxis for high-risk HIV-1 exposure and to minimize the likelihood of generating resistant viral variants in the event that the infant had been infected in utero."
+    ],
+    "response": {
+        "content": " <final_result>B. Lopinavir-ritonavir only</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

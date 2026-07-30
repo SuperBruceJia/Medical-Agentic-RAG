@@ -1,0 +1,17 @@
+{
+    "background": "A 40-year-old man presents to his primary-care doctor for a follow-up of his hypertension. He is asymptomatic at his office visit and denies any new complaints. He has a 10-year history of hypertension that remains poorly controlled on maximum doses of lisinopril, hydrochlorothiazide, and amlodipine. His past medical history is otherwise unremarkable. He has no smoking history, drinks alcohol occasionally, and denies any illicit drug use. His father required a kidney transplant in his forties. The physical exam is notable for palpable flank masses bilaterally. Laboratory studies show a creatinine of 2.5. The physician orders a renal ultrasound, and the results are shown. Which of the following is the most appropriate test to screen for additional complications of this patient's condition?",
+    "option": "\nA. Colonoscopy \nB. Esophagogastroduodenoscopy \nC. Liver function tests \nD. MR angiography of the brain\n",
+    "ground_truth": "D",
+    "prediction": "C",
+    "document": [
+        "ID: The Seventh Report of the Joint National Committee on Prevention, Detection, Evaluation, an, Content: In patients with indications of renovascular disease, captopril-enhanced radionuclide renal scan, duplex Doppler flow studies, and magnetic resonance angiography may be used as noninvasive screening tests. Three-dimensional images can be obtained by spiral computed tomography, a technique that necessitates the use of intravenous contrast."
+    ],
+    "response": {
+        "content": " <final_result>C. Liver function tests</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

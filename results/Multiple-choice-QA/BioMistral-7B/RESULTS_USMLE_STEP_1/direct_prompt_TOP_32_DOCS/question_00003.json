@@ -1,0 +1,17 @@
+{
+    "background": "A 55-year-old woman comes to the clinic because of a 2-month history of increasingly severe vaginal pain and itching during sexual intercourse. She avoids intercourse with her husband because of the symptoms. She has been in a monogamous relationship with her husband for the past 25 years. She has type 2 diabetes mellitus. Her vital signs are within normal limits. Pelvic examination shows edematous and erythematous vaginal mucosa with white discharge. A photomicrograph of a vaginal smear is shown. Which of the following is the most likely causal infectious agent?",
+    "option": "\nA. Candida albicans \nB. Chlamydia trachomatis \nC. Herpes simplex virus \nD. Human papillomavirus \nE. Trichomonas vaginalis\n",
+    "ground_truth": "A",
+    "prediction": "E",
+    "document": [
+        "ID: Guidelines for the management of symptomatic sexually transmitted infections, Content: Speculum examination shows the vaginal wall to be erythematous, and an adherent discharge may be seen, either curd-like or homogeneously white. The cervix looks normal. Vaginal pH is normally between 4 and 4.5 among most women with candidiasis. A Gram stain of vaginal secretions from the walls of the vagina demonstrates gram-positive species. A 10% potassium hydroxide preparation is also useful in identifying germinated yeasts. Candida culture on solid media is the most sensitive diagnostic test for candidiasis but does not offer same-day treatment. The results may take up to three days to confirm the growth of fungal colonies. Bacterial vaginosis is the most common cause of vaginal discharge among women of childbearing age. It is a polymicrobial disorder of the vaginal microbiome."
+    ],
+    "response": {
+        "content": " <final_result>E</final_result> Trichomonas vaginalis",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

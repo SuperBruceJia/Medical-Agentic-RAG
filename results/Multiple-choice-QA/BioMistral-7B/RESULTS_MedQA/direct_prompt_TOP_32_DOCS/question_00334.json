@@ -1,0 +1,17 @@
+{
+    "background": "A 51-year-old woman was recently diagnosed with type II diabetes. Due to the cumulative effects of diabetes, various health screenings and vaccinations are routinely recommended. Which of the following vaccinations or screening measures are recommended in patients with diabetes?",
+    "option": "\nA. Urinalysis every 6 months \nB. Comprehensive foot exam every year \nC. Weekly foot inspections by patient or family member \nD. Meningococcal vaccine\n",
+    "ground_truth": "B",
+    "prediction": "D",
+    "document": [
+        "ID: Endotext, Content: Individuals with symptoms suggestive of hyperglycemia, such as polyuria, polyphagia, polydipsia, unexplained weight loss, blurred vision, excessive fatigue, or infections or wounds that heal poorly should be promptly tested. The American Diabetes Association (ADA) recommends routinely screening for type 2 diabetes in adults every three years beginning at age 45. In asymptomatic people, testing for type 2 diabetes should be considered in adults of any age if they are overweight or obese (BMI \u2265 25 kg/m,or \u2265 23 kg/m if Asian background), planning pregnancy, and/or if they have additional risk factors as listed below in . Repeat screening should be performed at least every three years. Patients with prediabetes should be screened yearly."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> Meningococcal vaccine is recommended for patients with diabetes. Urinalysis every 6 months, comprehensive foot exam every year, and weekly foot inspections by patient or family member are not recommended.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

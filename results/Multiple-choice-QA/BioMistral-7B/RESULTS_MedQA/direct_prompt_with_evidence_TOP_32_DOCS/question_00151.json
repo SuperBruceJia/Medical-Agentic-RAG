@@ -1,0 +1,17 @@
+{
+    "background": "A transvaginal ultrasound shows an intrauterine heteroechoic mass with numerous anechoic spaces and no identifiable fetus or amniotic fluid. Both the ovaries are enlarged and have multiple thin-walled, septated cysts with clear content. Which of the following is the most likely cause of the ovarian findings?",
+    "option": "\nA. Chocolate cysts \nB. Corpus luteum cysts \nC. Yolk sac tumor \nD. Theca leutein cysts\n",
+    "ground_truth": "D",
+    "prediction": "A",
+    "document": [
+        "ID: StatPearls, Content: Rarely, they may present as an anechoic cyst with wall calcification and small echogenic nodule within the cyst and with distal acoustic shadow. It is due to localized endometriosis of the ovary. They are varied in appearance, but the most common appearance is a unilocular cyst with acoustic enhancement posterior to the cyst and diffuse homogenous ground glass appearance resulting from hemorrhagic debris. While less typical features are: punctate echogenic wall foci due to calcification or cholesterol crystals. They are usually bilateral, adherent, and occupy the pouch of Douglas. Multiple locules and septations may be present in a few cases. Other sites of endometriotic deposits are cul-de-sac, uterosacral ligaments, uterus, and colon. It is an epithelial ovarian tumor, typically a thin-walled multilocular large cyst with thin septations. Components of cysts have low-level internal echogenicity due to mucinous contents."
+    ],
+    "response": {
+        "content": " <final_result>A</final_result> Chocolate cysts are anechoic cysts with wall calcifications and small echogenic nodules within the cyst with distal acoustic shadow. They are due to localized endometriosis of the ovary. They are varied in appearance, but the most common appearance is a unilocular cyst with acoustic enhancement posterior to the cyst and diffuse homogenous ground glass appearance resulting from hemorrhagic debris. While less typical features are: punctate echogenic wall foci due to calcification or ch",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

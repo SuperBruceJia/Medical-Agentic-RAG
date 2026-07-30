@@ -1,0 +1,19 @@
+{
+    "background": "A 55-year-old man recovering from knee replacement surgery complains of breathlessness in the postoperative ward. He has been confined to bed for the past 5 days and is under observation. He felt a sudden difficulty in breathing and called for the ward nurse. He says that he is unable to take deep breaths and has a sharp pain on the right side of his chest with each inspiration. His temperature is 37.5°C (99.8°F), the pulse is 111/min, the respirations are 31/min, and the blood pressure is 85/55 mm Hg. He experiences pain in his right calf on dorsiflexion. There are no other prominent findings on physical examination. His chest X-ray does not show anything significant. The ECG reveals sinus tachycardia. Which of the following is the best course of management at this time?",
+    "option": "\nA. Subcutaneous fondaparinux \nB. Inferior vena cava filter \nC. Ventilation-perfusion scan \nD. Lower extremity doppler\n",
+    "ground_truth": "A",
+    "prediction": "{'content': 'The best course of management for this patient is to administer subcutaneous heparin.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc2002417, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC6657803, Content: A 64-YEAR-OLD MAN PRESENTED TO THE EMERGENCY DEPARTMENT WITH a 2-week history of worsening shortness of breath. He had been in good health previously and had not undergone recent surgeries or had periods of prolonged immobilization. The oxygen saturation was 84% while he was breathing ambient air, and the blood pressure was 156/103 mm Hg. A physical examination was notable for swelling of the right calf. An electrocardiogram showed extreme right-axis deviation and T-wave inversions in the lateral leads. Computed tomography of the chest showed thrombus in both the right and left pulmonary arteries (Panel A, arrows), as well as a linear density in the right ventricle. Transthoracic echocardiography confirmed the presence of a 6-cm thrombus in the right ventricle (see video). Duplex ultrasonography showed extensive deep venous thrombosis in the right leg. The patient underwent surgical thrombectomy, which resulted in reduction of an extensive clot burden (Panel B).",
+        "ID: NEJMcpc2201245, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The best course of management for this patient is to administer subcutaneous heparin.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

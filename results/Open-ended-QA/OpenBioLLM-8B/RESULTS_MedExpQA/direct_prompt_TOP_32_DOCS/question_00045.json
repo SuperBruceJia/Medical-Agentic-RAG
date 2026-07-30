@@ -1,0 +1,19 @@
+{
+    "background": "A 6-year-old boy comes to the clinic accompanied by the monitor of a day care center in our neighborhood because of a painful lump 3 cm in diameter on palpation in the right occipital area of the scalp. He suffers from alopecia in this area and 3 adenomegalies of quite hard consistency in the right posterior cervical region. What would be the most appropriate treatment?",
+    "option": "\nA. Incision and drainage \nB. Topical Mupirocin \nC. Griseofulvin orally \nD. Intravenous cefazolin \nE. Topical Ketoconazole\n",
+    "ground_truth": "C",
+    "prediction": " The most appropriate treatment for the patient's condition is to perform a biopsy of the lesion to determine the diagnosis. ",
+    "document": [
+        "ID: NEJMcpc1508550, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: pubmed23n0810, Content: A 29-year-old man with no medical history presented with a left scalp abscess and left temporal oedema. He was initially started on treatment for community acquired Methicillin-resistant Staphylococcus aureus with sulfamethoxazole and trimethoprim. Over the next 2 weeks, his swelling improved; however, he continued to have localised swelling and drainage from the area. Eventually, larvae of a botfly were removed from his scalp, and his symptoms resolved.",
+        "ID: StatPearls, Content: When she presented again, she was found to have progressed in symptomatology and had a new right temporal lobe abscess. She required a craniectomy to drain the abscess, as well as a mastoidectomy. Tissue was removed during the surgery for analysis, and the diagnosis of granuloma inguinale was made. Questioning of the parents revealed no signs or symptoms of sexual abuse. No gynecological exam was performed on the patient’s mother, so it is unknown if she had a genital ulcer. The patient was treated with erythromycin with noted improvement in the right temporal lobe lesion noted on computed tomography before discharge. The patient and her family were unavailable for follow-up after discharge. Another case of a 5-month-old male with left ear discharge was also described."
+    ],
+    "response": {
+        "content": "<final_result> The most appropriate treatment for the patient's condition is to perform a biopsy of the lesion to determine the diagnosis. </final_result> The presence of a painful lump, alopecia, and hard adenomegaly in a child raises concerns for a possible neoplastic process. A biopsy is necessary to obtain a definitive diagnosis. The biopsy will provide tissue for histopathological examination, which will allow for accurate classification and treatment planning. It is important to rule out potential malignancies in pediatric patients with such findings.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 57-year-old man presents to his primary care physician for follow-up of his diabetes. He was diagnosed with type 2 diabetes 3 months ago and has been started on metformin and lifestyle modifications. The patient does not have any current complaints except for occasional numbness in both hands and feet. His HbA1C is 8.5% and serum glucose is 240 mg/dL. Which of the following is the best next step in this patient\u2019s condition?",
+    "option": "\nA. Start basal-bolus insulin \nB. Continue metformin monotherapy \nC. Add a sulfonylurea \nD. Add a thiazolidinedione\n",
+    "ground_truth": "C",
+    "prediction": "{'content': 'The best next step for this patient is to refer to an endocrinologist for further evaluation and management of his diabetes.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: Endotext, Content: The guidelines start with metformin (MET) as initial therapy for all patients who have no contraindications. MET is initiated at diagnosis in patients who failed to achieve, or is unlikely to achieve, glycemic target with lifestyle intervention alone. Patients with baseline A1C \u22659% are unlikely to achieve glycemic target with MET monotherapy. In such cases, it is justified to start a combination of 2 non-insulin agents or insulin. Insulin as initial therapy should be considered in patients who present with significant hyperglycemia (glucose >300-350 mg/dL or A1C \u226510-12%) and in patients with catabolic features. Once hyperglycemic symptoms are relieved and glucotoxicity resolved, insulin may be tapered and patient tried on a non-insulin agent alone or in combination with insulin.",
+        "ID: Management of Type 2 Diabetes Mellitus, Content: Initiate Metformin, along with lifestyle modifications, as first line pharmacologic agent for type 2 diabetes. Continue metformin as long as it is tolerated and not contraindicated. Agents should be added to metformin. Early combination therapy at treatment initiation can extend time to treatment failure in some patients. If there is evidence of catabolism (weight loss, hypertriglyceridemia, ketosis), symptoms of hyperglycemia, or A1c level is high (>10%) or blood glucose levels are high (\u2265 300 mg/dL), initiate insulin.",
+        "ID: Management of Type 2 Diabetes Mellitus, Content: summarizes Management of risk factors and complications. Diet, exercise, and pharmacologic interventions should be initiated for: Hypertension Hyperlipidemia Cardiovascular risk reduction Diabetes complications as indicated. Optimize glycemic control. Review CGM or glucose readings 2 weeks after initiation of insulin, or 6 weeks after non-insulin agent. Inspect feet at each visit if neuropathy present. Otherwise, perform visual foot exam and neuropathy evaluation annually. \u2013 Biennial exam is appropriate if both A1c and blood pressure are in target range and previous eye exam was within normal limits. \u2013 Any history of retinopathy or macular edema requires annual exam, or more frequently per eye care provider. Screen for microalbuminuria."
+    ],
+    "response": {
+        "content": "The best next step for this patient is to refer to an endocrinologist for further evaluation and management of his diabetes.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

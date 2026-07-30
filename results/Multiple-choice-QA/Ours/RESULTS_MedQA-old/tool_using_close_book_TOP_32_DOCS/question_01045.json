@@ -1,0 +1,51 @@
+{
+    "background": "A 69-year-old right-handed man comes to the physician for a routine health maintenance examination. On questioning, he has had some difficulty speaking for 3 months. During a conversation, he often has difficulty repeating what his interlocutor has said. He has hypertension and takes hydrochlorothiazide. His vital signs are within normal limits. The patient speaks fluently in full sentences and demonstrates normal comprehension. When asked to say the word “kindergarten,” he replies with, “Sintelmarvin… no, that's wrong…kinterflargin, no that isn't it either...kantolargen...no? How about, kindergarten?” The most likely cause of the patient's symptoms is occlusion of a branch of which of the following arteries?",
+    "option": "\nA. Left middle cerebral \nB. Right vertebral \nC. Left posterior inferior cerebellar \nD. Left penetrating\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: NEJMcpc2211368, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300973, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC9165433, Content: On examination, the patient appeared thin and agitated. The temperature was 35.8°C, the pulse 71 beats per minute, the blood pressure 120/62 mm Hg, the respiratory rate 16 breaths per minute, and the oxygen saturation 99% while he was breathing ambient air. He was alert and oriented to which city he was in and to the year but not the month. When he was asked why he was in the emergency department, his response revealed anosognosia and confabulation. He had nonfluent aphasia and perseverated when speaking, but he had no dysarthria and was able to repeat words, name objects and the current president, and pantomime brushing his hair and teeth. He performed simple calculations accurately but was unable to perform two-part commands; he was slow when he spelled “table” and “world” backward and when he counted down from 100 in increments of 7. He could not provide abstract explanations for proverbs.",
+        "ID: NEJMcpc2402492, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Cerebellum, corticobulbar tracts, and caudal cranial nerve nuclei (X, XI) involvement cause dysarthria and dysphagia. The medial temporal lobe and thalamic nuclei involvement cause memory disturbance, confusion, and disorientation. Pyramidal tract involvement causes jerking, shaking, convulsive seizures, and extension posturing or rigidity. Vertical one-and-a-half syndrome with pseudoabducens palsy and midbrain horizontal gaze paresis can occur due to an embolic infarct in the territory of the posterior thalamosubthalamic artery (artery of Percheron) arising at the basilar bifurcation. On arrival at the ED, the first test should be a CT head without contrast to rule out hemorrhagic stroke.",
+        "ID: NEJMcpc2103460, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616022, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Some of the motor findings include unilateral weakness in the upper or lower extremities, face, and tongue, increased tone, clonus, rigidity and also abnormal reflexes that could occur with TIA. Cardiac examination and carotid auscultation for a carotid bruit are very important. Fundoscopy is important to look for any fundoscopic evidence of vascular changes as a result of hypertension or diabetes. It may also show a Hollenhorst plaque, which will indicate an underlying internal carotid artery disease. To prove the vascular origin of the symptoms either directly or indirectly. This means to find evidence of hypoperfusion and/or acute infarction or identify a presumptive source such as a large-vessel stenosis. To determine the underlying vascular mechanism, for example, large-vessel atherothrombotic, cardioembolic, and small-vessel lacunar."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 69-year-old right-handed man comes to the physician for a routine health maintenance examination. On questioning, he has had some difficulty speaking for 3 months. During a conversation, he often has difficulty repeating what his interlocutor has said. He has hypertension and takes hydrochlorothiazide. His vital signs are within normal limits. The patient speaks fluently in full sentences and demonstrates normal comprehension. When asked to say the word “kindergarten,” he replies with, “Sintelmarvin… no, that's wrong…kinterflargin, no that isn't it either...kantolargen...no? How about, kindergarten?” The most likely cause of the patient's symptoms is occlusion of a branch of which of the following arteries?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Left middle cerebral \nB. Right vertebral \nC. Left posterior inferior cerebellar \nD. Left penetrating\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-f0021cc68ae14919afb7020f3828fc17",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Left middle cerebral: This artery supplies the lateral surface of the brain, including the dominant hemisphere which is typically the left side in right-handed individuals. The symptoms described, particularly the difficulty in repeating words (conduction aphasia), suggest a lesion in the left hemisphere, likely in the arcuate fasciculus or the left posterior superior temporal gyrus, which are supplied by the left middle cerebral artery. B. Right vertebral: This artery is involved in the blood supply to the brainstem and cerebellum. The symptoms described do not align with a lesion in these areas. C. Left posterior inferior cerebellar: This artery supplies the cerebellum and the lateral medulla. The symptoms described do not suggest a cerebellar or medullary lesion. D. Left penetrating: These arteries supply deep structures of the brain, including the thalamus and basal ganglia. While a lesion in these areas can cause speech disturbances, the specific symptom of conduction aphasia is more commonly associated with lesions in the left middle cerebral artery territory.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the detailed comparison, the most likely cause of the patient's symptoms is a lesion in the left middle cerebral artery territory, which is consistent with the clinical presentation of conduction aphasia.\n\n<final_result>A. Left middle cerebral</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

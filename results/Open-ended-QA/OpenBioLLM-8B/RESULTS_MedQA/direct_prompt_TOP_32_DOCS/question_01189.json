@@ -1,0 +1,19 @@
+{
+    "background": "A 28-year-old male presents with a recent onset of upsetting dreams, anxiety, and disturbing flashbacks. The patient reports that he returned from active duty in Iraq 3 months ago and was adjusting to life back at home until about 7 weeks ago when he began having intense fear of loud noises and seeing sudden flashbacks to bombing attacks he endured during his time in Iraq. He had to take a leave from his army instructor duties as he was not able to handle the familiar settings of practice shooting ranges and sudden loud explosions during battalion training. After refusing to leave his house, he was finally persuaded by his wife to visit your clinic. What is the most likely diagnosis?",
+    "option": "\nA. Acute stress disorder \nB. Performance anxiety \nC. Posttraumatic stress disorder \nD. Panic attack\n",
+    "ground_truth": "C",
+    "prediction": "{'content': 'The most likely diagnosis for the patient described is Post-traumatic stress disorder (PTSD). The patient exhibits classic symptoms of PTSD including re-experiencing the traumatic event through nightmares and flashbacks, avoidance of situations that trigger memories of the trauma (such as shooting ranges and loud noises), negative changes in cognition and mood (e.g., fear, anxiety), and marked alterations in arousal and reactivity (e.g., sleep disturbances, irritability).', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc1802833, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802833, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC7845727, Content: Our patient’s history and mental state were consistent with PTSD. First, he had experienced a traumatic stressor, defined according to the International Classification of Diseases, 10th Revision (ICD-10) criteria for PTSD as a ‘a stressful event or situation of exceptionally threatening or catastrophic nature, which would be likely to cause pervasive distress in almost anyone’.6 Second, his deterioration followed a few weeks to months after the trauma, in keeping with ICD-10 criteria. Finally, the patient showed symptoms of PTSD, namely flashbacks (episodes of reliving trauma), nightmares, increased startle reaction, insomnia and avoidance of reminders of the trauma. Notably some of these symptoms, for instance startle in response to sharp objects, related to earlier traumas experienced during a civil war, rather than the attack in which he lost his family. Our patient also appeared to lack an emotional numbness or anhedonia often seen in PTSD."
+    ],
+    "response": {
+        "content": "The most likely diagnosis for the patient described is Post-traumatic stress disorder (PTSD). The patient exhibits classic symptoms of PTSD including re-experiencing the traumatic event through nightmares and flashbacks, avoidance of situations that trigger memories of the trauma (such as shooting ranges and loud noises), negative changes in cognition and mood (e.g., fear, anxiety), and marked alterations in arousal and reactivity (e.g., sleep disturbances, irritability).",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 33-year-old man presents to the emergency department with altered mental status. He was at work as a construction worker when his coworkers found him down at the work site. The patient recently underwent anesthesia for an appendectomy several months ago. He also has a past medical history of schizophrenia well controlled with haloperidol and is currently taking phenytoin for epilepsy. He is also currently taking propranolol for anxiety and hyperthyroidism. His temperature is 106°F (41.1°C), blood pressure is 109/62 mmHg, pulse is 170/min, respirations are 23/min, and oxygen saturation is 95% on room air. Physical exam is notable for an altered man with a Glasgow Coma Scale of 10. He has minimal muscle tone and is incoherent when answering questions. The patient is covered in sweat and dirt. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Exertional heat stroke \nB. Malignant hyperthermia \nC. Neuroleptic malignant syndrome \nD. Thyroid storm\n",
+    "ground_truth": "A",
+    "prediction": "Heat stroke",
+    "document": [
+        "ID: NEJMcpc2201240, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: His wife found him and called EMS. He had several witnessed tonic-clonic seizures and also vomited en route to the emergency department (ED). He was endotracheally intubated. Despite standard treatment with benzodiazepines and a propofol infusion, he continued to seize and was transitioned to a midazolam infusion. His seizures ceased. He also required dexmedetomidine for additional sedation and persistent tachycardia. Per the patient's wife, the patient was not taking any prescribed medications and did not have any recent injuries or infections. Laboratory studies demonstrated hypokalemia (2.5 mmol/L), hypocalcemia (7.7 mg/dL), hyperglycemia (285 mg/dL) and an anion gap metabolic acidosis, gap 20 mmol/L, pH 7.24, lactate 9.2 mmol/L, and bicarbonate 16.7 mmol/L.",
+        "ID: NEJMcpc1600838, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Heat stroke</final_result>\n\nThe patient presents with altered mental status, hyperthermia (temperature of 106°F), tachycardia (pulse of 170/min), and tachypnea (respirations of 23/min). The physical exam findings of minimal muscle tone and incoherence, along with the patient's environment as a construction worker, suggest that he was likely exposed to high temperatures. The presence of sweat and dirt may indicate that he was working in a hot environment and possibly exerting himself heavily, which could precipitate heat stroke. Heat stroke is a form of hyperthermia characterized by a body temperature greater than 104°F (40°C) with central nervous system dysfunction, which is consistent with the patient's presentation of altered mental status and a Glasgow Coma Scale of 10. The patient's recent anesthesia for an appendectomy and current medications (haloperidol, phenytoin, propranolol) do not directly point to a specific alternative diagnosis but could contribute to his presentation. For instance, phenytoin and haloperidol can have anticholinergic effects, which may exacerbate hyperthermia, but the clinical picture is more suggestive of heat stroke. Propranolol, a beta-blocker, would typically reduce heart rate, but in the setting of heat stroke, the body's sympathetic response can override this effect, leading to tachycardia. The patient's hyperthyroidism could also contribute to an increased metabolic rate, but the acute presentation and environmental context make heat stroke the most likely diagnosis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

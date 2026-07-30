@@ -1,0 +1,24 @@
+{
+    "background": "During a colonoscopy, a 5-cm tumor located in the right colon is detected in a 48-year-old man. No other lesions were found. His maternal grandmother also suffered from colon cancer. The biopsies are superficial and show a poorly differentiated tumor with abundant inflammatory cells in the stroma that is diagnosed as a medullary type carcinoma.",
+    "option": "\nA. Chemotherapy is the treatment of choice \nB. Since the biopsy is superficial, it should be repeated before proceeding with treatment \nC. The prognosis of the tumor depends mainly on its high degree of anaplasia \nD. It is unlikely that this tumor has developed over a previous adenoma \nE. Microsatellite instability and DNA error repair genes should be studied\n",
+    "ground_truth": "E",
+    "prediction": "Microsatellite instability (MSI) testing and immunohistochemistry for mismatch repair (MMR) proteins should be considered to evaluate for Lynch syndrome, given the patient's family history and the tumor's characteristics, such as the medullary type carcinoma with abundant inflammatory cells.",
+    "document": [
+        "ID: NEJMcpc1408597, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1408597, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1408597, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1712230, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Late symptomatic presentation of metastatic disease at diagnosis will depend on the affected organ according to the dissemination route. Physical examination should explore signs of ascites, hepatomegaly, and lymphadenopathy and must extend to a digital rectal exam for fixed mass. A thorough family history is of great relevance in identifying familial clusters and inherited patterns that would change the surveillance and therapy of a high-risk patient. All newly diagnosed patients with rectal cancer should be universally screened for DNA mismatch repair/microsatellite status present in up to 13% of all sporadic rectal cancer cases. The initial evaluation may involve barium enema or computed tomography (CT) colonography, but endoscopy is ultimately required for tissue biopsy. Flexible sigmoidoscopy is no replacement for a complete diagnostic colonoscopy; still, it is a screening modality that reduces CRC mortality.",
+        "ID: NEJMcpc1712230, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1712230, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1613458, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Microsatellite instability (MSI) testing and immunohistochemistry for mismatch repair (MMR) proteins should be considered to evaluate for Lynch syndrome, given the patient's family history and the tumor's characteristics, such as the medullary type carcinoma with abundant inflammatory cells.</final_result>\n\nThe patient's presentation with a medullary type carcinoma, which is a rare subtype of colorectal cancer often associated with microsatellite instability (MSI), and a family history of colon cancer, particularly the maternal grandmother suffering from colon cancer, raises suspicion for Lynch syndrome. Lynch syndrome is an autosomal dominant genetic disorder that increases the risk of colorectal and other cancers due to inherited mutations in DNA mismatch repair (MMR) genes. The presence of abundant inflammatory cells in the stroma of the tumor also supports this consideration, as MSI-high tumors often elicit a pronounced immune response. Therefore, MSI testing and immunohistochemistry for MMR proteins are crucial for identifying potential Lynch syndrome, which has significant implications for the patient's management and screening of family members.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

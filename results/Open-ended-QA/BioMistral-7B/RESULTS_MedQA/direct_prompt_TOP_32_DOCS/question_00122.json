@@ -1,0 +1,17 @@
+{
+    "background": "A 28-year-old gravida 1 at 32 weeks gestation is evaluated for an abnormal ultrasound that showed fetal microcephaly. Early in the 1st trimester, she had fevers and headaches for 1 week. She also experienced myalgias, arthralgias, and a pruritic maculopapular rash. The symptoms resolved without any medications. A week prior to her symptoms, she had traveled to Brazil where she spent most of the evenings hiking. She did not use any mosquito repellents. There is no personal or family history of chronic or congenital diseases. Medications include iron supplementation and a multivitamin. She received all of the recommended childhood vaccinations. She does not drink alcohol or smoke cigarettes. The IgM and IgG titers for toxoplasmosis were negative. Which of the following is the most likely etiologic agent?",
+    "option": "\nA. Dengue virus \nB. Rubella virus \nC. Toxoplasmosis \nD. Zika virus\n",
+    "ground_truth": "D",
+    "prediction": "Zika virus",
+    "document": [
+        "ID: pubmed23n1098, Content: Dengue is a mosquito-borne virus that causes an influenza-like illness ranging in severity from asymptomatic to fatal. Dengue in pregnancy has been associated with adverse outcomes including miscarriage, preterm birth and fetal and neonatal death. We present the case of a multiparous woman who presented at 9 weeks' gestation with vaginal bleeding and abdominal cramping after a 1 month stay in Mexico. She was initially diagnosed with miscarriage with plan for outpatient follow-up. She was readmitted 3 days later with fever, retro-orbital pain, arthralgia, rash, pancytopenia and transaminitis and managed with intravenous fluids and acetaminophen. Of note, dengue serology was initially negative but retesting 2 days later was positive. It is imperative that clinicians have heightened suspicion for dengue in pregnant women with history of travel to or residence in a dengue-endemic area and consistent clinical evidence."
+    ],
+    "response": {
+        "content": " <final_result>Zika virus</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

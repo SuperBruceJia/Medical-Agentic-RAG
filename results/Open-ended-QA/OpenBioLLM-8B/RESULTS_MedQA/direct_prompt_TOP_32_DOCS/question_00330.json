@@ -1,0 +1,19 @@
+{
+    "background": "A 58-year-old male is hospitalized after sustaining multiple fractures in a severe automobile accident. Soon after hospitalization, he develops respiratory distress with crackles present bilaterally on physical examination. The patient does not respond to mechanical ventilation and 100% oxygen and quickly dies due to respiratory insufficiency. Autopsy reveals heavy, red lungs and histology is shown in Image A. Which of the following is most likely to have been present in this patient shortly before death:",
+    "option": "\nA. Diaphragmatic hypertrophy \nB. Interstitial edema \nC. Large pulmonary embolus \nD. Left apical bronchoalveolar carcinoma\n",
+    "ground_truth": "B",
+    "prediction": "{'content': \"The most likely underlying cause of the patient's respiratory distress was a Diffuse Alveolar Damage (DAD).\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc2107355, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2004974, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300970, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The most likely underlying cause of the patient's respiratory distress was a Diffuse Alveolar Damage (DAD).",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

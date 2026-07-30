@@ -1,0 +1,17 @@
+{
+    "background": "A 3-month-old boy is brought the emergency department by his parents after an episode of cyanosis and muscle hypotonia that resolved after 2 minutes. Diagnostic evaluation fails to discover an exact etiology of the boy's symptoms and the episode is classified as a brief resolved unexplained event (BRUE). The risk profile for BRUE in infants remains largely unknown. The pediatrician who saw the boy in the emergency department is trying to identify risk factors for BRUE. She is aware of several confounders, including age, socioeconomic background, and family history of medical illness. She recruits 75 infants under 1 year of age with BRUE and 75 infants without BRUE of the same age, socioeconomic background, and family history of medical illness. She then compares the two groups with regard to history of feeding problems and history of recent upper respiratory infection. Which of the following methods was conducted to control confounding bias in the study?",
+    "option": "\nA. Blinding \nB. Restriction \nC. Randomization \nD. Matching\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: wiki20220301en499, Content: For infants that have concerning features on history or physical, and are thus categorized as high-risk, further evaluation is warranted. This will vary greatly depending on the infants symptoms, but may include, urinalysis, complete blood count, imaging with chest x-ray, and laboratory screening for ingestion of medications or poisons. Also, for infants in the high-risk category, clinicians should consider admission to the hospital for extended observation, depending on the benefits and risk of the case. The course of the admission provides an opportunity to witness a second event to better characterize it and narrow the list of possible diagnoses. The observation of infants at home with the help of medical devices after discharge is not recommended. CPR training for families of patients who suffer from a BRUE, however, is recommended. Most cases, whether low or high-risk, warrant a follow-up visit to the pediatrician."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result>Matching is the method that was conducted to control confounding bias in the study.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

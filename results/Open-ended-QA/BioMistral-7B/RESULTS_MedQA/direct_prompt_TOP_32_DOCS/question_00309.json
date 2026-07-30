@@ -1,0 +1,17 @@
+{
+    "background": "A 56-year-old man is brought to the emergency room after a motor vehicle accident. The patient\u2019s vitals are as follows: blood pressure 80/40 mm Hg, heart rate 111/min, respiratory rate 39/min, and temperature 37.1\u00b0C (98.8\u2109). On physical examination, the patient is unconscious with a GCS of 9/15 and is cyanotic. There are open fractures of the left femur and left tibia, a likely shoulder dislocation, multiple contusions on the limbs and thorax, and a puncture wound on the left side of his chest. There are no breath sounds on the left side and there is hyperresonance to percussion on the left. Preparations are made for an emergency needle thoracostomy to be performed to treat this patient\u2019s likely tension pneumothorax. Which one of the following is the best choice to provide informed consent for this procedure?",
+    "option": "\nA. The patient\u2019s closest relatives (spouse, child or parent), who must be brought to the hospital as fast as possible \nB. One of the witnesses at the scene of the car accident, who should be brought to the hospital as fast as possible \nC. The hospital ethics committee \nD. Informed consent is not needed in this case\n",
+    "ground_truth": "D",
+    "prediction": "The best choice to provide informed consent for this procedure is \u201cI would like to discuss this with my family first.\u201d",
+    "document": [
+        "ID: pubmed23n1018, Content: A 50-year-old man driving a motorcycle at 100 kph crashed at a curve on a racing course. On arrival, he had clear consciousness, and his vital signs showed mild hypertension and tachycardia. His chief complaint was general pain. The only physiological finding was a labile injury. Whole-body computed tomography only showed fluid collection at the left maxillary sinus. While waiting on the results of a blood examination in the emergency room (ER), monitoring triggered an alarm due to a reduction in the percutaneous oxygen saturation. When a nurse checked him, he lost consciousness and entered respiratory arrest, showing left conjugated deviation and a palpable radial artery. He underwent indwelling tracheal intubation with mechanical ventilation. On the second hospital day, he regained consciousness and respiration and was therefore extubated. Brain magnetic resonance imaging revealed cerebellar infarction due to occlusion of a right vertebral artery, probably due to traumatic dissection. He was ultimately discharged on foot. This is a rare case of sudden-onset coma with respiratory arrest in the ER after a traffic accident due to occlusion of the right vertebral artery despite a clear consciousness on arrival. Physicians should closely monitor high-energy traffic accident victims, even when the patient has a clear consciousness and only minor physiological findings."
+    ],
+    "response": {
+        "content": " <final_result>The best choice to provide informed consent for this procedure is \u201cI would like to discuss this with my family first.\u201d</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

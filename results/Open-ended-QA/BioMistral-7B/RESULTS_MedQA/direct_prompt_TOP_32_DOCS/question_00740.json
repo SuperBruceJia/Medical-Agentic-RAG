@@ -1,0 +1,17 @@
+{
+    "background": "A 42-year-old man presents to his primary care physician for a follow-up visit. He has type 1 diabetes mellitus, for which he takes insulin. He complains of frequent episodes of waking up in the middle of his sleep. When he wakes up, he feels excessive sweating, hand tremors, and weakness. His morning blood glucose is high on repeated measurement. Which of the following is the optimal intervention for this patient condition?",
+    "option": "\nA. Reassurance \nB. Adding pramlintide \nC. Increasing daily insulin dose \nD. Reducing daily insulin dose\n",
+    "ground_truth": "D",
+    "prediction": "The optimal intervention for this patient condition is to titrate his insulin regimen to achieve a target glucose level of 70-130 mg/dL. He should also be advised to follow a healthy diet and exercise regularly to improve his insulin sensitivity. Additionally, he should avoid alcohol and caffeine intake, which can impair insulin sensitivity. If the symptoms persist despite optimal glycemic control, he may be referred to a sleep specialist for further evaluation and treatment. ",
+    "document": [
+        "ID: The Role of Blood Glucose Monitoring in Diabetes Management, Content: He likes to garden, and he typically does that in the afternoon, often after lunch. His lunch is frequently just a handful of nuts, some berries and a diet coke. He has been on a fixed dose of prandial insulin for the past several years, but he says his appetite has changed lately. You also ask what type of symptoms he has when his glucose values drop to <70 mg/dL and how he treats his low glucose. P.R. says that he usually feels sweaty and hungry, and then he feels shaky and lightheaded. He prefers to drink juice and keeps juice boxes in the refrigerator. The first pattern you address is the two episodes of hypoglycemia after lunch on Wednesday and Sunday. P.R. should reduce his pre-meal insulin dose at lunch. Together you discuss whether he would be willing to adjust his pre-meal insulin doses based on the size of the meal he is going to eat and his anticipated physical activity."
+    ],
+    "response": {
+        "content": " <final_result>The optimal intervention for this patient condition is to titrate his insulin regimen to achieve a target glucose level of 70-130 mg/dL. He should also be advised to follow a healthy diet and exercise regularly to improve his insulin sensitivity. Additionally, he should avoid alcohol and caffeine intake, which can impair insulin sensitivity. If the symptoms persist despite optimal glycemic control, he may be referred to a sleep specialist for further evaluation and treatment. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

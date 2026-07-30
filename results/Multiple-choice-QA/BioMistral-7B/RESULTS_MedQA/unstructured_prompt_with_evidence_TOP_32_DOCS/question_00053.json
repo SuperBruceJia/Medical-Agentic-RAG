@@ -1,0 +1,17 @@
+{
+    "background": "A 72-year-old woman is brought to the physician by her daughter because of a 6-month history of worsening short-term memory deficits and social withdrawal. Treatment with galantamine is initiated. Two weeks later, the patient develops vomiting, mild crampy abdominal pain, and watery, nonbloody diarrhea. Which of the following is the most appropriate pharmacotherapy?",
+    "option": "\nA. Bethanechol \nB. Metoclopramide \nC. Atropine \nD. Oxybutynin\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: NCT00077727, Content: Adverse events that might be related to the medications are also monitored using the Simpson-Angus Extrapyramidal Side Effects Scale (SAS), the Barnes Akathisia Rating Scale (BARS), and the Abnormal Involuntary Movement Scale (AIMS). Extended-release galantamine hydrobromide or matching placebo capsules for once-daily dosing. Patients take 8 milligrams (mg) per day during Week 1, 16 mg per day during Week 2, and 16 mg or 24 mg per day (depending on randomization) during Weeks 3 to 8. Treatment groups are placebo capsule, 16 mg capsule, 24 mg capsule. Conditions module details: Conditions includes Schizophrenia. Keywords includes Schizophrenia, cognitive impairment, galantamine, acetylcholinesterase inhibitors, antipsychotic drugs, BACS. Design module details: Study type is INTERVENTIONAL. Phases includes PHASE3."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result> Bethanechol is the most appropriate pharmacotherapy for this patient.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

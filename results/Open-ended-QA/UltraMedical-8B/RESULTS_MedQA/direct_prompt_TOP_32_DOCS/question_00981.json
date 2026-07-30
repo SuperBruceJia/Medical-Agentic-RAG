@@ -1,0 +1,19 @@
+{
+    "background": "A 22-year-old woman presents to her primary care physician in April for seasonal allergies. She has suffered from seasonal allergies for the past 2 years and takes diphenhydramine as needed when her symptoms worsen. She has not yet seen a physician for her allergies. She reports that diphenhydramine has been helpful in controlling her symptoms, but she does not like feeling drowsy from the medication. Her past medical history is also notable for well-controlled asthma. She uses an albuterol inhaler on an as-needed basis. She smokes marijuana daily. Her temperature is 99.2°F (37.3°C), blood pressure is 120/70 mmHg, pulse is 76/min, and respirations are 16/min. She has a prominent nasal crease. Her nasal turbinates are boggy and bluish-gray. She has copious thin and watery nasal mucus. The physician suggests replacing diphenhydramine with fexofenadine to improve her drowsiness. What characteristic of fexodenadine allows it to be less sedating than diphenhydramine?",
+    "option": "\nA. Alpha-adrenergic antagonism \nB. Beta-adrenergic antagonism \nC. Relative lipophobicity \nD. Serotonergic antagonism\n",
+    "ground_truth": "C",
+    "prediction": "Second-generation antihistamine",
+    "document": [
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1607526, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802830, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Second-generation antihistamine</final_result>\n\nExplanation: Fexofenadine is a second-generation antihistamine, which is designed to be less lipophilic than first-generation antihistamines like diphenhydramine. This reduced lipophilicity limits its ability to cross the blood-brain barrier, which in turn reduces the central nervous system side effects such as drowsiness. Second-generation antihistamines also have a lower affinity for the H1 receptor in the brain compared to the H1 receptor on peripheral tissues, which contributes to their lower sedative effects. Additionally, fexofenadine has a rapid onset and a short half-life, which may also contribute to its lower sedative profile.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

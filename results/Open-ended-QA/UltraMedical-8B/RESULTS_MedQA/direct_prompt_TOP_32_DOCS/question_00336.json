@@ -1,0 +1,19 @@
+{
+    "background": "A 39-year-old man is brought to the emergency department unconscious following 2 episodes of generalized tonic-clonic seizures. According to the attendants, he has complained of recurrent headaches for the past 2 weeks. There is no history of fever, head trauma, or a seizure disorder. The patient does not smoke cigarettes but reportedly drinks 2 glasses of wine daily. He has multiple sexual partners and history regarding the contraceptive use is unavailable. The patient’s vitals include: blood pressure 137/88 mm Hg, temperature 37.2°C (99.0°F). On physical examination, he is obtunded. He grimaces on pain and localizes in response to pain in both upper extremities. Pupils are bilateral 3-mm in diameter and equally round and reactive. Laboratory tests are within normal limits. An MRI of the brain with contrast is shown in the exhibit (see image). A brain biopsy is performed that reveals perivascular clusters of lymphocytes. Which of the following is most associated with this patient’s condition?",
+    "option": "\nA. Epstein-Barr virus \nB. Human herpes virus \nC. Human papilloma virus \nD. Schistosoma haematobium\n",
+    "ground_truth": "A",
+    "prediction": "Progressive multifocal leukoencephalopathy (PML) is most associated with this patient's condition.",
+    "document": [
+        "ID: NEJMcpc2107345, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027084, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1815528, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Progressive multifocal leukoencephalopathy (PML) is most associated with this patient's condition.</final_result>\n\nPML is a rare and often fatal viral disease characterized by progressive damage or inflammation of the white matter of the brain at multiple locations. It is caused by the reactivation of the John Cunningham virus (JC virus), which is typically asymptomatic in most individuals but can cause disease in those with compromised immune systems.\n\nThe patient's history of recurrent headaches and episodes of generalized tonic-clonic seizures, along with the MRI findings and brain biopsy revealing perivascular clusters of lymphocytes, are consistent with PML. The MRI would likely show hyperintense lesions on T2-weighted images with a ring-like enhancement after contrast administration, which are characteristic of PML. The absence of fever and head trauma, along with the normal laboratory tests, further support the diagnosis of PML rather than an infectious or traumatic cause of the seizures.\n\nThe patient's lifestyle, including alcohol consumption and multiple sexual partners, may have contributed to a state of immunosuppression, either directly or indirectly, increasing the risk for PML. The JC virus is ubiquitous in the environment, and reactivation can occur in individuals with weakened immune systems, such as those with HIV/AIDS, those on immunosuppressive drugs, or those with other conditions that impair immune function.\n\nIn summary, the most associated condition with this patient's presentation is PML, which is a demyelinating disease of the central nervous system caused by the JC virus, often occurring in individuals with some degree of immunocompromise.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

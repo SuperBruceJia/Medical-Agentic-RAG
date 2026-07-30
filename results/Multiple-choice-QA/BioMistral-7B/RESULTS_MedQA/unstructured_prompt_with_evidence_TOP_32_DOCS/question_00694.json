@@ -1,0 +1,17 @@
+{
+    "background": "A 16-year-old male presents to his pediatrician with complaints of malaise, fatigue, sore throat, and fever over the last several days. His vital signs are as follows: T 39.1 C, HR 82, BP 122/76, RR 14, and SpO2 99%. Physical examination is significant for splenomegaly, tonsillar exudate, and posterior auricular lymphadenopathy. The tonsils are not notably enlarged. Laboratory work-up shows an elevated lymphocyte count, atypical lymphocytes on a peripheral blood smear, and a positive heterophile antibody screen. Which of the following is the best management of this patient's condition?",
+    "option": "\nA. Bed rest and activity limitation \nB. Ganciclovir \nC. Amoxicillin \nD. Prednisone\n",
+    "ground_truth": "A",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: Atypical lymphocytosis of greater than 10% can be seen on blood smear. A general leukocytosis and occasionally thrombocytopenia may also be appreciated. Imaging is generally not needed in the evaluation of mononucleosis. The monospot (or heterophile antibody) test for mononucleosis is the diagnostic test of choice and is nearly 100% specific for the disease. The sensitivity of this test is closer to 85%. If the patient is early in the illness, the test may be falsely negative, and it should be repeated later during the course of the disease. If the diagnosis is unclear, the patient should also undergo evaluation for streptococcal infection by rapid antigen testing or throat culture. Treatment is generally supportive for mononucleosis. Antipyretics and anti-inflammatory medications help to treat fever, sore throat, and the general fatigue seen in this illness. Hydration, rest, and good nutritional intake should also be encouraged."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> The best management of this patient's condition is option D, prednisone. The patient's presentation is consistent with infectious mononucleosis, which is caused by the Epstein-Barr virus (EBV) and typically affects adolescents and young adults. The patient's symptoms of malaise, fatigue, sore throat, and fever, as well as his elevated lymphocyte count, atypical lymphocytes on a peripheral blood smear, and positive heterophile antibody screen, are all",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

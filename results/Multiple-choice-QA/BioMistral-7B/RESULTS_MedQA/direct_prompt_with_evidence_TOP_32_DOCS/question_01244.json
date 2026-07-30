@@ -1,0 +1,17 @@
+{
+    "background": "The parents of a 16-year-old boy with type 1 diabetes mellitus present requesting information about the drug, exenatide, an injectable drug that only needs to be administered once a week. The patient\u2019s blood glucose levels have been difficult to control on his current insulin regimen due to poor adherence to recommended therapy, and he has had difficulty putting on weight despite eating copiously. The patient is afebrile and his vital signs are within normal limits. His body mass index (BMI) is 19 kg/m2. Which of the following best describes why the patient should not be switched to exenatide?",
+    "option": "\nA. Insulin production by the pancreas is insufficient for exenatide to be effective. \nB. Exenatide suppresses glucagon secretion, which increases the risk of hypoglycemia. \nC. Suppression of appetite makes it even harder for him to gain weight. \nD. Exenatide is contraindicated in children below 18 years.\n",
+    "ground_truth": "A",
+    "prediction": "B",
+    "document": [
+        "ID: Endotext, Content: The U.S. Food and Drug Administration approved liraglutide injection for the treatment of pediatric patients 10 years of age or older with T2D. Liraglutide was the first non-insulin drug approved to treat T2D in pediatric patients since metformin was approved for pediatric use in 2000. Mode of administration: The recommended initial dose is 0.6 mg subcutaneously once daily for the first week, followed by an increase to 1.2 mg once daily. It\u2019s important to note that the initial dose of 0.6 mg once daily is primarily intended to mitigate gastrointestinal adverse effects and does not provide glycemic control. If adequate glycemic control is not achieved, the dose can be further increased to 1.8 mg once daily. The effectiveness of once-weekly exenatide 2 mg (Bydureon AstraZeneca) in youth with suboptimally controlled T2D was evaluated."
+    ],
+    "response": {
+        "content": " <final_result>B.</final_result> Exenatide suppresses glucagon secretion, which increases the risk of hypoglycemia.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,51 @@
+{
+    "background": "A 44-year-old obese African-American male presents to clinic with complaints of 3 days of fatigue and dark urine. He has had several similar episodes since birth, all of which resolved spontaneously. He has a 5-year history of poorly controlled type II diabetes mellitus and was started on glipizide one week ago. Prior to the episode, he felt well without any upper respiratory or gastrointestinal symptoms. He predominantly eats fast food, although he tried a new Lebanese restaurant about one month ago. Which of the following is the most likely cause of this patient's symptoms?",
+    "option": "\nA. Bacterial Infection \nB. Food \nC. Medication \nD. Idiopathic\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: PMC4098700, Content: A 60-year-old man presented to an urgent care clinic with fatigue of 1 month’s duration and increasing frequency of urination, nighttime urination, and increasing thirst over the previous week. He had earlier been told that he had prediabetes and was now concerned that his symptoms reflected progression to diabetes mellitus. He was otherwise in his usual state of health. He reported no dysuria, urgency, incomplete bladder emptying, straining to initiate urination, fevers, chills, arthralgias, or rash. It is reasonable for this patient with prediabetes to be concerned about progression to overt diabetes mellitus. Elevated levels of plasma glucose can lead to an osmotic diuresis when large quantities of filtered glucose exceed the reabsorptive capacity of the renal proximal tubule.",
+        "ID: pubmed23n0354, Content: A 45-year-old Mexican woman with a history of noninsulin dependent diabetes mellitus (NIDDM), hypertension, and coronary artery disease presented to the hospital after 2 months of intractable nausea, vomiting and diarrhea-all made worse by eating and drinking. She reported fever, chills, anorexia and a documented 50-pound weight loss during this period. She denied the signs and symptoms of melena, hematochezia, steatorrhea or constipation. She also reported left leg pain and decreased sensation and strength of her left leg compared to the right leg. She had been hospitalized 2 weeks prior to admission with the same symptoms and a diagnosis of viral gastroenteritis. She was also treated for H. pylori, but subsequent biopsy results were negative by Steiner stain.",
+        "ID: NEJMcpc1904047, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC11590446, Content: Case presentation A man in his 60s presented to tertiary care institution with symptoms of vomiting and diarrhoea (an average of three loose stools per day) for 5 days. He developed weakness, dyspnoea on exertion, uneasiness and oliguria in last 24 hours which made him seek medical treatment. He experienced weakness and easy fatigability for past 6–8 weeks but he overlooked it. There was no history of any significant medical illness or intake of any medications. He had not received any medication or vaccination in the recent past nor had any of his family members been suffering from any infectious illness in previous days. He used to run a grocery store with his sons in a small town and was not habituated to tobacco, alcohol or any other substance. Family history was negative for hypertension, diabetes and hyperuricaemia.",
+        "ID: NEJMcpc2100282, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: Endotext, Content: Patients may complain of thirst, sweet cravings, generalized fatigue, abdominal discomfort, and muscle cramps. They may have a history of poor wound healing and/or frequent infections. Basic metabolic laboratory tests may reveal a random blood glucose level over 200 mg/dL [11.1 mmol/L], hyper- or hyponatremia, hypokalemia, metabolic acid-base derangements and acute renal or pre-renal insufficiency. Historical clues for the diagnosis of type 2 DM might include pre-existing history of pre-diabetes, a family history of type 2 diabetes, an ethnicity at higher risk for DM (e.g. African-American, Hispanic, Native American, Pacific Islander), a history of gestational diabetes, obesity, and sedentary lifestyle.",
+        "ID: NEJMcpc2312729, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Note any signs and symptoms of hypoglycemia (fatigue, excessive hunger, profuse sweating, numbness of extremities), abnormal liver function, and weight fluctuations (due to the potential to cause weight gain) in patients taking sulfonylureas. In patients taking acarbose, serum creatinine and serum transaminase levels should be monitored every three months during the first year of treatment and periodically thereafter. Renal function (baseline and periodically during treatment) and LDL require monitoring for patients with SGLT 2 inhibitors. Oral hypoglycemic agents are often prescribed by the primary care provider, nurse practitioner or PA, endocrinologist, and internist. However, it is essential to educate the patient on changes in lifestyle, which include dietary modifications and exercise therapy."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 44-year-old obese African-American male presents to clinic with complaints of 3 days of fatigue and dark urine. He has had several similar episodes since birth, all of which resolved spontaneously. He has a 5-year history of poorly controlled type II diabetes mellitus and was started on glipizide one week ago. Prior to the episode, he felt well without any upper respiratory or gastrointestinal symptoms. He predominantly eats fast food, although he tried a new Lebanese restaurant about one month ago. Which of the following is the most likely cause of this patient's symptoms?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Bacterial Infection \nB. Food \nC. Medication \nD. Idiopathic\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-d5d929eb7beb47c8a08c8fd2f3af5a94",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Bacterial Infection: The patient does not have any signs or symptoms of a current infection, such as fever, chills, or localized pain. B. Food: The patient's dietary habits, including a recent visit to a new restaurant, could potentially be a factor, but there is no clear temporal relationship between the meal and the onset of symptoms. C. Medication: The patient was recently started on glipizide, a sulfonylurea, which can cause hemolytic anemia in individuals with glucose-6-phosphate dehydrogenase (G6PD) deficiency, a condition more common in African-American males. D. Idiopathic: This option is a possibility if no other cause can be identified, but given the patient's recent medication change and ethnic background, it is less likely to be the primary cause.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the comparison, the most likely cause of the patient's symptoms is the recent initiation of glipizide, a medication that can trigger hemolytic anemia in individuals with G6PD deficiency, which is more common in African-American males. The patient's history of similar episodes and the temporal relationship between starting the medication and the onset of symptoms support this conclusion.\n\n<final_result>C. Medication</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

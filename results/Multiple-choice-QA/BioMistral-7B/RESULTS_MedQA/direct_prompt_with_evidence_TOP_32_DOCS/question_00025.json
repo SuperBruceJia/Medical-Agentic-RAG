@@ -1,0 +1,17 @@
+{
+    "background": "A 5-year-old female suffers from recurrent infections by Aspergillus species, Pseudomonas species, and Staphylococcus aureus. The patient's neutrophils are examined in the laboratory and they fail to react during the nitroblue tetrazolium test. Which of the following is most likely dysfunctional in this patient?",
+    "option": "\nA. Immunoglobulin class switching \nB. Superoxide dismutase \nC. Myeloperoxidase \nD. Respiratory burst\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: GeneReviews, Content: Persons with recurrent soft-tissue infections or staphylococcal lymphadenitis should be evaluated for CGD. Presence of liver abscess or other deep-tissue abscesses is concerning for CGD as well as other immunodeficiencies. AD = autosomal dominant; AR = autosomal recessive; CGD = chronic granulomatous disease; MOI = mode of inheritance; XL = X-linked Other conditions that may affect the ability of the neutrophil to generate the respiratory burst that is detected in the DHR assay include myeloperoxidase deficiency (OMIM ) and SAPHO (the syndrome of ynovitis, cne, ustulosis, yperostosis, and steitis). In these two conditions the DHR results are abnormal, but superoxide production levels and NBT staining are normal. In addition, neither of these syndromes has infection profiles that overlap with CGD. Recently, acetominophen administration has been shown to affect the DHR assay and should be considered in the differential of a low DHR response."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> Respiratory burst is most likely dysfunctional in this patient.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

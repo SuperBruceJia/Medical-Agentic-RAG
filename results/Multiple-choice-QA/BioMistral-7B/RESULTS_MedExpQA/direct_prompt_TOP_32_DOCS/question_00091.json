@@ -1,0 +1,17 @@
+{
+    "background": "A 51-year-old woman comes to the emergency department with a sudden decrease in visual acuity, severe headache, nausea and vomiting. Hypotensive and afebrile. She presented right ophthalmoparesis due to involvement of the third cranial nerve. A cranial CT scan shows a mass in the hyperdense selar region with erosion of the anterior clinoid processes. What is the best approach to follow?",
+    "option": "\nA. Suspect chemical meningitis derived from a ruptured epidermoid tumor and start immediate treatment with corticosteroids \nB. It would indicate the performance of a cerebral angiography to rule out an aneurysm, since it is most likely that we are facing a case of subarachnoid hemorrhage and the mass that is evident in the CT is a thrombosed parasellar aneurysm \nC. Admission to ICU and treatment of the shock suffered by the patient and once stabilized perform brain MRI for scheduled surgery \nD. Urgent biochemistry and hemogram, initiation of high-dose corticosteroid therapy and urgent transsphenoidal surgery \nE. Lumbar puncture to rule out bacterial meningitis after starting empirical antibiotherapy. Once the patient was stabilized, study of the selar mass\n",
+    "ground_truth": "E",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcpc2402484, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result>It would indicate the performance of a cerebral angiography to rule out an aneurysm, since it is most likely that we are facing a case of subarachnoid hemorrhage and the mass that is evident in the CT is a thrombosed parasellar aneurysm",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

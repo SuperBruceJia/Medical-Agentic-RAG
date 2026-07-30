@@ -1,0 +1,17 @@
+{
+    "background": "We are consulted to assess an 83-year-old woman admitted to the Trauma service for a hip fracture 6 hours ago. She has AP of hypertension, LBP, moderate dementia and lives in a nursing home. Her usual treatment is thiazide, atorvastatin, donepezil, Calcium and vitamin D. EF: Confused patient, pulse 90 bpm, respiratory rate 20 rpm, T art 170/88, jugular venous pressure normal. The CBC and chest X-ray are normal and the ECG shows sinus rhythm without ischemic alterations. Which of the following is the most correct therapeutic approach?",
+    "option": "\nA. Delay surgery until the confusional picture has disappeared \nB. Delay surgery and perform an echocardiogram \nC. Delay surgery until good blood pressure control \nD. Start a beta-blocker and initiate surgery \nE. Perform closed osteosynthesis, avoiding in any case the implantation of prosthesis\n",
+    "ground_truth": "D",
+    "prediction": "B",
+    "document": [
+        "ID: StatPearls, Content: She has been prescribed a combination of hydrocodone and acetaminophen to allow control of the pain enough for ambulation and daily pool exercises. Lately, the pain has been getting worse, and the husband mentions that occasionally she takes more medicine than prescribed. Physical exam reveals a somnolent and female that arouses to a painful stimulus. The heart, lung, and extremity exam is normal. There are no focal neurologic deficits. Laboratory studies including a CBC, chemistry, and urinalysis are normal except for a moderate elevation of the blood urea nitrogen and creatinine. A chest x-ray and pelvic film are negative for fracture. The ECG was normal. The drug screen is positive for opioids and cannabinoids. The patient is given naloxone and becomes awake and conversant."
+    ],
+    "response": {
+        "content": " <final_result>B. Delay surgery and perform an echocardiogram</final_result>The patient has hypertension and a history of cerebral ischemia. She also has a recent hip fracture. The hypertension and cerebral ischemia are risk factors for cardiovascular events. The patient is also taking statins, which are associated with an increased risk of myopathy and rhabdomyolysis. The patient has a history of moderate dementia, which can make her more susceptible to adverse events. The patient has recently undergone a hip",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "Woman 40 weeks gestation in labor with 6 cm dilation. She presents a decelerative fetal pattern in cardiotocographic recordings, so it is decided to perform a fetal blood smear to assess fetal well-being. Result 7.22. The correct conduct is:",
+    "option": "\nA. Severe acidosis. Urgent cesarean section \nB. Pre-pathological value repeat microtome 15-20 minutes \nC. Moderate acidosis. Repeat microtome in 1-2 hours \nD. Value in normal limits, leave natural evolution of labor \nE. Repeat at the time of possible error in obtaining the shot\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: NCT02221440, Content: Time frame is during the second stage of labor, Measure is neonatal resuscitation. Time frame is within 10 mins of birth, Measure is neonatal encephalopathy. Time frame is within 24 hours of birth, Measure is serious neonatal morbidity or death. Time frame is within 28 days of birth. Eligibility module details: Eligibility criteria is Inclusion Criteria: * at term * singleton * primigraida * cephalic presentation * spontaneous or induced labor * normal labor * normal FHR tracings in the first stage * at the onset of second stage Exclusion Criteria: * respiratory disease * cardiovascular disease * diabetes mellitus or insulin-treated gestational diabetes mellitus * hypertension or preeclampsia * oligohydramnios * fetal growth restriction * placental abruption * anemia * disorders in oxygen saturations * received oxygen therapy in the first stage. Healthy volunteers is True. Sex is FEMALE. Minimum age is 18 Years."
+    ],
+    "response": {
+        "content": " <final_result>B. Pre-pathological value repeat microtome 15-20 minutes</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

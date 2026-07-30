@@ -1,0 +1,24 @@
+{
+    "background": "A 55-year-old woman is brought to the emergency department because of worsening upper abdominal pain for the past 8 hours. She reports that the pain radiates to her back and is associated with nausea. She has hypertension and hyperlipidemia, for which she takes enalapril, furosemide, and simvastatin. Her temperature is 37.5°C (99.5°F), blood pressure is 84/58 mm Hg, and pulse is 115/min. The lungs are clear to auscultation. Examination shows abdominal distention with epigastric tenderness and guarding. Bowel sounds are decreased. Extremities are warm. Laboratory studies show:\nHematocrit 48%\nLeukocyte count 13,800/mm3\nPlatelet count 175,000/mm3\nSerum  \nCalcium 8.0 mg/dL\nUrea nitrogen 32 mg/dL\nAmylase 250 U/L\nAn ECG shows sinus tachycardia. Which of the following is the most likely underlying cause of this patient's vital sign abnormalities?",
+    "option": "\nA. Abnormal coagulation and fibrinolysis \nB. Capillary leakage \nC. Decreased cardiac output \nD. Pseudocyst formation\n",
+    "ground_truth": "B",
+    "prediction": "C",
+    "document": [
+        "ID: NEJMcpc2027094, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1609308, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027087, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802829, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913476, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402505, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100278, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1512458, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>C</final_result>\n\nThe patient's presentation, including hypotension (blood pressure 84/58 mm Hg), tachycardia (pulse 115/min), and epigastric tenderness with guarding, suggests a condition that is causing decreased cardiac output. The combination of these signs, along with the elevated amylase level, points towards acute pancreatitis, which can lead to hypovolemic shock due to fluid sequestration in the abdominal cavity, thereby reducing cardiac output. This explains the patient's vital sign abnormalities.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

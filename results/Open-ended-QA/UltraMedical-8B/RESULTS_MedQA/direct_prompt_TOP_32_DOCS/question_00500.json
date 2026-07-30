@@ -1,0 +1,19 @@
+{
+    "background": "A 71-year-old woman with type 2 diabetes mellitus and hypertension comes to the emergency department because of a 3-day history of intermittent abdominal pain, vomiting, and obstipation. She has had multiple episodes of upper abdominal pain over the past year. She has smoked 1 pack of cigarettes daily for the past 30 years. Physical examination shows a distended abdomen with diffuse tenderness and high-pitched bowel sounds. An x-ray of the abdomen shows a dilated bowel, multiple air-fluid levels, and branching radiolucencies in the right infra-diaphragmatic region. Which of the following is the most likely cause of this patient's condition?",
+    "option": "\nA. Perforation of the duodenal wall \nB. Inflammation of the gallbladder wall \nC. Obstruction of the common bile duct \nD. Torsion of the large intestine\n",
+    "ground_truth": "B",
+    "prediction": "Adenocarcinoma of the pancreas",
+    "document": [
+        "ID: NEJMicm2204208, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC8990697, Content: Case presentation Case presentation 1 A female patient in her 80s presented at the emergency department with acute epigastric pain and nausea without vomiting for 4 hours. An association with eating or drinking was not observed. The patient’s further medical history showed that similar problems had occurred several times in the last weeks and months. However, these had only lasted for a few minutes. The patient’s surgical history solely indicated a previous laparoscopic resection of the sigmoid due to diverticulitis disease 9 years ago. The last defecation was reported on the previous day without any traces of blood and with normal consistency. Physical examination demonstrated a painful palpation of the upper abdomen with a slightly distended, but soft abdomen. No metallic or high-pitched bowel sounds could be heard. Blood results were normal despite a mild leucocytosis (11 g/L). A CT of the abdomen was performed and showed a closed-loop obstruction of the small bowel (figure 1).",
+        "ID: NEJMcpc1913473, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Adenocarcinoma of the pancreas</final_result>\n\nThe patient's presentation of intermittent abdominal pain, vomiting, and obstipation, along with a history of smoking and diabetes, raises concern for a malignant process. The physical examination findings of a distended abdomen with diffuse tenderness and high-pitched bowel sounds suggest an obstruction. The abdominal x-ray findings of a dilated bowel and multiple air-fluid levels are consistent with a bowel obstruction. The branching radiolucencies in the right infra-diaphragmatic region are highly suggestive of metastatic disease to the liver, which is often seen with pancreatic cancer when it presents with bowel obstruction symptoms due to the involvement of the celiac axis or superior mesenteric artery.\n\nThe most likely cause of this patient's condition, given the combination of her symptoms, history, and the x-ray findings, is adenocarcinoma of the pancreas, which has led to metastatic disease causing bowel obstruction. The intermittent upper abdominal pain she has experienced over the past year could have been due to early pancreatic tumor growth or secondary effects of the tumor on the surrounding structures. The smoking history and diabetes are risk factors for pancreatic cancer. Further imaging and laboratory tests, including a CT scan and possibly an endoscopic ultrasound, would be indicated to confirm the diagnosis and assess the extent of the disease.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

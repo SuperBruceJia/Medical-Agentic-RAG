@@ -1,0 +1,19 @@
+{
+    "background": "A 41-year-old man presents to the clinic with the complaints of abdominal discomfort and cramping for the past 4 months. He also mentions that he has grossly bloody stool and most of the time an urge to defecate. He has a history of bulimia with laxative abuse several years ago. He admits having lost about 5 lb in the past month. His temperature is 37° C (98.6° F), respiratory rate is 15/min, pulse is 77/min, and blood pressure is 105/86 mm Hg. On physical examination, a mild conjunctival pallor is evident, and the rectum is erythematous, indurated, and tender. Colonoscopy demonstrates continuous mucosal lesions throughout the rectum to the hepatic flexure of the colon. What is the most likely diagnosis?",
+    "option": "\nA. Ulcerative colitis \nB. Celiac disease \nC. Irritable bowel syndrome \nD. Crohn’s disease\n",
+    "ground_truth": "A",
+    "prediction": "Ulcerative Colitis",
+    "document": [
+        "ID: NEJMcpc1913473, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913476, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402499, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Ulcerative Colitis</final_result>\n\nThe patient's symptoms of abdominal discomfort, cramping, bloody stool, and urgency, along with the history of bulimia and laxative abuse, suggest an inflammatory bowel disease (IBD). The physical examination findings of conjunctival pallor and erythematous, indurated, and tender rectum, along with the colonoscopy findings of continuous mucosal lesions from the rectum to the hepatic flexure, are consistent with ulcerative colitis (UC). UC is characterized by inflammation and ulceration of the colonic mucosa, typically starting in the rectum and extending proximally in a continuous fashion. The patient's weight loss and systemic symptoms further support the diagnosis of an active inflammatory process. The history of laxative abuse could have initially caused mucosal irritation, but the current presentation is more consistent with an IBD rather than a direct consequence of the previous behavior.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

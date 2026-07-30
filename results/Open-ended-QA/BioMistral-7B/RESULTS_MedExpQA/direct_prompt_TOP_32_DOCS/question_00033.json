@@ -1,0 +1,17 @@
+{
+    "background": "A 47-year-old man, with a history of a right parotid pleomorphic adenoma, treated with surgery (extrafacial parotidectomy) 6 months ago, who comes to our office for presenting pain with sweating and reddening of the skin in the preauricular region during mastication. What treatment would be the treatment of choice?",
+    "option": "\nA. Extended total parotidectomy on suspicion of tumor recurrence \nB. Pregabalin \nC. Intradermal botulinum toxin injection \nD. Broad-spectrum antibiotherapy\n",
+    "ground_truth": "C",
+    "prediction": "The treatment of choice is the surgical excision of the parotid gland",
+    "document": [
+        "ID: pubmed23n1163, Content: A case of a 64-year-old woman is reported, who developed new-onset pain over a preexisting area of right mandibular fullness. Clinical examination, MRI, and fine-needle aspiration cytology confirmed the diagnosis of a benign parotid gland tumor-pleomorphic adenoma, which was treated by total parotidectomy with complete removal of the tumor. When evaluating a patient with orofacial pain, oral health care providers should be cognizant of all potential differential diagnoses, especially in the setting of red flags such as persistent or enlarging facial swelling/fullness."
+    ],
+    "response": {
+        "content": " <final_result>The treatment of choice is the surgical excision of the parotid gland</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 23-year-old man who is on active duty in the US Army comes to the clinic 1 hour after sustaining a bee sting to his right cheek. The patient reports continued pain at the site of the sting, but he has not had shortness of breath, throat tightness, loss of vision, or other neurologic symptoms. Medical history is unremarkable. He takes no medications. The patient has no known allergies. He is 178 cm (5 ft 10 in) tall and weighs 64 kg (140 lb); BMI is 20 kg/m\u00b2. Temperature is 37.0\u00b0C (98.6\u00b0F), pulse is 86/min, respirations are 10/min, and blood pressure is 120/70 mm Hg. Examination of the right cheek shows an erythematous, swollen area of induration surrounding a central clear area with the stinger in situ. The swelling encroaches on the lower aspect of the patient's right orbit, which appears puffy and mildly dusky. After the stinger is removed, which of the following is the most appropriate next step in management?",
+    "option": "\nA. Administer an injection of epinephrine \nB. Admit the patient to the hospital for intravenous vancomycin therapy \nC. Cleanse the site and apply ice \nD. Obtain an ophthalmologist consultation \nE. Prescribe oral clindamycin\n",
+    "ground_truth": "C",
+    "prediction": "A",
+    "document": [
+        "ID: pubmed23n1127, Content: Hymenoptera stings of the upper airway are rare events, but can result in rapid, life-threatening airway emergencies. The allergenic and toxic mediators that are released from the stings of bees, wasps, and hornets can cause local tissue inflammation and edema with subsequent upper airway obstruction. We report the case of a 15-y-old girl who suffered a bee sting to the uvula while zip-lining in Costa Rica. Shortly thereafter, she developed a choking sensation with associated dysphonia, odynophagia, drooling, and respiratory distress. She was brought to a rural emergency medical clinic where she was noted to have an erythematous, edematous, boggy uvula, with a black stinger lodged within it, as well as edema of the anterior pillars of the tonsils and soft palate. The stinger was removed with tweezers and she was treated with an intravenous corticosteroid and antihistamine. She had persistence of airway edema and symptoms until the administration of epinephrine, which resulted in clinical improvement shortly thereafter. In our review of this case and the existing literature, we emphasize the importance of early recognition and management of hymenoptera stings of the upper airway, which should always include immediate manual removal of the stinger, and in cases with significant upper airway edema, the administration of epinephrine should be considered."
+    ],
+    "response": {
+        "content": " <final_result>Option A. Administer an injection of epinephrine </final_result>The patient's history of a bee sting to the face with upper airway symptoms is consistent with a hymenoptera sting of the upper airway. The relevant literature review indicates that hymenoptera stings of the upper airway can result in rapid, life-threatening airway emergencies. The allergenic and toxic mediators released from the stings of bees, wasps, and hornets can cause local tissue inflammation and edema with subsequent",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

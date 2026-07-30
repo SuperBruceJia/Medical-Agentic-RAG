@@ -1,0 +1,19 @@
+{
+    "background": "A 49-year-old man comes to the physician because of a 1-week history of diarrhea and abdominal bloating. His stools are bulky, foul-smelling, and difficult to flush. Over the past 6 months, he has had recurrent dull epigastric pain that is triggered by meals and lasts for a few days. He drinks 6 to 8 beers daily. Abdominal examination shows mild epigastric tenderness with no rebound or guarding. A CT scan of the abdomen is shown. The structure indicated by the arrows is most likely lined by which of the following?",
+    "option": "\nA. Simple ductal epithelium \nB. Granulation tissue \nC. Pyogenic membrane \nD. Columnar mucinous epithelium\n",
+    "ground_truth": "B",
+    "prediction": " Pancreatic duct ",
+    "document": [
+        "ID: pubmed23n0867, Content: A 69 year-old man presented to his primary care physician with abdominal discomfort. Medical history was notable for diabetes, chronic obstructive pulmonary disease with recent (one week prior) steroid use and hypertension. Surgical history was significant for a remote sigmoid hemicolectomy for diverticulitis with a synthetic mesh abdominal repair. He was admitted to the hospital for suspected gastroparesis. An upper GI series showed a distended stomach with delayed gastric motility. He underwent esophagogastroduodenoscopy and a duodenal biopsy was taken. He remained afebrile but had an elevated white blood cell count of 19.1 x 103/mcL (4.5 - 11.0 x 103/mcL) with 28.8 percent eosinophils on differential. Microscopic images of the duodenal biopsy are shown below.",
+        "ID: NEJMcpc1913476, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201239, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Pancreatic duct </final_result>\n\nThe patient's symptoms of recurrent dull epigastric pain triggered by meals, along with the history of heavy alcohol use, suggest chronic pancreatitis. The CT scan findings with arrows pointing to a structure are suggestive of the pancreatic duct, which is often dilated in chronic pancreatitis. The pancreatic duct is lined by a simple columnar epithelium, which is consistent with the pancreatic ductal epithelium. This epithelium is adapted for secretion and is found in glands such as the pancreas. The presence of chronic pancreatitis is further supported by the patient's symptoms of diarrhea and abdominal bloating, which can be associated with exocrine pancreatic insufficiency.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

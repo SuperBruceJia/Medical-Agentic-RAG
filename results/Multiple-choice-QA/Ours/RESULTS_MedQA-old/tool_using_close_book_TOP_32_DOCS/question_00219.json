@@ -1,0 +1,51 @@
+{
+    "background": "A 4-year-old girl is brought to the emergency department with a persistent cough, fever, and vomiting. The past year the child has been admitted to the hospital 3 times with pneumonia. For the past 1 week, the child has been experiencing thick purulent cough and says that her chest feels ‘heavy’. Her stools have been loose and foul-smelling over the past week. Her parents are also concerned that she has not gained much weight due to her frequent hospital visits. She was born at 39 weeks gestation via spontaneous vaginal delivery and is up to date on all vaccines and is meeting all developmental milestones. On physical exam, the temperature is 39.1°C (102.4°F). She appears lethargic and uncomfortable. Crackles are heard in the lower lung bases, with dullness to percussion. A small nasal polyp is also present on inspection. Which of the following is the most likely cause for the girl’s symptoms?",
+    "option": "\nA. Dysfunction in a transmembrane regulator \nB. Inefficient breakdown of leucine, isoleucine, and valine \nC. Dysfunction in the motility of respiratory cilia \nD. Deficiency in lymphocytic activity\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: PMC8915381, Content: The first patient (infant A) was a 4-month-old female infant brought to medical attention with faltering growth and persistent cough since early infancy. The acute presentation was due to the worsening respiratory distress and apathy for 3 days without fever. She had a persistent nonproductive cough since the late neonatal period, which was not further investigated for it was attributed to episodes of uncomplicated respiratory infections. During the physical examination, she was not febrile, pale, or icteric, nor did she have any dysmorphic features. However, her mouth was visibly open at rest, possibly due to mild macroglossia. She was tachypneic (respiratory rate: 60/min, the normal range for 3–6 months: 30–55) and had subcostal and intercostal recessions with nasal flaring. Her heart rate was 136 bpm (the normal range for 3–6 months: 120–160) with an oxygen saturation >92% on nasal prong oxygen.",
+        "ID: NEJMcpc2107346, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402490, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2309725, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107346, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1613465, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC6301448, Content: A man aged 29 years with a past medical history of cerebral palsy, seizures and chronic constipation that presented in late winter with 3 days of fevers, nausea, vomiting and anorexia. On physical examination, he had a temperature of 38.8°C, heart rate of 167 beats per minute, blood pressure of 75/62 mm Hg, respiratory rate of 30 breaths per minute and an oxygen saturation of 90% on 3 L/min of supplemental oxygen. The remainder of his exam was significant for bibasilar crackles. Labs were significant for lactic acid of 8.6 mmol/L (normal range 0.3–1.5 mmol/L), creatinine of 8.48 mg/dL (normal range 0.38–1.02 mg/dL) and total CK of 3043 U/L (normal range 0–200 U/L). Urinalysis revealed haemoglobinuria but only 3 red blood cells per high power field (normal range 0–5). Myoglobin in the urine was not assessed. CT of the chest showed patchy airspace opacities in bilateral upper lung fields.",
+        "ID: NEJMcpc1706106, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 4-year-old girl is brought to the emergency department with a persistent cough, fever, and vomiting. The past year the child has been admitted to the hospital 3 times with pneumonia. For the past 1 week, the child has been experiencing thick purulent cough and says that her chest feels ‘heavy’. Her stools have been loose and foul-smelling over the past week. Her parents are also concerned that she has not gained much weight due to her frequent hospital visits. She was born at 39 weeks gestation via spontaneous vaginal delivery and is up to date on all vaccines and is meeting all developmental milestones. On physical exam, the temperature is 39.1°C (102.4°F). She appears lethargic and uncomfortable. Crackles are heard in the lower lung bases, with dullness to percussion. A small nasal polyp is also present on inspection. Which of the following is the most likely cause for the girl’s symptoms?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Dysfunction in a transmembrane regulator \nB. Inefficient breakdown of leucine, isoleucine, and valine \nC. Dysfunction in the motility of respiratory cilia \nD. Deficiency in lymphocytic activity\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-2a328c2c6d5642839623f88d42dc01cf",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Dysfunction in a transmembrane regulator: This is associated with cystic fibrosis, which can present with recurrent respiratory infections, failure to thrive, and malabsorption due to pancreatic insufficiency. The presence of a nasal polyp and foul-smelling, loose stools are also suggestive of cystic fibrosis.\\nB. Inefficient breakdown of leucine, isoleucine, and valine: This suggests a metabolic disorder such as maple syrup urine disease, which typically presents in the neonatal period with metabolic acidosis and neurologic symptoms, not chronic respiratory issues.\\nC. Dysfunction in the motility of respiratory cilia: This is associated with primary ciliary dyskinesia, which can cause recurrent respiratory infections and chronic sinusitis. However, it does not typically cause malabsorption or failure to thrive.\\nD. Deficiency in lymphocytic activity: This suggests an immunodeficiency disorder, which can cause recurrent infections, but the specific symptoms of foul-smelling stools and nasal polyps are not typical.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the analysis, the most likely cause for the girl’s symptoms is:\n\n<final_result>A. Dysfunction in a transmembrane regulator</final_result>\n\nThis is associated with cystic fibrosis, which can present with recurrent respiratory infections, failure to thrive, and malabsorption due to pancreatic insufficiency. The presence of a nasal polyp and foul-smelling, loose stools are also suggestive of cystic fibrosis.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

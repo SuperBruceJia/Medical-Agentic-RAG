@@ -1,0 +1,12 @@
+{
+    "background": "A 50-year-old man comes to the physician because of swelling of his legs for 2 months. Three months ago, he was diagnosed with hypertension and started on a new medication. His blood pressure is 145/95 mm Hg. Physical examination shows 2+ edema in both lower extremities. Laboratory studies are within the reference ranges. This patient was most likely treated with which of the following drugs?",
+    "option": "\nA. Losartan \nB. Spironolactone \nC. Hydrochlorothiazide \nD. Amlodipine\n",
+    "ground_truth": "D",
+    "prediction": "Amlodipine",
+    "document": [
+        "ID: NCT01277822, Content: Time frame is up to 8 weeks, Measure is Change From Baseline in Ankle Circumference at Week 8. Description is Each ankle was marked with a semi-permanent marker at approximately 3 cm proximal to the midpoint of the medial malleolus to aid consistency in the performance of the measurements. Ankle circumference was measured in both ankles at baseline and Week 8 using a tension controlled tape to minimize error. Time frame is Baseline and Week 8. Eligibility module details: Eligibility criteria is Inclusion criteria * Participants with essential hypertension: * who are on single drug therapy * who are newly diagnosed and not yet taking any drug therapy, or have not had any drug therapy for at least 2 weeks prior to entering study * who have blood pressure readings of 90mmHg ≤ MSDBP \\< 110mmHg and 140mmHg ≤ MSSBP \\<180mmHg after 2 weeks wash-out for patients on single agent.",
+        "ID: NEJMcpc2402498, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913477, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': \"<final_result>Amlodipine</final_result> The patient's symptoms of leg swelling and the recent initiation of an antihypertensive medication suggest that he is experiencing a side effect of the drug. Amlodipine, a calcium channel blocker, is known to cause peripheral edema as a side effect. This adverse effect is not commonly associated with other antihypertensive medications such as chlorthalidone, lisinopril, or metoprolol. Therefore, amlodipine is the most likely drug that this patient has been treated with.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

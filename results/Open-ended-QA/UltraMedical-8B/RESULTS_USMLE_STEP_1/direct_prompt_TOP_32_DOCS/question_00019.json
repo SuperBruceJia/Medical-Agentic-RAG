@@ -1,0 +1,19 @@
+{
+    "background": "A 10-year-old boy is brought to the emergency department in the middle of summer because of fever, headache, and photophobia. Several of his camp mates have had a similar illness. Physical examination shows mild nuchal rigidity. A lumbar puncture is performed. Laboratory studies show: Serum glucose 90 mg/dL Cerebrospinal fluid Pressure, opening 50 mm H2O Glucose 65 mg/dL Total protein 70 mg/dL Leukocyte count 43/mm³ (95% lymphocytes) Which of the following infectious agents is the most likely cause of these findings?",
+    "option": "\nA. Adenovirus \nB. Enterovirus \nC. Herpes simplex virus \nD. Neisseria meningitidis \nE. Streptococcus pneumoniae\n",
+    "ground_truth": "B",
+    "prediction": "Enterovirus",
+    "document": [
+        "ID: Pediatric Anthrax, Content: Neurological findings included meningeal signs, eye deviation with horizontal nystagmus and nonreactive pupils, and coma. His initial significant laboratory results included an elevated white blood cell count with predominance of neutrophils and a lumbar puncture with a markedly elevated opening pressure and elevated cerebrospinal fluid protein. He had a normal chest roentenogram. The patient received penicillin and chloramphenicol but succumbed nevertheless. At autopsy, he was found to have hemorrhagic meningoencephalitis, lung and splenic edema, and small bowel ulcerations. Among the five children described in the foreign language reports of patients with primary meningoencephalitis we have little patient or treatment information; however, fever, headache, and abdominal complaints including emesis and diarrhea were common presenting complaints. All five died.",
+        "ID: NEJMcpc2412514, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904042, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Enterovirus</final_result>\n\nExplanation:\nThe clinical presentation of fever, headache, and photophobia, along with the physical finding of mild nuchal rigidity, is suggestive of meningitis. The patient's age and the fact that several camp mates have had a similar illness point towards a viral etiology, as bacterial meningitis is less common in this age group and would typically present with a more acute and severe course.\n\nThe cerebrospinal fluid (CSF) analysis supports this with a normal to mildly elevated opening pressure, normal glucose levels, moderately elevated protein, and a lymphocytic pleocytosis (increased lymphocyte count). These findings are more consistent with viral meningitis than bacterial meningitis, which typically presents with low glucose, high protein, and a predominance of neutrophils.\n\nEnteroviruses are a common cause of viral meningitis, especially in the summer and early fall months when the virus is most active. The patient's age and the epidemiological link to a camp setting further support enterovirus as the likely cause. Other potential viral causes include herpes simplex virus, mumps, and arboviruses, but enterovirus is the most common and fits the clinical and laboratory profile best.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

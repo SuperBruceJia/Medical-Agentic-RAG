@@ -1,0 +1,17 @@
+{
+    "background": "In a patient diagnosed with epilepsy who presents with episodes of unresponsiveness to external stimuli, irregular movements of all four limbs, closed eyes, crying and pelvic movements, lasting five to twenty seconds and unresponsive to treatment with antiepileptic drugs, which complementary study is most likely to clarify the diagnosis?",
+    "option": "\nA. Video-EEG monitoring for diagnosis of pseudocrisis (psychogenic seizures) \nB. Holter ECG for diagnosis of arrhythmic heart disease \nC. Routine EEG to diagnose the type of epilepsy (generalized or foc) \nD. Brain MRI to detect epileptogenic lesions (cortical dysplasia, tumor, medial temporal sclerosis) \nE. Determine capillary blood glucose for diagnosis of hypoglycemia\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: Electroencephalography (EEG) An Introductory Text and Atlas of Normal and Abnormal Finding, Content: Slow spike-wave IED typical of the Lennox-Gastaut syndrome. Also note the associated underlying background slowing, indicative of generalized cerebral dysfunction and an epileptic encephalopathy. Ipsilateral ear referential montage. Copyright 2013. Mayo Foundation for Medical Education and Research. All rights reserved. Figure courtesy of Jeffrey W. Britton, MD. Ambulatory EEG may be quite useful when inpatient video-EEG is not available, or to permit real-world monitoring of spell or seizure capture in the patient's natural environment. In patients having frequent seizures on medication, ambulatory EEG can often helpfully clinch the diagnosis of the epilepsy type as either partial or generalized. However, without concomitant behavioral recording by video, nonepileptic events cannot be fully evaluated or confidently diagnosed by this technique."
+    ],
+    "response": {
+        "content": " <final_result>A. Video-EEG monitoring for diagnosis of pseudocrisis (psychogenic seizures)</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

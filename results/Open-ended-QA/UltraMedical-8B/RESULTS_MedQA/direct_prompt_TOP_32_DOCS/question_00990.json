@@ -1,0 +1,19 @@
+{
+    "background": "A 3-week-old newborn is brought to the physician by his parents because of poor feeding, irritability, and frequent vomiting over the past week. The vomitus is greenish in color and smells strange. His parents have tried to feed him every 4 hours, but the patient often spits up or refuses to eat. The patient was born at term and had his first bowel movement at 50 hours of life. He has since had one bowel movement daily. He is at the 50th percentile for length, 10th percentile for weight, and 40th percentile for head circumference. He does not appear to be in acute distress. His temperature is 36.9°C (98.4°F), pulse is 140/min, respirations are 40/min, and blood pressure is 90/60 mm Hg. Physical examination shows that the patient has small, low-set ears, a broad and flat nasal bridge, and a large space between the first and second toes bilaterally. The abdomen is distended. When the finger is removed following a rectal exam, there is an explosive release of stool from the patient's rectum. An x-ray of the abdomen shows a section of dilated colon followed by a segment of colon without stool or air. Which of the following is most likely to confirm the diagnosis?",
+    "option": "\nA. CT scan of the abdomen \nB. Transabdominal ultrasonography \nC. Anorectal manometry \nD. Rectal suction biopsy\n",
+    "ground_truth": "D",
+    "prediction": " Meconium ileus ",
+    "document": [
+        "ID: NEJMcpc2309725, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1613465, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904048, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Meconium ileus </final_result>\n\nThe clinical presentation of the newborn, including the history of delayed passage of meconium, the characteristic smell of the vomitus, and the radiographic finding of a dilated colon followed by a segment without stool or air, suggests a diagnosis of meconium ileus. This condition is commonly associated with cystic fibrosis (CF), a genetic disorder that affects the exocrine glands and leads to the production of thick, sticky mucus. The physical findings of the patient, such as small, low-set ears, a broad and flat nasal bridge, and a large space between the first and second toes (sandal gap), are also consistent with CF. The explosive release of stool upon rectal examination (rectal perforation) is indicative of a distal intestinal obstruction, which is characteristic of meconium ileus.\n\nTo confirm the diagnosis of cystic fibrosis, the following tests could be performed:\n\n1. Sweat chloride test: This is the gold standard for diagnosing CF. Elevated levels of chloride in the sweat are indicative of CF.\n2. Genetic testing: This can identify mutations in the CFTR gene, which are responsible for CF.\n3. Nasal potential difference: This test measures the difference in electrical potential across the nasal epithelium, which is affected in CF.\n4. Fecal elastase: This test measures the level of elastase in the stool, which is typically low in CF due to pancreatic insufficiency.\n5. DNA analysis for CFTR mutations: This can confirm the diagnosis of CF if the patient's clinical presentation is consistent with the disease.\n\nGiven the clinical context and the need to confirm the diagnosis of cystic fibrosis, a sweat chloride test would be the most appropriate next step to confirm the diagnosis of meconium ileus secondary to CF.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

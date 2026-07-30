@@ -1,0 +1,17 @@
+{
+    "background": "A 68-year-old postmenopausal woman presents to the clinic for a dual-energy X-ray absorptiometry (DEXA) scan. The patient states that she has mild joint pain, which she attributes to osteoarthritis, but she notes no recent fractures. She says that her mother had osteoporosis and she is concerned that she may develop it as well. She takes calcium and vitamin D supplements daily. After review of her DEXA scan, her physician states that she has osteopenia. Which of the following is this patient\u2019s most likely DEXA scan result?",
+    "option": "\nA. T-score of 1.2 \nB. T-score of -0.8 \nC. Z-score of -2.0 \nD. T-score of -1.6\n",
+    "ground_truth": "D",
+    "prediction": "T-score of -1.5 to -2.5 at the lumbar spine, hip, or forearm",
+    "document": [
+        "ID: Endotext, Content: This domino effect causes a postmenopausal woman to lose 20 to 60 mg of calcium daily. It is a challenging public health problem to provide a cost-effective approach to identify women who are most likely to fracture, and to preferentially target them for screening and therapy. An important and sensitive test to identify bone loss is a Dual Energy X Ray Absorptiometry (DEXA) scan. Usually two sites are analyzed-- the lumbar spine and the femoral neck (occasionally the radius is also checked). Scoring systems for evaluating Bone Mineral Density (BMD) are based on the T-score and Z-score. The T-score compares the patient's BMD to young women at peak bone mass whereas the Z-score compares the patient to women her own age."
+    ],
+    "response": {
+        "content": " <final_result>T-score of -1.5 to -2.5 at the lumbar spine, hip, or forearm</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

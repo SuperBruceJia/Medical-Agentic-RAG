@@ -1,0 +1,17 @@
+{
+    "background": "A 7-year-old boy brought to the emergency department after falling off a swing onto his right hand. He has no history of interest. He presents with fork dorsum deformity of the wrist and functional impotence, with normal distal neurovascular status. What lesion would you expect to find on the urgent x-ray you request?",
+    "option": "\nA. Fracture - dislocation of Monteggia \nB. Radial head fracture \nC. Epiphysiolysis of the distal radius \nD. Fracture in green stem of ulna\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: pubmed23n0788, Content: Although previously reported, ipsilateral Monteggia fracture dislocation and distal radius fracture in a child is still a rare occurrence. A full clinical examination may be difficult but should not be ignored. Full length forearm radiographs are ideal but proper limb positioning may be difficult. The injury pattern can be easily missed. A five-year-old right hand dominant Caucasian male presented with a history of fall on outstretched hand. Clinical examination was difficult and X-rays confirmed type III Monteggia fracture with an ipsilateral Type II Salter Harris injury of the distal radius and ulna. This report highlights the need for relevant examination of the wrist and elbow in young children. Appropriate radiographs must also be performed to prevent missing these injuries."
+    ],
+    "response": {
+        "content": " <final_result>B. Radial head fracture</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

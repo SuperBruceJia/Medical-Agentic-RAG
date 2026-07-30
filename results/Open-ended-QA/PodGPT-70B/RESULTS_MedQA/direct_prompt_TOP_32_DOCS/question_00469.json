@@ -1,0 +1,24 @@
+{
+    "background": "A 27-year-old woman comes to the physician because of increasing shortness of breath and a non-productive cough for 2 months. She has been unable to perform her daily activities. She has had malaise and bilateral ankle pain during this period. She noticed her symptoms after returning from a vacation to Arizona. She is a research assistant at the university geology laboratory. She is originally from Nigeria and visits her family there twice a year; her last trip was 3 months ago. Her temperature is 37.8°C (100°F), pulse is 100/min, respirations are 24/min, and blood pressure is 112/72 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 94%. There is no palpable cervical or axillary lymphadenopathy. The lungs are clear to auscultation. Her left eye is notable for ciliary injection and photophobia. The remainder of the examination shows no abnormalities. A complete blood count is within the reference range. An x-ray of the chest is shown. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Sarcoidosis \nB. Pulmonary tuberculosis \nC. Hodgkin's lymphoma \nD. Histoplasmosis\n",
+    "ground_truth": "A",
+    "prediction": "Acute histoplasmosis or Valley fever (coccidioidomycosis)",
+    "document": [
+        "ID: NEJMcps2304844, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107356, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900595, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps2214685, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107356, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900589, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300968, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312724, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Acute histoplasmosis or Valley fever (coccidioidomycosis)</final_result>\n\nThe patient's symptoms, such as shortness of breath, non-productive cough, malaise, and bilateral ankle pain, along with the recent travel to Arizona, suggest a fungal infection. The presence of ciliary injection and photophobia in the left eye could indicate ocular involvement. Given the patient's travel history to Arizona, where Coccidioides immitis and Coccidioides posadasii are endemic, Valley fever (coccidioidomycosis) is a strong consideration. However, acute histoplasmosis is also possible, especially given the patient's work in a geology laboratory, which might expose her to bird or bat droppings contaminated with Histoplasma capsulatum. The lack of lymphadenopathy and clear lung fields on auscultation, along with the chest x-ray findings (not described but presumably showing infiltrates or nodules), support a diagnosis of a fungal pneumonia. The patient's origin from Nigeria and recent travel there could also suggest other infectious etiologies, but the combination of symptoms and exposure history points more towards a fungal infection acquired in Arizona. Further diagnostic testing, such as serology for coccidioidomycosis or histoplasmosis, would be necessary to confirm the diagnosis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

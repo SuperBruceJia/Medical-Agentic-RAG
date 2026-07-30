@@ -1,0 +1,17 @@
+{
+    "background": "A 47-year-old man presents with hemoptysis, diffuse muscle pain, and shortness of breath. He has had these symptoms before but did not seek treatment. His past medical history is not known as he is not typically followed by a doctor and is homeless. His temperature is 99.0\u00b0F (37.2\u00b0C), blood pressure is 154/94 mmHg, pulse is 89/min, respirations are 22/min, and oxygen saturation is 90% on room air. Physical examination is notable for crackles noted in the bases of the lungs bilaterally. Labs values are ordered as seen below.\n\nSerum:\nNa+: 140 mEq/L\nCl-: 103 mEq/L\nK+: 5.8 mEq/L\nHCO3-: 21 mEq/L\nBUN: 33 mg/dL\nGlucose: 129 mg/dL\nCreatinine: 2.6 mg/dL\n\nUrine:\nColor: Amber\nProtein: Positive\nBlood: Positive\n\nWhich of the following is the most appropriate treatment for this patient?",
+    "option": "\nA. Methylprednisolone \nB. Methylprednisolone and cyclophosphamide \nC. Methylprednisolone, plasmapheresis, and cyclophosphamide \nD. Plasmapheresis and cyclophosphamide\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: PMC4007002, Content: Laboratory studies on admission revealed a white-cell count of 11,150 per cubic millimeter, with 83% polymorphonuclear leukocytes, 10% lymphocytes, 5% mononuclear cells, 1% eosinophils, and 1% basophils. The hematocrit was 30.1%, and the platelet count was 339,000 per cubic millimeter. The erythrocyte sedimentation rate was 107 mm per hour, and the C-reactive protein value was 25.4 mg per liter (normal range, 0 to 0.5). Serum chemical profiles were notable for a potassium level of 2.9 mmol per liter (normal range, 3.5 to 5.0), a glucose level of 287 mg per deciliter (15.9 mmol per liter; normal range, 60 to 99 mg per deciliter [3.3 to 5.5 mmol per liter]), an albumin level of 1.9 g per deciliter (normal range, 3.5 to 5.5), and a total protein level of 5.0 g per deciliter (normal range, 6.0 to 8.2). Chest radiography revealed patchy infiltrates and a cavitary lesion in the right upper lobe that was not seen on the previous radiograph (Fig. 2)."
+    ],
+    "response": {
+        "content": " <final_result>C. Methylprednisolone, plasmapheresis, and cyclophosphamide</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

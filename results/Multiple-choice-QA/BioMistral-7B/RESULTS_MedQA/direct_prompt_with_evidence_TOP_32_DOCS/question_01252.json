@@ -1,0 +1,17 @@
+{
+    "background": "A 66-year-old man with high blood pressure, high cholesterol, and diabetes presents to the clinic with elevated liver function tests from baseline. He has a blood pressure of 136/92 mm Hg and a heart rate of 69/min. On physical examination, his heart sounds are regular and lung sounds are clear. Current medications include simvastatin, metformin, fenofibrate, hydrochlorothiazide, aspirin, glyburide, and lisinopril. Of these medications, which could contribute to the patient\u2019s transaminitis?",
+    "option": "\nA. Metformin \nB. Simvastatin \nC. Glyburide \nD. Lisinopril\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: LiverTox, Content: She had known atherosclerosis, coronary artery disease, cerebrovascular disease, transient ischemic attacks, chronic obstructive pulmonary disease, diabetes and dyslipidemia. Her medications taken chronically included aspirin (100 mg daily), isosorbide mononitrate (20 mg twice daily), NPH insulin (8 units daily), glibenclamide (5 mg three times daily) and metformin (850 mg daily). Laboratory testing showed elevations in serum enzymes, but normal bilirubin (Table). Tests for hepatitis A, B and C were negative and ultrasound of the liver showed no evidence for biliary obstruction. Once propafenone was stopped and replaced by verapamil (120 mg daily), serum enzymes fell into the normal range. When she redeveloped atrial fibrillation 6 months later, propafenone was restarted, but her serum enzymes rapidly became abnormal, and it was again stopped."
+    ],
+    "response": {
+        "content": " <final_result>B. Simvastatin</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

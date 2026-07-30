@@ -1,0 +1,17 @@
+{
+    "background": "A 78-year-old woman presents to the office for an annual health check-up with her family physician accompanied by her daughter. She has no complaints during this visit but her daughter states that she is having difficulty locating objects such as the television remote, car keys, and her purse. Her medical history is significant for Alzheimer\u2019s dementia, coronary artery disease, diabetes mellitus, hypothyroidism, congestive heart failure, osteoarthritis and centrilobular emphysema. The patient takes memantine, atorvastatin, metformin, levothyroxine, lisinopril, aspirin, albuterol, and ipratropium. The patient\u2019s vitals are within normal limits today. Physical exam reveals an elderly female in no acute distress, oriented to person, place and year, but not to month or day of the week. She has a 3/6 holosystolic murmur at the left sternal border along with an S3 gallop. There are mild crackles at the lung bases. The remainder of the exam is normal. A previous urine culture reports growth of > 100,000 CFU of Enterobacter. Urinalysis findings are offered below:\nLeukocyte esterase  positive\nWBCs 50-100 cell/HPF\nNitrites positive\nRBCs 2 cell/HPF\nEpithelial cells 2 cell/HPF\nUrine pH 5.7\nWhich of the following is the most appropriate next step?",
+    "option": "\nA. TMP-SMX \nB. Nitrofurantoin \nC. Levofloxacin \nD. No treatment is necessary\n",
+    "ground_truth": "D",
+    "prediction": "The most appropriate next step is to perform a urine culture with sensitivities. The patient is at high risk for urinary tract infection due to her recent positive urine culture, leukocyte esterase and nitrite results. She should be treated with antibiotics if she is diagnosed with a UTI. ",
+    "document": [
+        "ID: StatPearls, Content: Past surgical history is significant for an appendectomy, cardiac catheterization with stent placement, hysterectomy, and nephrectomy. Her current medications include fluticasone-vilanterol 100-25 mcg inhaled daily, hydralazine 50 mg by mouth, 3 times per day, hydrochlorothiazide 25 mg by mouth daily, albuterol-ipratropium inhaled every 4 hours PRN, levothyroxine 175 mcg by mouth daily, metformin 500 mg by mouth twice per day, nebivolol 5 mg by mouth daily, aspirin 81 mg by mouth daily, vitamin D3 1000 units by mouth daily, clopidogrel 75 mg by mouth daily, isosorbide mononitrate 60 mg by mouth daily, and rosuvastatin 40 mg by mouth daily. Initial physical exam reveals temperature 97.3 F, heart rate 74 bpm, respiratory rate 24, BP 104/54, HT 160 cm, WT 100 kg, BMI 39.1, and O2 saturation 90% on room air. Extremely obese, acutely ill-appearing female. Well-developed and well-nourished with BiPAP in place. Lying on a hospital stretcher under 3 blankets."
+    ],
+    "response": {
+        "content": " <final_result>The most appropriate next step is to perform a urine culture with sensitivities. The patient is at high risk for urinary tract infection due to her recent positive urine culture, leukocyte esterase and nitrite results. She should be treated with antibiotics if she is diagnosed with a UTI. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

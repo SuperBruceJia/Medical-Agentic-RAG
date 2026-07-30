@@ -1,0 +1,17 @@
+{
+    "background": "A 39-year-old man seeks an evaluation in the emergency room due to an episode of syncope at work. He says that he has felt increasing shortness of breath while exercising over the past 6 months. He is a well-built man in mild distress. The vital signs include heart rate 98/min, respiratory rate 18/min, temperature 36.5\u00b0C (97.7\u00b0F), and blood pressure 135/90 mm Hg. The cardiac examination is significant for a harsh systolic ejection murmur at the left lower sternal border which is accentuated by forceful expiration against a closed airway. Palpation of the carotid artery shows 2 closely spaced pulses which occur during systole. Which of the following is most consistent with these findings?",
+    "option": "\nA. Aortic stenosis \nB. Cardiac tamponade \nC. Hypertrophic cardiomyopathy \nD. Third-degree heart block\n",
+    "ground_truth": "C",
+    "prediction": "Congestive heart failure (CHF)",
+    "document": [
+        "ID: StatPearls, Content: A patient can tap out the rhythm to help demonstrate what they felt previously if they are not currently experiencing the symptoms. Positive orthostatic vital signs may indicate dehydration or an electrolyte abnormality. A midsystolic click and murmur may indicate mitral valve prolapse. A harsh holosystolic murmur best heard at the left sternal border which increases with Valsalva may indicate hypertrophic obstructive cardiomyopathy. Fixed splitting of the S2 throughout the cardiac cycle and a right ventricular heave are characteristic clinical features of the atrial septal defect. An irregular rhythm indicates atrial fibrillation or atrial flutter. Evidence of cardiomegaly and peripheral edema may indicate heart failure and ischemia or a valvular abnormality. A 12-lead electrocardiogram must be performed on every patient complaining of palpitations."
+    ],
+    "response": {
+        "content": " <final_result>Congestive heart failure (CHF)</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

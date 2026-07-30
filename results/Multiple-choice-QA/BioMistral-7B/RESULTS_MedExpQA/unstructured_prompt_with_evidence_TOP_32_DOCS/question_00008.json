@@ -1,0 +1,17 @@
+{
+    "background": "A 67-year-old man, ex-smoker, with a diagnosis of severe COPD (multidimensional index BODE 5, FEVl 38%, body mass index 23, dyspnea index according to the mMRC 3 scale, distance covered in the 6-minute walk test 260 m) who has had 3 hospital admissions for exacerbation of his COPD in the last 7 months, comes to the consultation. She also has a history of hypertension, ischemic heart disease with AMI 5 years ago and intermittent claudication. In the clinical examination, there is a decrease in vesicular murmur with expiratory wheezing in both lung fields and an oximetry saturation of 88%. Which of the following therapeutic strategies would NOT be recommended for this patient?",
+    "option": "\nA. Adjustment of inhaled therapy with long-acting bronchodilators combining anticholinergics and beta-2 adrenergics with inhaled glucocorticoids \nB. Start oral glucocorticoids for 6 months to control exacerbations \nC. Check that the patient performs the inhalation technique correctly \nD. Initiate chronic home oxygen therapy regimen\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: PMC7416529, Content: We enrolled patients between the ages of 40 and 85 years who had received a clinical diagnosis of COPD and who had at least moderate airflow limitation, as defined by the Global Initiative for Obstructive Lung Disease (GOLD),2 as follows: a forced expiratory volume in 1 second (FEV1) of less than 80% of the predicted value after bronchodilation and a ratio of the FEV1 to the forced vital capacity (FVC) of less than 0.70. We recruited patients who were at increased risk for exacerbations as indicated by at least one of the following factors: the receipt of a course of systemic glucocorticoids or antibiotic agents for respiratory problems during the previous year, a visit to an emergency department or hospitalization for a COPD exacerbation during the previous year, or the receipt of a prescription for supplemental oxygen for use at home for the treatment of COPD."
+    ],
+    "response": {
+        "content": " <final_result>B. Start oral glucocorticoids for 6 months to control exacerbations</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

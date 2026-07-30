@@ -1,0 +1,51 @@
+{
+    "background": "A 35-year-old male presents to the emergency department for evaluation of hemoptysis. A chest X-ray reveals bilateral focal pulmonary consolidation. On further questioning, he admits having hematuria. Urinalysis shows RBC casts and 400 mL of urine is excreted in 24 hours. What is the most likely cause of hemoptysis and hematuria in this patient?",
+    "option": "\nA. Anti-Smith antibodies \nB. Anti-neutrophil antibodies \nC. Anti-mitochondrial antibodies \nD. Anti-glomerular basement membrane antibodies\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: PMC6229221, Content: A review of her outpatient laboratories 3 months prior showed a baseline creatinine of 2.4 mg/dL with corresponding eGFR of 21 mL/min/1.73 m2 (MDRD). Prior urinalysis was positive for 100 of protein with no RBC or blood. Prior serologies including Hepatitis B Ag, Hepatitis C Ab, HIV and antinuclear antibody (ANA) were all negative. Her spot urine protein creatinine ratio was 2.1 g. Investigations Serological work up, bronchoscopy, CT and renal biopsy. Differential diagnosis Acute renal failure with pulmonary oedema and uremic haemoptysis. Acute heart failure. Respiratory tract infection with prerenal renal failure and or postinfectious GN. Systemic lupus erythematosus.",
+        "ID: NEJMcps1711048, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211356, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1711048, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC6678005, Content: Figure 3 High-resolution CT (HRCT) of chest demonstrated basilar predominant peripheral fibrosis with honeycombing. Findings were compatible with usual interstitial pneumonia type pattern of fibrosis. Overall, the final diagnosis was concluded to be a rare presentation of anti-GBM disease with negative anti-GBM antibody and positive anti-MPO antibody. The evidence for this diagnosis was strongly based on data from the renal biopsy including characteristic light and electron microscopy findings, as well as the linear immunofluorescence. Treatment for anti-GBM disease was started with special considerations for the patient’s hepatitis B carrier state. Treatment On admission, the patient was anaemic with an Hgb of 67 g/L and was transfused with 1 unit of packed RBCs. He was intermittently transfused during the hospital course to maintain a goal Hgb above 70 g/L.",
+        "ID: StatPearls, Content: Patients present with symptoms such as shortness of breath, cough, hemoptysis, nephritis, hematuria, and edema. Patients younger than 30 show more pulmonary involvement compared to older patients. Extrarenal manifestations suggestive of immune complex disorders or ANCA vasculitis include the following: If not promptly addressed, rapid and progressive loss of renal function may occur, ultimately leading to renal failure. Upon the onset of renal failure, patients may experience fatigue, loss of appetite, nausea, vomiting, and oliguria. The rapid drop in filtration often decreases the amount of filtered protein; therefore, signs of nephrotic syndrome are uncommon.",
+        "ID: StatPearls, Content: A chest radiograph shows patchy parenchymal opacifications, which are usually bilateral and bibasilar. The apices and costophrenic angles are generally spared. (see Pulmonary Hemorrhages, Goodpasture Syndrome). Pulmonary function tests show an elevated diffusing capacity for carbon monoxide (DLCO) due to its binding to intra-alveolar hemoglobin. Patients presenting with Goodpasture syndrome (both glomerulonephritis and pulmonary hemorrhage) may be critically ill on presentation. Urgent hemodialysis is often needed for standard indications, and intubation for respiratory failure may be necessary. When Goodpasture disease is suspected, a kidney biopsy should be performed as soon as the clinical situation allows. Plasmapheresis, in combination with immunosuppressive agents, is the preferred treatment for anti-GBM disease to remove the autoantibodies.",
+        "ID: wiki20220301en057, Content: Adults Goodpasture syndrome - This is a rare autoimmune disease where autoantibodies are produced that target the glomerular basement membrane in both the lungs and the kidneys. The damage to the basement membrane causes bleeding, and the disease often presents in patients as hematuria and haemoptysis (coughing up blood). If not treated promptly with plasmapharesis to remove the autoantibodies, it can lead to permanent damage in the lungs/kidneys. Systemic Lupus Erythematosus (SLE) - Better known as simply \"Lupus\", this autoimmune disease can affect nearly every major system in the human body and the kidneys are no exception. Autoantibodies produced in SLE can form immune complexes that deposit along the glomerular basement membrane and cause glomerular inflammation which leads to a nephritic syndrome."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 35-year-old male presents to the emergency department for evaluation of hemoptysis. A chest X-ray reveals bilateral focal pulmonary consolidation. On further questioning, he admits having hematuria. Urinalysis shows RBC casts and 400 mL of urine is excreted in 24 hours. What is the most likely cause of hemoptysis and hematuria in this patient?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Anti-Smith antibodies \nB. Anti-neutrophil antibodies \nC. Anti-mitochondrial antibodies \nD. Anti-glomerular basement membrane antibodies\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-aed7b631308c4e2388000a54846b42a8",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Anti-Smith antibodies: These are typically associated with systemic lupus erythematosus (SLE) and not commonly with hemoptysis and hematuria. B. Anti-neutrophil antibodies (ANCA): These can be associated with vasculitis, such as Wegener's granulomatosis (now known as Granulomatosis with Polyangiitis), which can cause both hemoptysis and hematuria. C. Anti-mitochondrial antibodies: These are most commonly associated with primary biliary cholangitis, a liver disease, and not with the symptoms presented. D. Anti-glomerular basement membrane antibodies: These are associated with Goodpasture syndrome, which can present with both hemoptysis and hematuria, and the presence of RBC casts in the urine is a key finding.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the analysis, the most likely cause of hemoptysis and hematuria in this patient is Goodpasture syndrome, which is characterized by the presence of anti-glomerular basement membrane antibodies. The presence of RBC casts in the urine is a key finding that supports this diagnosis.\n\n<final_result>D. Anti-glomerular basement membrane antibodies</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

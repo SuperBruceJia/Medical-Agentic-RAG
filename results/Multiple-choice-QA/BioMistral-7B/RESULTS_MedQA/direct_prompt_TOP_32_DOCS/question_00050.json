@@ -1,0 +1,17 @@
+{
+    "background": "A 65-year-old male is treated for anal carcinoma with therapy including external beam radiation. How does radiation affect cancer cells?",
+    "option": "\nA. Induces the formation of thymidine dimers \nB. Induces the formation of disulfide bonds \nC. Induces deamination of cytosine \nD. Induces breaks in double-stranded DNA\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: wiki20220301en278, Content: Radiation therapy Radiation therapy, also known as radiotherapy, is often used to treat all stages of prostate cancer. It is also often used after surgery if the surgery was not successful at curing the cancer. Radiotherapy uses ionizing radiation to kill prostate cancer cells. When absorbed in tissue, ionizing radiation such as gamma and x-rays damage the DNA in cancer cells, which increases the probability of apoptosis (cell death). Normal cells are able to repair radiation damage, while cancer cells are not. Radiation therapy exploits this fact to treat cancer. Radiation therapy used in prostate cancer treatment include external beam radiation therapy and brachytherapy (specifically prostate brachytherapy)."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result>Radiation therapy induces DNA damage, such as double-stranded breaks, which can lead to cell death or mutations in cancer cells.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

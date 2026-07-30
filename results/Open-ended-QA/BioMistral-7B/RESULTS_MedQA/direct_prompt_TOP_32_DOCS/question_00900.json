@@ -1,0 +1,17 @@
+{
+    "background": "A 38-year-old man presents with progressive tiredness and shortness of breath on exertion. Past medical history is significant for peptic ulcer disease diagnosed 2 years ago for which he is not compliant with his medications. He reports a 10-pack-year smoking history and occasionally alcohol use. His vital signs include: temperature 37.1\u00b0C (98.7\u00b0F), blood pressure 142/91 mm Hg, pulse 98/min. Physical examination is unremarkable. Laboratory findings are significant for the following:\nHemoglobin 9.7 g/dL\nHematocrit 29.1%\nRed cell count 3.7 million/mm3\nMean corpuscular volume (MCV) 71 \u03bcm3\nMean corpuscular hemoglobin (MCH) 21.3 pg/cell\nMean corpuscular hemoglobin concentration (MCHC) 28.4 Hb/cell\nReticulocyte count 0.2 %\nRed cell distribution width (RDW) 17.8 (ref: 11.5\u201314.5%)\nWhite blood cell count 8100/mm3\nPlatelet count 420,000/mm3\nIron studies show:\nTotal iron binding capacity (TIBC) 620 \u03bcg/dL\nTransferrin saturation 9%\nWhich of the following findings would most likely be found on a bone marrow biopsy in this patient?",
+    "option": "\nA. Hypocellularity with fatty infiltration \nB. \u2193 hemosiderin stores \nC. Ringed sideroblasts \nD. Myeloblasts with immature precursors\n",
+    "ground_truth": "B",
+    "prediction": "Anemia of chronic disease (ACD) with iron deficiency",
+    "document": [
+        "ID: PMC9624448, Content: A 46-year-old male presented to Vancouver General Hospital September 2021 with abdominal pain and fever. Physical exam revealed ascites, and dependent edema. Bloodwork demonstrated leukocytosis 31.5 \u00d7 109/L, (&lt; 11), creatinine 191 \u03bcmol/L (&lt;115), and alkaline phosphatase 262 U/L (&lt;135), with normal transaminases. Computerized tomography scan showed hepatomegaly (21 cm), splenomegaly (15.5 cm), ascites, bilateral pleural effusions and soft tissue stranding within the omentum and mesentery with mildly enlarged cervical (1.2 cm) and mesenteric (1.3 cm) lymph nodes. He became thrombocytopenic 49 \u00d7 109/L (150\u2013400), with elevated D-dimer of 38,533 \u03bcg/L (&lt; 500), C-reactive protein 498 mg/L (&lt; 3.1), interleukin (IL)-6 52.9 pg/mL (&lt; 7), ferritin 1211 \u03bcg/L (&lt; 300) and soluble interleukin-2 receptor alpha (IL2RA) 1556 U/mL (&lt; 846). Serum protein electrophoresis was normal and IgG was 9.8 g/L (6.7\u201315.2)."
+    ],
+    "response": {
+        "content": " <final_result>Anemia of chronic disease (ACD) with iron deficiency</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

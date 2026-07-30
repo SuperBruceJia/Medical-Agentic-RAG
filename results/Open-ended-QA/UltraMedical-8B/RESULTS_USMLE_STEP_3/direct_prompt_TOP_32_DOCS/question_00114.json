@@ -1,0 +1,19 @@
+{
+    "background": "A 39-year-old woman, gravida 6, para 5, is admitted to the hospital at 39 weeks' gestation for a scheduled induction of labor for delivery of twins. Her prior pregnancies were uncomplicated. Her current pregnancy has been complicated by well- controlled gestational diabetes. Vital signs are temperature 36.7°C (98.1°F), pulse 80/min, respirations 16/min, and blood pressure 134/84 mm Hg. Uterine size is consistent with a 36-week gestation. The fetuses are estimated to weigh 1814 g (4 lb) each. The patient delivers healthy twins. After the delivery of the placenta, examination discloses decreased uterine tone, increased bleeding, and increased hypotension. Which of the following is the most appropriate initial pharmacotherapy?",
+    "option": "\nA. Ergonovine \nB. Intramuscular vitamin K \nC. 15-Methylprostaglandin F2α \nD. Misoprostol \nE. Oxytocin\n",
+    "ground_truth": "E",
+    "prediction": " Oxytocin ",
+    "document": [
+        "ID: NEJMcpc2211363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904046, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027086, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Oxytocin </final_result>\n\nExplanation: The patient is experiencing postpartum hemorrhage (PPH), which is indicated by decreased uterine tone, increased bleeding, and hypotension after the delivery of the placenta. Oxytocin is the first-line pharmacotherapy for PPH due to its uterotonic properties, which help to contract the uterus and reduce bleeding. It can be administered intravenously or as an intramuscular injection. Given the patient's history of gestational diabetes, it is important to monitor her blood glucose levels closely, as oxytocin may affect insulin secretion. However, the immediate concern is to control the bleeding and stabilize the patient. If oxytocin is not sufficient, additional uterotonics, blood products, or other interventions may be required.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

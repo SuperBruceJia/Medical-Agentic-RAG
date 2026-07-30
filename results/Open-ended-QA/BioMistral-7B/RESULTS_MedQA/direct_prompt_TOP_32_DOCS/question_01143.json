@@ -1,0 +1,17 @@
+{
+    "background": "A 27-year-old man and his wife come to the physician for preconception genetic counseling. The patient and his wife are asymptomatic and have no history of serious illness. The patient's older brother died at age 13 from heart failure and his 6-year-old nephew currently has severe muscle weakness. Genetic testing in the patient's family shows that his mother is not a carrier of the mutation that is responsible for the disease in his relatives. A pedigree chart of the patient's family is shown. Which of the following is the most likely explanation for the patient not being affected?",
+    "option": "\nA. Variable expressivity \nB. Maternal uniparental disomy \nC. Gonadal mosaicism \nD. Incomplete penetrance\n",
+    "ground_truth": "C",
+    "prediction": "Incomplete penetrance",
+    "document": [
+        "ID: GeneReviews, Content: Each child of an individual with autosomal dominant myotonia congenita has a 50% chance of inheriting the pathogenic variant. The risk to other family members depends on the status of the proband's parents. If a parent is affected and/or has a pathogenic variant, his or her family members are at risk. The optimal time for determination of genetic risk and discussion of the availability of prenatal/preimplantation genetic testing is before pregnancy. It is appropriate to offer genetic counseling (including discussion of potential risks to offspring and reproductive options) to young adults who are affected, are carriers, or are at risk of being carriers. is the storage of DNA (typically extracted from white blood cells) for possible future use."
+    ],
+    "response": {
+        "content": " <final_result>Incomplete penetrance</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "background": "A 22-year-old primigravid woman at 10 weeks’ gestation comes to the emergency department (ED) because of a 3- day history of persistent vomiting. She is treated with intravenous hydration, pyridoxine, and doxylamine. As the resident physician prepares the patient for discharge, he asks who will be picking her up from the ED. She says her husband will be arriving soon and asks if the hospital staff can refer to her symptoms as a “stomach flu.” She does not want anyone to mention to her husband that she is pregnant because the pregnancy resulted from an oral contraceptive failure and “he is not expecting this.” Which of the following is the most appropriate next question to ask this patient?",
+    "option": "\nA. “Are finances tight at home?” \nB. “How do you think he will react?” \nC. “Is there somebody else who can pick you up?” \nD. “Was there a problem with your birth control?” \nE. “Will he try to force you to do something you aren’t comfortable with?”\n",
+    "ground_truth": "B",
+    "prediction": "Do you feel safe at home? Is there any chance your husband might harm you if he finds out about the pregnancy?",
+    "document": [
+        "ID: NEJMcpc2211363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027086, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC11191011, Content: The patient is a gravida 1 para 0 female in her mid 20s at 16 weeks 5 days dated by 6 week ultrasound who presented to an outside emergency department with a 3 day history of progressive generalised abdominal worse in the epigastric region which ‘felt like someone punched me’ which radiated to her back, arms and shoulders. She has no significant risk factors for pre-eclampsia other than nulliparity. At the outside facility, the patient had multiple systolic blood pressures greater than 160 mm Hg and had a witnessed 30 s seizure which resolved with an intravenous (IV) injection of 2 mg of lorazepam and 4 g magnesium sulfate loading dose. She received a CT scan of her head which was negative for signs of mass effect or gross haemorrhage or ischaemia. She then received two doses of IV labetalol and was initiated on a magnesium sulfate infusion for seizure prophylaxis pending transfer to our institution.",
+        "ID: NEJMcpc1613467, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: Treatments for hyperemesis gravidarum and nausea and vomiting in pregnancy a systematic re, Content: A further case series study by Saha and colleagues looked at the feasibility and efficacy of feeding via jejunostomy in five women with HG compared with standard therapy at the Women and Infants Hospital, Providence, Rhode Island. Participants all displayed persistent severe nausea and vomiting plus one of the following: weight loss of > 5% of pre-pregnancy weight; ketonuria; multiple emergency room visits for dehydration; and/or inability to tolerate oral intake, despite i.v. hydration, i.v. ondansetron, i.v. ranitidine or pantoprazole, and i.v. metoclopramide. The J-tubes were placed between 12 and 26 weeks’ gestation (median 14 weeks) for a mean duration of 19 weeks (range 8–28 weeks). Four J-tubes remained in place until delivery.",
+        "ID: NEJMcpc2027086, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1516451, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904046, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Do you feel safe at home? Is there any chance your husband might harm you if he finds out about the pregnancy?</final_result>\n\nThis question is the most appropriate next step because it addresses the potential underlying concern of domestic violence or abuse that may be associated with the patient's reluctance to disclose her pregnancy to her husband. It is important to ensure the patient's safety, and this question is a sensitive way to inquire about the situation without making assumptions. The patient's request to keep her pregnancy a secret could be a sign of fear of her husband's reaction, and it is crucial for the physician to assess for any risk of harm to the patient or the unborn child.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

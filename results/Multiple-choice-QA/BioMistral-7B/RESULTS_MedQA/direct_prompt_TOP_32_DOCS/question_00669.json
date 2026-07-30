@@ -1,0 +1,17 @@
+{
+    "background": "A 43-year-old male is brought to the emergency department after his son found him vomiting bright red blood. He is visibly intoxicated, and hospital records indicate a long history of alcohol substance abuse treated with antabuse (disulfiram). Vital signs include T 98.4, HR 89, BP 154/92, and RR 20. EGD is notable for mild esophagitis, and a longitudinal esophageal tear at the gastroesophageal junction, with no active bleeding. What is the next best course of action?",
+    "option": "\nA. Cyanoacrylate injection and ligation with banding, IV fluid hydration, and NPO \nB. Conservative management with IV fluid hydration and observation \nC. Esophageal manometry and impedance studies \nD. Calcium channel blockage and Botox injection of the lower esophageal sphincter\n",
+    "ground_truth": "B",
+    "prediction": "A",
+    "document": [
+        "ID: Detoxification and Substance Abuse Treatment, Content: Typical symptoms include burning in the epigastric or retrosternal area (commonly called \u201cheartburn\u201d or \u201cindigestion\u201d). Esophageal bleeding can result from reflux esophagitis and esophageal varices (resulting from portal hypertension). Several drugs used in typical protocols, such as beta blockers and calcium channel blockers, may decrease lower esophageal sphincter pressure and aggravate reflux. Mallory-Weiss Syndrome is caused by torn mucosa of the esophagus at the gastroesophageal junction due to protracted or violent vomiting. Mallory-Weiss Syndrome is the etiology of 5 to 15 percent of all upper GI bleeds. Boerhaave's syndrome is manifested by rupture of the esophagus. Patients presenting with this condition complain of acute epigastric pain (83 percent of patients), vomiting (79 percent), and shortness of breath (39 percent) as the predominant, nonspecific symptoms. This lack of specificity can delay making the correct diagnosis."
+    ],
+    "response": {
+        "content": " <final_result>A</final_result> The best course of action is option A, which includes endoscopic therapy with cyanoacrylate injection and ligation with banding, IV fluid hydration, and NPO.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

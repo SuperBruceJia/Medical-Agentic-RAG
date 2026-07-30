@@ -1,0 +1,17 @@
+{
+    "background": "A 55-year-old woman presents to the office because she has been feeling weak. For the past 2 years, she has been urinating a considerable volume every time she goes to the bathroom. She has no past medical history. Her heart rate is 86/min, respiratory rate is 15/min, temperature is 37.4\u00b0C (99.3\u00b0F), and blood pressure is 111/79 mm Hg. Laboratory studies are significant for the following:\nCalcium 13.8 mg/dL\nPTH 230 pg/mL\nHer complete metabolic panel is otherwise within normal limits. Imaging studies show subperiosteal resorption and osteoporosis. Scintigraphy reveals the most common pathologic condition associated with the patient\u2019s diagnosis. Which of the following is the most likely diagnosis in this patient?",
+    "option": "\nA. Adenoma \nB. Carcinoma \nC. Decreased calcitriol concentration \nD. Phosphate retention\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: StatPearls, Content: Clinicians should ask patients about any history of kidney stones, bone pain, myalgias or muscle weakness, symptoms of depression, use of thiazide diuretics, calcium-containing products, vitamin D supplements, or other symptoms associated with the multiple etiologies of hypercalcemia. While most patients with primary hyperparathyroidism are asymptomatic, up to 55% will have previously undiagnosed nephrocalcinosis or nonobstructing renal calculi, and up to 75% of the symptomatic patients will present with acute renal colic or nephrolithiasis. For this reason, serum calcium should be measured in all patients with calcium nephrolithiasis. When the serum calcium level exceeds 12 mg/dL, patients are more likely to notice symptoms associated with hypercalcemia, including anorexia, altered mental states, constipation, dehydration, polyuria, and polydipsia."
+    ],
+    "response": {
+        "content": " <final_result>A. Adenoma</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

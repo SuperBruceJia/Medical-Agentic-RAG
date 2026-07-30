@@ -1,0 +1,17 @@
+{
+    "background": "A 36-year-old woman comes to the physician because of a painless lump on her neck for 3 months that has increased in size. She appears healthy. Examination shows a 2.5-cm (1-in) firm, irregular swelling on the left side of the neck that moves with swallowing. There is painless cervical lymphadenopathy. Ultrasound of the neck shows a solitary left lobe thyroid mass with increased vascularity and hyperechogenic punctate regions. A fine needle aspiration biopsy is scheduled for the following week. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Follicular carcinoma of the thyroid \nB. H\u00fcrthle cell carcinoma of the thyroid \nC. Papillary carcinoma of the thyroid \nD. Anaplastic carcinoma of the thyroid\n",
+    "ground_truth": "C",
+    "prediction": "A",
+    "document": [
+        "ID: StatPearls, Content: Most patients will present with a large palpable nodule in the anterior neck, or an incidental nodule is found on imaging studies performed for other reasons. Most thyroid nodules are asymptomatic, and most individuals with thyroid nodules are euthyroid, with less than 1% of nodules causing thyroid disease. Some patients may complain of neck pressure or pain, particularly when spontaneous hemorrhage occurs. Palpation of the thyroid is the easiest but least sensitive method for detecting thyroid nodules, with a prevalence of 4% to 7%. Physical examination findings that should raise concern for malignancy include nodules larger than 4 cm in size (approximately 19% risk for malignancy), firmness on palpation, fixation to adjacent tissues, cervical lymphadenopathy, and vocal fold paralysis. In some patients, the physical examination may be limited by body habitus."
+    ],
+    "response": {
+        "content": " <final_result>A. Follicular carcinoma of the thyroid</final_result> The patient's age, lack of symptoms, and size of the lump on her neck are consistent with thyroid cancer. The physical exam findings of a firm, irregular mass that moves with swallowing and painless cervical lymphadenopathy are also consistent with thyroid cancer. The solitary left lobe thyroid mass with increased vascularity and hyperechogenic punctate regions on ultrasound is also consistent with thyroid cancer. Fine needle aspiration biopsy is the",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

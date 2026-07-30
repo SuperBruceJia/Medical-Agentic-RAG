@@ -1,0 +1,17 @@
+{
+    "background": "A 68-year-old man presents to the emergency department with confusion. The patient lives in a nursing home and has Alzheimer dementia at baseline. His nurse noticed that he was more confused than usual and was somnolent for the past 12 hours. The patient\u2019s nurse also noticed that he was soiling his diapers more frequently with copious amounts of urine. The patient has lost 15 pounds since his last physician appointment 3 weeks ago. Laboratory values are ordered as seen below.\n\nSerum:\nNa+: 139 mEq/L\nCl-: 100 mEq/L\nK+: 4.3 mEq/L\nHCO3-: 25 mEq/L\nBUN: 20 mg/dL\nGlucose: 99 mg/dL\nCreatinine: 1.1 mg/dL\nCa2+: 12.2 mg/dL\nPTH: 8 pg/mL\n\nThe patient is referred to another physician for a more thorough workup including laboratory work and CT imaging. Which of the following is the best long-term prophylaxis for the cause of this patient\u2019s acute symptoms?",
+    "option": "\nA. Alendronate \nB. Calcitonin \nC. IV fluids \nD. Teriparatide\n",
+    "ground_truth": "A",
+    "prediction": "Thiamine supplementation is the best long-term prophylaxis for the cause of this patient\u2019s acute symptoms.",
+    "document": [
+        "ID: PMC3740370, Content: On arrival at his daughter\u2019s home, Mr Y reported left hip pain and an unsteady gait. He became delirious when taking oxycodone ER, 10 mg every 12 hours. In June 2007, his daughter brought Mr Y to see Dr C, a geriatrician, who noted pruritus, chronic rhinorrhea, and weight loss."
+    ],
+    "response": {
+        "content": " <final_result>Thiamine supplementation is the best long-term prophylaxis for the cause of this patient\u2019s acute symptoms.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

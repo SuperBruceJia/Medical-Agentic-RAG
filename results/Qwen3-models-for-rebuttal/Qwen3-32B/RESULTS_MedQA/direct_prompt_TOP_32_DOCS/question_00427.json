@@ -1,0 +1,25 @@
+{
+    "background": "A 45-year-old African-American male presents to the family medicine physician to assess the status of his diabetes. After reviewing the laboratory tests, the physician decides to write the patient a prescription for miglitol and states that it must be taken with the first bite of the meal. Which of the following bonds will no longer be cleaved when the patient takes miglitol?",
+    "option": "\nA. Phosphodiester bonds \nB. Glycosidic bonds \nC. Cystine bonds \nD. Hydrogen bonds\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcpc2115848, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: pubmed23n0559, Content: Ms M, a 74-year-old woman with type 2 diabetes of 6 years' duration, has a glycated hemoglobin (HbA1C) value of 7.4% despite taking 3 oral antidiabetic medications, as well as coexistent hypertension and abdominal obesity. She has no known microvascular or macrovascular complications of diabetes and is otherwise healthy. She is reluctant to commence insulin treatment as she dislikes the idea of injections and wonders if there are any alternate options if she is to get her HbA(1C) value below 7%. The natural history of type 2 diabetes, reasons why many patients begin requiring insulin over time, rationale for tight glycemic control, and therapeutic options for Ms M are discussed.",
+        "ID: NEJMcpc2312729, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312729, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312729, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312729, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115848, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115858, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "\n\n<final_result>B</final_result>\n\nMiglitol is an alpha-glucosidase inhibitor used in the management of type 2 diabetes. It works by inhibiting alpha-glucosidase enzymes located in the brush border of the small intestine. These enzymes are responsible for breaking down complex carbohydrates (e.g., polysaccharides and disaccharides) into monosaccharides like glucose through cleavage of **glycosidic bonds**. By blocking this enzymatic action, miglitol delays carbohydrate digestion and absorption, thereby reducing postprandial blood glucose spikes. The requirement to take miglitol with the first bite of a meal ensures it acts directly on ingested carbohydrates. Other bond types (phosphodiester, cystine, hydrogen) are unrelated to carbohydrate digestion.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning_content": "\nOkay, let's see. The question is about which bond miglitol affects. The patient is taking miglitol with the first bite of a meal. So, I need to recall what miglitol does.\n\nMiglitol is an alpha-glucosidase inhibitor. Right, those are used in diabetes to slow down the digestion of carbohydrates. Alpha-glucosidase enzymes are in the small intestine and they break down complex carbohydrates into glucose. By inhibiting these enzymes, miglitol reduces the postprandial glucose spike.\n\nSo, the enzymes break down carbohydrates, which are connected by glycosidic bonds. If miglitol inhibits the enzyme that cleaves those bonds, then glycosidic bonds would be the ones affected. The question asks which bonds will no longer be cleaved. So the answer should be glycosidic bonds, which is option B.\n\nLet me double-check the other options. Phosphodiester bonds are in DNA and RNA, so that's not relevant here. Cystine bonds are disulfide bridges in proteins, which are broken by different enzymes. Hydrogen bonds are weak and involved in secondary structures, but not what's being cleaved in digestion. So yeah, B makes sense.\n"
+    }
+}

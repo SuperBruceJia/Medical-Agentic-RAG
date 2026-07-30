@@ -1,0 +1,17 @@
+{
+    "background": "A 35-year-old woman presents to her primary care provider concerned that she may be pregnant. She has a history of regular menstruation every 4 weeks that lasts about 4 days with mild to moderate bleeding, but she missed her last period 2 weeks ago. A home pregnancy test was positive. She has a 6-year history of hyperthyroidism that is well-controlled with daily methimazole. She is currently asymptomatic and has no complaints or concerns. A blood specimen is taken and confirms the diagnosis. Additionally, her thyroid-stimulating hormone (TSH) is 2.0 \u03bcU/mL. Which of the following is the next best step in the management of this patient?",
+    "option": "\nA. Continue methimazole \nB. Discontinue methimazole, start propylthiouracil \nC. Add glucocorticoids \nD. Refer for radioiodine therapy\n",
+    "ground_truth": "B",
+    "prediction": "A",
+    "document": [
+        "ID: wiki20220301en331, Content: Ideally a woman who is known to have hyperthyroidism should seek pre-pregnancy advice, although as yet there is no evidence for its benefit. Appropriate education should allay fears that are commonly present in these women. She should be referred for specialist care for frequent checking of her thyroid status, thyroid antibody evaluation and close monitoring of her medication needs. Medical therapy with anti-thyroid medications is the treatment of choice for hyperthyroidism in pregnancy. Methimazole and propylthiouracil are effective in preventing pregnancy complications by hyperthyroidism. Surgery is considered for patients who suffer severe adverse reactions to anti-thyroid drugs and this is best performed in the second trimester of pregnancy. Radioactive iodine is absolutely contraindicated in pregnancy and the puerperium."
+    ],
+    "response": {
+        "content": " <final_result>A</final_result> Continue methimazole",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

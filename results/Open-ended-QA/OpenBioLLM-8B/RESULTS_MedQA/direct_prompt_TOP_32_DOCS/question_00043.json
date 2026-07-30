@@ -1,0 +1,19 @@
+{
+    "background": "A healthy 23-year-old male is undergoing an exercise stress test as part of his physiology class. If blood were to be sampled at different locations before and after the stress test, which area of the body would contain the lowest oxygen content at both time points?",
+    "option": "\nA. Inferior vena cava \nB. Coronary sinus \nC. Pulmonary artery \nD. Pulmonary vein\n",
+    "ground_truth": "B",
+    "prediction": "",
+    "document": [
+        "ID: NEJMcpc2211360, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: The left atrium and ventricle are then tasked with the collecting and pumping of this blood back through the systemic circulation. The organs themselves receive their blood supplies through the bronchial and coronary vessels, early bifurcations within the systemic circulatory system. By nature of the test, CPET allows for evaluation of the axis’s baseline function as well as compensatory mechanisms during times of physiological stress. The system is a case study on how structure influences function. Given the amount of information regarding multiple physiological systems, CPET has relevance as a diagnostic tool for several conditions. Generally, the indications for use are classified into five areas: In patients with heart failure, both with and without preserved ejection fractions, the test can identify those with exercise intolerance, a common problem in this disease process.",
+        "ID: PMC9263931, Content: Participants will have a transthoracic echocardiogram to estimate systolic, diastolic and mean pulmonary arterial pressure using methods reviewed by Parasuraman et al52 and Habash et al.53 Participants will then undergo a peak exercise stress test using a continuous ramping protocol to determine anaerobic threshold, peak oxygen and uptake (VO2peak).54 Participants will begin with the cycle unloaded for the first 2 min. The resistance will continuously increase until volitional fatigue is reached. 12-lead ECG monitoring will be used to monitor heart rate. BP cuffs will be worn during the test to allow measurement of BP immediately after cessation of exercise. Data collected from the test will include measures of peak oxygen consumption, heart rate, workload, respiratory exchange ratio and oxygen pulse (a surrogate measure of stroke volume). Immediately after the peak test, a post-transthoracic echocardiography will be performed to determine peak exercise pulmonary pressures."
+    ],
+    "response": {
+        "content": "The answer is <final_result></final_result> vena cava. Explanation: The vena cava is the correct answer because it is a large vein that carries deoxygenated blood from the body back to the heart. During an exercise stress test, the body's demand for oxygen increases, leading to a decrease in oxygen content in the blood. The vena cava, being a part of the venous system, would contain the lowest oxygen content at both time points as it collects blood from various parts of the body, including areas with lower oxygen saturation such as the legs and lungs. In contrast, arteries carry oxygenated blood away from the heart to the tissues, and capillaries, being tiny and numerous, would likely show the greatest change in oxygen content due to the exchange with surrounding tissues during exercise. Therefore, the vena cava is the only option that would contain the lowest oxygen content at both before and after the stress test, reflecting the overall decrease in oxygen saturation throughout the body during increased activity.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

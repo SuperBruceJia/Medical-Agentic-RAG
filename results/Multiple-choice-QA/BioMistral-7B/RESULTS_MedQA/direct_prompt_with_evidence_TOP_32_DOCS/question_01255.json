@@ -1,0 +1,17 @@
+{
+    "background": "A 50-year-old woman with Systemic Lupus Erythematosus (SLE) presents to your clinic with complaints of left eye pain and reduced vision. She notes that she was in her usual state of health until 3 days prior to presentation when she noticed some mild tenderness around her left eye, unrelieved by any pain relievers. This morning when she woke up she was unable to see out of her left eye and made an appointment to come see you. Other than SLE, her medical history is unremarkable. She has had no additional symptoms other than pain and vision loss. Her vital signs are all within normal limits. On exam, she has no vision in her left eye, but 20/30 visual acuity in her right eye. When you shine a light in her left eye there is no response. What response would you expect when you shine a light in her right eye?",
+    "option": "\nA. Bilateral miosis \nB. Miosis of the right eye only \nC. Miosis of the left eye only \nD. Mydriasis of the left eye\n",
+    "ground_truth": "A",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcpc1810395, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result> Bilateral miosis",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

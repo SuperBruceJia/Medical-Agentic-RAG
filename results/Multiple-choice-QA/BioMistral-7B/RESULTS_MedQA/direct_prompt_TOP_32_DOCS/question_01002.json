@@ -1,0 +1,17 @@
+{
+    "background": "A previously healthy 28-year-old man comes to the emergency department because of dizziness and palpitations for 2 days. Prior to the onset of the symptoms, he attended a bachelor party where he lost several drinking games. An ECG is shown. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Paroxysmal atrial fibrillation \nB. Brugada syndrome \nC. Ventricular tachycardia \nD. Sick sinus syndrome\n",
+    "ground_truth": "A",
+    "prediction": "B",
+    "document": [
+        "ID: PMC3268376, Content: The patient\u2019s pulse of 140 beats per minute is consistent with sinus tachycardia. The occurrence of palpitations in a relatively young woman without structural heart disease or atherosclerotic risk factors suggests noncardiac causes. Noncardiac causes of palpitations include metabolic derangements, use of medications or substances that may increase the heart rate (e.g., cocaine, adrenergic drugs, caffeine, or alcohol), and psychiatric disorders. Associated weight loss without anorexia suggests a hypermetabolic state (thyrotoxicosis, uncontrolled diabetes mellitus, or pheochromocytoma), rather than cancer or a chronic infection."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result> Brugada syndrome",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

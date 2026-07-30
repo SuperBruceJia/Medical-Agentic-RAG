@@ -1,0 +1,19 @@
+{
+    "background": "A 29-year-old patient comes to your office with a diagnosis of severe bone marrow aplasia. What is the treatment of choice?",
+    "option": "\nA. Periodic transfusions and antibiotics \nB. Androgens and platelet transfusions \nC. Allogeneic bone marrow transplantation if HLA identical sibling \nD. Autologous bone marrow transplantation to avoid rejection \nE. Cyclosporin A and antithymocyte globulin\n",
+    "ground_truth": "C",
+    "prediction": "{'content': 'The treatment of choice for a 29-year-old patient with severe bone marrow aplasia is hematopoietic stem cell transplantation (HSCT).', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: PMC3422737, Content: National Heart, Lung, and Blood Institute : NHLBIZ99 HL999999 || HL Severe aplastic anemia is an acquired bone marrow disease characterized by tri-lineage marrow hypoplasia and a paucity of hematopoietic stem and progenitor cells due to an autoimmune attack on the bone marrow.1 The standard treatment for aplastic anemia is immunosuppressive therapy with horse antithymocyte globulin (ATG) and cyclosporine, and hematologic responses are observed in about two thirds of patients.2 Patients with disease that is refractory to immunosuppression and those who have a relapse after treatment may undergo allogeneic hematopoietic stem-cell transplantation (HSCT).",
+        "ID: pubmed23n0692, Content: Acquired aplastic anemia is a potentially fatal bone marrow failure disorder that is characterized by pancytopenia and a hypocellular bone marrow. Hematopoietic stem-cell transplantation or bone marrow transplantation (BMT) is the treatment of choice for young patients who have a matched sibling donor. Immunosuppression with either anti-thymocyte globulin and cyclosporine or high-dose cyclophosphamide is an effective therapy for patients who are not suitable BMT candidates owing to age or lack of a suitable donor. Results of BMT from unrelated and mismatched donors are improving, but presently this treatment option is best reserved for those patients who do not respond, relapse or develop secondary clonal disorders following immunosuppressive therapy. Efforts are currently underway to both improve immunosuppressive regimens and to expand the application of BMT.",
+        "ID: pubmed23n0712, Content: A 24-year-old man from Ecuador presents to your clinic with dyspnea on exertion, bruising, and petechiae. He is noted to be pancytopenic with ANC 430, hemoglobin 7.4 g/dL (reticulocyte count 0.9%), and platelets 18 000. His BM biopsy is hypocellular for age. Ultimately, he is diagnosed with severe aplastic anemia. He is the only child of 2 South American parents without any matches in the unrelated donor registry, including cord blood. He is red cell- and platelet transfusion-dependent. He has been recommended therapy with antithymocyte globulin and cyclosporine but declined it. He seeks recommendations about new alternatives to this regimen to improve his chance of response."
+    ],
+    "response": {
+        "content": "The treatment of choice for a 29-year-old patient with severe bone marrow aplasia is hematopoietic stem cell transplantation (HSCT).",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

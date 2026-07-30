@@ -1,0 +1,12 @@
+{
+    "background": "A 25-year-old female patient with a history of skin rash after sun exposure and occasional polyarthritis in the joints of the hands, controlled with non-steroidal anti-inflammatory drugs, presents with general malaise, progressive feeling of generalized weakness and pallor for the last 15 days. Laboratory tests showed hemoglobin 7 g/dL, MCV 108 mm/h, 150,000 platelets/mm3, 3000 leukocytes/mm3, elevated LDH, undetectable haptoglobin. In the case of choosing a single diagnostic test indicate which of the following determinations should be performed first:",
+    "option": "\nA. Direct Coombs test \nB. Antinuclear antibodies (ANA) \nC. Vitamin B12 \nD. Ferritin \nE. Folic acid\n",
+    "ground_truth": "A",
+    "prediction": "Coombs test",
+    "document": [
+        "ID: NEJMcpc2309498, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: wiki20220301en250, Content: Photosensitivity (exposure to ultraviolet light causes rash, or other symptoms of SLE flareups); sensitivity = 43%; specificity = 96%. Blood—hematologic disorder—hemolytic anemia (low red blood cell count), leukopenia (white blood cell count<4000/µl), lymphopenia (<1500/µl), or low platelet count (<100000/µl) in the absence of offending drug; sensitivity = 59%; specificity = 89%. Hypocomplementemia is also seen, due to either consumption of C3 and C4 by immune complex-induced inflammation or to congenitally complement deficiency, which may predispose to SLE. Renal disorder: More than 0.5 g per day protein in urine or cellular casts seen in urine under a microscope; sensitivity = 51%; specificity = 94%. Antinuclear antibody test positive; sensitivity = 99%; specificity = 49%.",
+        "ID: NEJMcpc2201249, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': \"<final_result>Coombs test</final_result> The Coombs test should be performed first to determine if the patient's anemia and other symptoms are due to an autoimmune process, such as autoimmune hemolytic anemia. This test will help differentiate between different causes of anemia and guide further diagnostic and therapeutic interventions.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

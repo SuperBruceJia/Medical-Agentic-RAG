@@ -1,0 +1,51 @@
+{
+    "background": "A 72-year-old woman is brought to the physician by her daughter because of a 6-month history of worsening short-term memory deficits and social withdrawal. Treatment with galantamine is initiated. Two weeks later, the patient develops vomiting, mild crampy abdominal pain, and watery, nonbloody diarrhea. Which of the following is the most appropriate pharmacotherapy?",
+    "option": "\nA. Bethanechol \nB. Metoclopramide \nC. Atropine \nD. Oxybutynin\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: NCT00077727, Content: Adverse events that might be related to the medications are also monitored using the Simpson-Angus Extrapyramidal Side Effects Scale (SAS), the Barnes Akathisia Rating Scale (BARS), and the Abnormal Involuntary Movement Scale (AIMS). Extended-release galantamine hydrobromide or matching placebo capsules for once-daily dosing. Patients take 8 milligrams (mg) per day during Week 1, 16 mg per day during Week 2, and 16 mg or 24 mg per day (depending on randomization) during Weeks 3 to 8. Treatment groups are placebo capsule, 16 mg capsule, 24 mg capsule. Conditions module details: Conditions includes Schizophrenia. Keywords includes Schizophrenia, cognitive impairment, galantamine, acetylcholinesterase inhibitors, antipsychotic drugs, BACS. Design module details: Study type is INTERVENTIONAL. Phases includes PHASE3.",
+        "ID: NCT00077727, Content: Exclusion Criteria: * Previously enrolled in a galantamine hydrobromide study * Any clinically significant uncontrolled medical illness (such as peptic ulcer disease * urinary tract obstruction * or neurologic, cardiac, hepatic, renal, metabolic, or endocrine disturbances) * History of severe asthma * Any history of epilepsy or convulsions, except for febrile convulsions during childhood * History of cancer within the past year, except for treated basal cell carcinoma, or any history of prolactin-dependent breast cancer. Healthy volunteers is False. Sex is ALL. Minimum age is 18 Years. Maximum age is 55 Years. Std ages includes ADULT.",
+        "ID: StatPearls, Content: Physical exam findings include hyperthermia, hyperreflexia, and myoclonus. Treatment includes stopping the offending drug, cooling methods, and administering cyproheptadine, a 5HT-2 receptor antagonist. develops from using neuroleptics (dopamine antagonists), with signs and symptoms typically occurring within the first few weeks of treatment. Physical exam findings include hyperthermia, lead pipe rigidity, and hyporeflexia. Treatment includes stopping the offending drug, cooling methods, and administering a D2 agonist (bromocriptine). is caused by ingesting medications with anticholinergic properties, including antihistamines, antidepressants, Parkinson drugs, mydriatics, antispasmodics, and antipsychotics. Physical exam findings include hyperthermia, flushing, anhidrosis, dry mucous membranes, mydriasis, urinary retention, and altered mental status.",
+        "ID: NEJMcpc2300907, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC2981606, Content: At his initial visit, blood pressure was approximately 135/60 mmHg, and heart rate was in the 50s. He scored 13 of 29 points on a Folstein Mini Mental Status Exam (MMSE) performed shortly before the visit, consistent with Dr S’s clinical impression of moderately severe cognitive impairment. His medications were glyburide 2.5 mg orally daily, memantine 10 mg orally twice daily, metoprolol 25 mg orally twice daily, digoxin 0.125 mg orally daily, warfarin (varying dose) daily, multivitamin, iron, etodolac 200 mg 2 tablets orally in the AM, gabapentin 300 mg orally twice daily, docusate sodium 100 mg orally daily, essential fatty acids orally 3 times daily, acetaminophen 650 mg orally every 6 hours as needed, and lactulose as needed, for a total of 13 medications at 16 scheduled doses per day.",
+        "ID: NCT00035204, Content: Healthy volunteers is False. Sex is ALL. Minimum age is 60 Years. Std ages includes ADULT, OLDER_ADULT. Contacts locations module details: Overall officials includes Name is Johnson & Johnson Pharmaceutical Research and Development, L.L.C. Clinical Trial. Affiliation is Johnson & Johnson Pharmaceutical Research & Development, L.L.C. Role is STUDY_DIRECTOR. References module details: References includes Pmid is 33189083. Type is DERIVED. Citation is McCleery J, Sharpley AL.",
+        "ID: PMC4120864, Content: She has a history of diabetes, hypertension, congestive heart failure, reflux esophagitis, and depression. She is taking metformin, enalapril, digoxin, atenolol, ranitidine, paroxetine, and lorazepam. On examination, she has a low-grade fever, poor skin turgor, dry mucous membranes, and audible wheezing and rhonchi at both lung bases. She is sleepy, withdrawn, and not cooperative with the examination. Her physician is concerned about pneumonia and increased depression. Her cognitive status is not assessed.",
+        "ID: NCT00253201, Content: Healthy volunteers is False. Sex is ALL. Minimum age is 18 Years. Std ages includes ADULT, OLDER_ADULT. Contacts locations module details: Overall officials includes Name is Johnson & Johnson Pharmaceutical Research & Development, L.L. C. Clinical Trial. Affiliation is Johnson & Johnson Pharmaceutical Research & Development, L.L.C. Role is STUDY_DIRECTOR. References module details: References includes Pmid is 10881250. Type is RESULT."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 72-year-old woman is brought to the physician by her daughter because of a 6-month history of worsening short-term memory deficits and social withdrawal. Treatment with galantamine is initiated. Two weeks later, the patient develops vomiting, mild crampy abdominal pain, and watery, nonbloody diarrhea. Which of the following is the most appropriate pharmacotherapy?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Bethanechol \nB. Metoclopramide \nC. Atropine \nD. Oxybutynin\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-0a9fe105a4eb44e8b5007ab8a0b369d2",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Bethanechol: This drug is a cholinergic agonist used to treat conditions like urinary retention and gastroesophageal reflux disease. It would likely exacerbate the patient's symptoms of vomiting, abdominal pain, and diarrhea, which are likely due to increased cholinergic activity from galantamine. B. Metoclopramide: This is a prokinetic agent used to treat gastrointestinal motility disorders. It could potentially worsen the patient's symptoms by increasing gastrointestinal motility. C. Atropine: This is an anticholinergic agent that can counteract the side effects of increased cholinergic activity, such as those seen with galantamine. It is a reasonable choice to manage the patient's symptoms. D. Oxybutynin: This is an anticholinergic agent primarily used to treat overactive bladder. While it could help with the diarrhea, it is not the first-line choice for managing the constellation of symptoms the patient is experiencing.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the comparison, the most appropriate pharmacotherapy for the patient is:\n\n<final_result>C. Atropine</final_result>\n\nAtropine is an anticholinergic agent that can counteract the side effects of increased cholinergic activity, such as those seen with galantamine. It is a reasonable choice to manage the patient's symptoms of vomiting, mild crampy abdominal pain, and watery, nonbloody diarrhea.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

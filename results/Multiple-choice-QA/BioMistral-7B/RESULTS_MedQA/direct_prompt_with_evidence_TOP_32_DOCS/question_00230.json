@@ -1,0 +1,17 @@
+{
+    "background": "An 11-year-old child complains of pain in the leg while playing. Blood pressure in the upper limb is 140/90 mm Hg and lower limbs are 110/70 mm Hg. There is a brachiofemoral delay in the pulse. Auscultation shows a loud S1, loud S2, and S4. There is a presence of an ejection systolic murmur in the interscapular area. Chest X-ray reveals the notching of the ribs. What is the most likely diagnosis in this patient?",
+    "option": "\nA. Pulmonic stenosis \nB. Coarctation of the aorta \nC. Aortic stenosis \nD. Transposition of great vessels\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: StatPearls, Content: It is best auscultated in the left infraclavicular area and associated with congenital rubella or prematurity. These spells mean that cyanosis may develop when a child is agitated. Upon physical exam, the patient will have a blue tint to their lips and around their mouth, their skin will be damp or warm, and breathing will be rapid. A child with pre-ductal coarctation of the aorta may present with differential cyanosis. There will only be lower extremity cyanosis because deoxygenated blood is not entering the branches of the aorta that go to the upper extremities. In post-ductal coarctation of the aorta, a child will not present with cyanosis because a PDA is not present."
+    ],
+    "response": {
+        "content": " <final_result>B. Coarctation of the aorta</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

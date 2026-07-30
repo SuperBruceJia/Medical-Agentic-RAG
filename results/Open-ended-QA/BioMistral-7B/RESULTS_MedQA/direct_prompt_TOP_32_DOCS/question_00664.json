@@ -1,0 +1,17 @@
+{
+    "background": "A 9-year-old boy is brought in by his mother because of bruising on his torso and limbs. The patient\u2019s mother denies any other symptoms and says he is otherwise healthy. Physical examination shows multiple petechiae and bruising on the torso and extremities bilaterally. The remainder of the physical exam is unremarkable. A complete blood count is normal. His coagulation profile reveals:\nProthrombin time (PT) 12 sec\nActivated partial thromboplastin time (aPTT) 60 sec\nWhich of the following is the most likely diagnosis in this patient?",
+    "option": "\nA. Acute lymphoblastic leukemia \nB. Immune thrombocytopenic purpura \nC. Von Willebrand disease \nD. Hemophilia A\n",
+    "ground_truth": "C",
+    "prediction": "The most likely diagnosis is von Willebrand disease (VWD).",
+    "document": [
+        "ID: GeneReviews, Content: Individuals with a mild bleeding disorder usually have no outward signs except during an acute bleeding episode. Of note, petechial hemorrhages indicate severe thrombocytopenia and are not a feature of hemophilia B. (OMIM ) is associated with deficiency of prothrombin, factors VII, IX, and X, and proteins C and S. It is very rare, usually presenting in childhood with severe bleeding. Coagulation laboratory analysis shows a markedly prolonged prothrombin time (PT) and activated partial thromboplastin time (aPTT). The prolonged PT, multiple coagulation factor deficiencies, and autosomal recessive inheritance would differentiate this from hemophilia B. Pathogenic variants in and are causative. Common acquired deficiencies of vitamin K-dependent factors occur in individuals receiving or those with . Vitamin K deficiency usually presents in the setting of other illnesses, although it may be solely nutritional."
+    ],
+    "response": {
+        "content": " <final_result>The most likely diagnosis is von Willebrand disease (VWD).</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 1-month-old girl is brought to the pediatrician by her parents. They are concerned that she becomes lethargic and irritated between meals. They found that feeding her often with small servings helps. She was born at 39 weeks via spontaneous vaginal delivery and is meeting all developmental milestones. Her mother has one brother that occasionally requires blood transfusions. Today, her blood pressure is 55/33 mm Hg, his heart rate is 120/min, respiratory rate is 40/min, and temperature of 37.0°C (98.6°F). On physical exam, the infant is irritated. She is slightly jaundiced. Her heart has a regular rate and rhythm and her lungs are clear to auscultation bilaterally. Her blood work shows normocytic anemia with elevated reticulocyte count and decreased haptoglobin. Sickle cell anemia and other hemoglobinopathies are also ruled out. A Coombs test is negative. Red blood cell osmotic fragility gap is normal. The physician determined that these findings are related to an enzyme deficiency. Which of the following allosterically inhibits this enzyme?",
+    "option": "\nA. Alanine \nB. Adenosine monophosphate \nC. Fructose 1,6-bisphosphate \nD. Fructose 2,6-bisphosphate\n",
+    "ground_truth": "A",
+    "prediction": "Glucose-6-phosphate (G6P) ",
+    "document": [
+        "ID: NEJMcpc2309725, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201243, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904048, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Glucose-6-phosphate (G6P) </final_result>\n\nThe clinical presentation of the infant, along with the laboratory findings of normocytic anemia, elevated reticulocyte count, decreased haptoglobin, and the absence of hemoglobinopathy, points towards a diagnosis of hereditary nonspherocytic hemolytic anemia (HNHS), specifically due to glucose-6-phosphate dehydrogenase (G6PD) deficiency. This is supported by the fact that the Coombs test is negative, ruling out autoimmune hemolytic anemia, and the osmotic fragility test is normal, ruling out hereditary spherocytosis.\n\nG6PD is an enzyme in the pentose phosphate pathway that is responsible for protecting red blood cells from oxidative damage by producing NADPH. G6PD deficiency is an X-linked recessive disorder that is more common in males, but females can be affected if they have mutations in both of their X chromosomes or if they have a mother who is a carrier.\n\nThe enzyme G6PD is allosterically inhibited by several substances, including glucose-6-phosphate, which can accumulate in red blood cells under certain stress conditions such as infection or fasting. This inhibition can lead to a decrease in the protective NADPH levels, making red blood cells more susceptible to oxidative damage and leading to hemolysis.\n\nIn the context of this question, glucose-6-phosphate is the correct answer because it is the substrate for the G6PD enzyme, and its accumulation can lead to the inhibition of the enzyme, exacerbating the hemolytic process in individuals with G6PD deficiency. Other allosteric inhibitors of G6PD include certain drugs (e.g., antimalarials, sulfonamides, and some antibiotics) and toxins that can cause oxidative stress to red blood cells.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

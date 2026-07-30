@@ -1,0 +1,17 @@
+{
+    "background": "A 25-year-old male is hospitalized for acute agitation, photophobia, and dysphagia. His parents report that he has been experiencing flu-like symptoms for one week prior to hospital admission. Five weeks ago, the patient was in Mexico, where he went on several spelunking expeditions with friends. The patient ultimately becomes comatose and dies. Autopsy of brain tissue suggests a viral infection. The likely causal virus spreads to the central nervous system (CNS) in the following manner:",
+    "option": "\nA. Hematogenous dissemination to the meninges \nB. Retrograde migration up peripheral nerve axons \nC. Reactivation of virus previously latent in dorsal root ganglia \nD. Infection of oligodendrocytes and astrocytes\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: StatPearls, Content: Meningitis is an inflammatory pathology of the meninges surrounding the brain. Viruses can reach the meninges in a variety of ways, including spread via the bloodstream, retrograde spread from nerve endings, and reactivation from a dormant state within the nervous system. As a virus reaches the central nervous system (CNS) and spreads through the subarachnoid space, it causes an inflammatory response resulting in meningitis. Encephalitis occurs when there is inflammation of the brain parenchyma and is associated with a worse prognosis. The mumps virus is highly neurotropic and can directly infect the epithelium of the choroid plexus. Enteroviruses replicate outside the CNS and reach the CNS via hematogenous spread. The clinical findings of viral meningitis can vary by age and immune status. Viral meningitis typically presents with acute onset of fever, headache, photophobia, neck stiffness, and nausea/vomiting."
+    ],
+    "response": {
+        "content": " <final_result>B. Retrograde migration up peripheral nerve axons</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

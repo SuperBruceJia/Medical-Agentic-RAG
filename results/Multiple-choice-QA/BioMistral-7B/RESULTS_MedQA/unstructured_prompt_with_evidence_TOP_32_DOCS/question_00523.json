@@ -1,0 +1,17 @@
+{
+    "background": "A 28-year-old Caucasian woman presents to your office with recurrent abdominal cramping on her left side for 6 months. She additionally reports bloody diarrhea and tenesmus. You suspect ulcerative colitis. Which of the following findings would most strongly confirm your diagnosis?",
+    "option": "\nA. Involvement of terminal ileum \nB. Noncaseating granulomas \nC. Transmural inflammation \nD. Continuous mucosal damage\n",
+    "ground_truth": "D",
+    "prediction": "B",
+    "document": [
+        "ID: PMC6487890, Content: Up to 10% of patients with proctitis or left-sided colitis can suffer from paradoxical constipation. Physical examination might reveal signs of anaemia, abdominal tenderness, and blood on rectal exam. Abdominal distention and tympany on percussion might indicate colonic dilatation, requiring prompt radiological assessment. Patients with ulcerative colitis might have anal fissures or skin tags due to irritation from diarrhoea, but the presence of anal or perianal fistulas should raise suspicion for Crohn\u2019s disease. Clostridium diffi cile is an important precipitant of flares and is associated with an increased risk of surgery and mortality, and should be ruled out at diagnosis and flare-ups.72,73 The panel lists the differential diagnoses."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result>Noncaseating granulomas are a characteristic feature of ulcerative colitis, whereas transmural inflammation is a characteristic feature of Crohn's disease. Continuous mucosal damage is not a characteristic feature of ulcerative colitis, and involvement of the terminal ileum is not a characteristic feature of ulcerative colitis. Therefore, the best answer is B.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

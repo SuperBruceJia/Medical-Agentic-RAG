@@ -1,0 +1,17 @@
+{
+    "background": "A 3-year-old boy presents to the emergency department with a \u2018cough-like-a-seal bark\u2019 and a high-pitched inspiratory noise that is audible without a stethoscope. His mother reports that his cough has worsened over the last few hours. The patient's blood pressure is 118/78 mm Hg, pulse is 90/min, respiratory rate is 35/min, and temperature is 38.3\u00b0C (101.1\u00b0F). On physical examination, the boy is sitting and leaning forward in apparent respiratory distress with suprasternal and intercostal retractions. Auscultation reveals inspiratory stridor without wheezing. He has a frequent barking cough and a hoarse voice when he speaks. What is a chest X-ray likely to show?",
+    "option": "\nA. Increased interstitial markings \nB. Lobar consolidation in the lingual \nC. Thumbprint sign on the lateral image \nD. Steeple sign\n",
+    "ground_truth": "D",
+    "prediction": "The most likely diagnosis is laryngomalacia. A chest X-ray is unlikely to be helpful in making this diagnosis.",
+    "document": [
+        "ID: StatPearls, Content: One to three days of rhinorrhea, nasal congestion, and fever usually precedes croup. Typical symptoms of croup include a barky or a seal-like cough, hoarse voice, and high pitched inspiratory stridor that parents may incorrectly describe as \u201cwheezing.\u201d Several scoring systems can evaluate the severity of respiratory distress. The Westley score assesses the following: Evaluation of the patient must include ruling out other causes of stridor (discussed in the differential diagnosis section) and prompt recognition of the rapid progression or worsening of airway obstruction. Radiographs are not necessary to diagnose croup but can be obtained if the diagnosis is unclear. The \u201csteeple sign,\u201d due to subglottic narrowing, can be seen on plain films of the chest in patients with croup."
+    ],
+    "response": {
+        "content": " <final_result>The most likely diagnosis is laryngomalacia. A chest X-ray is unlikely to be helpful in making this diagnosis.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

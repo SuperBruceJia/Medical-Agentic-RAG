@@ -1,0 +1,19 @@
+{
+    "background": "While in the ICU, a 62-year-old male undergoes placement of a Swan-Ganz catheter to evaluate his right heart pressures. All pressures are found to be within normal limits, and the cardiology fellow records a pulmonary wedge pressure of 10 mmHg. Which of the following are normal values for the pressures that will be obtained from this patient's right ventricle?",
+    "option": "\nA. 25/10 mmHg \nB. 25/5 mmHg \nC. 10/0 mmHg \nD. 100/70 mmHg\n",
+    "ground_truth": "B",
+    "prediction": "12-15 mmHg",
+    "document": [
+        "ID: wiki20220301en042, Content: Pulmonary artery catheterization (PAC), or right heart catheterization, is the insertion of a catheter into a pulmonary artery. Its purpose is diagnostic; it is used to detect heart failure or sepsis, monitor therapy, and evaluate the effects of drugs. The pulmonary artery catheter allows direct, simultaneous measurement of pressures in the right atrium, right ventricle, pulmonary artery, and the filling pressure (\"wedge\" pressure) of the left atrium. The pulmonary artery catheter is frequently referred to as a Swan-Ganz catheter, in honor of its inventors Jeremy Swan and William Ganz, from Cedars-Sinai Medical Center.",
+        "ID: NEJMcps2306031, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: wiki20220301en037, Content: Right heart catheterization Right heart catheterization (RHC) allows the physician to determine the pressures within the heart (intracardiac pressures). The heart is most often accessed via the internal jugular or femoral vein; arteries are not used. Values are commonly obtained for the right atrium, right ventricle, pulmonary artery, and pulmonary capillary \"wedge\" pressures. Right heart catheterizations also allow the physician to estimate the cardiac output, the amount of blood that flows from the heart each minute, and the cardiac index, a hemodynamic parameter that relates the cardiac output to a patient's body size. Determination of cardiac output can be done by releasing a small amount of saline solution (either chilled or at room temperature) in one area of the heart and measuring the change in blood temperature over time in another area of the heart."
+    ],
+    "response": {
+        "content": "<final_result>12-15 mmHg</final_result>\n\nNormal right ventricular systolic pressure is approximately 15-30 mmHg. The right ventricular end-diastolic pressure (RVEDP) is typically 0-8 mmHg. A pulmonary wedge pressure (PWP) of 10 mmHg is within the normal range, as the normal range for PWP is 6-12 mmHg. The PWP is used as an estimate of the left atrial pressure and is a component of the pulmonary capillary wedge pressure (PCWP), which is measured by the Swan-Ganz catheter. The right atrial pressure (RAP) is also within the normal range if it is 0-8 mmHg. The normal range for right ventricular systolic pressure includes the pressure measured in the pulmonary artery just after the right ventricle contracts, which is typically measured by the Swan-Ganz catheter during right heart catheterization.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

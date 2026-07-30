@@ -1,0 +1,17 @@
+{
+    "background": "A 76-year-old man is brought to his physician's office by his wife due to progressively worsening hearing loss. The patient reports that he noticed a decrease in his hearing approximately 10 years ago. His wife says that he watches television at an elevated volume and appears to have trouble understanding what is being said to him, especially when there is background noise. He states that he also experiences constant ear ringing and episodes of unsteadiness. On physical examination, the outer ears are normal and otoscopic findings are unremarkable. The patient is unable to repeat the sentence said to him on whisper testing. When a vibrating tuning fork is placed in the middle of the patient's forehead, it is heard equally on both ears. When the vibrating tuning fork is placed by the ear and then on the mastoid process, air conduction is greater than bone conduction. Which of the following structures is most likely impaired in this patient?",
+    "option": "\nA. Tympanic membrane \nB. Malleus \nC. Incus \nD. Cochlea\n",
+    "ground_truth": "D",
+    "prediction": "The most likely structure impaired in this patient is the inner ear. The patient's inability to repeat the sentence said to him on whisper testing and bone conduction being greater than air conduction indicate that there is an impairment in the inner ear. The patient's history of tinnitus also suggests that there is an impairment in the inner ear. The patient's outer ears and middle ears appear to be normal based on the physical examination and tuning fork testing, respectively. Therefore, the most likely structure impaired in this patient is the inner ear.",
+    "document": [
+        "ID: wiki20220301en021, Content: A complete hearing evaluation involves several other tests as well. In order to determine what kind of hearing loss is present, a bone conduction hearing test is administered. In this test, a vibrating tuning fork is placed behind the ear, on the mastoid process. When the patient can no longer feel/hear the vibration, the tuning fork is held in front of the ear; the patient should once more be able to hear a ringing sound. If they cannot, there is conductive hearing loss in that ear. Additionally, the tuning fork is placed on the forehead. The patient is then asked if the sound is localised in the centre of the head or whether it is louder in either ear. If there is conductive hearing loss, it is likely to be louder in the affected ear; if there is sensorineural hearing loss, it will be quieter in the affected ear."
+    ],
+    "response": {
+        "content": " <final_result>The most likely structure impaired in this patient is the inner ear. The patient's inability to repeat the sentence said to him on whisper testing and bone conduction being greater than air conduction indicate that there is an impairment in the inner ear. The patient's history of tinnitus also suggests that there is an impairment in the inner ear. The patient's outer ears and middle ears appear to be normal based on the physical examination and tuning fork testing, respectively. Therefore, the most likely structure impaired in this patient is the inner ear.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

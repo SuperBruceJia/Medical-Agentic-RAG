@@ -1,0 +1,19 @@
+{
+    "background": "A 55-year-old caucasian male is transferred to a tertiary care hospital from a small county hospital where he presented with jaundice and severe abdominal pain that radiates to the back. While in the county hospital, he did not develop fever, and his vital signs were stable for the 48 hours he spent at there. Initial laboratory tests are given below:\nTotal bilirubin 7 mg/dL\nDirect bilirubin 6.4 mg/dL\nAST 100\nALT 40\nAlkaline phosphatase 480 IU/L\nGlucose 160 mg/dL\nThe patient’s medical history is relevant for hypertension and diabetes mellitus. He admits to smoking cigarettes since his early teenage years. Moderate icterus is evident during physical examination, the abdomen is distended and dull to percussion, and there is periumbilical tenderness. Which of the following markers would you expect to be elevated in this patient?",
+    "option": "\nA. CA 125 \nB. Desmin \nC. CA 27-29 \nD. CA 19-9\n",
+    "ground_truth": "D",
+    "prediction": "CA 19-9",
+    "document": [
+        "ID: NEJMcpc2412516, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900592, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100278, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>CA 19-9</final_result>\n\nThe patient's presentation with jaundice, severe abdominal pain radiating to the back, and laboratory findings of elevated total and direct bilirubin, AST, alkaline phosphatase, and glucose, along with the physical examination findings of moderate icterus, distended and dull abdomen, and periumbilical tenderness, are suggestive of a biliary tract disease, possibly pancreatic cancer with biliary obstruction given the radiation of pain to the back and the absence of fever.\n\nCA 19-9 is a tumor marker that is often elevated in patients with pancreatic cancer and can also be elevated in other gastrointestinal cancers, as well as in benign conditions such as cholangitis and cirrhosis. Given the patient's age, smoking history, and the pattern of pain, pancreatic cancer is a significant concern, and CA 19-9 would be an appropriate marker to check for this condition.\n\nThe patient's diabetes and hypertension are less likely to be directly related to the current presentation, although diabetes can be associated with an increased risk of pancreatic cancer. The smoking history is a risk factor for pancreatic cancer as well.\n\nFurther diagnostic workup, including imaging studies such as abdominal ultrasound, CT scan, or MRI, and possibly an endoscopic ultrasound (EUS), would be indicated to evaluate the cause of the biliary obstruction and abdominal pain. If a mass is identified, a biopsy may be necessary to confirm the diagnosis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

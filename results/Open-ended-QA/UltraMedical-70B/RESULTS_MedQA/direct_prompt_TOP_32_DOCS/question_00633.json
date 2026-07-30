@@ -1,0 +1,24 @@
+{
+    "background": "A 25-year-old man presents with painless swelling of the neck for the past week. He reports no recent fevers, night sweats, or weight loss. His past medical history is significant for human immunodeficiency virus (HIV) infection, which was diagnosed last year. He also experienced a head trauma 5 years ago, which has been complicated by residual seizures. His only medication is daily phenytoin, which was restarted after he had a seizure 3 months ago. His temperature is 36.8℃ (98.2℉). On physical examination, multiple non-tender lymph nodes, averaging 2 cm in diameter, are found to be palpable in the anterior and posterior triangles of the neck bilaterally. No other lymphadenopathy is noted. The remainder of the physical exam is unremarkable. Laboratory studies show the following:\nHemoglobin 14 g/dL\nLeukocyte count 8000/mm3 with a normal differential\nPlatelet count 250,000/mm3\nErythrocyte sedimentation rate 40 mm/h\nAn excisional biopsy of one of the cervical lymph nodes is performed. The histopathologic analysis is shown in the image. Which of the following is the most likely diagnosis in this patient?",
+    "option": "\nA. Acute lymphoid leukemia (ALL) \nB. Classical Hodgkin’s lymphoma (HL) \nC. HIV lymphadenopathy \nD. Phenytoin-induced adenopathy\n",
+    "ground_truth": "B",
+    "prediction": "\\nToxoplasma lymphadenitis\\n",
+    "document": [
+        "ID: NEJMcpc1810390, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2004979, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1508550, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1706099, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1915728, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1816408, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1701762, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1706099, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>\nToxoplasma lymphadenitis\n</final_result>\n\nExplanation:\nThe patient's presentation of painless cervical lymphadenopathy, along with his history of HIV infection, suggests the possibility of an opportunistic infection. The absence of systemic symptoms such as fever, night sweats, or weight loss makes malignancies like lymphoma less likely, although they cannot be completely ruled out without further investigation.\n\nThe histopathologic analysis of the lymph node biopsy would be critical in making the diagnosis. While the image is not provided in this scenario, the differential diagnosis for lymphadenopathy in an HIV-positive patient includes infections like toxoplasmosis, tuberculosis, and fungal infections, as well as malignancies like non-Hodgkin lymphoma.\n\nToxoplasma lymphadenitis is a common cause of lymphadenopathy in immunocompromised patients, including those with HIV. It typically presents with painless lymph node enlargement. The diagnosis is often made by histopathologic examination of the lymph node, which may show characteristic features such as reactive follicular hyperplasia, monocytoid B-cell hyperplasia, and scattered clusters of epithelioid histiocytes. Serologic tests for Toxoplasma gondii can also support the diagnosis.\n\nGiven the patient's HIV status and the clinical presentation, Toxoplasma lymphadenitis is a likely diagnosis, but the definitive diagnosis would depend on the specific histopathologic findings in the biopsy. Other diagnoses would be considered based on the biopsy results, such as tuberculosis if caseating granulomas are seen, or lymphoma if malignant lymphocytes are identified.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

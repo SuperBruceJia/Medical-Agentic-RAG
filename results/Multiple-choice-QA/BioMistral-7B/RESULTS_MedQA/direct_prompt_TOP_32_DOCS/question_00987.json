@@ -1,0 +1,17 @@
+{
+    "background": "An 11-month-old boy is brought to the emergency department by his mother after she observed jerking movements of his arms and legs for about 30 seconds earlier that morning. He has not had fever, cough, or a runny nose. He has been healthy, except for occasional eczema. He was delivered at home in Romania. His mother had no prenatal care. She reports that he has required more time to reach developmental milestones compared to his older brother. The patient's immunization records are not available. He takes no medications. He appears pale with blue eyes and has a musty odor. He has poor eye contact. Which of the following would have most likely prevented the patient's symptoms?",
+    "option": "\nA. Levothyroxine therapy during pregnancy \nB. Dietary restriction of phenylalanine \nC. Daily allopurinol intake \nD. Avoidance of fasting states\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: PMC7871725, Content: Case 5 (VII.15) This 8-year-old boy was born at term to an uneventful pregnancy. The perinatal period was uneventful and parents reported normal psychomotor development till 3\u20134 months of age. From the age of 4 months, he started developing episodes of unexplained fever at a frequency of nearly one episode every month, which used to last for 5\u20137 days and required oral medications. These episodes persisted till 20\u201322 months of age. These episodes were associated with irritability. He also developed chill blains from an age of 4 months. Around 6 months, he developed psychomotor regression with loss of all motor skills and by the age of 8 months, his developmental age was less than 3 months. When assessed his head circumference 37 cm and his neurological evaluation was suggestive of spasticity and hyper-reflexia. There was history of chill blains in neurologically normal parents and siblings too."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result> Dietary restriction of phenylalanine.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

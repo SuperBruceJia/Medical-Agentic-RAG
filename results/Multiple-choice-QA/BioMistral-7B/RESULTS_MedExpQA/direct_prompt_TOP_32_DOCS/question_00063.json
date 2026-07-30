@@ -1,0 +1,17 @@
+{
+    "background": "A 24-year-old woman consults after noticing inguinal lymphadenopathy. The interrogation does not reveal the presence of any local discomfort or data suggestive of sexually transmitted infection. The examination revealed two lymphadenopathies, one in each groin, 1 cm in diameter, soft, mobile, non-painful. There are no skin lesions on the lower limbs, anus or perineum. Which test do you consider essential?",
+    "option": "\nA. A lues serology since it is most likely a Treponema pallidum infection \nB. A gynecological examination to rule out ovarian cancer \nC. By the clinical characteristics it seems to be normal lymph nodes and complementary explorations should not be done \nD. A Paul-Bunnell test should be performed in order to rule out infectious mononucleosis\n",
+    "ground_truth": "C",
+    "prediction": "A",
+    "document": [
+        "ID: NEJMcpc2004979, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>A.</final_result>The lymph nodes should be removed for histological analysis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 61-year-old nulliparous woman comes to the physician for a follow-up examination. Her last Pap smear 3 years ago showed atypical squamous cells of undetermined significance. HPV testing was negative at that time. On questioning, she has had fatigue and an increase in abdominal girth despite a 5-kg (11.0-lb) weight loss over the past 6 months. She has gastroesophageal reflux disease and Hashimoto's thyroiditis. Menarche was at the age of 10 years and her last menstrual period was 2 years ago. Current medications include omeprazole and levothyroxine. Abdominal examination shows shifting dullness. There is tenderness to palpation of the right lower quadrant but no guarding or rebound. Bimanual palpation shows a small uterus and a right adnexal mass. Further evaluation of this patient is most likely to show which of the following findings?",
+    "option": "\nA. Elevated serum CA-125 level \nB. Elevated serum beta-hCG level \nC. Prolonged prothrombin time \nD. Cervical dysplasia on Pap smear\n",
+    "ground_truth": "A",
+    "prediction": "The best answer is a 4-cm mass on rectal examination.",
+    "document": [
+        "ID: NEJMcpc2211422, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900593, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC3684238, Content: On physical examination, the patient appeared to be well. Her weight was 55 kg, body-mass index (the weight in kilograms divided by the square of the height in meters) 22.3, temperature 36.7°C, blood pressure 104/74 mm Hg, pulse 95 beats per minute, respiratory rate 16 breaths per minute, and oxygen saturation 100% while she was breathing ambient air. There was no adenopathy or thyromegaly, and there were no thyroid nodules. There was no galactorrhea. The results of respiratory, cardiac, and musculoskeletal examinations were normal. There was no abdominal tenderness or hepatosplenomegaly. External genital examination showed a normal-appearing clitoris and labia. Bimanual pelvic examination revealed no adnexal or uterine masses or tenderness. Speculum examination of the vaginal vault and cervix revealed no discharge or ulceration, and there was no cervical motion tenderness."
+    ],
+    "response": {
+        "content": "<final_result>The best answer is a 4-cm mass on rectal examination.</final_result> The patient's symptoms and examination findings suggest a pelvic mass, likely ovarian cancer. The history of an abnormal Pap smear and negative HPV testing raise concerns for cervical cancer, but the absence of cervical cancer findings on pelvic examination and the presence of a pelvic mass make ovarian cancer a more likely diagnosis. The rectal examination is most likely to reveal a mass in the rectouterine pouch, which is consistent with ovarian cancer.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

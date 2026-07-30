@@ -1,0 +1,17 @@
+{
+    "background": "A 68-year-old female presents to her primary care physician with a 7-month history of fatigue and low back pain. Her pain is not improved by over the counter analgesics. Laboratory analysis is notable for a calcium level of 11.5 mg/dL, creatinine level of 2.0 mg/dL, and blood urea nitrogen level of 30 mg/dL. Large eosinophilic casts are seen on renal biopsy. Which of the following findings is most likely to be seen on peripheral blood smear?",
+    "option": "\nA. Abundant reticulocytes \nB. Linear aggregations of red blood cells \nC. Schistocytes \nD. Leukocytosis with abundant mature myeloid cells\n",
+    "ground_truth": "B",
+    "prediction": "C",
+    "document": [
+        "ID: PMC11057273, Content: Body aches and back pain started insidiously over the ensuing 6 months after having allograft nephrectomy and discontinuing the immunosuppressants. There were no associated fevers, chills, night sweats, unintentional weight loss, or other systemic signs of infection. Clinical evaluation by her primary care physician included laboratory investigations of a complete blood count revealing normocytic anaemia of 9.4 g/dL, hematocrit of 31.7% and normal platelets, leucocyte count and differential, an abnormal creatinine consistent with her baseline of 8 g/dL, normal electrolytes, urine analysis revealing proteinuria and a normal sed rate of 25 mm per hour and negative blood and urine cultures. MRI of the lumbar spine revealed multiple bony lesions throughout the lumbar spine, sacrum and bilateral iliac wings suspicious of metastatic neoplasm (figure 1)."
+    ],
+    "response": {
+        "content": " <final_result>C. Schistocytes</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

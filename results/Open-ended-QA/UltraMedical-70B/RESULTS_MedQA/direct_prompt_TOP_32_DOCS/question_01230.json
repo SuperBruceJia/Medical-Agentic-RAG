@@ -1,0 +1,24 @@
+{
+    "background": "A 63-year-old man comes to the emergency department because of a 4-day history of lower abdominal pain, fever, and nausea. He has a history of constipation. His temperature is 39.1°C (102.4°C). Abdominal examination shows left lower quadrant tenderness with no guarding or rebound. Laboratory studies show a leukocyte count of 19,000/mm3. A CT scan of the abdomen shows segmental wall thickening of the descending colon with multiple diverticula and a 5.0-cm, low-attenuation pelvic lesion with air-fluid levels. CT-guided drainage of the fluid collection yields 250 mL of yellow-greenish fluid. Release of which of the following substances is most likely responsible for the formation of the drained lesion?",
+    "option": "\nA. Staphylococcal coagulase \nB. Lipoteichoic acid \nC. Interleukin-3 \nD. Lysosomal enzymes\n",
+    "ground_truth": "D",
+    "prediction": "Neutrophil elastase",
+    "document": [
+        "ID: NEJMcpc1900594, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913476, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913476, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1501306, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1810391, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMicm1713168, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027091, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1810391, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Neutrophil elastase</final_result>\n\nThe patient's presentation with lower abdominal pain, fever, nausea, and a history of constipation, along with the laboratory findings of leukocytosis and the CT scan showing segmental wall thickening of the descending colon with multiple diverticula and a pelvic abscess, is indicative of diverticulitis with abscess formation. The abscess is characterized by the presence of a low-attenuation lesion with air-fluid levels on the CT scan, which was confirmed by CT-guided drainage that yielded purulent fluid.\n\nThe formation of an abscess is typically due to the accumulation of neutrophils at the site of infection. Neutrophils are white blood cells that are part of the body's immune response to infection. When they are activated, they release various substances, including neutrophil elastase, which is a proteolytic enzyme that can degrade extracellular matrix components and contribute to tissue damage and inflammation. This process facilitates the formation of an abscess cavity as the immune system attempts to contain the infection. Neutrophil elastase, along with other enzymes and reactive oxygen species released by neutrophils, contributes to the tissue destruction and abscess formation seen in this patient's case of complicated diverticulitis.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

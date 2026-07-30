@@ -1,0 +1,17 @@
+{
+    "background": "A student studying pharmacology is a member of a team that is conducting research related to the elimination of multiple anticoagulant medications. His duty as a member of the team is to collect serum samples of the subjects every 4 hours and send them for analysis of serum drug levels. He is also supposed to collect, document and analyze the data. For one of the subjects, he notices that the subject is eliminating 0.5 mg of the drug every 4 hours. Which of the following anticoagulants did this patient most likely consume?",
+    "option": "\nA. Warfarin \nB. Enoxaparin \nC. Fondaparinux \nD. Apixaban\n",
+    "ground_truth": "A",
+    "prediction": " warfarin ",
+    "document": [
+        "ID: StatPearls, Content: Hospital pharmacists provide valuable recommendations for initial and daily doses of a new anticoagulant in patients with multiple interacting medications. Dieticians provide patients with the necessary nutritional education on appropriate vitamin K intake when management requires warfarin therapy. [Level 5] The intent of StatPearls review books and articles is to identify knowledge deficits and assist you in the learning process. Review books and articles are not intended to be a source of the knowledge base of medicine. The authors and editors do not warrant the information is complete or accurate. The reader is encouraged to verify content and questions in several references. All drug indications and dosages should be verified before administration. The authors and editors would like to extend special thanks to Erin Hughes and Gerson Rubio for their editorial support."
+    ],
+    "response": {
+        "content": " <final_result> warfarin </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

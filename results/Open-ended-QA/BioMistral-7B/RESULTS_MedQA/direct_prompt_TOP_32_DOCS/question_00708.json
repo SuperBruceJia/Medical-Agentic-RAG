@@ -1,0 +1,17 @@
+{
+    "background": "A one-week-old boy presents with yellow sclerae, severe lethargy, and decreased muscle tone. His mother notes that the symptoms started shortly after birth and have been progressively worsening. The patient is breast fed and takes no medications. His labs are within normal limits with the exception of his liver function tests as follows:\n\nALT: 8 U/ L\nAST: 10 U/L\nAlkaline phosphatase: 50 U/L\nAlbumin: 3.7 g/dL\nTotal protein: 6.7 g/dL\nBilirubin, total: 29.4 mg/dL\nBilirubin, unconjugated: 29.2 mg/dL\nBilirubin, conjugated: 0.2 mg/dL\n\nThe boy is taken immediately for treatment. What is the most likely underlying cause of his condition?",
+    "option": "\nA. Absence of UDP-glucuronosyltransferase-1A1 \nB. Alteration in the ankyrin protein \nC. Reduction in UDP-glucuronosyltransferase-1A1 activity \nD. Deficiency in glucocerebrosidase\n",
+    "ground_truth": "A",
+    "prediction": "Galactosemia",
+    "document": [
+        "ID: wiki20220301en074, Content: Cause It is caused by abnormalities in the gene coding for uridine diphosphoglucuronate glucuronosyltransferase (UGT1A1). UGT1A1 normally catalyzes the conjugation of bilirubin and glucuronic acid within hepatocytes. Conjugated bilirubin is more water-soluble and is excreted in bile. Diagnosis Type I This is a very rare disease (estimated at 0.6\u20131.0 per million live births), and consanguinity increases the risk of this condition (other rare diseases may be present). Inheritance is autosomal recessive. Intense jaundice appears in the first days of life and persists thereafter. Type 1 is characterised by a serum bilirubin usually above 345 \u03bcmol/L [20 mg/dL] (range 310\u2013755 \u03bcmol/L [18\u201344 mg/dL]) (whereas the reference range for total bilirubin is 2\u201314 \u03bcmol/L [0.1\u20130.8 mg/dL])."
+    ],
+    "response": {
+        "content": " <final_result>Galactosemia</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

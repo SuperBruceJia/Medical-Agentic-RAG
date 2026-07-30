@@ -1,0 +1,66 @@
+#
+# GNU Affero General Public License v3.0 License
+#
+# Agentic Memory-augmented Retrieval and Evidence Grounding for Medical Question-answering Tasks
+# Shuyue Jia, Subhrangshu Bit, Varuna H. Jasodanand, Yi Liu, Vijaya B. Kolachalama
+# International Journal of Medical Informatics
+# Paper: https://www.sciencedirect.com/science/article/pii/S1386505626000791
+# Supplementary Material: https://ars.els-cdn.com/content/image/1-s2.0-S1386505626000791-mmc1.pdf
+# Slides: https://shuyuej.com/files/Presentation/Evidence-Retrieval-and-Grounding.pdf
+# Copyright (C) 2026 Kolachalama Laboratory at Boston University
+#
+# @article{Jia2026agenticsystem,
+#     title = {Agentic memory-augmented retrieval and evidence grounding for medical question-answering tasks},
+#     author = {Shuyue Jia and Subhrangshu Bit and Varuna H. Jasodanand and Yi Liu and Vijaya B. Kolachalama},
+#     journal = {International Journal of Medical Informatics},
+#     volume = {212},
+#     pages = {106339},
+#     year = {2026},
+#     issn = {1386-5056},
+#     doi = {https://doi.org/10.1016/j.ijmedinf.2026.106339},
+#     url = {https://www.sciencedirect.com/science/article/pii/S1386505626000791},
+# }
+#
+# BENCHMARKS AND CREDITS
+#
+# MedQA-USMLE
+# We conducted performance evaluation on the MedQA-USMLE Benchmark
+# Notice: We use the 4-option version of the dataset
+# Paper: What Disease does this Patient Have? A Large-scale Open Domain Question Answering Dataset from Medical Exams
+# Link: https://arxiv.org/abs/2009.13081
+# Database and Codes: https://github.com/jind11/MedQA
+#
+# PubMedQA
+# We conducted performance evaluation on the PubMedQA Benchmark
+# Paper: PubMedQA: A Dataset for Biomedical Research Question Answering
+# Link: https://arxiv.org/abs/1909.06146
+# Homepage: https://pubmedqa.github.io/
+# Database and Codes: https://github.com/pubmedqa/pubmedqa
+#
+# USMLE - STEP 1, STEP 2, STEP 3
+# We conducted performance evaluation on the USMLE Benchmark
+# OpenEvidence
+# https://www.openevidence.com/announcements/openevidence-ai-first-ai-score-above-90-percent-on-the-usmle
+# Paper: Performance of ChatGPT on USMLE: Potential for AI-assisted medical education using large language models
+# Link: https://pubmed.ncbi.nlm.nih.gov/36812645/
+# Link: https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0000198
+# Database: https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0000198#sec014
+# Special Notice from OpenEvidence
+# https://www.openevidence.com/announcements/openevidence-ai-first-ai-score-above-90-percent-on-the-usmle#experimental-details
+# We use the spreadsheets provided by Kung et al., 2023,
+# but fix a recording error with Question #78 from the Step 3 spreadsheet.
+# This results in 94 questions from Step 1, 109 questions from Step 2, and 122 questions from Step 3 (325 total).
+#
+# MedExpQA English
+# We conducted performance evaluation on the MedExpQA (English) Benchmark
+# Paper: MedExpQA: Multilingual Benchmarking of Large Language Models for Medical Question Answering
+# Link: https://arxiv.org/abs/2404.05590
+# Database and Codes: https://huggingface.co/datasets/HiTZ/MedExpQA
+
+# English Benchmarks
+medqa : "./benchmarks/MedQA/MedQA_USMLE_test.jsonl"
+pubmedqa : "./benchmarks/PubMedQA/PubMedQA_test.json"
+usmle_step_1 : "./benchmarks/USMLE/Benchmark_USMLE_STEP_1.json"
+usmle_step_2 : "./benchmarks/USMLE/Benchmark_USMLE_STEP_2.json"
+usmle_step_3 : "./benchmarks/USMLE/Benchmark_USMLE_STEP_3.json"
+medexpqa : "./benchmarks/MedExpQA/english_medexpqa.jsonl"

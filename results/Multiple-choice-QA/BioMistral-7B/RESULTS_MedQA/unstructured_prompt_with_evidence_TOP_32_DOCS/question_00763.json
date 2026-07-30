@@ -1,0 +1,17 @@
+{
+    "background": "A 42-year-old chronic alcoholic man was admitted to the hospital for inappropriate behavior and disturbed memory. He presents with severe retrograde memory loss, confusion, and confabulation. Neurologic examination showed horizontal nystagmus. He also has bilateral pretibial pitting edema and perioral erythema. CT studies of the brain were normal. The duty physician suspects the patient may be vitamin deficient. Which of the following reactions does the deficient vitamin mediate?",
+    "option": "\nA. Alpha-Ketoglutarate + NAD+ + CoA <=> Succinyl-CoA + CO2 + NADH \nB. Succinate + FAD (enzyme bound) <=> Fumarate + FADH2 \nC. Isocitrate + NAD+ <=> Alpha-Ketoglutarate + CO2 + NADH \nD. Succinyl-CoA + Pi + GDP <=> Succinate + GTP + CoA\n",
+    "ground_truth": "A",
+    "prediction": "D",
+    "document": [
+        "ID: NEJMcpc1900591, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>D. Succinyl-CoA + Pi + GDP <=> Succinate + GTP + CoA</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

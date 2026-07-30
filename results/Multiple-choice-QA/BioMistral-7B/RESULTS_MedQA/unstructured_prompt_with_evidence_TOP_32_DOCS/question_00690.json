@@ -1,0 +1,17 @@
+{
+    "background": "A 67-year old man presents to his primary care physician for his yearly checkup. He has not noticed any major changes in his health over the last year but says that unfortunately, he stopped exercising because he has been stressed by work. His past medical history is significant for obesity, hypertension, diabetes, hypercholesterolemia, and hyperlipidemia. He is taking a number of drugs but does not remember what they are. A panel of metabolic and lipid tests are ordered and show worsening of his metabolic parameters. Based on these findings, his physician prescribes a drug that leads to a large decrease in triglycerides with a much smaller increase in high-density lipoproteins and decrease in low-density lipoproteins. The drug that was most likely prescribed in this case is associated with which of the following side effects?",
+    "option": "\nA. Cholelithiasis \nB. Decreased vitamin D absorption \nC. Hepatotoxicity \nD. Teratogenicity\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: StatPearls, Content: A complete lipid profile should be investigated to measure total-C, HDL-C, and TG. Lovastatin is indicated for heterozygous familial hyperlipidemia and prevention of atherosclerotic cardiovascular disease (primary prevention in patients with or without diabetes and secondary prevention in patients with established atherosclerotic cardiovascular disease like coronary heart disease, peripheral arterial disease, ischemic stroke, and/or transient ischemic attack). Before starting lovastatin, the patient should be started on a standard cholesterol-lowering diet as per NCEP Treatment Guidelines for six weeks and continue this diet throughout treatment. Patients should avoid taking grapefruit juice since it may increase drug toxicity and adverse effects."
+    ],
+    "response": {
+        "content": " <final_result>A. Cholelithiasis</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

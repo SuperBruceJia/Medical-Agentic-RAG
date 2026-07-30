@@ -1,0 +1,17 @@
+{
+    "background": "A 27-year-old female is brought to the emergency department by police when she attacked her date outside of a pizza restaurant. The patient refused to explain her behavior to the police. She seemed to be responding to internal stimuli when being initially interviewed. The patient has a past medical history of depression, anxiety, and obesity. The patient has a known history of medication non-compliance. Her temperature is 99.5\u00b0F (37.5\u00b0C), pulse is 112/min, blood pressure is 100/70 mmHg, respirations are 18/min, and oxygen saturation is 98% on room air. On physical exam the patient is poorly kempt and has an odd body odor. Inspection of her oropharynx reveals multiple ulcers. Cardiac exam is unrevealing with the exception of a friction rub. Since the incident, the patient has calmed down and is currently resting. She is no longer responding to internal stimuli and is more cooperative. Lab values are obtained and are below.\n\nSerum:\nNa+: 135 mEq/L\nCl-: 100 mEq/L\nK+: 3.9 mEq/L\nHCO3-: 24 mEq/L\nBUN: 20 mg/dL\nGlucose: 70 mg/dL\nCreatinine: 1.7 mg/dL\nCa2+: 10.0 mg/dL\nMg2+: 1.5 mEq/L\n\nHemoglobin: 10 g/dL\nHematocrit: 35%\nReticulocyte count: 4.9%\nPlatelet count: 275,000/mm^3\nLeukocyte count: 5,500/mm^3\n\nWhich of the following is the next best step in management for this patient's underlying condition?",
+    "option": "\nA. IM haloperidol \nB. Clozapine \nC. Urine toxicology \nD. ANA and anti-dsDNA levels\n",
+    "ground_truth": "D",
+    "prediction": "B",
+    "document": [
+        "ID: PMC5747796, Content: Investigations Medical screening labs were ordered and yielded the following: urine screen positive for tetrahydrocannabinoids and negative for phencyclidine, benzodiazepine, cocaine metabolites, amphetamines, opiate, barbiturates, methadone and ethanol; white cell count 8.38 10^3/uL, haemoglobin 14.8 g/dL, haematocrit 43 %, platelet count 321 10^3/uL, Na 140 mmol/L, K 3.9 mmol/L, Cl 101 mmol/L, CO2 24 mmol/L, blood urea nitrogen 13 mg/dL, Cr 0.93 mg/dL, glucose 88 mg/dL, alkaline phosphatase 111, total bilirubin 0.2 mg/dL, direct bilirubin <0.2 mg/dL, alanine aminotransferase 16 U/L, aspartate aminotransferase 15 U/L, albumin 4.2 g/dL, protein 6.7 g/dL, and thyroid-stimulating hormone 2.64 u[IU]/ml. Chest radiograph (posterioranterior, lateral): no acute cardiopulmonary disease."
+    ],
+    "response": {
+        "content": " <final_result>B. Clozapine</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

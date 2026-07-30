@@ -1,0 +1,17 @@
+{
+    "background": "A 23-year-old man comes to the clinic for yellowing of his eyes. The patient has been relatively healthy and just recently started “intermittent fasting” to try to lose weight. He recalls a similar episode 4 years ago when he was recovering from an emergency appendectomy. The patient denies smoking but endorses an episode of binge drinking 2 days ago. He is sexually active with both men and women. His physical examination is unremarkable besides scleral icterus. What is the most likely explanation for this patient’s symptoms?",
+    "option": "\nA. Autoimmune-mediated fibrosis of biliary tract \nB. Chronic viral infection of the liver \nC. Decreased activity of UDP-glucuronosyltransferase \nD. Defective bilirubin excretion\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: NEJMcps1701742, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> Bilirubin is a breakdown product of heme and is excreted in the bile. Defective bilirubin excretion can be due to several causes, including biliary tract obstruction and decreased activity of UDP-glucuronosyltransferase, which is an enzyme involved in bilirubin excretion. However, the most likely cause of this patient's symptoms is acute cholestatic jaundice due to decreased activity of UDP-glucuronosyltransferase",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 47-year-old man presents to his family physician with a sudden onset of severe pain and redness in his eyes that started this morning. He is having difficulty seeing properly and is extremely worried about losing his vision. Further history reveals that he has had progressive lower back pain for over 2 months now. The pain is usually at its worst in the morning, but it remains throughout the day. It gets better with movement, however, so he tends to do some light exercises every day. He also has heel pain and feels significant pressure while walking. Laboratory analysis reveals increased ESR and CRP serum levels. Which of the following would most likely be seen in this patient?",
+    "option": "\nA. Dry mouth \nB. Malabsorption \nC. Aortic regurgitation \nD. Hemochromatosis\n",
+    "ground_truth": "C",
+    "prediction": "{'content': \"The most likely finding in this patient would be sacroiliitis, which is inflammation of the sacroiliac joints. This is supported by the patient's symptoms of lower back pain, heel pain, and the clinical context of recent onset severe eye pain with redness. The elevated ESR and CRP levels also suggest an inflammatory process.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc1909623, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: GeneReviews, Content: Most individuals reported to date have findings consistent with systemic inflammation including headaches, recurrent fever, malaise, joint pain, episodic abdominal pain, and transient cytopenias. The fevers are often low grade and brief, lasting less than 24 hours before resolving spontaneously. Joint pain and arthritis can affect both small and large joints, including hands, wrists, elbows, spine, knees, ankles, and feet. Reported gastrointestinal involvement includes episodic abdominal pain, gastroesophageal reflux disease, dysphagia, constipation, and ileus. Abdominal discomfort can also occur in the setting of massive splenomegaly. Although recurrent headaches are common, cognitive deficits have only been reported in individuals who have other unrelated neurologic issues. include multiple dental caries and short dental roots.",
+        "ID: NEJMcpc1909623, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The most likely finding in this patient would be sacroiliitis, which is inflammation of the sacroiliac joints. This is supported by the patient's symptoms of lower back pain, heel pain, and the clinical context of recent onset severe eye pain with redness. The elevated ESR and CRP levels also suggest an inflammatory process.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

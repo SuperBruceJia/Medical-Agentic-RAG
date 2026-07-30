@@ -1,0 +1,17 @@
+{
+    "background": "A 16-year-old boy is rushed to the emergency room with acute vomiting and abdominal pain that began earlier today. His parents say that the boy was doing well until two days ago when he told them that he was feeling unwell. He has diabetes and takes insulin but stopped taking it when he began to feel poorly two days ago. His temperature is 37\u00b0C (98.6\u00b0F), respirations are shallow and rapid with a rate of 33/min, pulse is 107/min, and blood pressure is 101/68 mm Hg. He appears severely dehydrated, showing signs of fatigue, and poor skin turgor. His breath has a fruity smell to it. His blood glucose level is 691 mg/dL. Blood is drawn for labs and the results are given below:\nSerum:  \n  pH: 7.21\n  pCO2: 32 mm HG\n  HCO 3-: 15.2 mEq/L\nSodium: 122 mEq/L\nPotassium: 5.8 mEq/L\nUrinalysis is positive for ketone bodies. What is the most appropriate immediate step in the management of this patient?",
+    "option": "\nA. Administer IV fluids and insulin \nB. Administer IV antibiotics \nC. Administer IV fluids with oral antidiabetic medications \nD. Administer potassium and magnesium\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: PMC6301448, Content: A man aged 29 years with a past medical history of cerebral palsy, seizures and chronic constipation that presented in late winter with 3 days of fevers, nausea, vomiting and anorexia. On physical examination, he had a temperature of 38.8\u00b0C, heart rate of 167 beats per minute, blood pressure of 75/62 mm Hg, respiratory rate of 30 breaths per minute and an oxygen saturation of 90% on 3 L/min of supplemental oxygen. The remainder of his exam was significant for bibasilar crackles. Labs were significant for lactic acid of 8.6 mmol/L (normal range 0.3\u20131.5 mmol/L), creatinine of 8.48 mg/dL (normal range 0.38\u20131.02 mg/dL) and total CK of 3043 U/L (normal range 0\u2013200 U/L). Urinalysis revealed haemoglobinuria but only 3 red blood cells per high power field (normal range 0\u20135). Myoglobin in the urine was not assessed. CT of the chest showed patchy airspace opacities in bilateral upper lung fields."
+    ],
+    "response": {
+        "content": " <final_result>A. Administer IV fluids and insulin</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

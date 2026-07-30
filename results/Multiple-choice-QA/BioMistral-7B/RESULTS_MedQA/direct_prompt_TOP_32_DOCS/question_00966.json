@@ -1,0 +1,17 @@
+{
+    "background": "A 59-year-old man complains of chest pain that has been present for 4 hours on the 5th day of hospitalization for acute myocardial infarction. 5 days ago, he had a burning sensation in his chest and discomfort in his left shoulder. Upon initial presentation to the hospital’s emergency department, he was diagnosed with an ST-elevation myocardial infarction and treated with alteplase. He has been under close observation since then. The patient now describes discomfort in his chest and left shoulder, somewhat similar in nature to what initially brought him into the hospital. A pulse of 86/min, respiratory rate of 16/min, and a blood pressure of 146/90 mm Hg are observed. Auscultation of the chest reveals no abnormal findings. The patient’s ECG is difficult to interpret. Of the following laboratory tests, an abnormal result of which would have the most diagnostic utility?",
+    "option": "\nA. Alkaline phosphatase \nB. Creatine kinase (CK-MB) \nC. Lactate dehydrogenase \nD. Troponin T\n",
+    "ground_truth": "B",
+    "prediction": "D",
+    "document": [
+        "ID: NEJMcpc2312731, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> Cardiac troponin T is the best option for the patient. This is because it is the most sensitive and specific marker for myocardial injury and infarction. Cardiac troponin T is a protein that is released into the bloodstream when the heart is damaged. The elevation of cardiac troponin T levels in the blood is a strong indicator of myocardial infarction.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

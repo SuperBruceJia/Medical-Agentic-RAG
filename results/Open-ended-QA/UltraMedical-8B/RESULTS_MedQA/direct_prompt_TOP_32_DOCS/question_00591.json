@@ -1,0 +1,19 @@
+{
+    "background": "A 24-year-old married woman presents to the emergency department with severe abdominal pain since last night. She also complains of scant vaginal bleeding. She says she visited a physician last year who said she had a pelvic infection, but she was never treated because of insurance issues. She also says her period has been delayed this month. She is afebrile. The pulse is 124/min and the blood pressure is 100/70 mm Hg. On examination, her abdomen is distended and tender. A pregnancy test was positive. A complication of infection with which of the following organisms most likely led to this patient’s condition?",
+    "option": "\nA. Candida albicans \nB. Neisseria gonorrhoeae \nC. Chlamydia trachomatis \nD. Haemophilus influenzae\n",
+    "ground_truth": "C",
+    "prediction": "Chlamydia trachomatis",
+    "document": [
+        "ID: StatPearls, Content: Patients also may complain of lower abdominal, pelvic, or back pain with varying degrees of severity. Other symptoms may include fevers, chills, nausea, vomiting, vaginal discharge, dyspareunia, dysuria, cramping, and postcoital bleeding. Pelvic exam: Cervical motion tenderness, adnexal tenderness, uterine compression tenderness on bimanual examinations. Look for signs of lower genital tract infection such as cervical mucopus and cervical friability on speculum examination. Performing a pregnancy test will not only guide the choice of antibiotic therapy but also address the possibility of an ectopic pregnancy. Complete blood count (CBC) to assess for leukocytosis. Know, however, that only up to 50% of women with PID have a clinically significant leukocytosis. Blood cultures can vary and are generally negative in the setting of PID. Quantitative culture for chlamydia along with gonorrhea and chlamydial DNA probes can aid in diagnosis.",
+        "ID: NEJMcpc1900596, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100273, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Chlamydia trachomatis</final_result>\n\nThe patient's history of untreated pelvic infection and the presence of a positive pregnancy test suggest that she may have developed an ectopic pregnancy. Ectopic pregnancies can occur when a fertilized egg implants outside the uterine cavity, often in the fallopian tubes. This condition is a known complication of pelvic inflammatory disease (PID), which can be caused by sexually transmitted infections (STIs) such as Chlamydia trachomatis or Neisseria gonorrhoeae. Chlamydia trachomatis is one of the most common causes of PID, and untreated infections can lead to scarring and blockage of the fallopian tubes, increasing the risk of ectopic pregnancy.\n\nGiven the patient's symptoms of severe abdominal pain, scant vaginal bleeding, delayed period, and the findings of a positive pregnancy test along with signs of a possible ectopic pregnancy (such as abdominal distension and tenderness), Chlamydia trachomatis is a likely culprit. The patient's vital signs indicate that she may be in a state of compensated shock, which can occur in ectopic pregnancy due to internal bleeding from the ruptured ectopic mass. Immediate evaluation and management, including imaging and possibly surgical intervention, are critical for this patient.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

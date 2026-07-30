@@ -1,0 +1,19 @@
+{
+    "background": "A 40-year-old man comes to the emergency department with a 4-day history of left leg pain. Over the weekend, he scraped his left thigh when he fell on a muddy field while playing flag football with some friends. Since that time, he has had progressively worsening redness and pain in his left thigh. Past medical history is unremarkable. His temperature is 39.4°C (103.0°F), heart rate is 120/min, and blood pressure is 95/60 mm Hg. Physical exam is significant for a poorly-demarcated area of redness on his left thigh, extending to about a 10 cm radius from a small scrape. This area is extremely tender to palpation, and palpation elicits an unusual 'crunchy' sensation. CT scan shows free air in the soft tissue of the left leg. The organism that is most likely responsible for this patient's presentation is also a common cause of which of the following conditions?",
+    "option": "\nA. Bacterial pneumonia \nB. Bacterial sinusitis \nC. Food-borne illness \nD. Urinary tract infection\n",
+    "ground_truth": "C",
+    "prediction": "Streptococcus pyogenes",
+    "document": [
+        "ID: NEJMcpc1916257, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC4007002, Content: On examination, the patient’s temperature was 39.5°C; pulse, 110 beats per minute; blood pressure, 130/70 mm Hg; respiratory rate, 22 breaths per minute; and arterial oxygen saturation, 94% while he was breathing ambient air. He appeared emaciated. There was no palpable lymphadenopathy. Examination of his chest revealed dullness on percussion, bronchial breath sounds, and coarse crackles over the right upper lobe. The cardiovascular and abdominal evaluations were unremarkable. Neurologically, he was oriented only to person. He had muscle wasting in the legs, with 4/5 strength proximally and 3/5 strength distally. The patellar reflexes were brisk, and the plantar responses were flexor. There was no sensory deficit. On his back, there was a large, fluctuant area of induration and erythema extending from the midcervical to the lower thoracic region, corresponding to the incision made during his previous surgery.",
+        "ID: NEJMcpc1810391, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The best answer is <final_result>Streptococcus pyogenes</final_result>. Explanation: The clinical presentation of progressively worsening redness and pain following a scrape, along with the finding of free air in the soft tissues on CT scan, is highly suggestive of an infection known as necrotizing fasciitis. Necrotizing fasciitis is a rapidly progressing, severe bacterial infection of the fascial planes and soft tissues. Streptococcus pyogenes is the most common cause of necrotizing fasciitis, making it the most likely organism responsible for this patient's symptoms. Streptococcus pyogenes is also a common cause of strep throat, which is why option 'A' is correct. Other common causes of necrotizing fasciitis include Staphylococcus aureus and Clostridium perfringens. The 'crunchy' sensation palpated during physical examination is characteristic of the necrotic tissue in necrotizing fasciitis. Immediate surgical debridement is a critical component of the management of necrotizing fasciitis, along with appropriate antibiotic therapy targeting the likely causative organisms.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 40-year-old man comes to the office for a preemployment physical examination. The patient has been generally healthy. Medical history is unremarkable and he takes no routine medications. Vital signs are normal. Physical examination shows a palpable nodule in the right lobe of the thyroid gland. Serum thyroid-stimulating hormone concentration is within the reference range. Ultrasonography of the thyroid gland confirms a solid, 1-cm nodule. Which of the following is the most appropriate next step in evaluation?",
+    "option": "\nA. CT scan of the neck \nB. Fine-needle aspiration of the nodule \nC. Radionuclide thyroid scan \nD. Thyroidectomy \nE. Observation only\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: PMC4445367, Content: Vital signs are normal. The thyroid gland is asymmetric with a 1.5 \u00d7 2.0-cm firm, nontender nodule in the left lobe. The cervical lymph nodes are not enlarged. Physical examination is otherwise normal. Serum thyroid-stimulating hormone is 5.5 U/mL (0.5\u20134.0), thyroglobulin is 5 ng/dL (less than 20), and free thyroxine (T4) is 1.2 ng/dL (0.8\u20132.4). Chest radiograph is normal. Which of the following should you do? Start l-thyroxine: coded as \u22121 Refer for total thyroidectomy: +1 Obtain fine-needle aspiration of the nodule Obtain radioiodine (123i) scan of the thyroid gland: +1 Reassure the patient and reevaluate in 6 months: \u22121 Author Contributions: Dr Sirovich had full access to all the data in the study and takes responsibility for the integrity of the data and the accuracy of the data analysis. Study concept and design: Sirovich, Lipner, Holmboe. Acquisition, analysis, or interpretation of data: All authors. Drafting of the manuscript: Sirovich."
+    ],
+    "response": {
+        "content": " <final_result>B. Fine-needle aspiration of the nodule</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

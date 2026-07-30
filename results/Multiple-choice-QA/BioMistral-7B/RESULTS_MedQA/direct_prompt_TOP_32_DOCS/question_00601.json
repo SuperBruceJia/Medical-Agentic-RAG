@@ -1,0 +1,17 @@
+{
+    "background": "An investigator is studying the pattern of glutamate release from presynaptic nerve terminals in human volunteers with Alzheimer disease. The concentration of glutamate in the CA1 region of the hippocampus is measured using magnetic resonance spectroscopy after Schaffer collateral fibers are electrically stimulated. Which of the following events most likely occurs immediately prior to the release of neurotransmitters?",
+    "option": "\nA. Activation of G protein-coupled receptors \nB. Accumulation of cAMP \nC. Opening of ligand-gated ion channels \nD. Influx of calcium\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: This is why memantine is commonly used in combination with acetylcholinesterase inhibitors for the treatment of Alzheimer dementia. Memantine is an uncompetitive antagonist of the NMDA subtype of glutamate receptors in the CNS. Alzheimer disease is believed to be caused by overstimulation of glutamate, the primary excitatory amino acid in the CNS, resulting in excitotoxicity and neuronal degeneration. The NMDAR is a voltage-gated cation channel blocked by magnesium ions in the physiologic unstimulated state. Stimulated magnesium is displaced, allowing calcium influx and activation. In Alzheimer disease, pathologic overstimulation of the receptor causes a chronically active state. Memantine counteracts the excessive stimulation."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

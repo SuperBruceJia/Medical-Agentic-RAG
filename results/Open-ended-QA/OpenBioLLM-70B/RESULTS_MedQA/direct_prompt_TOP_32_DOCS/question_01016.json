@@ -1,0 +1,12 @@
+{
+    "background": "An 18-year-old male is brought in by fire rescue. The patient was an unrestrained passenger in a motor vehicle crash and was ejected from the vehicle after collision. Upon arrival to the trauma bay, the patient has a Glasgow coma scale (GCS) of 6. He is rapidly intubated, and vitals are a temperature of 99.5°F (37.5°C), pulse of 130 bpm, and blood pressure of 83/64 mmHg. He is noted to have multiple ecchymoses over his body, as well as petechiae and purpura. He has a laceration over his clavicle that continues to bleed despite a pressure bandage. Radiographs of his lower extremity show multiple long bone fractures. Two large bore IV lines are placed, and the patient oozes from around the sites of venepuncture. Labs are notable for a WBC of 20,000/mm^3, Hb of 10.1g/dL, platelets of 48,000/mm^3, and prolongation of the PT and aPTT. This patient's presentation can best be explained by which of the following diagnoses?",
+    "option": "\nA. Air embolization \nB. Tension pneumothorax \nC. Disseminated intravascular coagulation \nD. Coagulopathy of trauma\n",
+    "ground_truth": "C",
+    "prediction": "Disseminated intravascular coagulation (DIC)",
+    "document": [
+        "ID: NEJMcpc1909619, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1712225, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1909619, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': \"<final_result>Disseminated intravascular coagulation (DIC)</final_result> This patient's presentation is consistent with disseminated intravascular coagulation (DIC), which is a condition characterized by excessive activation of the coagulation cascade leading to widespread microvascular thrombosis and consumption of clotting factors and platelets. The trauma from the motor vehicle crash could have triggered the DIC. The patient's symptoms, including the ecchymoses, petechiae, purpura, oozing from IV sites, and prolonged coagulation times, along with the low platelet count, are indicative of DIC.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

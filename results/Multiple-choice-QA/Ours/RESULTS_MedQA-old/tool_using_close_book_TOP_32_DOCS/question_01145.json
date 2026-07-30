@@ -1,0 +1,51 @@
+{
+    "background": "A 33-year-old woman at 17-weeks gestation comes to the physician for evaluation of a painless mass in the right breast for the last 3 weeks that has not increased in size. Physical examination shows dense breasts and a 2.5-cm rubbery, mobile mass that is nontender in the upper outer quadrant of the right breast. A biopsy of the mass shows rounded contour with overgrowth of fibrous and glandular tissue. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Fibroadenoma \nB. Normal pregnancy-related changes \nC. Fat necrosis \nD. Phyllodes tumor\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: pubmed23n1085, Content: To present unusual case of rapidly growing breast fibroadenoma during pregnancy. Breast fibroadenomas are hormone-dependent tumors which can grow rapidly during pregnancy. We present a case of giant fibroadenoma, first detected before pregnancy, which grew rapidly under the influence of pregnancy hormones and was excised in the third trimester. Fibroadenomas are benign breast lesions in young women. They are hormone-dependent tumors, which can grow rapidly especially during pregnancy and/ or lactation and imitate malignancy. In each case of a newly created breast lesion, it is necessary to proceed responsibly to the clinical examination, which is a base for further decision concerning the necessity of taking a bio­psy for histological verification.",
+        "ID: NEJMcpc1609109, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC7970286, Content: A 31-year-old patient was admitted at the Institut Curie hospital centre in Paris, France after self-palpating nodules in her right breast. She had no personal or family history of malignancy or significant medical problems. She had stopped breast feeding her 16-month-old child 3 months prior to hospital admission. The patient was 159 cm tall and weighed 57 kg, with an E cup bra size. Clinical breast examination revealed a main mass of 50 mm in the lower inner quadrant of the right breast and a second mass located 25 mm lower in the submammary fold. Mammography was classified as American College of Radiology (ACR) category 2 on the left breast and ACR category 5 on the right breast. In the right breast, the mammography showed the presence of four irregular masses: a single bilobed mass in the lower inner quadrant and three masses at the union of the lower quadrants. There was no evidence of calcifications.",
+        "ID: pubmed23n0529, Content: A 29-year-old female presented with a palpable right breast mass at a 12-week prenatal visit. She had no family history of breast or ovarian cancer. Ultrasound revealed a 3 cm lobulated mass, which was confirmed to be malignant by a core biopsy. Postmastectomy pathology at 15 weeks' gestation demonstrated this mass to be a stage T2N0M0 high-grade invasive ductal carcinoma with 0/20 axillary nodes involved. A staging CT scan postpartum showed an enlarged right internal mammary lymph node, confirmed by MRI as suspicious for malignancy. Physical examination, breast ultrasound, core biopsy, mastectomy, CT scan, MRI. Pregnancy-associated breast carcinoma. Mastectomy, chemotherapy and radiotherapy.",
+        "ID: StatPearls, Content: For those 25 years and older, palpable breast masses are also commonly caused by benign breast abnormalities; however, the risk of a malignant underlying condition increases as age increases. Please see StatPearls' companion resources, \" ,\" \" ,\" \" ,\" \" ,\" \" ,\" and \" ,\" for further information on these breast disorders. Differential diagnoses that should be considered when evaluating patients with a palpable breast mass include: Males presenting with breast masses must be treated with a high degree of suspicion to rule out malignant tumors. Imaging male breasts should utilize ultrasound as male breast tissue is not amenable to mammography. In males, central masses located behind the nipple may be attributable to gynecomastia.",
+        "ID: NEJMcpc1609109, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Lymphatic drainage is primarily through the axillary lymph nodes and involves the pectoral, subscapular, and internal mammary nodes. (See Breast Sagittal View). Breast tissue is present in children and males but is more developed in females of reproductive age due to hormonal surges that arise at puberty. Breast tissues involute significantly following menopause; the glandular tissue atrophies due to reduced circulating estrogen levels and is largely replaced by fatty tissue. Breast tissues and most breast pathologies are responsive to changes in hormone levels. The underlying etiology of a palpable breast mass includes a wide array of differential diagnoses. (Please refer to the section for more information). Breast masses have various causes that differ based on age group and clinical presentation.",
+        "ID: NEJMcpc2402489, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 33-year-old woman at 17-weeks gestation comes to the physician for evaluation of a painless mass in the right breast for the last 3 weeks that has not increased in size. Physical examination shows dense breasts and a 2.5-cm rubbery, mobile mass that is nontender in the upper outer quadrant of the right breast. A biopsy of the mass shows rounded contour with overgrowth of fibrous and glandular tissue. Which of the following is the most likely diagnosis?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Fibroadenoma \nB. Normal pregnancy-related changes \nC. Fat necrosis \nD. Phyllodes tumor\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-76c3ca34d8a947938944898fdf3ffe2e",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Fibroadenoma: Common in young women, especially during reproductive years. The description of a mobile, rubbery, well-circumscribed mass fits well with fibroadenoma. B. Normal pregnancy-related changes: While breast changes are common during pregnancy, a discrete, mobile mass is less typical of normal changes, which are usually diffuse. C. Fat necrosis: Uncommon in young women and typically associated with a history of trauma or surgery. The mass described is more mobile and rubbery, which is inconsistent with fat necrosis. D. Phyllodes tumor: Can occur in young women but is less common than fibroadenoma. Phyllodes tumors are usually larger and grow more rapidly, which does not match the stable size of this mass.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the comparison and analysis:\n\n- **Fibroadenoma**: This is the most likely diagnosis given the patient's age, the characteristics of the mass (mobile, rubbery, well-circumscribed), and the fact that it has not increased in size over the past 3 weeks.\n- **Normal pregnancy-related changes**: While breast changes are common during pregnancy, a discrete, mobile mass is less typical of these changes, which are usually diffuse.\n- **Fat necrosis**: This is uncommon in young women and typically associated with a history of trauma or surgery, which is not present in this case.\n- **Phyllodes tumor**: Although it can occur in young women, it is less common than fibroadenoma and usually presents as a larger, more rapidly growing mass, which does not match the description here.\n\nTherefore, the most likely diagnosis is:\n\n<final_result>A. Fibroadenoma</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

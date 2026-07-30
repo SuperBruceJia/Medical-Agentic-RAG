@@ -1,0 +1,17 @@
+{
+    "background": "A 23-year-old man presents with sudden loss of consciousness while pitching in a baseball game. There is no history of injury. Consciousness is regained after cardiopulmonary resuscitation. Past medical history is negative for any neurological and cardiovascular problems. Physical examination reveals a prominent A wave on the jugular venous pulse and a double apical impulse. There are no audible murmurs. An S4 is present. What is the most likely diagnosis?",
+    "option": "\nA. Hypertrophic cardiomyopathy \nB. Aortic stenosis \nC. Takotsubo cardiomyopathy \nD. Restrictive cardiomyopathy\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: StatPearls, Content: The most devastating presentation is sudden cardiac death. The physical exam does not provide a definitive diagnosis but should provide clues to increase clinical suspicion. Patients may present with a jugular venous pulse with prominent A wave, S4 heart sound, split-second heart sound (may paradoxically split in severe outflow tract obstruction), double carotid pulse, systolic ejection crescendo-decrescendo murmur, laterally displaced apical precordial impulse that may be abnormal forceful or enlarged, or a holosystolic murmur at the apex and axilla of mitral regurgitation with systolic anterior wall motion. The lung exam should be normal. The murmur and the gradient across the left ventricular outflow tract will decrease with an increase in preload (squatting) or afterload (handgrip). In addition, the gradient and the murmur will increase with a decrease in preload (Valsalva maneuver, diuretics, standing)."
+    ],
+    "response": {
+        "content": " The most likely diagnosis for this patient is hypertrophic cardiomyopathy (<final_result>A. Hypertrophic cardiomyopathy</final_result>). Hypertrophic cardiomyopathy is the most common cause of sudden cardiac death in young athletes, accounting for 25% of all cases. It is an autosomal dominant disease characterized by hypertrophy of the left ventricular wall, particularly in the septum, and can lead to systolic and diastolic dysfunction. The physical exam findings of a prominent A wave on",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

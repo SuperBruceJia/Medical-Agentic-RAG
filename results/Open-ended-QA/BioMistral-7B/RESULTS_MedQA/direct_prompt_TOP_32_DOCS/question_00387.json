@@ -1,0 +1,17 @@
+{
+    "background": "A 6-year-old boy is brought in by his parents to a pediatrician\u2019s office for persistent fever. His temperature has ranged from 38.6\u00b0C\u201339.5\u00b0C (101.5\u00b0F\u2013103.1\u00b0F) over the past week. He was diagnosed with a gene defect on chromosome 7, which has caused dysfunction in a transmembrane protein. This defect has resulted in several hospitalizations for various respiratory infections. At the present time, he is struggling with a cough with thick purulent sputum. A sputum sample is sent for culture and the patient is started on vancomycin.The pediatrician tells the patient\u2019s family that there is a collection of mucus in the respiratory tree which increases the patient's chances of future infections. He will have to undergo chest physiotherapy and they should report any signs of infection immediately to a medical professional. Which of the following pathogens will most likely infect this patient in adulthood?",
+    "option": "\nA. Staphylococcus \nB. Pseudomonas \nC. Burkholderia \nD. Candida\n",
+    "ground_truth": "B",
+    "prediction": "Streptococcus pneumoniae",
+    "document": [
+        "ID: PMC10842692, Content: P2 is an 9-year-old girl born in 2014. She is the sister of P1 (kindred A, II.2, Table S1). She was born after a full-term pregnancy and had no respiratory abnormalities at birth. She was vaccinated with BCG without complications. P2 suffered recurrent upper airway infections and otitis media during childhood, and recurrent pneumonia at the ages of four, six and eight years. The pathogen responsible for the bout of pneumonia at the age of four years was not identified. Multiple pathogens (respiratory syncytial virus, rhinovirus, enterovirus, Stenotrophomonas, and SARS-CoV-2) were implicated in the bout of pneumonia at the age of six years, and Staphylococcus aureus was identified during the bout of pneumonia at the age of eight years. Antibiotics and corticosteroid therapy were administered, leading to clinical resolution of the infection."
+    ],
+    "response": {
+        "content": " <final_result>Streptococcus pneumoniae</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

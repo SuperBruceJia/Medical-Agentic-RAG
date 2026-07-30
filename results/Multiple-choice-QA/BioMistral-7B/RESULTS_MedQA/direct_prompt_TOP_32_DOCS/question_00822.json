@@ -1,0 +1,17 @@
+{
+    "background": "A 27-year-old man presents to the emergency department due to a change in his skin color. The patient went on a long hike this morning, and his girlfriend noticed that his skin had changed color when they were driving home. The patient has a past medical history of marijuana use, IV drug use, alcohol use, and asthma. His current medications include albuterol, fluticasone, and ibuprofen. His temperature is 97.5\u00b0F (36.4\u00b0C), blood pressure is 120/75 mmHg, pulse is 60/min, respirations are 10/min, and oxygen saturation is 98% on room air. Laboratory studies are ordered and are seen below.\n\nHemoglobin: 10 g/dL\nHematocrit: 32%\nLeukocyte count: 5,500 cells/mm^3 with normal differential\nPlatelet count: 207,000/mm^3\n\nSerum:\nNa+: 139 mEq/L\nCl-: 99 mEq/L\nK+: 4.3 mEq/L\nHCO3-: 24 mEq/L\nBUN: 17 mg/dL\nGlucose: 89 mg/dL\nCreatinine: 1.0 mg/dL\nCa2+: 10.1 mg/dL\nBilirubin, total: 11.3 mg/dL\nBilirubin, direct: 7.8 mg/dL\n\nPhysical exam is notable for a patient with skin that appears yellow/orange. Cardiac, pulmonary, abdominal, and neurological exams are within normal limits. Which of the following is associated with this patient's underlying pathology?",
+    "option": "\nA. A pathology responsive to sofosbuvir \nB. Decreased UDP-glucuronyl transferase activity \nC. Hyperpigmentation of the liver \nD. Increased consumption of beta-carotene\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: PMC4098700, Content: On physical examination, the patient appeared anxious. His temperature was 98.9\u00b0F, his pulse 110 beats per minute and regular, and his blood pressure 138/90 mm Hg without postural changes. The results of cardiac, pulmonary, abdominal, prostate, thyroid, and skin examinations were normal. There was no flank tenderness. A guaiac test of a stool specimen was negative. The blood glucose level, as measured with a fingerstick test, was 101 mg per deciliter (5.6 mmol per liter). The sodium level was 140 mmol per liter, potassium 4.4 mmol per liter (17 mg per deciliter), chloride 103 mmol per liter, bicarbonate 27 mmol per liter, blood urea nitrogen 44 mg per deciliter (16 mmol per liter), and creatinine 3.1 mg per deciliter (274 \u03bcmol per liter); 9 months earlier the baseline creatinine level was 1.1 mg per deciliter (97 \u03bcmol per liter). The white-cell count was 10,400 per cubic millimeter, the hematocrit 46.2%, and the platelet count 308,000 per cubic millimeter."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> Increased consumption of beta-carotene",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

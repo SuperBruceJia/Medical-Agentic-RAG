@@ -1,0 +1,25 @@
+{
+    "background": "A 3-week-old boy is brought to the physician by his mother because of a 5-day history of yellow eyes and skin and white stools. Pregnancy and delivery were uncomplicated. The patient's temperature is 37.1°C (98.8°F), pulse is 160/min, respirations are 40/min, and blood pressure is 85/50 mm Hg. Examination shows diffuse jaundice. Cardiopulmonary examination shows no abnormalities. The abdomen is nontender. The liver edge is palpated 4 cm below the right costal margin. The spleen tip is palpated 3 cm below the left costal margin. Laboratory studies show: Leukocyte count: 10,000/mm³ Serum Bilirubin, total: 16 mg/dL Direct: 12 mg/dL AST: 800 U/L ALT: 500 U/L Amylase: 100 U/L Which of the following is the most appropriate next step in diagnosis?",
+    "option": "\nA. Air-contrast enema \nB. Ultrasonography of the abdomen \nC. Upper gastrointestinal series \nD. Colonoscopy \nE. Esophagogastroduodenoscopy\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcpc1616393, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201243, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904048, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027087, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1512458, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616020, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027094, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402499, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "\n\n<final_result>\nB\n</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning_content": "\nOkay, let's see. The patient is a 3-week-old boy with jaundice, white stools, and some lab results. The key here is to figure out the underlying cause. The bilirubin is high, both total and direct, which suggests conjugated hyperbilirubinemia. The AST and ALT are also very high, indicating liver damage. The white stools point towards a problem with bile flow, maybe biliary atresia or something else.\n\nThe options given are imaging studies. The question is about the next step in diagnosis. For a newborn with suspected biliary atresia, the first step is usually an ultrasound of the abdomen. That's because ultrasound can check for the presence of the gallbladder and bile ducts, which are typically absent or underdeveloped in biliary atresia. Air-contrast enema is more for Hirschsprung's disease, which is a different condition. Upper GI series might be used for things like malrotation, but the symptoms here are more about liver and bile duct issues. Colonoscopy and EGD are more for GI tract issues but not the first step here. So the best next step is ultrasonography of the abdomen.\n"
+    }
+}

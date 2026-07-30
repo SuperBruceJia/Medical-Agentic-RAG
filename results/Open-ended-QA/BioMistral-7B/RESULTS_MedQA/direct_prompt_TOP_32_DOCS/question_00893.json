@@ -1,0 +1,17 @@
+{
+    "background": "A 22-year-old man presents to the medical clinic after getting bit in the hand by a stray dog 2 days ago. The patient has no past medical history and takes no prescription medications. He does not drink alcohol or smoke cigarettes. The patient\u2019s vitals are currently within normal limits. On examination, the physician notices 2 clean puncture wounds with localized cellulitis. Capillary refill is 2 seconds. Sensorimotor evaluation of the hand is without deficits. Which of the following is the most appropriate treatment choice for this patient?",
+    "option": "\nA. Amoxicillin \nB. Amoxicillin-clavulanate \nC. Clindamycin \nD. Doxycycline\n",
+    "ground_truth": "B",
+    "prediction": "Tetanus vaccination and tetanus immunoglobulin",
+    "document": [
+        "ID: StatPearls, Content: The patient should be discharged with a week of amoxicillin-clavulanate and given strict wound care precautions. All bites to the hands or feet, bites in immunocompromised individuals, bites that already show signs of infection, and bites with a puncture characteristic require treatment with amoxicillin-clavulanate. Second-line therapy for patients with penicillin allergies is doxycycline or trimethoprim-sulfamethoxazole (TMP-SMX) plus metronidazole or clindamycin. The appropriate consult service should see patients with extensive local infection; patients with evidence of disseminated infection should be treated with broad-spectrum intravenous antibiotics and admitted for further care. The prognosis for most animal bites is excellent. However, it is essential to know that, on average, about 30 to 50 people die from dog bites each year. Patients with animal bites must be seen within 48 to 72 hours after the initial treatment to ensure they are not developing an infection."
+    ],
+    "response": {
+        "content": " <final_result>Tetanus vaccination and tetanus immunoglobulin</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

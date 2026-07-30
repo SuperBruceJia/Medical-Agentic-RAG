@@ -1,0 +1,17 @@
+{
+    "background": "A 61-year-old woman, administrative, with a history of overweight, hypertension, dyslipidemia and metabolic syndrome, who consults for pain in both buttocks, left trochanteric region, lateral aspect of the left thigh up to the knee and left leg up to the middle third. The pain appears when the lower limb is lifted with the knee extended, but is relieved when the knee is flexed. What is the first clinical suspicion?",
+    "option": "\nA. Gouty arthritis of left hip \nB. Left coxofemoral arthrosis \nC. Radiated low back pain / lumbosciatica \nD. Claudication due to canal stenosis\n",
+    "ground_truth": "C",
+    "prediction": "The first clinical suspicion is sciatica or radicular pain due to the location of the pain and the age of the patient.",
+    "document": [
+        "ID: StatPearls, Content: The pain typically worsens when walking upstairs, standing up from a chair, or lying with the affected side down. The most common physical examination finding of greater trochanteric bursitis is pain with palpation over the greater trochanter; this is the key clinical diagnostic indicator differentiating greater trochanteric bursitis from primary diseases of the hip joint, which typically radiate towards the groin. The pain of greater trochanteric bursitis may be exacerbated by active abduction and passive adduction of the hip. GTPS is more common in females, patients who are overweight or obese, and patients aged 40 to 60 years. It has been suggested that the larger width of the typical female pelvis may cause increased tension on the iliotibial band over the greater trochanter."
+    ],
+    "response": {
+        "content": " <final_result>The first clinical suspicion is sciatica or radicular pain due to the location of the pain and the age of the patient.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

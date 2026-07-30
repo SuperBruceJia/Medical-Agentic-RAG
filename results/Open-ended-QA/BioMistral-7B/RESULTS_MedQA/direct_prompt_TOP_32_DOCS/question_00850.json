@@ -1,0 +1,17 @@
+{
+    "background": "A 55-year-old construction worker is struck by a high-voltage power line while on duty. According to bystanders, the cable struck him on his right arm, after which the man slumped to the ground with his arms and legs shaking. In the emergency department, the man is alert but in severe pain localizing bilaterally in the flanks as well as in his right arm where contact with the power line occurred. A 6 cm burn is present on the right arm. His vitals are within normal limits except for mild tachypnea at 21/min. Which of the following diagnostic tests should be conducted first to evaluate this patient?",
+    "option": "\nA. FAST ultrasound assessment \nB. Urinalysis \nC. X-ray of the arm and shoulder \nD. EEG\n",
+    "ground_truth": "B",
+    "prediction": "An electrocardiogram (ECG) should be conducted first to evaluate this patient.",
+    "document": [
+        "ID: StatPearls, Content: If history is questionable or unknown, other helpful signs include clothing that is singed, has punctate holes, appears in pieces and not fully intact, signs of melting to metal pieces of clothing, and damage to other nearby area/structures. The initial exam should focus on the airway, breathing, and circulation with appropriate interventions should the patient not be found to be apneic or pulseless. One should be thorough in their evaluation for a pulse as vasospasm from the strike may make it difficult to palpate a pulse. Because of this phenomenon, CPR should not be initiated until one checks and is unable to palpate a central pulse. Neurologic status should also be assessed. Due to the peripheral nerve damage, which is common in lightning strikes, patients may have abnormal sensory and/or motor findings. Deficits may be \u201cpatchy\u201d with sensory and/or motor deficits that may not correlate with each other."
+    ],
+    "response": {
+        "content": " <final_result>An electrocardiogram (ECG) should be conducted first to evaluate this patient.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

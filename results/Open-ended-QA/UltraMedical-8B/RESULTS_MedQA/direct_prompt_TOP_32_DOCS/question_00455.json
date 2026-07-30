@@ -1,0 +1,19 @@
+{
+    "background": "A 62-year-old woman presents to the emergency department for vision changes. About 90 minutes ago she was on the couch watching television with her husband when she suddenly noticed that she couldn't see the screen normally. She also felt a little dizzy. She has never had anything like this happen before. Her general physical exam is unremarkable. Her neurologic exam is notable for loss of vision in the right visual field of both eyes with macular sparing, though extraocular movements are intact. A computed tomography (CT) scan of the head shows no acute intracranial process. Angiography of the brain will most likely show a lesion in which of the following vessels?",
+    "option": "\nA. Internal carotid artery \nB. Anterior cerebral artery \nC. Posterior cerebral artery \nD. Basilar artery\n",
+    "ground_truth": "C",
+    "prediction": "Right posterior cerebral artery",
+    "document": [
+        "ID: NEJMcpc2115855, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC7938377, Content: (D) Two patients with transient isolated bilateral visual disturbance. (vii) 61-year-old patient with sudden onset blurring of the whole visual field; vision was not double; symptoms fully resolved after 30 min; examination normal; MRI shows restricted diffusion in right thalamus; MRA normal; grade 2 shunt on bubble TCD. (viii) 74-year-old with sudden onset blurring of whole visual field lasting 15 min; examination normal; MRI shows bilateral restricted diffusion in occipital lobes (arrows); CT angiography showed bilateral vertebral artery stenosis. MRA=magnetic resonance angiography. TCD=transcranial doppler. PICA=posterior inferior cerebellar artery.",
+        "ID: PMC7938377, Content: (iv) 45-year-old patient, heavy smoker, with sudden onset of rotatory vertigo and nausea lasting 12 h; examination normal the following day; MRI shows restricted diffusion in right cerebellum; MRA was normal. (C) Two patients with transient isolated double vision. (v) 64-year-old patient with sudden onset of double vision lasting 30 min; could see normally if covered either eye; saw an optician the following day and no abnormalities were detected; MRI shows restricted diffusion in right thalamus; MRA normal; grade 2 shunt on bubble TCD."
+    ],
+    "response": {
+        "content": "<final_result>Right posterior cerebral artery</final_result>\n\nExplanation:\nThe patient's presentation with sudden, painless vision loss in the right visual field with macular sparing is highly suggestive of a post-chiasmal visual pathway lesion, specifically involving the optic radiation in the temporal and parietal lobes. The posterior cerebral artery (PCA) supplies blood to the occipital lobe, where the primary visual cortex is located, and to the inferomedial temporal lobe, where the optic radiations are found.\n\nThe key feature in this case is the macular sparing, which indicates that the central vision, served by the macula, is preserved. This is typically seen in lesions affecting the posterior cerebral artery territory because the macula has a dual blood supply from both the middle cerebral artery (MCA) and the PCA. When the PCA is occluded, the MCA can still supply the macula, preserving central vision.\n\nGiven that the CT scan did not show any acute intracranial process, and the neurologic exam is consistent with a lesion in the visual pathway without affecting the extraocular movements (which would suggest a lesion in the cranial nerves or the brainstem), the angiography would most likely show a lesion in the right posterior cerebral artery. This could be due to a thrombosis, embolism, or other forms of vascular occlusion affecting the PCA.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

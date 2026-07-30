@@ -1,0 +1,17 @@
+{
+    "background": "Candida is injected into the skin of a 38-year-old female patient. Forty-eight hours later, there is a 14 mm raised, slightly hardened area at the injection site. What type of hypersensitivity reaction has occurred and what cell type plays a role?",
+    "option": "\nA. Type I hypersensitivty; eosinophils \nB. Type IV hypersensitivity; mast cells \nC. Type III hypersensitivity; CD4+ T cells \nD. Type IV hypersensitivity; CD4+ T cells\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: In contact hypersensitivity, mononuclear cells migrate within the epidermis and dermis. When a biopsy is taken from the skin, microvesicles can be seen between the dermis and epidermis. These microvesicles are caused as a result of edema in the skin. In irritant contact dermatitis, neutrophils are usually observed in the biopsies taken from the epidermis. The clinical features associated with type IV hypersensitivity are variable and categorized into distinct clinical conditions, each with its own unique features. Contact dermatitis occurs after the skin is exposed to an allergen (topical medication, poison ivy) and, over a period of time, develops into a very erythematous pruritic rash, often with swelling and edema progressing to vesicles and bullae. Some of these vesicles and bullae can rupture with subsequent crust formation."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result>The type of hypersensitivity reaction that has occurred is type IV, and the cell type that plays a role is CD4+ T cells.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

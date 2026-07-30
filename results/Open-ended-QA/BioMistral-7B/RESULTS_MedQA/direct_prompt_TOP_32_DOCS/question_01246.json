@@ -1,0 +1,17 @@
+{
+    "background": "A 25-year-old woman comes to the physician because of irregular menstrual bleeding. Menses have occurred at 30- to 90-day intervals since menarche at the age of 12 years. Her last menstrual period was 6 weeks ago. She is sexually active with her husband and they do not use condoms. There is no personal or family history of serious illness. She is 170 cm (5 ft 7 in) tall and weighs 73 kg (161 lb); BMI is 25.3 kg/m2. Her vital signs are within normal limits. Examination shows oily skin and severe acne on the face. There is dark hair on the upper lip and around both nipples. Laboratory studies show:\nDehydroepiandrosterone sulfate 6.2 \u03bcg/mL (N=0.5\u20135.4)\nFollicle-stimulating hormone 20 mIU/mL\nLuteinizing hormone 160 mIU/mL\nTestosterone 4.1 nmol/L (N < 3.5)\nA urine pregnancy test is negative. Which of the following tests is the most appropriate next step in screening for comorbidities in this patient?\"",
+    "option": "\nA. 17-hydroxyprogesterone and cortisol level measurements \nB. CA-125 level measurement \nC. Blood glucose and cholesterol level measurements \nD. TSH and T4 level measurements\n",
+    "ground_truth": "C",
+    "prediction": "The most appropriate next step in screening for comorbidities in this patient is to perform a 2-hour oral glucose tolerance test (OGTT).",
+    "document": [
+        "ID: PMC5301909, Content: A 22-year-old woman reports having hirsutism and irregular menses. She describes unpredictable and infrequent menses (five or six per year) since menarche at 11 years of age. Dark, coarse facial hair began to develop at 13 years of age. The symptoms worsened after she gained weight in college. The physical examination includes a body-mass index (BMI; the weight in kilograms divided by the square of the height in meters) of 29, blood pressure of 135/85 mm Hg, and moderate hirsutism without virilization. Laboratory tests reveal a total testosterone level of 65 ng per deciliter (2.3 nmol per liter) (assay reference range, 14 to 53 ng per deciliter [0.5 to 1.8 nmol per liter]), calculated free testosterone level of 15.3 pg per milliliter (53.1 pmol per liter) (assay reference range, 0.6 to 6.8 pg per milliliter [2.1 to 23.6 pmol per liter]), and glycated hemoglobin level of 5.7% (normal value, \u22645.6%). How should this case be evaluated and managed?"
+    ],
+    "response": {
+        "content": " <final_result>The most appropriate next step in screening for comorbidities in this patient is to perform a 2-hour oral glucose tolerance test (OGTT).</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

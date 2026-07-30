@@ -1,0 +1,17 @@
+{
+    "background": "A 67-year-old man comes to the clinic complaining of fatigue and dizziness for the past 2 months. He reports that he gets tired easily compared to his baseline and feels dizzy when he exerts himself (e.g., when he walks long distances). His past medical history is significant for hypertension that is controlled with lisinopril. A physical examination demonstrates moderate hepatomegaly and lymphadenopathy. His laboratory studies are shown below.\n\nLeukocyte count and differential:\nLeukocyte count: 11,500/mm^3\nSegmented neutrophils: 40%\nBands: 3%\nEosinophils: 1%\nBasophils: 0%\nLymphocytes: 50%\nMonocytes: 8%\n\nHemoglobin: 11.2 g/dL\nPlatelet count: 120,000/mm^3\nMean corpuscular hemoglobin concentration: 31%\nMean corpuscular volume: 80 \u00b5m^3\nReticulocyte count: 3%\nLactate dehydrogenase: 45 U/L\n\nA subsequent flow cytometry test demonstrates CD20+ cells. What is the most likely finding you would expect in this patient?",
+    "option": "\nA. Low levels of erythropoietin \nB. Low levels of leukocyte alkaline phosphatase (LAP) \nC. Presence of hairy cells \nD. Presence of smudge cells\n",
+    "ground_truth": "D",
+    "prediction": "The most likely finding in this patient is B-cell lymphoma (B-NHL).",
+    "document": [
+        "ID: PMC10773325, Content: At presentation, his serum electrolyte panel (mmol/L) revealed sodium of 131, potassium 5.3, chloride 98, bicarbonate 30, magnesium 0.71 and phosphate 1.29. His urine studies showed protein: creatinine ratio (UPCR) of 857 mg/mmol and albumin: creatine (UACR) of 251.16 mg/mmol and there were no monoclonal proteins on serum or urine protein electrophoresis. Complement proteins C3 and C4 were normal and serum albumin was 34 g/L. His peripheral blood count revealed anaemia with a haemoglobin of 96 g/L but normal platelets (328\u00d7109/L) and white blood cell count (5.4\u00d7109/L). Peripheral blood smear noted polychromasia with occasional schistocyte. Total bilirubin at the time of referral was 6 \u03bcmol/L (normal<20) and the most recent lactate dehydrogenase (5 months before referral) was slightly elevated at 382 U/L (upper limit of normal=225). In the 3 months prior to referral, his platelet count (\u00d7109/L) ranged from 278 to 305. One year before referral, his platelet count was 329 (normal>150)."
+    ],
+    "response": {
+        "content": " <final_result>The most likely finding in this patient is B-cell lymphoma (B-NHL).</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

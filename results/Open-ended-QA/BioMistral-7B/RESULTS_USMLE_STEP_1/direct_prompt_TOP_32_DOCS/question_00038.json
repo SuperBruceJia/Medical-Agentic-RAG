@@ -1,0 +1,17 @@
+{
+    "background": "A 19-year-old man who is a college freshman comes to the office because of a 4-day history of tender, swollen glands. He also has a 6-day history of fever, malaise, and decreased appetite. His temperature is 38.7\u00b0C (101.7\u00b0F). Physical examination shows swelling of the parotid glands. Which of the following infectious agents is the most likely cause of these findings?",
+    "option": "\nA. Epstein-Barr virus \nB. Hepatitis B virus \nC. Measles virus \nD. Mumps virus \nE. Rubella virus\n",
+    "ground_truth": "D",
+    "prediction": "Epstein-Barr virus (EBV) is the most likely cause of these findings. ",
+    "document": [
+        "ID: wiki20220301en042, Content: Acute viral parotitis (mumps): The most common viral cause of parotitis is mumps. Routine vaccinations have dropped the incidence of mumps to a very low level. Mumps resolves on its own in about ten days. A viral infection caused by Paramyxovirus, a single-stranded RNA virus. Common symptoms include fever, headache and bilateral or unilateral parotitis (swelling of the parotid gland on one or both sides of the face). The parotid gland is usually swollen and tender. Parotid swelling usually occurs 16\u201318 days after exposure to the virus. Treatment includes isolation and therefore prevention of spread of the disease and supportive measures such as hot or cold packs. Mumps usually resolves itself and can be prevented by vaccination."
+    ],
+    "response": {
+        "content": " <final_result>Epstein-Barr virus (EBV) is the most likely cause of these findings. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

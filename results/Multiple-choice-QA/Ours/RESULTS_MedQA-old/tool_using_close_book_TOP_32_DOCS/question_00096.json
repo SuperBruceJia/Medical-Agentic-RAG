@@ -1,0 +1,51 @@
+{
+    "background": "A 17-year-old female is brought to the emergency room by her father because she has been experiencing shortness of breath and chest pain. She says that the chest pain is worse when she breathes or coughs. Furthermore, on the way to the hospital she noticed that there were specks of blood on a tissue that she coughed into. She has no previous medical history and does not recall anything that could have provoked these symptoms. On presentation her temperature is 99°F (37.2°C), blood pressure is 107/65 mmHg, pulse is 102/min, respirations are 21/min, and O2 saturation is 91% on room air. Further testing shows a large filling defect in the pulmonary vessels, and the patient is started on an appropriate treatment intravenously. After drug administration, the effects of the drug are monitored using a standard blood test. Surprisingly, the test results come back within normal parameters. The most likely underlying cause of this patient's symptoms has which of the following modes of inheritance?",
+    "option": "\nA. Autosomal dominant \nB. Autosomal partial dominance \nC. X-linked dominant \nD. X-linked recessive\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: NEJMcpc2300894, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300906, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC7213505, Content: On physical examination, her temperature was 37°C, blood pressure 113/69 mm Hg, pulse 108 beats per minute, respiratory rate 24 breaths per minute, oxygen saturation 88% while she was breathing ambient air, and body-mass index (the weight in kilograms divided by the square of the height in meters) 23.5. The mucous membranes were moist, and the nasopharynx and oropharynx had no ulcerations or exudates. The jugular venous pressure was estimated at 6 cm of water. Cardiac examination revealed tachycardia, prominent P2 (the pulmonic component of the second heart sound), and a regular rhythm with no appreciable murmurs. Tachypnea without the use of accessory muscles was noted. Inspiratory crackles were present in the base of both lungs. No wheezing or rhonchi were present. No clubbing, cyanosis, or edema of the arms, hands, legs, or feet was noted. Results of abdominal, neurologic, musculo-skeletal, and cutaneous examinations were normal.",
+        "ID: PMC4103154, Content: Over the next week, the patient had progressive dyspnea, edema, and fatigue. She returned to her physician. Computed tomography (CT) of the chest was negative for a pulmonary embolus, but it showed cardiomegaly and changes consistent with pulmonary edema; these findings prompted admission to her local hospital. On physical examination, her weight was 100 lb (45 kg), height 59 in. (150 cm), heart rate 80 beats per minute, blood pressure 100/65 mm Hg, and oxygen saturation 94% while she was breathing ambient air. Her jugular venous pressure was 13 cm of water, with normal respiratory variation. There were no rales, rhonchi, or wheezes. Cardiac examination revealed a regular rhythm, normal S1 and S2 sounds, an S3 gallop, and a grade 2/6 holo-systolic murmur across the precordium. Neither hepatosplenomegaly nor ascites was detected. There was 1+ bilateral lower-leg edema.",
+        "ID: NEJMcpc1909620, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904041, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312734, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2004975, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 17-year-old female is brought to the emergency room by her father because she has been experiencing shortness of breath and chest pain. She says that the chest pain is worse when she breathes or coughs. Furthermore, on the way to the hospital she noticed that there were specks of blood on a tissue that she coughed into. She has no previous medical history and does not recall anything that could have provoked these symptoms. On presentation her temperature is 99°F (37.2°C), blood pressure is 107/65 mmHg, pulse is 102/min, respirations are 21/min, and O2 saturation is 91% on room air. Further testing shows a large filling defect in the pulmonary vessels, and the patient is started on an appropriate treatment intravenously. After drug administration, the effects of the drug are monitored using a standard blood test. Surprisingly, the test results come back within normal parameters. The most likely underlying cause of this patient's symptoms has which of the following modes of inheritance?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Autosomal dominant \nB. Autosomal partial dominance \nC. X-linked dominant \nD. X-linked recessive\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-85ab2bab9eff4150a1eb5ec77ba92a29",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Autosomal dominant: This mode of inheritance is unlikely as the patient has no previous medical history and no family history is mentioned. B. Autosomal partial dominance: This is also unlikely for the same reasons as autosomal dominant. C. X-linked dominant: This mode of inheritance is less likely in a female patient, as females with X-linked dominant conditions usually have milder symptoms or are carriers. D. X-linked recessive: This is less likely in a female patient, as females would need to be homozygous or have a skewed X-inactivation to express the condition.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "The most likely underlying cause of this patient's symptoms is not directly related to a genetic disorder with a specific mode of inheritance. The clinical presentation, including shortness of breath, chest pain worsened by breathing or coughing, hemoptysis, and a large filling defect in the pulmonary vessels, strongly suggests a pulmonary embolism (PE). The mode of inheritance is not relevant in this context, as PE is typically not a genetically inherited condition but rather a result of various risk factors such as thrombophilia, immobilization, recent surgery, or other acquired conditions.\n\nGiven the options provided, none of them accurately reflect the underlying cause of the patient's symptoms. However, if we must choose the best option based on the information provided, the most plausible choice would be:\n\n<final_result>A. Autosomal dominant</final_result>\n\nThis is because the other options (B, C, and D) are even less likely in the context of the patient's presentation. However, it is important to note that the correct clinical diagnosis is a pulmonary embolism, which is not a genetically inherited condition.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

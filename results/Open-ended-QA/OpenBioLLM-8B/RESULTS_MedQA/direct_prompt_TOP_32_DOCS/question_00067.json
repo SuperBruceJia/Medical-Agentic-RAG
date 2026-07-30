@@ -1,0 +1,19 @@
+{
+    "background": "A 3-week-old male newborn is brought to the hospital because of poor weight gain since birth. He was born at 38 weeks' gestation via normal vaginal delivery. He weighed 3005 g (6 lb, 10 oz) at birth and currently weighs 2835 g (6 lb, 4 oz). He has been latching on and breastfeeding well since birth. His mother has a history of Graves' disease and underwent near-total thyroidectomy in the second trimester of her pregnancy after her symptoms could not be controlled with antithyroid drugs. She is currently receiving L-thyroxine therapy. The patient's temperature is 38.9°C (102°F), pulse is 176/min, and respirations are 42/min. He appears irritable. Examination shows a diaphoretic infant with a paucity of subcutaneous fat. There is swelling of the neck at the midline. Which of the following is the most likely cause?",
+    "option": "\nA. Transplacental passage of thyroid peroxidase antibodies \nB. Transplacental passage of TSH receptor antibodies \nC. Transplacental viral infection \nD. Opiate use in the mother\n",
+    "ground_truth": "B",
+    "prediction": "{'content': \"The most likely cause of the infant's symptoms is thyroid storm.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc2100277, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100277, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: Endotext, Content: Obstetric complications are common. Fetal goiter can by monitored by ultrasound. In the neonate infant most often the onset is during the first one-two weeks of life but can occur by 45 days. This is due both to the clearance of maternally-administered antithyroid drug (propylthiouracil, PTU, methimazole or carbimazole) from the infant ’s circulation and to the increased conversion of T4 to the more metabolically active T3 after birth. Rarely, as noted earlier, the onset of neonatal hyperthyroidism may be delayed until later if higher affinity blocking antibodies are also present. In the newborn infant, characteristic signs and symptoms include tachycardia, irritability, poor weight gain, and prominent eyes (Figure 5). Goiter, when present, may be related to maternal antithyroid drug treatment as well as to the neonatal Graves’ disease itself. baby with neonatal hyperthyroidism secondary to maternal Graves ‘disease."
+    ],
+    "response": {
+        "content": "The most likely cause of the infant's symptoms is thyroid storm.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

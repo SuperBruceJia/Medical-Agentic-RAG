@@ -1,0 +1,51 @@
+{
+    "background": "A 70-year-old woman with a history of anorexia, weight loss, discomfort in the musculature and proximal joints plus pain in the temporomandibular region who comes to the emergency department for unilateral loss of vision (hand movement), sudden and painless onset (afferent pupillary defect). What test would you request first for diagnostic purposes?",
+    "option": "\nA. Lumbar puncture \nB. C-reactive protein \nC. Magnetic Resonance Angiography \nD. Carotid ultrasound\n",
+    "ground_truth": "B",
+    "prediction": "D",
+    "document": [
+        "ID: NEJMcpc2002416, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC6040475, Content: Alongside his headaches, the patient developed bilateral jaw pain with claudication. He independently sought advice from his dentist and returned with a diagnosis of bruxism. Three days after the CT scan (3 months after initial presentation to healthcare), the patient visited ophthalmology for a routine glaucoma follow-up appointment. The ophthalmologist elicited episodes of diplopia, amaurosis fugax and significant weight loss in the preceding months. There was no history of scalp tenderness, fever or proximal muscle pain and stiffness. Examination revealed bilateral tender, nodular and weakly pulsatile temporal arteries. There was no relative afferent pupillary defect or anterior ischaemic optic neuropathy. In light of the ongoing headaches, jaw claudication, diplopia, amaurosis fugax and weight loss, a diagnosis of GCA was suspected. The patient was referred the same day to the rheumatology department for prompt review.",
+        "ID: StatPearls, Content: Nasal examination may show an inflamed nasal mucosa or nasal polyps. Anterior rhinoscopy may reveal chronic rhinosinusitis. Oral cavity examination may identify dental caries, loose fillings, aphthous ulcers, mass lesions, or abscesses. Intraoral palpation may also detect an elongated styloid process or calcified stylohyoid ligament, which can occur in Eagle syndrome. TMJ examination may demonstrate temporalis, lateral or medial pterygoid, or masseter muscle tenderness. This part of the physical examination may reveal trigger points or TMJ syndrome. Head examination may identify parotid or other salivary gland pathologies. Salivary gland tumors or sialadenitis may also be discovered. Tenderness along the path of the superficial temporal artery may indicate temporal arteritis.",
+        "ID: NEJMcpc2211375, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: wiki20220301en340, Content: A HEENT examination is a portion of a physical examination that principally concerns the head, eyes, ears, nose, and throat. Steps IPPA Inspection of scars or skin changes Palpation of temporomandibular joint, thyroid, and lymph nodes Percussion may involve the skin above the frontal sinuses and paranasal sinuses to detect any signs of pain Auscultation for carotid bruits Tests specific to HEENT examination Eyes: eye examination and acuity (including ophthalmoscope) Ears: hearing examination and evaluation of tympanic membrane (TM) (otoscope used in evaluation of ears, nose, and mouth) A neurological examination is usually considered separate from the HEENT evaluation, although there can be some overlap in some cases.",
+        "ID: NEJMcpc2107347, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: wiki20220301en001, Content: The International Headache Society's diagnostic criteria for \"headache or facial pain attributed to temporomandibular joint disorder\" is similar to the above: A. Recurrent pain in one or more regions of the head or face fulfilling criteria C and D B. X-ray, MRI or bone scintigraphy demonstrate TMJ disorder C. Evidence that pain can be attributed to the TMJ disorder, based on at least one of the following: pain is precipitated by jaw movements or chewing of hard or tough food reduced range of or irregular jaw opening noise from one or both TMJs during jaw movements tenderness of the joint capsule(s) of one or both TMJs D. Headache resolves within 3 months, and does not recur, after successful treatment of the TMJ disorder Medical imaging The advantages brought about by diagnostic imaging mainly lie within diagnosing TMD of articular origin.",
+        "ID: NEJMcpc1802831, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 70-year-old woman with a history of anorexia, weight loss, discomfort in the musculature and proximal joints plus pain in the temporomandibular region who comes to the emergency department for unilateral loss of vision (hand movement), sudden and painless onset (afferent pupillary defect). What test would you request first for diagnostic purposes?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Lumbar puncture \nB. C-reactive protein \nC. Magnetic Resonance Angiography \nD. Carotid ultrasound\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-4691ce0bd2ae42d6b933d516036bcd17",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Lumbar puncture: This test is typically used to diagnose conditions affecting the central nervous system, such as infections or inflammatory diseases. However, it is not the first-line test for sudden visual loss, especially when there is an afferent pupillary defect, which suggests an ocular or optic nerve issue.\\nB. C-reactive protein: This test measures inflammation in the body and can be useful in diagnosing conditions like giant cell arteritis (GCA), which can cause sudden visual loss. However, it is not specific enough to be the first test and should be considered alongside other more specific tests.\\nC. Magnetic Resonance Angiography (MRA): This imaging test can help identify vascular abnormalities, including those affecting the blood supply to the eye. It is more specific for vascular causes of visual loss but may not be the first test to order in this scenario.\\nD. Carotid ultrasound: This test can help identify carotid artery stenosis or other vascular issues that could lead to sudden visual loss. It is a non-invasive and relatively quick test that can provide important information about the blood flow to the eye.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the patient's presentation of unilateral loss of vision with an afferent pupillary defect, the most likely cause is a vascular issue affecting the blood supply to the eye. The carotid ultrasound is a non-invasive and relatively quick test that can provide important information about the blood flow to the eye and identify any carotid artery stenosis or other vascular issues. Therefore, the best initial test to request is:\n\n<final_result>D. Carotid ultrasound</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

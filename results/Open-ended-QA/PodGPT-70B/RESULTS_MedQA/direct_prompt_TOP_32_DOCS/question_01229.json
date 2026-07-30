@@ -1,0 +1,24 @@
+{
+    "background": "A 31-year-old woman, gravida 2, para 1, at 32 weeks' gestation presents to the emergency department for clear vaginal discharge that started roughly 26 hours ago. Her pregnancy has been uncomplicated. Her first child was born at term by vaginal delivery. She has no history of any serious illnesses. She does not drink alcohol or smoke cigarettes. Current medications include vitamin supplements. Her temperature is 37.2°C (98.9°F), pulse is 70/min, respirations are 18/min, and blood pressure is 128/82 mm Hg. Speculum examination demonstrates clear fluid at the cervical os. The fetal heart rate is reactive at 160/min with no decelerations. Tocometry shows uterine contractions. Nitrazine testing is positive. She is started on indomethacin. Which of the following is the most appropriate next step in management?",
+    "option": "\nA. Administer ampicillin and perform amnioinfusion \nB. Administer ampicillin and progesterone \nC. Administer betamethasone, ampicillin, and proceed with cesarean section \nD. Administer betamethasone, ampicillin, and proceed with induction of labor\n",
+    "ground_truth": "C",
+    "prediction": "Administration of corticosteroids for fetal lung maturity",
+    "document": [
+        "ID: NEJMcpc1516451, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904046, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027086, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904046, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402487, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC5915284, Content: She attended a scheduled antenatal care clinic appointment the next morning at 0800 h and was afebrile (temperature 37·1°C). Ultrasonography showed twin infants with estimated bodyweights of 1900 g and 2000 g and on stress test fetal heart beats were normal. She returned to hospital for a third time at 2030 h after experiencing contractions. On examination, her cervix was found to be dilated to 3 cm. She was febrile (39·0°C) and tachycardic (pulse 136 beats per min), with a respiratory rate of 20 breaths per min and blood pressure 144/81 mm Hg. At 2045 h, her blood pressure rose to 150/100 mm Hg and she reported mild dyspnoea. Fetal heart monitoring showed fetal tachycardia. At 2100 h, her respiratory rate increased to 28 breaths per min with oxygen saturation (SpO2) 86% on room air and 96% on 10 L oxygen. Fine crepitations were noted on lung examination, and she was started on ceftriaxone."
+    ],
+    "response": {
+        "content": "<final_result>Administration of corticosteroids for fetal lung maturity</final_result>\n\nThe patient presents with symptoms suggestive of preterm labor, as indicated by the clear vaginal discharge, uterine contractions, and positive nitrazine testing, which is often used to detect the presence of amniotic fluid. The use of indomethacin, a nonsteroidal anti-inflammatory drug (NSAID), is a common approach to inhibit uterine contractions and delay preterm birth, thereby allowing time for other interventions to reduce neonatal morbidity. One crucial intervention in the setting of preterm labor is the administration of corticosteroids to the mother to enhance fetal lung maturity. This is particularly important because preterm infants are at a higher risk of respiratory distress syndrome (RDS) due to insufficient surfactant production in the lungs. Corticosteroids, such as betamethasone, have been shown to significantly reduce the incidence and severity of RDS, as well as other complications of preterm birth, when administered to the mother at least 24 hours before delivery. Therefore, administering corticosteroids for fetal lung maturity is the most appropriate next step in the management of this patient.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

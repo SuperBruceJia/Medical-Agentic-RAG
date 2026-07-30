@@ -1,0 +1,19 @@
+{
+    "background": "A 38-year-old woman undergoes a partial thyroidectomy for an enlarged thyroid gland compressing the trachea. During surgery, a young surgeon ligates the inferior thyroid arteries as close to the poles as possible to prevent intraoperative hemorrhage. 2 weeks later, the patient presents to the outpatient clinic with hoarseness. What could be the most likely cause of her hoarseness?",
+    "option": "\nA. Internal laryngeal nerve injury \nB. Recurrent laryngeal nerve injury \nC. External laryngeal nerve injury \nD. Laryngeal edema\n",
+    "ground_truth": "B",
+    "prediction": "{'content': \"The most likely cause of the patient's hoarseness after thyroidectomy is injury to the recurrent laryngeal nerve.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: wiki20220301en011, Content: Complications Hypothyroidism in up to 50% of patients after ten years. Laryngeal nerve injury in about 1% of patients, in particular the recurrent laryngeal nerve: Unilateral damage results in a hoarse voice. Bilateral damage presents as laryngeal obstruction after surgery and can be a surgical emergency: an emergency tracheostomy may be needed. Recurrent Laryngeal nerve injury may occur during the ligature of the inferior thyroid artery. Hypoparathyroidism temporary (transient) in many patients, but permanent in about 1 to 4% of patients Anesthetic complications Infection (at about a 2% rate. Drainage is an important part of treatment. ), possibly an increased risk with chronic pre-operative steroid use.",
+        "ID: wiki20220301en044, Content: Surgery The nerve receives close attention from surgeons because the nerve is at risk for injury during neck surgery, especially thyroid and parathyroid surgery; as well as esophagectomy. Nerve damage can be assessed by laryngoscopy, during which a stroboscopic light confirms the absence of movement in the affected side of the vocal cords. The right recurrent laryngeal nerve is more susceptible to damage during thyroid surgery because it is close to the bifurcation of the right inferior thyroid artery, variably passing in front of, behind, or between the branches. The nerve is permanently damaged in 0.3\u20133% of thyroid surgeries, and transient paralysis occurs in 3\u20138% of surgeries; accordingly, recurrent laryngeal nerve damage is one of the leading causes of medicolegal issues for surgeons.",
+        "ID: Endotext, Content: If recognized, many believe that the transected nerve should be reapproximated by microsurgical techniques, although this is controversial. A number of procedures to later reinnervate the laryngeal muscles have been performed with improvement of the voice in unilateral nerve injuries, but with only limited success when a bilateral nerve injury has occurred (65). Injury to the external branch of the superior laryngeal nerve may occur when the upper pole vessels are divided (Fig. 6) if the nerve is not visualized (9). This injury results in impairment of function of the ipsilateral cricothyroid muscle, a fine tuner of the vocal cord. This injury causes an inability to forcefully project one\u2019s voice or to sing high notes because of loss of function of the cricothyroid muscle. Often, this disability improves during the first few months after surgery."
+    ],
+    "response": {
+        "content": "The most likely cause of the patient's hoarseness after thyroidectomy is injury to the recurrent laryngeal nerve.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

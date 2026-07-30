@@ -1,0 +1,17 @@
+{
+    "background": "An 18-year-old male presents to the emergency department trauma bay with a gunshot wound to the abdomen. The patient undergoes an exploratory laparotomy, during which, it is discovered that his splenic artery was damaged at its origin from the celiac trunk. The surgeon ligates the splenic artery at its origin. Which of the following arteries will now be hypoperfused as a result?",
+    "option": "\nA. Left gastric artery \nB. Gastroduodenal artery \nC. Left gastroepiploic artery \nD. Common hepatic artery\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: StatPearls, Content: The common hepatic artery gives off the gastroduodenal artery which runs behind the first portion of the duodenum. The right gastric artery is a branch of the proper hepatic artery and joins the left gastric artery along the lesser curvature. The right gastroepiploic artery then branches from the gastroduodenal artery and runs in the gastrocolic ligament along the greater curvature to join the left gastroepiploic artery which is a branch of the splenic artery coursing along the greater curvature from lateral to medial. The splenic artery also gives off 3-5 short gastric arteries running in the gastrosplenic ligament to the gastric fundus. The indications for sleeve gastrectomy are mainly for bariatric procedures. The classic criteria for a patient to be a candidate for any bariatric surgery are: Recent updates have included patients with a BMI of as an indication for a laparoscopic sleeve gastrectomy."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result> The gastroduodenal artery will be hypoperfused as a result of ligating the splenic artery at its origin.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

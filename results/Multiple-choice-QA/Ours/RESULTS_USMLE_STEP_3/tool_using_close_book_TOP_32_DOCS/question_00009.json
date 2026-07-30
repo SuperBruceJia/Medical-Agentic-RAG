@@ -1,0 +1,51 @@
+{
+    "background": "A 57-year-old woman comes to the office for a preoperative evaluation 2 weeks before undergoing scheduled laparoscopic cholecystectomy. Medical history is otherwise unremarkable and the patient takes no medications. Family history is significant for stable angina in her father and rheumatoid arthritis in her mother. The patient has a 102-year-old grandmother who resides in a nursing care facility and has Parkinson disease. The patient does not smoke cigarettes or drink alcoholic beverages. During the interview, her face is expressionless. She has a flexed posture and is unable to open her mouth wide. She is 173 cm (5 ft 8 in) tall and weighs 81 kg (179 lb); BMI is 27 kg/m2. Vital signs are normal. Physical examination discloses thickening and hardening of the skin over the dorsum of the hands and forearms, as well as mild kyphosis. Strength testing shows no abnormalities; muscle tension is normal. Passive and active range of motion of the upper extremities is full. Gait is slow and deliberate. The remainder of the physical examination discloses no abnormalities. Prior to surgery, further evaluation is indicated for which of the following conditions in this patient?",
+    "option": "\nA. Osteitis deformans (Paget disease) \nB. Parkinson disease \nC. Progressive supranuclear palsy \nD. Sarcopenia \nE. Systemic sclerosis (scleroderma)\n",
+    "ground_truth": "E",
+    "prediction": "E",
+    "document": [
+        "ID: NEJMcpc1802826, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1503829, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1710564, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1810387, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: pubmed23n0988, Content: The patient was an 88-year-old man referred to a physical therapist by his primary care physician for a 1-week history of severe neck pain of insidious onset. Based upon the history and physical examination, the physical therapist concluded that the patient's neck pain was mechanical in nature. Initial physical therapist intervention included cervical taping, cervical collar use and instruction in home exercise. At his follow-up visit 4 days after his initial physical therapy visit, the patient reported no improvement. The patient's son, who accompanied him to this visit, also reported that his father had a recent onset of fever and mild confusion. The case was discussed with the patient's physician and it was recommended that the patient report to the emergency department. Evaluation in the emergency department revealed that the patient was febrile with diminished oxygen saturation and an elevated white blood cell count. Chest radiographs were consistent with pneumonia and blood cultures were positive for methicillin-resistant Staphylococcus aureus. The patient was hospitalized and over the next 6 days, his condition progressively declined and quadriplegia below the C4 myotomal level developed. Magnetic resonance imaging of the cervical spine revealed severe cervical central canal stenosis with extensive signal abnormality in the cervical cord, as well as diffuse oedema in the perivertebral soft tissues that was consistent with a retropharyngeal abscess. Despite medical management, the patient subsequently succumbed to the complications of pneumonia and quadriplegia.",
+        "ID: NEJMcps1607608, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1601840, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1609109, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 57-year-old woman comes to the office for a preoperative evaluation 2 weeks before undergoing scheduled laparoscopic cholecystectomy. Medical history is otherwise unremarkable and the patient takes no medications. Family history is significant for stable angina in her father and rheumatoid arthritis in her mother. The patient has a 102-year-old grandmother who resides in a nursing care facility and has Parkinson disease. The patient does not smoke cigarettes or drink alcoholic beverages. During the interview, her face is expressionless. She has a flexed posture and is unable to open her mouth wide. She is 173 cm (5 ft 8 in) tall and weighs 81 kg (179 lb); BMI is 27 kg/m2. Vital signs are normal. Physical examination discloses thickening and hardening of the skin over the dorsum of the hands and forearms, as well as mild kyphosis. Strength testing shows no abnormalities; muscle tension is normal. Passive and active range of motion of the upper extremities is full. Gait is slow and deliberate. The remainder of the physical examination discloses no abnormalities. Prior to surgery, further evaluation is indicated for which of the following conditions in this patient?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Osteitis deformans (Paget disease) \nB. Parkinson disease \nC. Progressive supranuclear palsy \nD. Sarcopenia \nE. Systemic sclerosis (scleroderma)\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-91a1cd5f7f7547aca3954d884c0cc550",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Osteitis deformans (Paget disease): This condition is characterized by abnormal bone remodeling, leading to deformities and pain, but it does not typically present with skin changes or movement disorders. B. Parkinson disease: This neurodegenerative disorder can present with bradykinesia, rigidity, and a flexed posture, but the skin changes and family history of Parkinson disease in the grandmother are more suggestive of another condition. C. Progressive supranuclear palsy: This is a rare neurodegenerative disorder that can cause parkinsonian features, but it typically presents with more severe gait disturbances and eye movement abnormalities, which are not mentioned in this case. D. Sarcopenia: This condition involves loss of muscle mass and strength, but the patient\\u2019s muscle strength and tension are normal. E. Systemic sclerosis (scleroderma): This autoimmune disorder can cause thickening and hardening of the skin, particularly over the hands and forearms, and can also present with a flexed posture and limited mouth opening, which are consistent with the patient\\u2019s presentation.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the patient's presentation, the most likely condition is **E. Systemic sclerosis (scleroderma)**. The patient exhibits thickening and hardening of the skin over the dorsum of the hands and forearms, a flexed posture, and limited mouth opening, which are characteristic features of systemic sclerosis. These symptoms, combined with the absence of significant muscle weakness or severe gait disturbances, make systemic sclerosis the most consistent diagnosis with the clinical findings.\n\n<final_result>E. Systemic sclerosis (scleroderma)</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

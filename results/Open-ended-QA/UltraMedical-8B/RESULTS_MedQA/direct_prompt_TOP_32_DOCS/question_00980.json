@@ -1,0 +1,19 @@
+{
+    "background": "A 29-year-old G4P0 woman presents following a spontaneous pregnancy loss in the 18th week of her pregnancy. This is her fourth loss in the second trimester and she is concerned about her inability to have a successful pregnancy. She is otherwise healthy and has no acute complaints. Her vitals are unremarkable and exam is notable only for a firm, asymmetric uterus. Laboratory studies are ordered as seen below.\n\nHemoglobin: 9.0 g/dL\nHematocrit: 30%\nLeukocyte count: 6,800/mm^3 with normal differential\nPlatelet count: 199,000/mm^3\n\nSerum:\nNa+: 139 mEq/L\nCl-: 100 mEq/L\nK+: 4.3 mEq/L\nHCO3-: 25 mEq/L\nBUN: 20 mg/dL\nGlucose: 99 mg/dL\nCreatinine: 1.1 mg/dL\n\nWhich of the following tests is most likely to elucidate the cause of this patient's pregnancy losses?",
+    "option": "\nA. Karotyping \nB. Hysterosalpingogram \nC. Prolactin level \nD. TSH level\n",
+    "ground_truth": "B",
+    "prediction": "Endometrial biopsy and karyotyping of the products of conception",
+    "document": [
+        "ID: NEJMcpc2115855, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900596, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900593, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Endometrial biopsy and karyotyping of the products of conception</final_result>\n\nThe patient's history of recurrent second-trimester pregnancy losses and the physical examination finding of a firm, asymmetric uterus suggest an abnormality with the uterine structure or function. This could be due to a congenital uterine anomaly, such as a septate or bicornuate uterus, or a condition like adenomyosis. Additionally, genetic abnormalities in the fetus could also lead to recurrent pregnancy loss.\n\nAn endometrial biopsy can help identify structural abnormalities of the uterus, such as congenital anomalies or adenomyosis, which could be contributing to the pregnancy losses. The biopsy would be performed during the luteal phase of the menstrual cycle to assess the endometrium when it is most receptive to implantation.\n\nKaryotyping of the products of conception from previous losses can identify chromosomal abnormalities in the fetus that may have led to the pregnancy losses. This is important because it can provide information on whether the losses are due to genetic reasons that are likely to recur.\n\nWhile other tests, such as thyroid function tests, antiphospholipid antibody tests, and screening for infections like toxoplasmosis, could also be considered based on the differential diagnosis, the most likely tests to elucidate the cause of this patient's pregnancy losses, given the clinical scenario, would be an endometrial biopsy and karyotyping of the products of conception from previous losses. This combination of tests addresses both potential structural uterine issues and genetic factors that could be contributing to the recurrent pregnancy losses.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

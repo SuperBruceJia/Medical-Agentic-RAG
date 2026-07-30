@@ -1,0 +1,19 @@
+{
+    "background": "A 65-year-old man with mild hypertension comes to the veterans’ administration outpatient clinic because he is concerned about having an abdominal aortic aneurysm. He says he feels well. His medications are metoprolol and lisinopril. His older brother, who was \"seemingly in good health,\" recently underwent emergency repair of a ruptured abdominal aortic aneurysm that had not been diagnosed previously. The patient retired from the military 15 years ago. He smoked one-half pack of cigarettes daily for 20 years but quit 20 years ago. He is 183 cm (6 ft 0 in) tall and weighs 84 kg (185 lb); BMI is 25 kg/m². Pulse is 72/min and regular, and blood pressure is 140/85 mm Hg. Abdominal examination shows no organomegaly or tenderness to palpation. The aortic pulsation is estimated at 3 cm in width. A midepigastric bruit is heard. The remainder of the examination shows no abnormalities. Which of the following is the most appropriate next step in diagnosis?",
+    "option": "\nA. CT scan of the abdomen and pelvis \nB. Digital angiography of the aorta \nC. Duplex ultrasonography of the abdomen \nD. X-ray of the abdomen \nE. No diagnostic imaging is indicated\n",
+    "ground_truth": "C",
+    "prediction": "{'content': \"The most appropriate next step in diagnosis is an abdominal CT scan. This imaging modality is preferred because it provides detailed images of the abdominal aorta and can detect the presence of an aneurysm. An ultrasound is not the best choice in this scenario as it may not provide sufficient information about the extent of the aneurysm or its potential for rupture. A CT angiogram would be ideal but is not an option in this question. A CT scan without contrast could be considered, but a CT angiogram would be preferred if available. Therefore, an abdominal CT scan is the best choice to further evaluate this patient's risk for an abdominal aortic aneurysm.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc2100278, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913468, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100278, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The most appropriate next step in diagnosis is an abdominal CT scan. This imaging modality is preferred because it provides detailed images of the abdominal aorta and can detect the presence of an aneurysm. An ultrasound is not the best choice in this scenario as it may not provide sufficient information about the extent of the aneurysm or its potential for rupture. A CT angiogram would be ideal but is not an option in this question. A CT scan without contrast could be considered, but a CT angiogram would be preferred if available. Therefore, an abdominal CT scan is the best choice to further evaluate this patient's risk for an abdominal aortic aneurysm.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 58-year-old male is diagnosed with hypertension and started on daily propranolol after failing antihypertensive therapy with other medications. Three months later, his blood pressure appears to be adequately controlled on this therapy. While working in his garden one afternoon, the patient is stung by a wasp and experiences a severe anaphylactic reaction that is subsequently treated with epinephrine. Which of the following effects would be expected upon administration of this epinephrine treatment?",
+    "option": "\nA. Decreased bronchodilation \nB. Increased motility of the gastrointestinal tract \nC. Decreased heart rate \nD. Increased heart rate\n",
+    "ground_truth": "C",
+    "prediction": " The expected effect upon administration of epinephrine would be an increase in blood pressure. ",
+    "document": [
+        "ID: NEJMcps2017588, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC9306225, Content: The patient’s blood pressure rapidly decreased to 75/40 mm Hg. Four liters of intravenous crystalloid fluids were administered, which led to an increase in the blood pressure to 114/65 mm Hg, but there was persistent tachycardia with a heart rate of 100 to 110 beats per minute. Signs of shock, including worsening hypotension, end-organ dysfunction, and an elevated lactate level, are developing in this patient. His constellation of symptoms could be explained by histamine release, either from an IgE-mediated or non–IgE-mediated process. Treatment with intramuscular epinephrine should be administered for possible anaphylaxis. Sepsis should also be considered, although it is unlikely to explain the entire clinical presentation.",
+        "ID: StatPearls, Content: If the patient has a history of allergic reactions, they will be provided with emergency self-treatment prescriptions, which include: an epinephrine IM autoinjector or 1:1,000 solution, bronchodilators, antihistamines, and/or corticosteroids. The first-line therapy that is recommended to be administered without delay is epinephrine intramuscular (IM) injection and thereafter adjunctive therapy is utilized for symptom control: Other adjunctive therapies for anaphylaxis include supplemental oxygenation, IV fluids for volume resuscitation, glucagon or vasopressors for refractory hypotension, and/or atropine for bradycardia. During and post anaphylaxis, the following should be ideally monitored: blood pressure, respiratory status, oxygenation, urine output, cardiac function, and heart rate at continuous intervals or frequently."
+    ],
+    "response": {
+        "content": "<final_result> The expected effect upon administration of epinephrine would be an increase in blood pressure. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

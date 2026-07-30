@@ -1,0 +1,17 @@
+{
+    "background": "A 66-year-old man presents to the emergency department with abdominal pain, nausea, and vomiting. He endorses diffuse abdominal tenderness. His past medical history is notable for diabetic nephropathy, hypertension, dyslipidemia, depression, and morbid obesity. He also is currently being treated for an outbreak of genital herpes. His temperature is 99.0\u00b0F (37.2\u00b0C), blood pressure is 184/102 mmHg, pulse is 89/min, respirations are 18/min, and oxygen saturation is 98% on room air. Physical exam is notable for an obese man in no acute distress. A CT scan of the abdomen with contrast is performed and is unremarkable. The patient is admitted to the observation unit for monitoring of his pain. Notably, the patient's abdominal pain improves after an enema and multiple bowel movements. The patient's evening laboratory values are ordered and return as seen below.\n\nSerum:\nNa+: 141 mEq/L\nCl-: 99 mEq/L\nK+: 4.8 mEq/L\nHCO3-: 11 mEq/L\nBUN: 20 mg/dL\nGlucose: 177 mg/dL\nCreatinine: 3.1 mg/dL\n\nWhich of the following is the most likely etiology of this patient's laboratory derangements?",
+    "option": "\nA. Acyclovir \nB. Atorvastatin \nC. Metformin \nD. Metoprolol\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: PMC4098700, Content: On physical examination, the patient appeared anxious. His temperature was 98.9\u00b0F, his pulse 110 beats per minute and regular, and his blood pressure 138/90 mm Hg without postural changes. The results of cardiac, pulmonary, abdominal, prostate, thyroid, and skin examinations were normal. There was no flank tenderness. A guaiac test of a stool specimen was negative. The blood glucose level, as measured with a fingerstick test, was 101 mg per deciliter (5.6 mmol per liter). The sodium level was 140 mmol per liter, potassium 4.4 mmol per liter (17 mg per deciliter), chloride 103 mmol per liter, bicarbonate 27 mmol per liter, blood urea nitrogen 44 mg per deciliter (16 mmol per liter), and creatinine 3.1 mg per deciliter (274 \u03bcmol per liter); 9 months earlier the baseline creatinine level was 1.1 mg per deciliter (97 \u03bcmol per liter). The white-cell count was 10,400 per cubic millimeter, the hematocrit 46.2%, and the platelet count 308,000 per cubic millimeter."
+    ],
+    "response": {
+        "content": " <final_result>D. Metoprolol</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

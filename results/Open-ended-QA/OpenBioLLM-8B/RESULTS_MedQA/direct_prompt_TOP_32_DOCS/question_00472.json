@@ -1,0 +1,19 @@
+{
+    "background": "A researcher is testing an unknown compound, X, and seeing the effect it has on renal function. When she applies compound X to the cells, she finds that the urinary concentration of sodium and the pH decreases while the urinary potassium increases. Which of the following correctly states:\n1) the cells of the kidney this compound acts on and\n2) the identity of compound X?",
+    "option": "\nA. Distal convoluted tubule; atrial natriuretic peptide \nB. Distal convoluted tubule; hydrochlorothiazide \nC. Principal cells; aldosterone \nD. Principal cells; spironolactone\n",
+    "ground_truth": "C",
+    "prediction": "best answer",
+    "document": [
+        "ID: StatPearls, Content: The authors and editors do not warrant the information is complete or accurate. The reader is encouraged to verify content and questions in several references. All drug indications and dosages should be verified before administration. The authors and editors would like to extend special thanks to Erin Hughes and Gerson Rubio for their editorial support. The kidneys play a vital role in excreting waste products and toxins, such as urea, creatinine, and uric acid. They also regulate extracellular fluid volume, serum osmolality, and electrolyte concentrations and produce hormones such as erythropoietin, 1,25 dihydroxy vitamin D, and renin. The functional unit of the kidney is the nephron, which consists of the glomerulus, proximal and distal tubules, and collecting duct. Assessing renal function is crucial in treating patients with kidney disease or pathologies affecting renal function.",
+        "ID: PMC6188645, Content: The kidney is a highly complex organ that performs many diverse functions that are essential for health. It removes nitrogen, water and other waste products from the blood. It controls blood electrolytes and acid-base balance and it secretes hormones that regulate blood composition and blood pressure. The kidney consists of several functionally and anatomically discrete segments. The glomerulus is a specialized group of capillaries that filters the blood and produces the primary filtrate of water and solutes such as sodium, potassium glucose and bicarbonate. The proximal tubules then reabsorb the majority of the water and electrolytes whereas other solutes such as uric acid and other organic anions, potassium and protons are secreted into the filtrate. The Loop of Henle is primarily involved in solute concentration.",
+        "ID: NEJMcps2113517, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>best answer</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

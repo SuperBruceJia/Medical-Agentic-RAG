@@ -1,0 +1,19 @@
+{
+    "background": "65-year-old man with a history of pancreatic neoplasm undergoing chemotherapy. What diagnostic test is more cost-effective to confirm the diagnostic suspicion?",
+    "option": "\nA. D-dimer \nB. Magnetic resonance imaging \nC. Phlebography \nD. Venous Doppler ultrasound \nE. Helical CT\n",
+    "ground_truth": "D",
+    "prediction": "{'content': 'The best diagnostic test to confirm the diagnostic suspicion in a 65-year-old man with a history of pancreatic neoplasm undergoing chemotherapy is a CT scan. The CT scan is more cost-effective than an MRI in this scenario.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: Imaging Tests for the Diagnosis and Staging of Pancreatic Adenocarcinoma, Content: A comparative effectiveness review (CER) on this topic can assist medical decisions in several ways: What is the comparative effectiveness of imaging techniques (e.g., MDCT, MDCT angiography, EUS-FNA, PET/CT, MRI) for of pancreatic adenocarcinoma in adults with suspicious symptoms? What is the comparative effectiveness of imaging techniques (e.g., MDCT, MDCT angiography, EUS-FNA, PET/CT, MRI) for of pancreatic adenocarcinoma among adults with a diagnosis of pancreatic adenocarcinoma? What are the rates of harms of imaging techniques (e.g., MDCT, MDCT angiography, EUS-FNA, PET/CT, MRI) when used to diagnose and/or stage pancreatic adenocarcinoma?",
+        "ID: NCT00966277, Content: All patients undergo bilateral lower extremity ultrasound every 2 months while on study (total of 3 exams including pre-randomization). VTE requires imaging documentation to evaluate use of prophylactic anticoagulation in reducing the occurrence of VTE in a patient population with a known high risk of VTE. Time frame is 16 weeks of treatment. Eligibility module details: Eligibility criteria is Inclusion Criteria: 1. Patients with the diagnosis of advanced stage (unresectable or metastatic) adenocarinoma of the pancreas. Patients with borderline resectable will also be eligible if they are starting chemotherapy and/or chemo/radiation therapy (RT) prior to attempting resection. 2. Patients must be planning to initiate systemic chemotherapy within 2 weeks.",
+        "ID: pubmed23n0318, Content: The spectrum of diagnostic procedures in patients with pancreatic malignancies today includes the patient's report and history, laboratory parameters, and modern techniques ranging from ERCP, EUS, CT, angiography, MRCP, and PET to molecular biology and parameters such as the cytological detection of ki-ras mutations. Anamnesis, laboratory parameters, tumor markers, ultrasound investigation, and ERCP are the relevant procedures for establishing the basic diagnosis of a pancreatic malignancy. MRCP will replace ERCP in most cases in future. EUS shows the highest accuracy in the diagnosis of vascular involvement by a pancreatic tumor."
+    ],
+    "response": {
+        "content": "The best diagnostic test to confirm the diagnostic suspicion in a 65-year-old man with a history of pancreatic neoplasm undergoing chemotherapy is a CT scan. The CT scan is more cost-effective than an MRI in this scenario.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

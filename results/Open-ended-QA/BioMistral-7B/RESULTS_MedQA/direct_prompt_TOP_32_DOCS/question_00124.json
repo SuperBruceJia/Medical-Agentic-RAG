@@ -1,0 +1,17 @@
+{
+    "background": "A obstetrician is working in a developing country to help promote maternal health and fetal well being. While there, he delivers a baby who he suspects has congenital hypothyroidism, most likely caused by inadequate maternal iodine intake. Which of the following signs and symptoms would NOT be expected to be observed in this child?",
+    "option": "\nA. Hypotonia \nB. Diarrhea \nC. Umbilical hernia \nD. Macroglossia\n",
+    "ground_truth": "B",
+    "prediction": "Achalasia",
+    "document": [
+        "ID: wiki20220301en410, Content: Maternal hypothyroidism is hypothyroidism in pregnant mothers. Even with appropriate treatment, it may pose risks not only to the mother, but also to the fetus. Thyroid hormones, T4 and TSH, diffuse across the placenta traveling from the mother to fetus for 10\u201312 weeks before the fetus\u2019s own thyroid gland can begin synthesizing its own thyroid hormones. The mother continues to supply some T4 to the fetus even after he/she is able to synthesize his/her own. Infants with sporadic congenital hypothyroidism show T4 concentrations in the umbilical cord suggesting the mother is still providing 25-50 percent of T4. If these infants are not screened soon after birth for their hypothyroidism and treated, the infants can become permanently intellectually disabled, since they can\u2019t meet their bodies demand for T4."
+    ],
+    "response": {
+        "content": " <final_result>Achalasia</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

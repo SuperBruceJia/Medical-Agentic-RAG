@@ -1,0 +1,17 @@
+{
+    "background": "A 57-year-old man presents to the emergency department with confusion. His symptoms started a few days ago and have been gradually worsening. Initially, the patient had a fever and a cough which has progressed to abdominal pain, diarrhea, and confusion. His temperature is 102\u00b0F (38.9\u00b0C), blood pressure is 127/68 mmHg, pulse is 120/min, respirations are 17/min, and oxygen saturation is 94% on room air. Physical exam is notable for localized crackles and decreased breath sounds in the left lower lung field. The patient is confused and is answering questions inappropriately. Laboratory studies are ordered as seen below.\n\nHemoglobin: 12 g/dL\nHematocrit: 36%\nLeukocyte count: 16,500/mm^3 with normal differential\nPlatelet count: 190,000/mm^3\n\nSerum:\nNa+: 130 mEq/L\nCl-: 100 mEq/L\nK+: 4.3 mEq/L\nHCO3-: 25 mEq/L\nBUN: 20 mg/dL\nGlucose: 99 mg/dL\nCreatinine: 1.1 mg/dL\nCa2+: 10.2 mg/dL\n\nWhich of the following is the best diagnostic test to guide current therapy in this patient?",
+    "option": "\nA. Chest radiography \nB. Lung biopsy \nC. Sputum culture \nD. Urine antigen test\n",
+    "ground_truth": "D",
+    "prediction": "C",
+    "document": [
+        "ID: PMC4007002, Content: Laboratory studies on admission revealed a white-cell count of 11,150 per cubic millimeter, with 83% polymorphonuclear leukocytes, 10% lymphocytes, 5% mononuclear cells, 1% eosinophils, and 1% basophils. The hematocrit was 30.1%, and the platelet count was 339,000 per cubic millimeter. The erythrocyte sedimentation rate was 107 mm per hour, and the C-reactive protein value was 25.4 mg per liter (normal range, 0 to 0.5). Serum chemical profiles were notable for a potassium level of 2.9 mmol per liter (normal range, 3.5 to 5.0), a glucose level of 287 mg per deciliter (15.9 mmol per liter; normal range, 60 to 99 mg per deciliter [3.3 to 5.5 mmol per liter]), an albumin level of 1.9 g per deciliter (normal range, 3.5 to 5.5), and a total protein level of 5.0 g per deciliter (normal range, 6.0 to 8.2). Chest radiography revealed patchy infiltrates and a cavitary lesion in the right upper lobe that was not seen on the previous radiograph (Fig. 2)."
+    ],
+    "response": {
+        "content": " <final_result>C. Sputum culture</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

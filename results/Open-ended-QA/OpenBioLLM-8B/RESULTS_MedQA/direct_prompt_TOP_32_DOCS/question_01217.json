@@ -1,0 +1,19 @@
+{
+    "background": "A 65-year-old man with a longstanding history of poorly-controlled hypertension and no recent illness or cardiac disease presents to clinic complaining of chest pain that is worse on inspiration and relieved by sitting forward. Vital signs are stable. On exam, you detect a friction rub. Routine labs show K 7.5 and Cr 5.1. If this patient's clinical signs and laboratory findings are indicative of a chronic condition, what would be expected on urinary analysis?",
+    "option": "\nA. Muddy brown granular casts \nB. Red blood cell casts \nC. Fatty casts \nD. Broad and waxy casts\n",
+    "ground_truth": "D",
+    "prediction": "{'content': 'The expected finding on urinary analysis for this patient with suspected chronic condition is hematuria.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: PMC2846298, Content: The CBC, electrolytes, creatinine, BUN, and a random glucose were normal. Urinalysis and PSA were normal. A fasting, calculated LDL was 104 mg/dl. An electrocardiogram revealed voltage criteria and St-T changes compatible with left ventricular hypertrophy. A chest film revealed mild cardiomegaly, with left ventricular predominance, as well as a tortuous or dilated ascending aorta, for which further evaluation was scheduled. Mr R was prescribed lisinopril, 10 mg, once daily, and nifedipine, 90 mg, extended-release, once daily by his physician. His level of adherence to these medications is unknown. MR R: My boss noticed blood dripping on the paperwork, and he said, \u201cGo to the hospital.\u201d So I went to the emergency room. This was the early \u201890s, and I don\u2019t think there was a lot known about blood pressure at that time. The doctor gave me some medication and sent me back to work. I pretty much ignored the problem from there.",
+        "ID: StatPearls, Content: The following factors can help distinguish this: A history of long-standing chronic hypertension, proteinuria, microhematuria, or symptoms of prostatic disease can point toward chronicity. Physical findings such as skin pigmentation, scratch marks, left ventricular hypertrophy, and hypertensive fundal changes suggest chronicity. Blood test results indicating other conditions, such as multiple myeloma and systemic vasculitis, can help aid in diagnosis. While low serum calcium and high phosphorus levels have little discriminatory value, normal parathyroid hormone (PTH) levels suggest AKI rather than CKD. Patients who suddenly develop AKI are usually symptomatic at similarly elevated BUN/creatinine levels compared to those with CKD.",
+        "ID: StatPearls, Content: A detailed physical exam can provide extremely valuable information in establishing the etiology of AKI. A crucial part of the physical exam should be orthostatic vital signs, which may signify hypovolemia. Several organ systems can provide clues regarding the cause of AKI. Some of them are: Skin: livedo reticularis, digital ischemia, butterfly rash, and purpuras to suggest vasculitis. A maculopapular rash may indicate drug-induced AIN. Needle marks may suggest IV drug use, which can cause endocarditis. Livedo reticularis and skin infarcts are also seen with cholesterol emboli disease. Decreased skin turgor suggests hypovolemia. Eyes and ears: jaundice is present in liver disease, band keratopathy is present in multiple myeloma, diabetes mellitus can show microscopic retinopathy, and blood vessel narrowing is associated with hypertension. Keratitis, iritis, and uveitis may be present in autoimmune vasculitis."
+    ],
+    "response": {
+        "content": "The expected finding on urinary analysis for this patient with suspected chronic condition is hematuria.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 5-year-old male is brought to the pediatrician with complaints of a painful mouth/gums, and vesicular lesions on the lips and buccal mucosa for the past 4 days. The patient has not been able to eat or drink due to the pain and has been irritable. The patient also reports muscle aches. His vital signs are as follows: T 39.1, HR 110, BP 90/62, RR 18, SpO2 99%. Physical examination is significant for vesicular lesions noted on the tongue, gingiva, and lips, with some vesicles having ruptured and ulcerated, as well as palpable cervical and submandibular lymphadenopathy. Which of the following is the most likely causative organism in this patient's presentation?",
+    "option": "\nA. CMV \nB. HIV \nC. HSV-1 \nD. HSV-2\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: StatPearls, Content: The lesions demonstrate Henderson-Paterson bodies and inclusion bodies in cytoplasm, which are classic findings. Viral identification in the specimen is then performed with in situ hybridization. Herpangina, acute lymphonodular pharyngitis, and hand, foot, and mouth disease (HFMD) are diagnosed clinically. Serum antibodies may be present and detected on serologic testing. If the diagnosis is questionable, the virus may be cultured from samples of intact vesicles. Infection is usually diagnosed according to clinical findings. Confirmation with serologic testing may be helpful if the diagnosis is questionable. Primary herpetic gingivostomatitis self-resolves after ten to fourteen days and treatment is directed at alleviating symptoms. Patients should be recommended to bed rest, have a soft diet, and increase fluid intake. Oral pain is managed with systemic or topical analgesics, and secondary infection of the lesions can be prevented with chlorhexidine mouthwashes."
+    ],
+    "response": {
+        "content": " <final_result>C</final_result> Herpangina, acute lymphonodular pharyngitis, and hand, foot, and mouth disease (HFMD) are diagnosed clinically.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

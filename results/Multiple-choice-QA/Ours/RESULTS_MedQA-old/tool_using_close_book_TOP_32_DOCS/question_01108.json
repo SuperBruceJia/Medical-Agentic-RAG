@@ -1,0 +1,51 @@
+{
+    "background": "A 32-year-old man jumps off a 3 story building during a suicide attempt. Paramedics arrive quickly, and he is taken to the hospital where several stable lumbar fractures and a shattered right calcaneus are found. He undergoes surgery and his calcaneus is repaired with 11 screws. Which of the following statements best describes the long term post-surgery outcome in this patient?",
+    "option": "\nA. He will not be able to plantar flex his foot. \nB. He will not be able to point his toe. \nC. He will have pain with inversion and eversion of his foot. \nD. He will have pain while dorsiflexing his foot.\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: StatPearls, Content: Calcaneus fractures are rare but potentially debilitating injuries. The calcaneus is one of seven tarsal bones and is part of the hind-foot which includes the calcaneus and the talus. The hindfoot articulates with the tibia and fibula creating the ankle joint. The subtalar or calcaneotalar joint accounts for at least some foot and ankle dorsal/plantar flexion. Calcaneal anatomy is demonstrated in Figure 1. Historically a burst fracture of the calcaneus was coined a as the injury would occur as a suitor would jump off a lover's balcony to avoid detection. Calcaneal fractures most commonly occur during high energy events leading to axial loading of the bone but can occur with any injury to the foot and ankle. Falls from height and automobile accidents are the predominant mechanisms of injury, although jumping onto hard surfaces, blunt or penetrating trauma and twisting/shearing events may also cause injury.",
+        "ID: StatPearls, Content: Fracture patterns are similar in either mechanism. Gunshot wounds and other ballistic injuries cause a more diffuse nonpredictable fracture pattern but remain uncommon. Avulsion fractures require a large amount of twisting or shearing force due to the strength of the ligamentous and tendinous attachments to the calcaneus. The tibial artery and nerve run along the medial aspect of the calcaneal body and are thought to be shielded by the sustentaculum tali thus with calcaneal fractures. Plantar ecchymosis extending through the plantar arch of the foot should raise suspicion significantly. There may be associated disability of the Achilles tendon, also raising the suspicion of a calcaneus injury. Skin quality around the heel must be evaluated for tenting and/or threatened skin.",
+        "ID: StatPearls, Content: Calcaneal fractures are also associated with thoracolumbar spine fractures. Screening for a coexisting back injury is critical clinically. In the setting of back pain, thoracolumbar CT imaging is indicated. Lisfranc injuries are fracture-dislocation injuries of the tarsometatarsal joints. The Lisfranc ligament complex is made of three bands, the dorsal oblique, plantar oblique, and the interosseous fibers that bind the second metatarsal base to the medial cuneiform. Though the interosseous fibers are the most important, if two of the three bands are disrupted, the second TMT joint is unstable. The injury is relatively common in sports such as football, basketball, and gymnastics. The mechanism is an axial loading of the plantarflexed foot. Patients present with dorsal midfoot swelling and vague midfoot pain.",
+        "ID: NEJMicm2034535, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107348, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Most of the injuries cause the bone to flatten, widen, and shorten. Stress fractures may occur with overuse or repetitive use, such as running. Traditionally, there is a male predominance of injuries due to the industrial nature of the accidents. Recent studies suggest regional variation in male/female predominance due to disparities in the types of regional accident occurrence. Falls from a height directly translate energy into the calcaneus on impact as the heel strikes a surface crushing the calcaneus against the talus. The talus acting as a wedge causes depression and the widening of the calcaneal body. Similarly, a foot depressed against an accelerator, brake or floorboard translates a large amount of force through the calcaneus during high-speed automobile accidents.",
+        "ID: StatPearls, Content: Injuries to these structures, similar to other joints in the appendicular skeleton, have been termed osteochondral defects, a lesion with its particular classification system describing the stability of the fracture fragment which will not be discussed in this article. Compression fractures of the talar dome are often radiographically occult, with one estimate of false-negative radiographs reported at 31%. Osteochondral defects of the lateral dome are often shallow and occur after dorsiflexion and inversion injuries. Osteochondral defects of the medial dome are deeper and likely occur secondary to plantar flexion and inversion. Fractures of the talar body proper may involve the tibiotalar joint, talocalcaneal joint, or both. Coronal (Sneppen B) and sagittal (Sneppen C) shear fractures of the body result from axial loading of a dorsiflexed foot.",
+        "ID: NEJMcpc2107348, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 32-year-old man jumps off a 3 story building during a suicide attempt. Paramedics arrive quickly, and he is taken to the hospital where several stable lumbar fractures and a shattered right calcaneus are found. He undergoes surgery and his calcaneus is repaired with 11 screws. Which of the following statements best describes the long term post-surgery outcome in this patient?\n</background>\n\nThe available answer options are:\n<option>\n\nA. He will not be able to plantar flex his foot. \nB. He will not be able to point his toe. \nC. He will have pain with inversion and eversion of his foot. \nD. He will have pain while dorsiflexing his foot.\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-6c27fd7ecbdb4b45ab991259681c1da0",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. He will not be able to plantar flex his foot: The calcaneus is primarily involved in the structure of the hindfoot and is crucial for plantar flexion. However, the repair with multiple screws suggests a good anatomical reconstruction, which could preserve function. B. He will not be able to point his toe: Pointing the toe is also a function of plantar flexion, which is less likely to be completely lost if the surgery was successful. C. He will have pain with inversion and eversion of his foot: The calcaneus is involved in the subtalar joint, which is important for inversion and eversion. Post-surgical pain in these movements is a plausible outcome. D. He will have pain while dorsiflexing his foot: Dorsiflexion is primarily a function of the ankle joint, which is not directly affected by the calcaneus, so this is less likely to be a primary issue.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the analysis:\n\n- **Option A**: He will not be able to plantar flex his foot. The calcaneus is crucial for plantar flexion, but the repair with multiple screws suggests a good anatomical reconstruction, which could preserve function.\n- **Option B**: He will not be able to point his toe. Pointing the toe is also a function of plantar flexion, which is less likely to be completely lost if the surgery was successful.\n- **Option C**: He will have pain with inversion and eversion of his foot. The calcaneus is involved in the subtalar joint, which is important for inversion and eversion. Post-surgical pain in these movements is a plausible outcome.\n- **Option D**: He will have pain while dorsiflexing his foot. Dorsiflexion is primarily a function of the ankle joint, which is not directly affected by the calcaneus, so this is less likely to be a primary issue.\n\nThe most plausible long-term post-surgery outcome is that the patient will have pain with inversion and eversion of his foot due to the involvement of the calcaneus in the subtalar joint.\n\n<final_result>C</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

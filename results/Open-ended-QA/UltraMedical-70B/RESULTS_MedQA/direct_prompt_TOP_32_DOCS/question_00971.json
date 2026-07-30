@@ -1,0 +1,24 @@
+{
+    "background": "Two hours after undergoing open cholecystectomy for complicated cholecystitis, a 48-year-old woman develops dizziness, lethargy, abdominal pain, and nausea. She has systemic lupus erythematosus and hypertension. Prior to hospitalization, her medications included nifedipine and prednisolone. Her pulse is 112/min and blood pressure is 90/64 mm Hg. Examination shows central obesity. The abdomen is soft and non-tender, and the laparoscopic incisions have no discharge. Her serum cortisol and serum ACTH are decreased. Which of the following additional findings is most likely in this patient?",
+    "option": "\nA. Normal anion gap metabolic acidosis \nB. Hyperkalemia \nC. Hyperglycemia \nD. Hyponatremia\n",
+    "ground_truth": "D",
+    "prediction": "\\nLow serum sodium and high serum potassium levels\\n",
+    "document": [
+        "ID: NEJMcpc1900598, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616020, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1613467, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100274, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1600838, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps2018493, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1512458, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802827, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>\nLow serum sodium and high serum potassium levels\n</final_result>\n\nExplanation:\nThe patient's symptoms of dizziness, lethargy, abdominal pain, and nausea, in conjunction with her medical history of systemic lupus erythematosus (SLE) and hypertension, and her current medication regimen, suggest a possible adrenal crisis, especially given the decreased serum cortisol and serum ACTH levels. Adrenal crisis is a life-threatening condition that can occur due to primary adrenal insufficiency or secondary to abrupt withdrawal of corticosteroids like prednisolone.\n\nPatients with SLE are at increased risk for adrenal insufficiency due to the autoimmune nature of the disease, which can affect the adrenal glands. Additionally, chronic use of corticosteroids such as prednisolone can suppress the hypothalamic-pituitary-adrenal (HPA) axis, leading to secondary adrenal insufficiency when the exogenous steroid is abruptly stopped or during periods of stress, such as surgery.\n\nThe clinical presentation of adrenal crisis includes hypotension (blood pressure of 90/64 mm Hg in this case), tachycardia (pulse of 112/min), and gastrointestinal symptoms such as abdominal pain and nausea. The decreased serum cortisol and ACTH levels further support this diagnosis.\n\nIn adrenal crisis, due to the lack of aldosterone, there is a loss of sodium and retention of potassium. Therefore, the most likely additional findings in this patient would be low serum sodium and high serum potassium levels, which are characteristic of adrenal insufficiency. Immediate treatment with intravenous hydrocortisone and fluid resuscitation is critical in managing an adrenal crisis.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

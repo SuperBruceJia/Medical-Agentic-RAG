@@ -1,0 +1,17 @@
+{
+    "background": "A 23-year-old woman presents to the hospital for elective surgery. However, due to an unexpected bleeding event, the physician had to order a blood transfusion to replace the blood lost in the surgery. After this, the patient became irritable and had difficulty breathing, suggesting an allergic reaction, which was immediately treated with epinephrine. This patient is otherwise healthy, and her history does not indicate any health conditions or known allergies. The physician suspects an immunodeficiency disorder that was not previously diagnosed. If serum is taken from this patient to analyze her condition further, which of the following would be expected?",
+    "option": "\nA. High IgM, low IgA, and IgE \nB. Low IgA, normal IgG, and IgM \nC. High IgE, normal IgA, and IgG \nD. Normal serum immunoglobulin values\n",
+    "ground_truth": "B",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: One of the greatest clinical clues in the diagnosis of XLA is absent or atrophied tonsils and lymph nodes. Some patients may also show signs of growth failure. X-linked agammaglobulinemia (XLA) is an inborn error of immune function that can cause life-threatening infections and chronic lung disease such as bronchiectasis. Delays in diagnosis are detrimental to the prognosis and quality of life of patients. The diagnosis relies on clinical suspicion by history, especially family history, and physical examination followed by laboratory and genetic tests. In patients with XLA, serum levels of all immunoglobulins are either low or nearly undetectable, and there will be an absent antibody response to vaccinations. If initial test results are positive, the diagnosis of XLA can be further aided by lymphocyte phenotyping using flow cytometry. The test will document an absent or reduced B-cell count and normal T-cell count."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

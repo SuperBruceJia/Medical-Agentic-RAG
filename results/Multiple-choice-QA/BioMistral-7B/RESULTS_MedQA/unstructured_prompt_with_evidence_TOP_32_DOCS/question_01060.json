@@ -1,0 +1,17 @@
+{
+    "background": "A 3550-g (7.8-lb) male newborn is delivered at term to a 27-year-old, gravida 1, para 1 woman (Rh+). Within the first 24 hours after birth, the newborn develops fever and a yellow discoloration of skin and sclerae. Examination shows loss of flexion in the extremities, splenomegaly, and cyanosis. Laboratory studies show decreased haptoglobin levels and increased LDH levels. A photomicrograph of a peripheral blood smear is shown. Which of the following is most likely involved in the pathogenesis of this patient's condition?",
+    "option": "\nA. Decrease in the reduced form of glutathione \nB. Maternal antibodies against the rhesus D antigen \nC. Deficiency of ATP \nD. Osmotically fragile erythrocytes\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: RBC enzyme defects (eg, glucose-6-phosphate dehydrogenase [G6PD], pyruvate kinase deficiencies), sequestration-like cephalohematoma, subgaleal hemorrhage, intracranial hemorrhage, polycythemia, and sepsis. Exaggerated immune or nonimmune mediated hemolysis is the most common cause of pathologic hyperbilirubinemia. Immune-mediated hemolysis occurs with blood group incompatibility as ABO/Rh incompatibility and causes hemolytic disease of the newborn (HDN). In HDN from ABO incompatibility, preformed maternal anti-A and anti-B antibodies of the immunoglobulin G (IgG) subclass cross the placenta and cause hemolysis and UHB in newborns with blood types A, B, or AB. Although the direct antiglobulin test (DAT) aids diagnosis, the sensitivity and positive predictive value for severe UHB are low. ABO incompatibility between mother and fetus exists in about 15% of pregnancies, but HDN occurs in only about 4% of newborns with ABO incompatibility."
+    ],
+    "response": {
+        "content": " <final_result>D. Osmotically fragile erythrocytes</final_result>The patient's condition is most likely caused by osmotically fragile erythrocytes. The evidence for this conclusion is that the patient had decreased haptoglobin levels and increased LDH levels, which are indicative of hemolysis. Additionally, the patient had yellow skin and sclerae, which are signs of jaundice, and the presence of splenomegaly suggests that the patient had anemia due to the increased destruction of red",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

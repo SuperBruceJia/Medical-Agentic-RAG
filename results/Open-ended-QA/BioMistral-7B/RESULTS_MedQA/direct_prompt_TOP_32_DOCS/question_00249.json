@@ -1,0 +1,17 @@
+{
+    "background": "A research group has developed a low-cost diagnostic retinal imaging device for cytomegalovirus retinitis in a population of HIV-infected patients. In a pilot study of 50 patients, the imaging test detected the presence of CMV retinitis in 50% of the patients. An ophthalmologist slit lamp examination, which was performed for each patient to serve as the gold standard for diagnosis, confirmed a diagnosis of CMV retinitis in 20 patients that were found to be positive through imaging, as well as 1 patient who tested negative with the device. If the prevalence of CMV retinitis in the population decreases due to increased access to antiretroviral therapy, how will positive predictive value and negative predictive value of the diagnostic test be affected?",
+    "option": "\nA. PPV decreases, NPV decreases \nB. PPV decreases, NPV increases \nC. PPV increases, NPV decreases \nD. PPV unchanged, NPV unchanged\n",
+    "ground_truth": "B",
+    "prediction": " As the prevalence of CMV retinitis decreases, the negative predictive value of the test will increase while the positive predictive value of the test will decrease. ",
+    "document": [
+        "ID: PMC7325423, Content: The prevalence of CMV retinitis during the study period (35.6%) was lower than the proportion of eyes in the present study that received a diagnosis of CMV retinitis (48.9%) because patients without CMV retinitis were not enrolled in the later months of the study. Although this discrepancy should not affect our estimates for sensitivity and specificity, the site-specific prevalence will affect the estimates of the positive and negative predictive values. In fact, because the study site is a tertiary referral center, it is likely that even the 35.6% prevalence estimate is higher than what would be observed at a typical HIV clinic in Thailand.7,8,16 At a 10% prevalence, which is a more realistic estimate for a nontertiary health care setting, the mean positive predictive value would be 61.9% for a diagnosis of CMV retinitis present and 11.5% for a diagnosis of unknown, and the mean negative predictive value would be 97.9%."
+    ],
+    "response": {
+        "content": " <final_result> As the prevalence of CMV retinitis decreases, the negative predictive value of the test will increase while the positive predictive value of the test will decrease. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

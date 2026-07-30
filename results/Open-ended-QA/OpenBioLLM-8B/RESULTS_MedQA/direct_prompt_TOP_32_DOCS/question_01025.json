@@ -1,0 +1,19 @@
+{
+    "background": "A previously healthy 52-year-old woman is brought to the emergency department after sustaining burns over 45% of her body in a house fire. On arrival, she is in acute distress but is fully oriented. Aggressive intravenous fluid resuscitation is begun and the patient is transferred to the intensive care unit of a burn center. 20 hours later, she has several large, tarry black stools and develops hypotension and tachycardia. Despite appropriate lifesaving measures, she dies. Which of the following is the most likely underlying cause of the patient's tarry black stools?",
+    "option": "\nA. Decreased prostaglandin synthesis \nB. Erosion of tortuous submucosal arteriole \nC. Bacterial colonization of the gastric antrum \nD. Decreased gastric blood flow\n",
+    "ground_truth": "D",
+    "prediction": "{'content': \"The most likely underlying cause of the patient's tarry black stools is a lower gastrointestinal bleed.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: StatPearls, Content: As a result of decreased vascular resistance, blood flow subsequently improves to all organs. Arteriovenous shunting may occur, resulting in increased venous oxygen saturation. Resorption of edema may result in pulmonary edema, further compounding the damage from inhalation injuries from smoke. If excessive fluid resuscitation is given during the burn shock phase, the consequences of such actions would be observed during the hypermetabolic phase as fluid is resorbed, potentially making weaning from the ventilator intraoperatively troublesome. The release of catabolic hormones and insulin resistance generally characterizes the hypermetabolic phase. This results in protein catabolism (ie, muscle wasting) and hyperglycemia. Glucocorticoid and inflammatory cytokines increase during this phase, thus increasing the caloric needs of a severely burned patient. The hypermetabolic phase can last up to 2 years.",
+        "ID: NEJMcpc1616020, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Around the 5th day, an esophageal mold, comprised of dead cells, secretions, and food remnants, forms over the lesion. Tissue repair commences around the 10th day, although edema and lymphatic ectasia can persist for weeks. Fibrosis, scarring, and stenosis can arise in the gastrointestinal mucosa and submucosa. Depending on the injury depth, the muscular layer may become sclerotic, and the esophageal plexus may be permanently damaged. Vascular injury can delay epithelial healing or produce recurrent ulcers. Individuals with caustic injuries may present unresponsive, breathless, and pulseless. After a quick primary survey, resuscitation must be administered promptly for patients with signs of cardiorespiratory arrest, regardless of the cause. Airway, breathing, and circulation must be stabilized. Patients should be monitored continuously on telemetry, with frequent assessments of vital signs. Once stabilized, the secondary survey may be initiated."
+    ],
+    "response": {
+        "content": "The most likely underlying cause of the patient's tarry black stools is a lower gastrointestinal bleed.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

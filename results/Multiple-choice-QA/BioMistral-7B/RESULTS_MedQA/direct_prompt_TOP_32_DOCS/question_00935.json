@@ -1,0 +1,17 @@
+{
+    "background": "A 29-year-old female presents to the clinic for a regular check-up. She has no specific complaints. Vital signs include: blood pressure is 130/80 mm Hg, heart rate is 76/min, respiratory rate is 15/min, and temperature is 36.8\u00b0C (98.2\u00b0F). Her physical examination is within normal limits. The woman\u2019s complete blood count shows an absolute increase in the cells shown in the first image. Which of the following is true regarding these cells?",
+    "option": "\nA. These cells transform to macrophages when they migrate to peripheral tissues. \nB. These cells express CD25 on their surfaces. \nC. These cells normally constitute 25\u201340% of total leucocyte count. \nD. These cells have lymphoid origin.\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: Nursing Fundamentals, Content: An increase in white blood cells is known as leukocytosis and is a sign of the inflammatory response. The normal range of WBC varies slightly from lab to lab but is generally 4,500-11,000 for adults, reported as 4.5-11.0 x 10 per liter (L). There are five types of white blood cells, each with different functions. The differential blood count gives the relative percentage of each type of white blood cell and also reveals abnormal white blood cells. The five types of white blood cells are as follows: Neutrophils make up the largest number of circulating WBCs. They move into an area of damaged or infected tissue where they engulf and destroy bacteria or sometimes fungi. An elevated neutrophil count is called neutrophilia, and decreased neutrophil count is called neutropenia."
+    ],
+    "response": {
+        "content": " <final_result>A</final_result>These cells are lymphocytes, not monocytes. Monocytes normally constitute 2\u201310% of total leucocyte count. Lymphocytes do not transform to macrophages when they migrate to peripheral tissues. Lymphocytes do not express CD25 on their surfaces.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

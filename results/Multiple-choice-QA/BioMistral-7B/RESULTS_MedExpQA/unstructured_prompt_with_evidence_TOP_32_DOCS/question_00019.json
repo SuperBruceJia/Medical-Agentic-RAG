@@ -1,0 +1,17 @@
+{
+    "background": "The patient comes to the home of an oncology patient whose pain has not been well controlled lately. On physical examination there appears to be no evidence of tumor progression, and no previously known data of interest is revealed. In the anamnesis, the main caregiver states that the patient has pain 8 hours after receiving the prescribed basal dose of morphine every 12 hours. This clinical situation is referred to as:",
+    "option": "\nA. Tolerance \nB. Hyperalgesia \nC. Dependency \nD. Ineffectiveness\n",
+    "ground_truth": "A",
+    "prediction": "B",
+    "document": [
+        "ID: Management of Cancer Pain, Content: Misunderstanding these distinctions of nomenclature promotes undertreatment of cancer pain by unnecessarily stigmatizing requests and prescriptions for opioids and their dispensing. Increasing analgesic requirements in a patient with cancer may be a sign of disease progression or recurrence. Patients with nonprogressive disease on a stable regimen usually do not require escalating opioid doses to maintain good pain control. Tolerance should not be confused with \"pseudo-addiction,\" in which the inadequacy of an analgesic dose stimulates sympathetic activity and other signs of acute pain, along with efforts to obtain more medication. Because there is no maximum recommended dose for a full opioid agonist such as morphine, doses of morphine in the range of many grams per day have been administered to some patients. Breakthrough medication, ideally administered in advance of activities such as movement that predictably elicit pain, is added to the by-the-clock regimen."
+    ],
+    "response": {
+        "content": " <final_result>B. Hyperalgesia</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

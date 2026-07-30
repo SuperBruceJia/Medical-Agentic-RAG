@@ -1,0 +1,17 @@
+{
+    "background": "A 60-year-old female patient with a history of hypertension presents to an outpatient office for regular check-up and is found to have hypertriglyceridemia. Her physician prescribes high-dose niacin and recommends taking the medication along with aspirin. The side effect the physician is trying to avoid is thought to be mediated by what mechanism?",
+    "option": "\nA. Bile deposition in the dermis \nB. Release of prostaglandins \nC. Mast cell degranulation \nD. T cell activation\n",
+    "ground_truth": "B",
+    "prediction": "The side effect the physician is trying to avoid is thought to be mediated by the mechanism of cyclooxygenase inhibition. ",
+    "document": [
+        "ID: NCT00461630, Content: All participants in HPS2-THRIVE will have established cardiovascular disease and therefore be at very high risk of recurrent vascular events (myocardial infarction, stroke or the need for arterial revascularisation). Two of the most important risk factors for recurrent events in such patients are the blood levels of LDL cholesterol with a positive association, and HDL cholesterol levels with a negative association. HDL cholesterol has long been known to have a strong inverse correlation with coronary heart disease (CHD) risk. But, randomized trial evidence for beneficial effects from raising HDL cholesterol is limited. One of the most effective HDL-raising agents is niacin but the tolerability of niacin has been severely limited by flushing and cutaneous side-effects, which appear to be mediated largely by prostaglandin D. Laropiprant is a selective prostaglandin D receptor antagonist that substantially reduces the frequency and intensity of niacin-induced flushing."
+    ],
+    "response": {
+        "content": " <final_result>The side effect the physician is trying to avoid is thought to be mediated by the mechanism of cyclooxygenase inhibition. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

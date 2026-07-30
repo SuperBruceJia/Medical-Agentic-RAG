@@ -1,0 +1,17 @@
+{
+    "background": "A 60-year-old man with severe persistent asthma since the age of 14 presents with an acute exacerbation of shortness of breath, wheezing, and coughing over the last several days. His asthmatic symptoms are usually well controlled with regular high-dose inhaled triamcinolone, but over the last week or so he has developed a nocturnal cough and mild wheezing despite good compliance with controller medications. A review of several spirometry reports suggest of bronchial asthma with a partial irreversible airway obstruction. Which of the following is most likely to be associated with the recent loss of asthma control in this patient?",
+    "option": "\nA. Airway epithelial shedding \nB. Airway smooth muscle atrophy \nC. Airway remodeling \nD. Airway hyperresponsiveness\n",
+    "ground_truth": "C",
+    "prediction": "The most likely reason for the recent loss of asthma control in this patient is an acute asthma exacerbation triggered by a viral infection (such as a respiratory virus or influenza).",
+    "document": [
+        "ID: Management of Chronic Asthma, Content: In some patients, this leads to airflow limitations that are only partially reversible. A pathologic feature of asthma is an alternation in the amount and composition of extracellular material in the airway wall, which may cause permanent changes in airway anatomy. Although airway remodeling is not fully understood, the irreversible changes in lung function in some asthma patients suggests that long-term anti-inflammatory therapy which is started early and continued according to a management plan may modify the long-term course of the disease. Because asthma is a chronic disease characterized by differing frequencies of daily symptoms, exacerbations and remissions, characterizing the severity of the disease is problematic."
+    ],
+    "response": {
+        "content": " <final_result>The most likely reason for the recent loss of asthma control in this patient is an acute asthma exacerbation triggered by a viral infection (such as a respiratory virus or influenza).</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

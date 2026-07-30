@@ -1,0 +1,17 @@
+{
+    "background": "A 65-year-old female patient comes to the physician’s office for her annual check-up. The patient’s only complaint is that she feels her vision has been getting more blurry over the past year. The patient has a past medical history of diabetes diagnosed 20 years ago and osteoarthritis. Her medications include metformin, glimepiride, and ibuprofen as needed for pain. Fundoscopic examination of this patient reveals narrowing of retinal arteries and microaneurysms. This patient’s symptoms are likely caused by tissue specific differences in expression of which of the following enzymes?",
+    "option": "\nA. Sorbitol dehydrogenase \nB. Galactocerebrosidase \nC. Arylsulfatase A \nD. Sphingomyelinase\n",
+    "ground_truth": "A",
+    "prediction": "D",
+    "document": [
+        "ID: NEJMcpc1900597, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> Galactocerebrosidase is an enzyme that breaks down galactolipids in lysosomes. It is expressed in the brain, kidney, liver, and spleen. It has been shown to be decreased in individuals with Parkinson’s disease, a neurodegenerative disorder. However, it is not known to play a role in eye diseases such as glaucoma.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

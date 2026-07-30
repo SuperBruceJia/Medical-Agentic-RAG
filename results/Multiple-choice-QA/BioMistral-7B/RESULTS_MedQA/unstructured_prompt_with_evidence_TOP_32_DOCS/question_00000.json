@@ -1,0 +1,17 @@
+{
+    "background": "A junior orthopaedic surgery resident is completing a carpal tunnel repair with the department chairman as the attending physician. During the case, the resident inadvertently cuts a flexor tendon. The tendon is repaired without complication. The attending tells the resident that the patient will do fine, and there is no need to report this minor complication that will not harm the patient, as he does not want to make the patient worry unnecessarily. He tells the resident to leave this complication out of the operative report. Which of the following is the correct next action for the resident to take?",
+    "option": "\nA. Disclose the error to the patient and put it in the operative report \nB. Tell the attending that he cannot fail to disclose this mistake \nC. Report the physician to the ethics committee \nD. Refuse to dictate the operative report\n",
+    "ground_truth": "B",
+    "prediction": "C",
+    "document": [
+        "ID: pubmed23n0390, Content: Case 1: A patient who is rehospitalized for complications after shoulder arthroscopy discovers that his surgeon's partner performed the operation. The orthopaedists contend that they practice as a \"team,\" deciding who does the specific case just prior to the operation(1). Case 2: Arthroscopic partial meniscectomy is performed by a resident. The attending orthopaedist scrubs briefly and then leaves to perform a simultaneous procedure in another room. The patient has a postoperative complication(2). Case 3: Carpal tunnel release is performed by a resident, under the supervision of an attending orthopaedist who has been present for the entire case and who has introduced the resident as his assistant in the informed-consent process. The median nerve is injured by the resident(3)."
+    ],
+    "response": {
+        "content": " <final_result>C. Report the physician to the ethics committee</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

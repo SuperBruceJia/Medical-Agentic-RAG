@@ -1,0 +1,19 @@
+{
+    "background": "A 52-year-old man with a history of gastric cancer that was treated with subtotal gastrectomy dies in a motor vehicle collision. At autopsy, examination of the spinal cord shows unilateral atrophy of the neurons in the area indicated by the arrow. Neurological examination of the patient when he was still alive would most likely have shown which of the following findings?",
+    "option": "\nA. Decreased sense of temperature in the ipsilateral arm \nB. Decreased strength of the contralateral leg \nC. Decreased vibratory sense in the ipsilateral arm \nD. Decreased positional sense in the ipsilateral leg\n",
+    "ground_truth": "D",
+    "prediction": "Right-sided loss of proprioception",
+    "document": [
+        "ID: NEJMcpc2300895, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2004992, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: wiki20220301en033, Content: Central cord syndrome Central cord syndrome, almost always resulting from damage to the cervical spinal cord, is characterized by weakness in the arms with relative sparing of the legs, and spared sensation in regions served by the sacral segments. There is loss of sensation of pain, temperature, light touch, and pressure below the level of injury. The spinal tracts that serve the arms are more affected due to their central location in the spinal cord, while the corticospinal fibers destined for the legs are spared due to their more external location. The most common of the incomplete SCI syndromes, central cord syndrome usually results from neck hyperextension in older people with spinal stenosis. In younger people, it most commonly results from neck flexion. The most common causes are falls and vehicle accidents; however other possible causes include spinal stenosis and impingement on the spinal cord by a tumor or vertebral disk."
+    ],
+    "response": {
+        "content": "The answer is <final_result>Right-sided loss of proprioception</final_result>. Explanation: The spinal cord injury resulting in unilateral atrophy of the neurons in the area indicated by the arrow would most likely have shown right-sided loss of proprioception during neurological examination. Proprioception is the sense of body position and movement, and it is transmitted via the posterior column of the spinal cord, specifically the fasciculus gracilis and fasciculus cuneatus. The fasciculus gracilis carries proprioceptive fibers from the lower body (below T6) to the contralateral medulla, while the fasciculus cuneatus carries similar fibers from the upper body (above T6) to the ipsilateral medulla. Since the atrophy is on the right side, and the fasciculus gracilis decussates to the opposite side, the loss of neurons in this area would result in a loss of proprioception on the contralateral (left) side of the body. Therefore, the most likely finding on neurological examination would be right-sided loss of proprioception.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A patient with a1-antitrypsin deficiency is warned by his physician that his increasing dyspnea may be worsened by his continued cigarette smoking. Which of the following factors, released by both neutrophils and alveolar macrophages, is responsible for the patient's condition?",
+    "option": "\nA. Major Basic Protein \nB. Mucus \nC. Surfactant \nD. Elastase\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: wiki20220301en014, Content: Pathophysiology A1AT is a glycoprotein mainly produced in the liver by hepatocytes, and, in some quantity, by enterocytes, monocytes, and macrophages. In a healthy lung, it functions as an inhibitor against neutrophil elastase, a neutral serine protease that controls lung elastolytic activity which stimulates mucus secretion and CXCL8 release from epithelial cells that perpetuate the inflammatory state. With A1AT deficiency, neutrophil elastase can disrupt elastin and components of the alveolar wall of the lung that may lead to emphysema, and hypersecretion of mucus can develop chronic bronchitis. Both conditions are the makeup of chronic obstructive pulmonary disease (COPD)."
+    ],
+    "response": {
+        "content": " <final_result>D. Elastase</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

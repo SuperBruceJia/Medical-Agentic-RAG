@@ -1,0 +1,19 @@
+{
+    "background": "A 27-year-old woman was referred to a dermatology clinic due to a changing discoloration of her fingers from white to red to blue. Although she has not had any recent changes in her daily routines, she also complains of increasing fatigue, muscle weakness, and weight loss. She has a blood pressure of 126/77 mm Hg, respiratory rate of 14/min, and heart rate of 88/min. Physical examination reveals regular heart and lung sounds. Anti-U1 RNP antibodies and increased creatinine kinase were found in her serum. What is the most likely diagnosis in this patient?",
+    "option": "\nA. Mixed connective tissue disease \nB. Polymyositis \nC. Systemic sclerosis \nD. Rheumatoid arthritis\n",
+    "ground_truth": "A",
+    "prediction": "Dermatomyositis",
+    "document": [
+        "ID: NEJMcpc2211375, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900143, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: wiki20220301en105, Content: Manifestations include: Skin: Raynaud's phenomenon is universal and almost always is present at the beginning of the disease course. The absence puts the diagnosis in question. The capillary alterations are similar to that of scleroderma. Other cutaneous alterations can be observed similar to the types observed in LES and scleroderma. Arthritis: Swollen fingers and occasionally diffuse edema are distinctive signs. Arthritis usually is more frequent and severe than that observed in SLE. Approximately 60% present with an obvious arthritis, with deformities similar to those observed in rheumatoid arthritis. Myositis: Myalgias – muscular aches and pains – are common, but in the majority of patients muscular debilitation, electromyographic alterations, and elevations in muscular enzymes, like in pure polymyositis are not observed."
+    ],
+    "response": {
+        "content": "<final_result>Dermatomyositis</final_result>\n\nDermatomyositis is an idiopathic inflammatory myopathy with characteristic skin findings. The patient's symptoms of changing discoloration of the fingers (often described as a \"livedo\" or \"tender redness\" pattern), along with systemic symptoms such as fatigue, muscle weakness, and weight loss, are consistent with this diagnosis. The physical examination findings of normal heart and lung sounds do not rule out dermatomyositis. The laboratory findings of increased creatinine kinase (a marker of muscle damage) and the presence of anti-U1 RNP antibodies (which can be associated with various autoimmune conditions, including dermatomyositis) further support this diagnosis. The blood pressure reading may indicate some degree of hypertension, which can be seen in dermatomyositis due to renal involvement or other systemic effects. The clinical presentation and laboratory findings together point to dermatomyositis as the most likely diagnosis for this patient.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

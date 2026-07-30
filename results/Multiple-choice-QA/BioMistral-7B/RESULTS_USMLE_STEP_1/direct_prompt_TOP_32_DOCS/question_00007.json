@@ -1,0 +1,17 @@
+{
+    "background": "In screening for prostate cancer, the current serum prostate-specific antigen concentration at which biopsy is recommended is 4.1 ng/mL. If the threshold for recommending a biopsy procedure were lowered to 2.0 ng/mL, which of the following changes would occur to the positive and negative predictive values of the test?",
+    "option": "\nA. Positive Predictive Value and Negative Predictive Value increase \nB. Positive Predictive Value increase and Negative Predictive Value no change \nC. Positive Predictive Value increase and Negative Predictive Value decrease \nD. Positive Predictive Value no change and Negative Predictive Value increase \nE. Positive Predictive Value and Negative Predictive Value no change \nF. Positive Predictive Value no change and Negative Predictive Value decrease \nG. Positive Predictive Value decrease and Negative Predictive Value increase \nH. Positive Predictive Value decrease and Negative Predictive Value no change \nI. Positive Predictive Value and Negative Predictive Value decrease\n",
+    "ground_truth": "G",
+    "prediction": "G",
+    "document": [
+        "ID: PMC2751815, Content: \u00b6Calculated as (1\u2212sensitivity)/specificity. **Probability of prostate cancer diagnosis during follow-up given PSA concentrations below cut-off. Using the positive and negative likelihood ratio estimates, assuming a baseline risk of 10% of diagnosis of prostate cancer during the follow-up, we estimated the probability of diagnosis of prostate cancer (post-test P) for a man with a prostate specific antigen concentration above 4.0 ng/ml to be 0.38 and that for a man with a concentration below 4.0 ng/ml to be 0.06. The corresponding post-test probability for prostate cancer with a prostate specific antigen concentration above 1.0 ng/ml was 0.16, and that for a concentration below 1.0 ng/ml was 0.01."
+    ],
+    "response": {
+        "content": " <final_result>G</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

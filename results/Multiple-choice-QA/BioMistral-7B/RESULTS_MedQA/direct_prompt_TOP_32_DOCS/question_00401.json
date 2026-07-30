@@ -1,0 +1,17 @@
+{
+    "background": "A 24-year-old woman comes to the physician because she had unprotected intercourse with her boyfriend the previous day. She has had regular menses since menarche at the age of 12. Her last menstrual period was 3 weeks ago. She has no history of serious illness but is allergic to certain jewelry and metal alloys. She takes no medications. A urine pregnancy test is negative. She does not wish to become pregnant until she finishes college in six months. Which of the following is the most appropriate next step in management?",
+    "option": "\nA. Insert copper-containing intra-uterine device \nB. Administer mifepristone \nC. Administer ulipristal acetate \nD. Administer depot medroxyprogesterone acetate\n",
+    "ground_truth": "C",
+    "prediction": "A",
+    "document": [
+        "ID: StatPearls, Content: These patients should be managed symptomatically. These symptoms are more likely to occur in nulliparous women or women who perceive greater pain at the time of insertion or removal. As noted above, there are two types of IUDs available in the United States, which include copper-containing and levonorgestrel-containing devices. These two types of devices have different methods of action to prevent pregnancy. The copper IUD works by preventing sperm motility and viability within the uterine cavity by causing a localized cytotoxic inflammatory response. Because of this mechanism, copper IUDs are also an extremely effective form of emergency contraception if placed within 5 days of unprotected intercourse. The levonorgestrel-containing IUDs work by the progesterone acting on the endometrium to suppress growth. The endometrium becomes insensitive to estradiol produced by the ovary."
+    ],
+    "response": {
+        "content": " <final_result>A</final_result> Emergency contraception should be used as soon as possible to prevent unintended pregnancy. Copper-containing intra-uterine device (IUD) can be used as a method of emergency contraception.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

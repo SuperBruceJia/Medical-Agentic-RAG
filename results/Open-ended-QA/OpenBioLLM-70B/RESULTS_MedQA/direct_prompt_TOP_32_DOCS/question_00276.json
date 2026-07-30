@@ -1,0 +1,12 @@
+{
+    "background": "A 69-year-old male with a history of metastatic small cell lung carcinoma on chemotherapy presents to his oncologist for a follow-up visit. He has responded well to etoposide and cisplatin with plans to undergo radiation therapy. However, he reports that he recently developed multiple “spots” all over his body. He denies any overt bleeding from his gums or joint swelling. His past medical history is notable for iron deficiency anemia, osteoarthritis, and paraneoplastic Lambert-Eaton syndrome. He has a 40 pack-year smoking history. His temperature is 98.5°F (36.9°C), blood pressure is 130/70 mmHg, pulse is 115/min, and respirations are 20/min. On examination, a rash is noted diffusely across the patient’s trunk and bilateral upper and lower extremities.\n\nResults from a complete blood count are shown below:\nHemoglobin: 11.9 mg/dl\nHematocrit: 35%\nLeukocyte count: 5,000/mm^3\nPlatelet count: 20,000/mm^3\n\nThe oncologist would like to continue chemotherapy but is concerned that the above results will limit the optimal dose and frequency of the regimen. A recombinant version of which of the following is most appropriate in this patient?",
+    "option": "\nA. Interleukin 2 \nB. Interleukin 8 \nC. Interleukin 11 \nD. Granulocyte colony stimulating factor\n",
+    "ground_truth": "C",
+    "prediction": "Filgrastim",
+    "document": [
+        "ID: NEJMcps2304154, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211516, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMicm1611205, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': '<final_result>Filgrastim</final_result> Filgrastim is the recombinant version of granulocyte colony-stimulating factor (G-CSF) that is most appropriate in this patient to address the concern of chemotherapy dose-limiting neutropenia.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

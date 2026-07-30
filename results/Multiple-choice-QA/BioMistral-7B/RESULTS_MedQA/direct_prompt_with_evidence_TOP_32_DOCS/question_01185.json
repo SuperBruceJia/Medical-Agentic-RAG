@@ -1,0 +1,17 @@
+{
+    "background": "A previously healthy, 24-year-old man comes to the physician because of a 6-week history of loose, nonbloody stools. He also reports abdominal pain, intermittent nausea, and fever. He has not had vomiting, tenesmus, or rectal pain. His vital signs are within normal limits. Abdominal examination reveals tenderness of the right lower abdomen without rebound tenderness. Rectal exam is unremarkable. Laboratory studies show a leukocyte count of 14,800/mm3 and an erythrocyte sedimentation rate of 51 mm/h. Test of the stool for occult blood and stool studies for infection are negative. A CT scan of the abdomen shows mural thickening and surrounding fat stranding of discrete regions of the terminal ileum and transverse colon. A colonoscopy is performed and biopsy specimens of the affected areas of the colon are taken. Which of the following findings is most specific for this patient's condition?",
+    "option": "\nA. Neutrophilic inflammation of the crypts \nB. Neutrophil-rich pseudomembranes \nC. Formation of noncaseating granulomas \nD. Presence of pseudopolyps\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: pubmed23n0120, Content: The diagnosis of inflammatory bowel disease rests on radiologic, endoscopic, and histologic criteria. Five patients, 2 to 17 years of age, sought medical attention because of chronic abdominal pain, diarrhea, and heme-positive stools. Rectal biopsies, visual inspection of colonic mucosa through the colonoscope, and contrast radiographs of the large and small intestine yielded nonspecific results. Serial endoscopic biopsies demonstrated a gradient of inflammatory changes diminishing in severity distally from the ileocecal valve and cecum. The disease process was most evident in specimens from the cecum, whereas biopsies distal to the transverse colon had a normal histologic appearance in all five patients. Biopsies from the proximal colon may provide evidence of inflammatory bowel disease not detectable using standard techniques. The combination of chronic abdominal pain, diarrhea, and heme-positive stools associated with inflammatory changes in biopsy specimens obtained from the proximal colon, but normal findings on radiologic, colonoscopic, and rectal biopsy examinations, may represent an early stage in the evolution of chronic nonspecific inflammatory bowel disease, including ulcerative colitis or regional enteritis (Crohn disease)."
+    ],
+    "response": {
+        "content": " <final_result>B. Neutrophil-rich pseudomembranes</final_result>The most specific finding for this patient's condition is neutrophil-rich pseudomembranes. The pseudomembranes are formed in the inflamed colonic mucosa and are composed of leukocytes, especially neutrophils. They are associated with inflammatory bowel disease, including ulcerative colitis and Crohn's disease.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

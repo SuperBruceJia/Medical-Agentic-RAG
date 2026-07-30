@@ -1,0 +1,17 @@
+{
+    "background": "A 50-year-old man with congestive heart failure (CHF) was started on an experimental analog of atrial natriuretic peptide. Which of the following would he expect to experience?",
+    "option": "\nA. Increased water reabsorption by the renal collecting ducts \nB. Vasoconstriction, increased blood pressure, aldosterone release \nC. Increased glomerular filtration rate, restricted aldosterone release, vascular smooth muscle dilation \nD. Increased plasma calcium and decreased renal reabsorption of phosphate\n",
+    "ground_truth": "C",
+    "prediction": "Shortness of breath, fatigue, and peripheral edema",
+    "document": [
+        "ID: pubmed23n0064, Content: Congestive heart failure (CHF) is characterized by activation of (i) vasopressor and antinatriuretic influences (ii) and by counter-activation of vasodilator natriuretic systems. The former comprise the sympathoadrenal, renin-angiotensin-aldosterone and arginine vasopressin systems, and possibly endothelin and withdrawal of endothelium dependent relaxing factor respectively. The latter include the prostaglandins (PGE-2, PGI-2), dopamine and atrial natriuretic factor. The response of the kidney to chronic heart failure, i.e. vasoconstriction and antinatriuresis, resembles the renal reaction to volume depletion. The adverse renal effects of ACE inhibitors in some patients with advanced congestive heart failure may be explained by lowering of renal perfusion pressure and dependence of glomerular filtration rate on angiotensin II."
+    ],
+    "response": {
+        "content": " <final_result>Shortness of breath, fatigue, and peripheral edema</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

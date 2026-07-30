@@ -1,0 +1,12 @@
+{
+    "background": "A 25-year-old female with Hodgkin's lymphoma presents with a several day history of edema. Lab studies show:\n\nSerum Na+: 140 mmol/L\nSerum K+: 3.5 mmol/L\nSerum albumin: 1.9 g/dL\nTotal serum bilirubin: 1.0 mg/dL\nSerum creatinine: 1.2 mg/dL\n\nUrinalysis shows 4+ proteinuria and fatty casts. What is the most likely diagnosis?",
+    "option": "\nA. Focal segmental glomerulosclerosis \nB. Membranous nephropathy \nC. Minimal change disease \nD. Amyloidosis\n",
+    "ground_truth": "C",
+    "prediction": "Nephrotic syndrome",
+    "document": [
+        "ID: NEJMcpc1712228, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211356, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1916252, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': \"<final_result>Nephrotic syndrome</final_result> The patient's symptoms of edema, along with laboratory findings of hypoalbuminemia (low serum albumin), hyperbilirubinemia (elevated total serum bilirubin), and proteinuria (presence of protein in the urine) with fatty casts, are indicative of nephrotic syndrome. This condition is characterized by increased permeability of the glomerular filtration barrier, leading to loss of proteins in the urine and subsequent edema.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

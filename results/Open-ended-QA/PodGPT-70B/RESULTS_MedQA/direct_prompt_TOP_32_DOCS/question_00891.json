@@ -1,0 +1,24 @@
+{
+    "background": "A 33-year-old woman, gravida 2, para 1, at 26 weeks' gestation presents to the emergency department because of frequent contractions. The contractions last 40 seconds, occur every 2 minutes, and are increasing in intensity. She has a history of recurrent painful ulcers on her vulva, but she currently does not have them. Her first child was delivered by lower segment transverse cesarean section because of a non-reassuring fetal heart rate. Her current medications include acyclovir, folic acid, and a multivitamin. Her temperature is 36.9°C (98.4°F), heart rate is 88/min, and blood pressure is 126/76 mm Hg. Contractions are felt on the abdomen. The cervix is dilated to 5 cm, 70% effaced, and the station of the head is -2. A fetal ultrasound shows no abnormalities. Which of the following is the most appropriate next step in management?",
+    "option": "\nA. Allow vaginal delivery \nB. Initiate misoprostol therapy \nC. Initiate nifedipine therapy \nD. Perform dilation and evacuation\n",
+    "ground_truth": "A",
+    "prediction": "Administer corticosteroids for fetal lung maturity and consider tocolysis, while also preparing for a possible cesarean section or vaginal delivery, depending on the progression of labor and fetal status.",
+    "document": [
+        "ID: NEJMcpc1904046, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900596, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900596, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904046, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904046, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC8499255, Content: The patient was a 31-year-old nulliparous woman at 41 weeks, 4 days gestation. She was undergoing induction of labour for late term gestational age. She was induced with one application of 2 mg of dinoprostone gel administered vaginally, followed by an oxytocin infusion per the hospital protocol. She experienced a protracted active phase with cervical examination changing from 6 cm, fully effaced and −1 station to full dilation and 0 station over the course of 11 hours. During the second stage, she was reviewed by the clinician and the foetus confirmed to be in direct occiput anterior position via both clinical examination and ultrasonography. One hour later, the clinician was asked to assess because of a change in fetal status. The cardiotocograph at this time exhibited a baseline rate of 160, with normal variability and recurrent variable decelerations lasting 2–3 min with each contraction. Only short periods at a normal baseline were noted between decelerations."
+    ],
+    "response": {
+        "content": "<final_result>Administer corticosteroids for fetal lung maturity and consider tocolysis, while also preparing for a possible cesarean section or vaginal delivery, depending on the progression of labor and fetal status.</final_result>\n\nThe patient is presenting with signs of preterm labor, as indicated by frequent contractions, cervical dilation, and effacement at 26 weeks' gestation. Given her history of a previous cesarean section, the management of her current labor needs to consider the risks and benefits of attempting a vaginal birth after cesarean (VBAC) versus a repeat cesarean section. However, the immediate priority is to ensure the best possible outcome for both the mother and the fetus. Administering corticosteroids can enhance fetal lung maturity, which is crucial in case a preterm delivery is unavoidable. Tocolysis may be considered to temporarily halt the progression of labor, allowing time for the corticosteroids to take effect and for a more thorough assessment of the situation. The decision to attempt a VBAC or proceed with a cesarean section will depend on various factors, including the progression of labor, fetal well-being, and the patient's preferences and medical history. Continuous monitoring of both the mother and the fetus is essential to guide the management decisions.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

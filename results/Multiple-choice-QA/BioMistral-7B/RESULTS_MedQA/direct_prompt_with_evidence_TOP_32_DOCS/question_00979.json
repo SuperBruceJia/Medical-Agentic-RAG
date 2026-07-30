@@ -1,0 +1,17 @@
+{
+    "background": "A 67-year-old male comes into the ED complaining of dyspnea and a heavy feeling in his chest. He reports that over the past month he has become more easily \u201cwinded\" to the point that he now sleeps in his living room because he can\u2019t make it up the stairs. A review of systems is notable for headaches and fatigue. On physical exam you note decreased breath sounds and a dullness to percussion on the right. A chest radiograph is obtained, which shows a right-sided pleural effusion. Thoracocentesis is performed and the fluid is analyzed, with results shown below:\n\nVolume: 30 cc of fluid\nPleural fluid protein: 5.8 g/dL\nSerum protein ratio: 7.0 g/dL\nLactate dehydrogenase (LDH): 258 U/L\n\nWhich of the following conditions may have led to the findings in this patient\u2019s pleural cavity?",
+    "option": "\nA. Congestive heart failure \nB. Liver cirrhosis \nC. Lymphoma \nD. Nephrotic syndrome\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: PMC6697089, Content: A 65-year-old Vietnamese man with hypertension, type 2 diabetes mellitus, and chronic hepatitis B with cirrhosis presented with a 2-week history of shortness of breath at rest, orthopnea, and lower extremity edema. He reported a 4-month history of nonproductive cough, 5-kg weight loss, and fatigue. He immigrated to the United States as an adult more than 20 years before presentation. His temperature was 37\u00b0C, heart rate was 78/min, respiratory rate was 17/min, and blood pressure was 158/95 mm Hg. A chest radiographic image suggested cardiomegaly and a computed tomographic scan demonstrated a moderate to large pericardial effusion. A pericardial drain was placed and pericardial fluid was sent to the laboratory for evaluation. Initial pericardial fluid study results are presented in the Table. Empirical treatment for tuberculosis was initiated."
+    ],
+    "response": {
+        "content": " <final_result>C</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

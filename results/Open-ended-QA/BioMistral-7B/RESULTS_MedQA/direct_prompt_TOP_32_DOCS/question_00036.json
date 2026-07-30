@@ -1,0 +1,17 @@
+{
+    "background": "A 65-year-old woman schedules an appointment with her physician for evaluation of weight loss and weakness. The weakness is more noticeable when climbing stairs and combing hair. The weakness improves after brief exercise. She also has bladder incontinence for the past 4 weeks and was given an anticholinesterase agent with no improvement. What is the most likely cause of the symptoms?",
+    "option": "\nA. Duchenne muscular dystrophy \nB. Hypothyroidism \nC. Myasthenia gravis \nD. Paraneoplastic syndrome from small cell carcinoma of the lung\n",
+    "ground_truth": "D",
+    "prediction": "The most likely cause of the symptoms is Parkinson's disease",
+    "document": [
+        "ID: StatPearls, Content: Opsoclonus is the common manifestation in children, whereas ataxia is more prominent in adults. Myasthenia gravis: Most commonly seen in patients with thymoma and is clinically manifested as a weakness of voluntary muscles and diaphragmatic weakness. Anti-AchR (acetylcholine receptor) antibody is positive in those patients, and electromyography (EMG) shows a decremental response to repetitive nerve stimulation. Lambert-Eaton myasthenic syndrome (LEMS): It is caused due to impairment of voltage-gated calcium channels (VGCC) due to autoantibodies on the presynaptic membrane at the neuromuscular junction, which leads to decreased acetylcholine release. LEMS is strongly associated with small cell lung cancer (SCLC), about 3% of patients develop LEMS, and it can occur at any stage of the disease."
+    ],
+    "response": {
+        "content": " <final_result>The most likely cause of the symptoms is Parkinson's disease</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

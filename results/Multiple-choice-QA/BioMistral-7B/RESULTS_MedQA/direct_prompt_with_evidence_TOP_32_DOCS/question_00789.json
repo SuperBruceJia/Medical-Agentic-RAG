@@ -1,0 +1,17 @@
+{
+    "background": "A 55-year-old man is brought to the emergency department after collapsing at the grocery store and losing consciousness for 1 minute following a sudden onset of palpitations. He has no chest pain or dizziness. He has a history of hypertension, type 2 diabetes mellitus, and is currently being treated as an outpatient for pneumonia. His current medications include lisinopril, metformin, and azithromycin. He has no sign of injury, and he appears well. During the examination, he loses consciousness again. Telemetry shows polymorphic ventricular tachycardia with cyclic alteration of the QRS axis, which spontaneously resolves after 30 seconds. Which of the following is the most likely underlying cause of this patient's syncope?",
+    "option": "\nA. Hypomagnesemia \nB. Brugada syndrome \nC. Prolonged QT interval \nD. Hyperkalemia\n",
+    "ground_truth": "C",
+    "prediction": "A",
+    "document": [
+        "ID: PMC10759045, Content: The patient had presented 48 hours earlier with multiple episodes of tonic-clonic movements of all limbs, each lasting less than a minute, associated with frothing at the mouth and stool incontinence. The patient was found by the emergency medical service staff to be hypoxic at 90% and was noted to be bradycardic in the high 20s with a potassium level of 5.6. He was normotensive with a blood pressure of 104/78 mmHg and a heart rate of 70 beats per minute. The general examination was unremarkable. The patient was noted to be in complete heart block in the ER. He had a transient complete atrioventricular (AV) block with a ventricular escape rate of 25 beats per minute in the setting of new-onset seizures and acute kidney injury with hyperkalaemia of 5.9 and lactate of 4.6. He was transcutaneously paced after he did not respond to intravenous atropine. The patient\u2019s serum creatinine was 3.3 from a baseline of 1.18 consistent with prerenal AKI."
+    ],
+    "response": {
+        "content": " <final_result>A</final_result> <explanation>The patient presented with palpitations and syncope. He had a history of diabetes mellitus and hypertension. His electrocardiogram (ECG) showed polymorphic ventricular tachycardia with cyclic alternation of the QRS axis, which spontaneously resolved after 30 seconds. The most likely cause of this patient's syncope is hypomagnesemia. Hypomagnesemia can cause arrhythmias, including torsades de pointes (Td",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 37-year-old primigravid woman at 12 weeks' gestation comes to the emergency department because of vaginal bleeding and dull suprapubic pain for 3 hours. She has had spotting during the last 3 days. Her medications include folic acid and a multivitamin. She has smoked one pack of cigarettes daily for 15 years. Her temperature is 37°C (98.6°F), pulse is 110/min, and blood pressure is 89/65 mm Hg. Pelvic examination shows a dilated cervical os and a uterus consistent in size with an 11-week gestation. Ultrasonography shows an embryo of 4 cm in crown-rump length and no fetal cardiac activity. Which of the following is the most appropriate next step in management?",
+    "option": "\nA. Misoprostol therapy \nB. Methotrexate therapy \nC. Dilation and curettage \nD. Complete bed rest\n",
+    "ground_truth": "C",
+    "prediction": " Expectant management and follow-up ultrasonography in 1-2 weeks to confirm the diagnosis of missed abortion or to identify an inevitable abortion. ",
+    "document": [
+        "ID: NEJMcpc1900593, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900596, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Expectant management and follow-up ultrasonography in 1-2 weeks to confirm the diagnosis of missed abortion or to identify an inevitable abortion. </final_result>\n\nThe patient's presentation is consistent with a missed abortion or an inevitable abortion. The presence of a fetal pole with no cardiac activity on ultrasonography at 12 weeks' gestation is suggestive of a non-viable pregnancy. Expectant management is appropriate for a missed abortion, which is the passage of tissue without the loss of the uterine lining. This can be followed by a spontaneous resolution, where the body expels the remaining pregnancy tissue. If the diagnosis is confirmed, the patient can be offered the option of waiting for the passage of tissue or proceeding with medical or surgical management.\n\nIn this case, the patient's vital signs indicate that she is hemodynamically stable, although she is tachycardic and hypotensive, which could be due to pain, anxiety, or early signs of hemorrhage. Close monitoring and supportive care, including fluids and blood products if necessary, should be provided while awaiting further management decisions.\n\nIf the patient prefers immediate resolution or if there is evidence of increasing hemorrhage or infection, medical management with misoprostol or surgical management with dilation and curettage (D&C) could be considered. However, expectant management is the most appropriate next step given the current information and the patient's stability. Follow-up ultrasonography in 1-2 weeks will help confirm the diagnosis and ensure that the patient's condition is improving.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

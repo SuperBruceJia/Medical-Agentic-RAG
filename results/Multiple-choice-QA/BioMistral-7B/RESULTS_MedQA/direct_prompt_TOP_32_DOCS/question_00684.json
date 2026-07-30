@@ -1,0 +1,17 @@
+{
+    "background": "A 12-year-old girl is brought to the emergency department 3 hours after the sudden onset of colicky abdominal pain and vomiting. The patient also manifests symptoms of redness and swelling of the face and lips without pruritus. Her symptoms began following a tooth extraction earlier in the morning. She had a similar episode of facial swelling after a bicycle accident 1 year ago, which resolved within 48 hours without treatment. Vital signs are within normal limits. Examination shows a nontender facial edema, erythema of the oral mucosa, and an enlarged tongue. The abdomen is soft, and there is tenderness to palpation over the lower quadrants. An abdominal ultrasound shows segmental thickening of the intestinal wall. Which of the following is the most likely cause of this patient's condition?",
+    "option": "\nA. Autoantibody-mediated tissue damage \nB. Complement inhibitor deficiency \nC. Drug-induced bradykinin excess \nD. Mast-cell activation\n",
+    "ground_truth": "B",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: There will also be no family history of HAE, and there may be signs and symptoms that suggest an underlying malignancy . Determination of C1 esterase and C4 levels allow differentiation of HAE and AAE from other causes of angioedema. On physical exam, the hallmark of angioedema is localized, well-demarcated, non-pitting edema that most commonly involves the lips, tongue, face, and eyelids. It may also involve the larynx, genitals, and distal extremities. Urticaria may also be present. Angioedema can also cause recurrent, severe abdominal pains mimicking a surgical abdomen, which can lead to partial bowel resection . It is always important to consider other possible diagnoses, like infection, a local reaction to insect bites, congestive heart failure, and renal or liver disease. Characteristics that suggest angioedema include rapid onset, an asymmetric distribution of edema, and absence of symptoms that point to other possible diagnoses."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> The patient's symptoms are most likely caused by mast-cell activation syndrome (MCAS), which is characterized by the overactivation of mast cells in the body. Mast cells are immune cells that play a critical role in the body's allergic response. They are typically found in the skin and mucous membranes, but they can also be found in other tissues throughout the body. When activated, mast cells release a variety of chemicals, including histamine, which can cause inflammation and other symptoms. MCAS can be caused by a number of factors",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

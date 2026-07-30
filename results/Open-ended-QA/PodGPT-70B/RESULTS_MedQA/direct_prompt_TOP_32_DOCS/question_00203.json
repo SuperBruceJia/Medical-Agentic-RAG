@@ -1,0 +1,24 @@
+{
+    "background": "A 39-year-old man presents to his primary care physician because he has been having severe headaches and fever for the last 2 days. He also says his right eyelid has been painlessly swelling and is starting to block his vision from that eye. He recently returned from a tour of the world where he visited Thailand, Ethiopia, and Brazil. Otherwise his past medical history is unremarkable. On presentation, his temperature is 102°F (38.8°C), blood pressure is 126/81 mmHg, pulse is 125/min, and respirations are 13/min. Physical exam reveals a nontender swelling of the right eyelid, lymphadenopathy, and an indurated red patch with surrounding erythema and local swelling on his left leg. Which of the following drugs should be used to treat this patient's condition?",
+    "option": "\nA. Benznidazole \nB. Ivermectin \nC. Mebendazol \nD. Sodium stibogluconate\n",
+    "ground_truth": "A",
+    "prediction": "Doxyycline",
+    "document": [
+        "ID: NEJMcpc1616399, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC5878384, Content: On examination, the patient was febrile to 39.5°C, tachycardic to 110s, tachypneic with a respiratory rate of 40 beats/min, oxygen saturation 88% on room air and blood pressure 114/73 mm Hg. He had no lymph node enlargement or jugular venous distension. There was a healed ulcer at the palate (figure 1). His left eye was injected. Heart rhythm was regular; no murmurs were heard. There were decreased basilar lung sounds bilaterally. The abdomen was mildly distended, non-tender with hepatomegaly. He had two discrete areas of erythema with palpable cords on the extensor surface of the left arm. Two ulcers were noted on the scrotum (figure 2). His neurological and musculoskeletal examinations were normal. The patient was triaged to the intensive care unit given his respiratory distress and hypoxia.",
+        "ID: NEJMcpc2107353, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100276, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900419, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616399, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1508550, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1613461, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Doxyycline</final_result>\n\nThe patient's symptoms, including severe headaches, fever, painless swelling of the eyelid, lymphadenopathy, and an indurated red patch with surrounding erythema and local swelling on the leg, are suggestive of a tick-borne or insect-borne illness, given his recent travel history to various parts of the world. The presence of a fever, headache, and lymphadenopathy, along with the specific skin lesion described, could indicate diseases such as rickettsial infections (e.g., Rocky Mountain spotted fever, Mediterranean spotted fever), ehrlichiosis, or Lyme disease, among others. However, the combination of symptoms, particularly the indurated red patch (eschar) at the site of a bite, is highly suggestive of rickettsial disease, for which doxycycline is the treatment of choice. Doxycycline is effective against a broad range of tick-borne and insect-borne pathogens, including those causing rickettsial diseases, and is recommended as the first-line treatment for adults and children of all ages, according to the CDC and other medical guidelines.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

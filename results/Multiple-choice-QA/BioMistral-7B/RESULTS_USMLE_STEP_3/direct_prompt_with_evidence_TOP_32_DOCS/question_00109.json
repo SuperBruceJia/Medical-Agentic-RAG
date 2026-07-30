@@ -1,0 +1,17 @@
+{
+    "background": "A 78-year-old man, who underwent coronary angiography with stent placement 8 years ago, comes to the office for a routine health maintenance examination. The patient reports no new symptoms except for shortness of breath and fatigue during exercise that began 3 months ago when he tried to increase the distance of his daily walk from 1 mile to 3 miles. He has not had orthopnea, paroxysmal nocturnal dyspnea, or chest pain. Additional medical history is significant for hypertension, coronary artery disease, dyslipidemia, and polymyalgia rheumatica. The patient also has a heart murmur that was discovered at an armed forces screening physical examination at age 18 years, but it did not prevent him from serving in the military. Medications are metoprolol, atorvastatin, lisinopril, omeprazole, and a low dose of prednisone every other day. The patient is active and manages a small farm. BMI is 26 kg/m\u00b2. Vital signs are temperature 37.0\u00b0C (98.6\u00b0F), pulse 60/min, respirations 18/min, and blood pressure 124/61 mm Hg. Cardiac examination discloses a normal S1, pronounced S2, and a grade 2/6 late systolic murmur heard at the right upper parasternal border. Pulses are normal in contour. Results of laboratory studies are within the reference ranges. ECG shows no abnormalities. Which of the following is the most appropriate next step in management?",
+    "option": "\nA. Decrease the dose of metoprolol \nB. Increase the dose of prednisone \nC. Obtain serum vitamin D concentration \nD. Order a transthoracic echocardiography\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: pubmed23n1162, Content: A 52-year-old man came to the cardiac surgery clinic for pulmonary thromboendarterectomy (PTE) evaluation. He had initially appeared at an outside hospital 1 year earlier, with chest pain and shortness of breath. He had no known chronic conditions. A CT pulmonary angiogram (CTPA) at that time showed a filling defect at the bifurcation of the main pulmonary artery. A transthoracic echocardiogram revealed mild mitral valve regurgitation, but otherwise the results were normal. As he was hemodynamically stable and not hypoxemic, he was treated solely by anticoagulation. Despite adhering to prescribed apixaban, he developed progressive dyspnea and reduced exercise tolerance over the subsequent year. A repeat CTPA performed 12 months after the initial presentation showed a persistent filling defect at the level of the pulmonary artery bifurcation, with a new extension now completely occluding the right main pulmonary artery. A pulmonary angiogram confirmed this complete occlusion, and right heart catheterization revealed precapillary pulmonary hypertension, with a mean pulmonary artery pressure of 50 mm Hg. His anticoagulation was transitioned to enoxaparin for presumed apixaban treatment failure, and an investigation for hypercoagulable conditions was initiated. His lupus anticoagulant test result was positive, but he did not meet the criteria for antiphospholipid syndrome because he was negative for anticardiolipin and \u03b2<sub2</sub-glycoprotein antibodies. Assays for antithrombin III, protein C, prothrombin gene, and factor V Leiden mutations produced normal results."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> Obtain serum vitamin D concentration",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

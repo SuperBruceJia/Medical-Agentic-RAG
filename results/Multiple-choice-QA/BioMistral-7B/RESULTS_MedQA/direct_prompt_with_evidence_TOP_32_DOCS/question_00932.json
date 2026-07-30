@@ -1,0 +1,17 @@
+{
+    "background": "A 64-year-old male presents to his primary care physician with a complaint of bilateral knee pain that has been present for the past several years but has worsened recently. He reports pain with climbing stairs and with extended walks of greater than 100 yards. The pain worsens with activity throughout the day and is alleviated by periods of rest. He states that he has minimal morning stiffness, lasting approximately 5-10 minutes after waking up most days. Physical examination reveals tenderness to palpation of the bony structures on the medial aspect of the bilateral knees as well as crepitus and a decreased range of motion, limited at the extremes of flexion and extension. Both knee joints are cool to touch and exhibit bony enlargement upon palpation of the medial joint line. Which of the following studies would be indicated for further work-up of this patient's presenting condition?",
+    "option": "\nA. Complete blood count (CBC) \nB. Erythrocyte sedimentation rate (ESR) \nC. MRI of the knee \nD. No further work-up needed\n",
+    "ground_truth": "D",
+    "prediction": "B",
+    "document": [
+        "ID: wiki20220301en090, Content: Palpation of the knee should begin from the unaffected side first. This will reassure the patient and is useful for comparison with the affected knee. The back of the hand can be used to assess the warmth of the knee. The knee is then flexed 90 degrees and the anterior structures are assessed. Inflammation of the patellar tendon is present if the patellar tendon is painful upon palpation. Radiographic imaging should be done if the examination findings fulfills the Ottawa rules: age 55 years and older, pain at the head of fibula, patellar pain, unable to flex the knee to 90 degrees, and inability to stand and walk at least four steps. If anterior cruciate ligament injury is suspected, radiographic imaging should also be ordered because it is frequently associated with lateral tibial plateau fracture. If there is a painful, reddish, and warm swelling in front of the patella, acute prepatellar bursitis should be considered which may require aspiration or drainage."
+    ],
+    "response": {
+        "content": " <final_result>B. Erythrocyte sedimentation rate (ESR)</final_result> The patient's clinical presentation of bilateral knee pain with morning stiffness and crepitus is indicative of osteoarthritis. ESR is a simple and inexpensive test that measures the rate at which red blood cells sediment in a test tube over time. An elevated ESR can be found in inflammatory conditions such as rheumatoid arthritis, which can be differentiated from osteoarthritis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

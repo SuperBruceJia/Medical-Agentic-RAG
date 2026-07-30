@@ -1,0 +1,17 @@
+{
+    "background": "A 26-year-old woman comes to the physician because of fatigue, weight loss, and muscle aches during the past 2 months. There is no personal or family history of serious illness. Her only medication is a multivitamin. A metyrapone stimulation test is performed and the results rule out a diagnosis of adrenal insufficiency. Which of the following changes in laboratory findings are most likely to have been observed in this patient following the administration of the drug?",
+    "option": "\nA. Increase in serum ACTH \nB. Decrease in urinary 17-hydroxycorticosteroids \nC. Decrease in serum 11-deoxycortisol \nD. Increase in serum cortisol\n",
+    "ground_truth": "A",
+    "prediction": "B",
+    "document": [
+        "ID: Endotext, Content: Therefore, in a normally functioning HPA axis there is an increase in 11-deoxycortisol. This metabolite can be directly measured in the serum or measured in the urine as 17-OH corticosteroids. This test can help differentiate primary adrenal deficiency from ACTH deficiency. It has a similar diagnostic performance to the ITT and it\u2019s a potential alternative when there is a contraindication to ITT. PROCEDURE: For assessment of adrenal or pituitary insufficiency the test can be performed as an overnight test. Metyrapone is given orally (30 mg/kg body weight, or 2 grams for <70 kg, 2.5 grams for 70 to 90 kg, and 3 grams for >90 kg body weight) at midnight with a glass of milk or a small snack. Serum 11-deoxycortisol and cortisol are measured at 8 AM the next morning; it is also recommended to measure plasma ACTH levels. SPECIAL CONSIDERATIONS: The concurrent use of glucocorticoids will interfere with the test."
+    ],
+    "response": {
+        "content": " <final_result>B. Decrease in urinary 17-hydroxycorticosteroids</final_result>The metyrapone stimulation test is used to differentiate between primary and secondary adrenal insufficiency. In a normally functioning HPA axis, there is an increase in 11-deoxycortisol. This metabolite can be directly measured in the serum or measured in the urine as 17-OH corticosteroids. The metyrapone stimulation test can be performed as an overnight test. Metyrapone",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

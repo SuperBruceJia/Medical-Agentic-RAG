@@ -1,0 +1,17 @@
+{
+    "background": "A 25-year-old Hispanic male presents with heat intolerance and recent weight loss. Serum analysis shows increased levels of T4 and T3, as well as the presence of thyroglobulin-stimulating immunoglobulins. The patient is found to be tachycardic and has marked edema and waxy discoloration in his legs. Which of the following would be consistent with this patient's disease?",
+    "option": "\nA. Sympathetic underactivity \nB. Anti-thyroglobin antibodies \nC. Exophthalmos \nD. Increased TSH release\n",
+    "ground_truth": "C",
+    "prediction": "Graves' disease",
+    "document": [
+        "ID: wiki20220301en344, Content: Weight loss despite normal or increased appetite. Some patients (especially younger ones) gain weight due to excessive appetite stimulation that exceeds the weigh loss effect. Increased appetite. Weakness or muscle weakness (especially in the large muscles of the arms and legs). This latter occurs in 60 to 80 percent of patients with untreated hyperthyroidism. Muscle weakness is rarely the chief complaint. The likelihood and degree of muscle weakness is correlated with the duration and severity of the hyperthyroid state, and becomes more likely after the age of 40. Muscle strength returns gradually over several months after the hyperthyroidism has been treated. Muscle degeneration Shortness of breath Increased sweating Heat intolerance Warm and moist skin Thin and fine hair Redness of the elbows is frequently present. It is probably the result of the combination of increased activity, an exposed part, and a hyperirritable vasomotor system."
+    ],
+    "response": {
+        "content": " <final_result>Graves' disease</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

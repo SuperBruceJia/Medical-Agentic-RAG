@@ -1,0 +1,19 @@
+{
+    "background": "A 31-year-old man with a history of schizophrenia is brought to the emergency department by police after being found agitated and attempting to steal from a grocery store. His past medical history is only notable for a recent office note from his primary care doctor for treatment of seasonal allergies. His temperature is 101°F (38.3°C), blood pressure is 173/97 mmHg, pulse is 105/min, respirations are 16/min, and oxygen saturation is 98% on room air. Physical exam is notable for a man who is very irritable and restless. He is not cooperative with exam or history and becomes combative requiring intramuscular medications and security restraining him. After this event, the rest of his exam is notable for 7 mm pupils which are equal and reactive to light, spontaneous movement of all limbs, normal sensation, and warm and sweaty skin. The patient is answering questions and states he wants to kill himself. Which of the following substances was most likely used by this patient?",
+    "option": "\nA. Alcohol \nB. Cocaine \nC. Diphenhydramine \nD. Haloperidol\n",
+    "ground_truth": "B",
+    "prediction": "amphetamine",
+    "document": [
+        "ID: NEJMcpc1900591, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201237, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201240, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>amphetamine</final_result>Explanation: The patient's presentation is consistent with acute stimulant intoxication, which in this case is most likely due to amphetamine use. Amphetamines are powerful central nervous system stimulants that can cause an increase in temperature, blood pressure, pulse rate, and mydriasis (7 mm pupils). The patient's agitation, restlessness, combative behavior, and irritable mood are also consistent with stimulant intoxication. The mention of seasonal allergies suggests that the patient may have been self-medicating with amphetamines to improve alertness or energy levels, which is a common practice among individuals with attention-deficit/hyperactivity disorder (ADHD) who have access to prescription amphetamines. The patient's suicidal ideation is concerning and should be addressed as part of his overall management, but it does not detract from the likelihood of amphetamine intoxication being the cause of his current presentation.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

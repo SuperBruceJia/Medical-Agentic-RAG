@@ -1,0 +1,19 @@
+{
+    "background": "A 3-day-old male is evaluated in the hospital nursery for delayed passage of meconium. His mother is breastfeeding and has started to produce milk. The patient has been feeding well every two hours and is urinating over eight times per day. The patient was born at 35 weeks gestation to a 27-year-old gravida 4. The patient is of Ashkenazi Jewish descent, and the patient’s parents denied all prenatal genetic testing. The pregnancy was uncomplicated until the patient’s mother had spontaneous rupture of membranes at 35 weeks gestation. The patient’s three older siblings are all healthy. In the hospital nursery, the patient’s temperature is 98.2°F (36.8°C), blood pressure is 48/32 mmHg, pulse is 164/min, and respirations are 48/min. On physical exam, he appears to be in moderate distress. He has no dysmorphic features, and his abdomen is distended and non-tender. Bowel sounds are absent.\n\nWhich of the following is the best next step in management?",
+    "option": "\nA. Abdominal radiograph \nB. Contrast enema \nC. Upper gastrointestinal series \nD. Sweat testing\n",
+    "ground_truth": "A",
+    "prediction": "{'content': 'The best next step in management for this patient is a rectal examination. This is indicated due to the delayed passage of meconium and distended abdomen in a newborn, which raises concern for an intestinal obstruction. A rectal examination can help determine the presence of stool, which would suggest an obstruction, and can also assess for signs of perineal injury.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc1616393, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC11409344, Content: Approximately 1 week prior to the ED presentation in this case report, she was transitioned off the 3232A formula to breastmilk. On examination, the patient’s vitals were as follows: blood pressure of 77/53 mm Hg, a heart rate of 174 beats/min, a body temperature of 35.7°C, respiratory rate of 50 breaths/min, oxygen saturation was 100% and she weighed 4.77 kg. The patient appeared well developed and well nourished. She was active, fussy and ill appearing with mild respiratory distress, nasal flaring, mild grunting with prolonged expiratory phase. Her breath sounds were normal. Her cardiovascular exam showed tachycardia with good pulses in her extremities. The patient’s abdomen was distended and firm (figure 1). An umbilical hernia was present and easily reduced. She had a healed surgical scar in the right abdomen. There was no hepatosplenomegaly. There was no tenderness and bowel sounds were increased.",
+        "ID: NEJMcpc1516451, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The best next step in management for this patient is a rectal examination. This is indicated due to the delayed passage of meconium and distended abdomen in a newborn, which raises concern for an intestinal obstruction. A rectal examination can help determine the presence of stool, which would suggest an obstruction, and can also assess for signs of perineal injury.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

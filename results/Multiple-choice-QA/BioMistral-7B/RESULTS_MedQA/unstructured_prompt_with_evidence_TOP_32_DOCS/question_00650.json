@@ -1,0 +1,17 @@
+{
+    "background": "A 51-year-old man presents the emergency room with chest pain. He mentions that the pain started several hours ago and radiates to his left neck and shoulder. He also mentions that he has some difficulty in breathing. He says that he has had similar chest pains before, but nothing seemed to be wrong at that time. He was diagnosed with high cholesterol during that episode and was prescribed medication. He also has a 3-year history of gastritis. The blood pressure is 130/80 mm Hg, respirations are 18/min, and the pulse is 110/min. He seems a little anxious. The physical examination reveals no significant abnormalities. An ECG shows slight changes in the leads. His physician talks to him about the benefits of taking low-dose aspirin daily. Which of the following would be a contraindication to the use of aspirin in this patient?",
+    "option": "\nA. ECG changes \nB. Hypercholesterolemia \nC. Gastritis \nD. Increased pulse rate\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: PMC9055568, Content: The sudden onset of chest pain with exertion arouses immediate concern about myocardial ischemia, but this condition would be unusual in a woman of this age in the absence of underlying diabetes mellitus or an acquired or a familial predisposition. Other potentially life-threatening causes of chest pain are aortic dissection and pulmonary embolism. Additional considerations that would be much more likely in a young woman include pericarditis, pleurisy, pneumothorax, and pneumonia. The patient had a history of myocardial infarction and immediately took 325 mg of aspirin and two sublingual nitroglycerin tablets when she returned home. Her chest pain persisted, and she contacted emergency medical services. During her transport by ambulance, two more nitroglycerin tablets were administered, again without benefit."
+    ],
+    "response": {
+        "content": " <final_result>C. Gastritis</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

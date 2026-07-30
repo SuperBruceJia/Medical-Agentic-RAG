@@ -1,0 +1,17 @@
+{
+    "background": "A 13-month-old infant comes to the emergency department with fever up to 39\u00baC of 48h of evolution with no other associated symptoms. Examination by organs and devices with no significant findings, highlighting good general condition. You were going to discharge him home but the Pediatrics attending on duty asks for a systematic urine and urine culture by catheterization. The urine shows leukocyturia ++, hematuria + and nitrites ++ and the urine Gram-negative bacilli are observed. In the blood analysis there is no leukocytosis and the C-reactive protein is 50 mg/l. The attending now tells you that the child does not need to be admitted and to prescribe an oral antibiotic. State the least appropriate empirical antibiotic treatment in this case:",
+    "option": "\nA. Amoxicillin \nB. Amoxicillin-clavulanic acid \nC. Cefuroxime-axetil \nD. Cotrimoxazole \nE. Cefixime\n",
+    "ground_truth": "A",
+    "prediction": "D",
+    "document": [
+        "ID: PMC9853243, Content: At KKH Children\u2019s Emergency, patients who are <6 months old with suspected febrile UTI are admitted for further management. Patients were all initially treated with intravenous gentamicin. Patients <1 month old received additional intravenous ampicillin to cover empirically for gram-positive bacteria. Gentamicin was converted to ceftriaxone if the serum creatinine (SCr) at admission was elevated. The antibiotics were subsequently adjusted based on urine culture sensitivity results. The total treatment course of antibiotics, both intravenous and oral, was 14 days. If there was bacteraemia, intravenous antibiotics were continued for a minimum 7 days. In general, US KUB was performed 4\u20136 weeks after a febrile UTI and DMSA scan was performed 4\u20136 months after a febrile UTI (figure 1)."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> <explanation>The answer is D. Cotrimoxazole. This is because it is a urinary tract infection with a bacterium sensitive to trimethoprim-sulfamethoxazole. The other options are antibiotics that are not indicated for the treatment of urinary tract infections in children due to their age. In addition, the choice of aminoglycosides such as gentamicin is not indicated due to the possibility of nephrotoxicity in this age group. Finally, cephalosporins such",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

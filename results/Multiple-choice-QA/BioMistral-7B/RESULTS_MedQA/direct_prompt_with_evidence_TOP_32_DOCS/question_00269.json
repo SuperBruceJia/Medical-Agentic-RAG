@@ -1,0 +1,17 @@
+{
+    "background": "A 13-year-old boy is brought to the emergency department by his mother because of a 6-hour history of severe eye pain and blurry vision. He wears soft contact lenses and has not removed them for 2 days. Ophthalmologic examination shows a deep corneal ulcer, severe conjunctival injection, and purulent discharge on the right. Treatment with topical ciprofloxacin is initiated. A culture of the ocular discharge is most likely to show which of the following?",
+    "option": "\nA. Gram-negative, non-maltose fermenting diplococci \nB. Gram-negative, lactose-fermenting bacilli \nC. Gram-negative, oxidase-positive bacilli \nD. Gram-positive, optochin-sensitive diplococci\n\"\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: PMC5106311, Content: Report of a Case A female nursing home resident in her 60s with a history of glaucoma, blepharitis, and recurrent corneal ulcers in the right eye presented to the Massachusetts Eye and Ear Infirmary (MEEI) with a central corneal ulcer in the same eye. Her previous ulcers were exacerbated by exposure keratopathy and led to perforation, requiring 2 penetrating keratoplasties. Previous culture samples had grown Pseudomonas aeruginosa and Bacteroides fragilis. Because of her history, she had continued to receive treatment with topical prednisolone acetate, 1%, erythromycin ointment, and moxifloxacin hydrochloride. She had been hospitalized elsewhere 2.5 months prior for severe pneumonia. A sputum culture sample grew ESBL-producing E coli, which was not retained."
+    ],
+    "response": {
+        "content": " <final_result>D. Gram-positive, optochin-sensitive diplococci</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

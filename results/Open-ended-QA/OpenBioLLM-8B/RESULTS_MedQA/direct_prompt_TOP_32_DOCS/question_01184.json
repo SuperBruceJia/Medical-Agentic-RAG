@@ -1,0 +1,19 @@
+{
+    "background": "A 62-year-old Caucasian male presents to the emergency room with severe substernal chest pain, diaphoresis, and nausea. Imaging reveals transmural myocardial infarction in the posterior 1/3 of the ventricular septum. Which of this patient's coronary arteries is most likely occluded?",
+    "option": "\nA. Left circumflex \nB. Diagonal perforators \nC. Septal perforators \nD. Right main\n",
+    "ground_truth": "D",
+    "prediction": " The most likely occluded coronary artery in this patient is the Right Coronary Artery (RCA). ",
+    "document": [
+        "ID: PMC9055568, Content: An electrocardiogram shows sinus rhythm, right bundle-branch block, and Q waves in leads II, III, and aVF, with ST-segment elevations in leads V2 to V5. Figure 2. Coronary Angiography. Panel A shows proximal aneurysmal dilatation of an otherwise completely occluded left anterior descending artery (arrowhead) supplying a large first diagonal branch. A previously placed drug-eluting stent (arrow) is seen in a nonperfused middle segment of the left anterior descending artery. Panel B shows diffuse aneurysmal dilatation of the left circumflex artery (arrow), which is of very large caliber; the left anterior descending artery is also seen (arrowhead). Panel C shows a partially occluded right coronary artery with proximal aneurysm (arrowhead). Figure 3. Papules and a Hyperpigmented Patch on the Abdomen. A photograph of the right side of the abdomen shows a hyperpigmented patch (arrowhead) and multiple small sessile papules (arrows).",
+        "ID: StatPearls, Content: The culprit vessel in most patients is the right coronary artery, which feeds the posterior descending artery. This anatomy is said to be right dominant. Most patients have left dominant anatomy with the posterior coronary artery supplied from the circumflex artery. The most common ECG finding with inferior wall myocardial infarction is ST elevation in ECG leads II, III, and aVF with reciprocal ST depression in lead aVL. The right coronary artery perfuses the AV node, so bradycardias, heart blocks, and arrhythmias are associated with inferior wall myocardial infarctions. The history should focus on the usual investigation for acute coronary syndrome. Symptoms include chest pain, heaviness or pressure, shortness of breath, and diaphoresis with radiation to the jaw or arms. Other symptoms often include fatigue, lightheadedness, or nausea.",
+        "ID: PMC9066474, Content: Case presentation The patient was a man in his 80s transferred to our hospital with chief complaint of chest pain. Interval of symptom onset to hospital arrival was 110 min. The patient reported a medical history of hypertension which was controlled by medication. On initial examination, his systolic blood pressure was 70 mm Hg, heart rate was 60 beats per minute and pulse oximetric oxygen saturation was 94% on room air. Investigations A 12-lead ECG revealed sinus rhythm and ST-segment elevation in leads II, III, aVF and ST-segment depression in leads I, aVL, V2-V5. Transthoracic echocardiogram illustrated hyokinesis in the inferolateral wall and left ventricular ejection fraction of 40%. Initial coronary angiography showed total occlusion of the proximal left circumflex artery (LCX) (figure 1A)."
+    ],
+    "response": {
+        "content": "<final_result> The most likely occluded coronary artery in this patient is the Right Coronary Artery (RCA). </final_result>  The RCA is the most common site of occlusion in patients with transmural myocardial infarction, as it supplies the inferior and posterior walls of the heart, which are commonly affected by ischemic events. The posterior 1/3 of the ventricular septum is supplied by the distal part of the RCA, making it the most likely culprit in this scenario.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

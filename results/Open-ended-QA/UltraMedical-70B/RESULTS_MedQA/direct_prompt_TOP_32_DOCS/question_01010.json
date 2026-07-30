@@ -1,0 +1,24 @@
+{
+    "background": "A 25-year-old woman presents to her primary care provider for evaluation of a \"painful mass in my left groin.\" She says that her symptoms began 4 days ago as a painful mass that slowly enlarged, ruptured, and ulcerated. However, she denies fever, chills, dysuria, or hematuria. Three weeks prior to her current symptoms she noted a small, painless ulcer on her labium majorum that resolved after a few days. She admits to having unprotected sex with a male partner a month ago while she was traveling in Southeast Asia. Temperature is 99°F (37.2°C), blood pressure is 139/84 mmHg, pulse is 76/min, and respirations are 18/min. Physical examination is significant for left-sided, tender, ulcerative lymph nodes with a dark discoloration. Which of the following is most likely to be seen in this patient's condition?",
+    "option": "\nA. Gram-negative rods in school of fish formation on Gram stain \nB. PCR positive for Chlamydia trachomatis \nC. Positive RPR, VDRL, and FTA-ABS \nD. Tzanck smear with multinucleated giant cells\n",
+    "ground_truth": "B",
+    "prediction": "\\nA Gram-negative intracellular diplococcus\\n",
+    "document": [
+        "ID: NEJMcpc2100273, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100273, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1706108, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201244, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201244, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100273, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100273, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMicm2310965, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>\nA Gram-negative intracellular diplococcus\n</final_result>\n\nExplanation:\nThe clinical presentation of a painless genital ulcer followed by painful inguinal lymphadenopathy in a sexually active individual is suggestive of a sexually transmitted infection (STI). The history of a small, painless ulcer on the labium majorum that resolved spontaneously is characteristic of the primary lesion of chancroid, which is caused by Haemophilus ducreyi, a Gram-negative coccobacillus. The subsequent development of tender, ulcerative inguinal lymphadenopathy with a dark discoloration (suggestive of a bubo) further supports this diagnosis. The absence of systemic symptoms such as fever and chills is also consistent with chancroid.\n\nChancroid is more common in tropical and subtropical areas, and the patient's travel history to Southeast Asia, where the disease is more prevalent, is another clue pointing towards this diagnosis. The lack of symptoms such as dysuria or hematuria helps rule out other causes of genital ulcers and inguinal lymphadenopathy, such as herpes simplex virus infection or syphilis.\n\nThe causative organism, Haemophilus ducreyi, is a Gram-negative intracellular diplococcus, which can be visualized on special staining of the ulcer exudate or identified through culture or polymerase chain reaction (PCR) testing. However, it is worth noting that in practice, the diagnosis is often made clinically, as culture of H. ducreyi can be difficult and is not widely available. PCR testing may be used in some settings but is not universally available either.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

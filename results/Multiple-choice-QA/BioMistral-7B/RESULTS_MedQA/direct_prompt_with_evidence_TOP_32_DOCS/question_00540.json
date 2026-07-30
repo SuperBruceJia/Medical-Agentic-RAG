@@ -1,0 +1,17 @@
+{
+    "background": "A 21-year-old man is brought to the emergency department by his mother after being found lying unconscious next to a bottle of pills. The patient\u2019s mother mentions that he has been diagnosed with major depressive disorder 3 years ago for which he was taking a medication that resulted in only a slight improvement in his symptoms. She says he still found it difficult to concentrate on his studies and did not participate in any social events in college. He didn\u2019t have many friends and was often found sitting alone in his room. He has also threatened to take his life on several occasions, but she did not think he was serious. While recording his vital signs, the patient goes into a coma. His ECG shows a QT interval of 450 milliseconds. Which of the following medications did this patient most likely overdose on?",
+    "option": "\nA. Bupropion \nB. Sertraline \nC. Venlafaxine \nD. Clomipramine\n",
+    "ground_truth": "D",
+    "prediction": "None",
+    "document": [
+        "ID: PMC7934766, Content: Home medications included Clomipramine Sustained Release (SR) 75 mg/day, bromazepam 3 mg two times per day and quetiapine 25 mg as needed for anxiety; however, he had a history of medication misuse and noncompliance. Past psychiatric history was positive for benzodiazepine and alcohol use disorder at age 36 after cardiac catheterisation, though, at time of presentation, he had been abstinent from alcohol for more than 10 years. He also had a history of hypertension (HTN) and excessive smoking. At age 37, he was diagnosed with major depressive disorder and underwent a full course of electroconvulsive therapy. As of age 45, patient was hospitalised two times for two distinct depressive episodes after which he continued treatment on outpatient basis for residual depressive symptoms and other behavioural problems affecting his marital relationship and leading to separation."
+    ],
+    "response": {
+        "content": " The patient overdosed on clomipramine, a tricyclic antidepressant. Clomipramine is a highly anticholinergic drug and has a high risk of causing cardiac arrhythmias. The QT interval is a measure of the duration of the ventricular depolarisation phase of the cardiac cycle and is a surrogate marker for ventricular tachyarrhythmias. Clomipramine has been shown to cause prolongation of the QT interval and increase the risk of developing torsades de pointes, a life-threat",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

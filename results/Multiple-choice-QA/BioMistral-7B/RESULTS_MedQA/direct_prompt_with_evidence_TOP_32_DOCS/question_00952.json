@@ -1,0 +1,17 @@
+{
+    "background": "A hospitalized 34-year-old man with severe diarrhea and bloating for 1 month is diagnosed with celiac disease based on serology and duodenal biopsy. He has no history of any serious illnesses and takes no medications. He has no history of recent travel. His vital signs are within normal limits. Physical examination is unremarkable. At discharge from the hospital, he is given complete instructions for a strict gluten-free diet. Which of the following is the most appropriate recommendation for the temporary control of the severe diarrhea and bloating?",
+    "option": "\nA. Avoiding all dairy products \nB. Diphenoxylate \nC. Prednisone \nD. Restriction of soy products\n",
+    "ground_truth": "A",
+    "prediction": "B",
+    "document": [
+        "ID: GeneReviews, Content: Individuals with persistent symptoms and intestinal inflammation despite adherence to a gluten-free diet may need to be treated with corticosteroids (e.g., systemic steroids or locally active oral budesonide) and immunosuppressants [ ,]. Abnormal celiac disease serologies should be followed to normalization, which usually occurs within six to 12 months of starting a strict gluten-free diet. Periodic physical examination and assessment of growth, nutritional status, and non-gastrointestinal disease manifestations Follow-up biopsy can be considered to confirm healing of intestinal villi. Because some individuals on a strict gluten-free diet can heal gradually, this should typically be done at least two years after the initial diagnosis."
+    ],
+    "response": {
+        "content": " The most appropriate recommendation for the temporary control of the severe diarrhea and bloating is <option>B. Diphenoxylate </option> (<final_result>B. Diphenoxylate </final_result>). The explanation is that the patient has not been adherent to a gluten-free diet, and it is not clear whether the patient has celiac disease or a non-celiac gluten sensitivity. Therefore, it is not appropriate to prescribe a gluten-free diet at this time. Prednisone and budesonide are appropriate for celiac disease but",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

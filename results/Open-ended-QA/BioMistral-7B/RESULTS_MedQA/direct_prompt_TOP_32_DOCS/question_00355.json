@@ -1,0 +1,17 @@
+{
+    "background": "A 32-year-old G1P1 patient presents to her obstetrician after having a positive pregnancy test at home. She reports that she and her husband had been trying to have a child for the past three months. She has no history of sexually transmitted disease, intravenous drug use, or blood transfusions, and she has never traveled outside of the United States. She was up-to-date on all immunizations before her pregnancy. Ultrasound is consistent with an 8-week gestational sac. The patient requests as few tests as possible, although she does not want to compromise the health of her fetus. Which of the following screening tests should be performed on all pregnant women?",
+    "option": "\nA. HIV, syphilis, and hepatitis B \nB. HIV, syphilis, and N. gonorrhea \nC. HIV, hepatitis B, and hepatitis C \nD. HIV, syphilis, hepatitis B, N. gonorrhea, and C. trachomatis\n",
+    "ground_truth": "A",
+    "prediction": "Human immunodeficiency virus (HIV) testing and hepatitis B testing should be performed on all pregnant women, as they are required for all patients entering the healthcare system. Other tests such as syphilis testing, rubella immunization, and sexually transmitted disease screening are not required for all patients and should be based on individual patient risk factors and history. Therefore, they should not be performed unless indicated based on the patient's risk factors and history.",
+    "document": [
+        "ID: StatPearls, Content: Current guidelines by the American College of Obstetricians and Gynecologists (ACOG) recommend universal screening for hepatitis B, syphilis, and chlamydia at the first prenatal visit, which should occur at 8-10 weeks of gestation. Universal recommendations also include an HIV screen at the first visit using an \"opt-out\" approach, where testing is done unless the patient declines it. All pregnant women should have a rectal and vaginal culture for GBS at 35-37 weeks of gestation; patients at high-risk for preterm labor should be tested before 35 weeks. Additional recommended screening for antepartum infections includes repeat testing for HIV and syphilis in the third trimester in populations at high-risk for the acquisition of these infections. Screening for toxoplasmosis should be done for patients who have a high risk of exposure to contaminated food or water or cat litter."
+    ],
+    "response": {
+        "content": " <final_result>Human immunodeficiency virus (HIV) testing and hepatitis B testing should be performed on all pregnant women, as they are required for all patients entering the healthcare system. Other tests such as syphilis testing, rubella immunization, and sexually transmitted disease screening are not required for all patients and should be based on individual patient risk factors and history. Therefore, they should not be performed unless indicated based on the patient's risk factors and history.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

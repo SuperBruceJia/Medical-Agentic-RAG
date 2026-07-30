@@ -1,0 +1,1159 @@
+{
+    "question": "A research group has created a novel screening test for a rare disorder. A robust clinical trial is performed in a group of 100 subjects comparing the new screening test against the gold standard. The results are given in the table below:\nScreening test\\gold standard Disease present Disease absent\nPositive 45 15\nNegative 5 35\nWhich of the following is most correct regarding the statistical power of this new screening test?",
+    "option": "\nA. Repeating the study would have no effect on the statistical power of the screening test. \nB. The power of the test is 0.8. \nC. If the specificity of this screening test were increased, the statistical power would increase. \nD. If the sensitivity of this screening test were decreased, the statistical power would decrease.",
+    "ground_truth": "D",
+    "document": [
+        {
+            "id": "Medical Tests-White Paper Series_92",
+            "title": "Medical Tests-White Paper Series",
+            "content": "first author’s name, the publication date, and its number in the list of references at the end of this paper. In most models, the diagnostic accuracy of the test is assessed in one or more subsequent phases. The results of the test under evaluation are compared to those from a reference standard in order to establish how well the test is able to identify patients with the target condition. Diagnostic accuracy can then be characterized in terms of sensitivity and specificity, predictive values, likelihood ratios, or receiver operating characteristic curves and derived measures. Some authors distinguish a series of subphases at this phase. They propose to evaluate the diagnostic accuracy first in a group of subjects with the disease of interest and a group of healthy persons, for an easy comparison. Subsequently, the evaluation is extended to other parts of the disease spectrum. Finally, diagnostic accuracy is evaluated in a clinical study group that closely resembles the population of",
+            "score": 0.71923828125
+        },
+        {
+            "id": "wiki20220301en248_25359",
+            "title": "Rare disease assumption",
+            "content": "The rare disease assumption is a mathematical assumption in epidemiologic case-control studies where the hypothesis tests the association between an exposure and a disease. It is assumed that, if the prevalence of the disease is low, then the odds ratio approaches the relative risk. Case control studies are relatively inexpensive and less time-consuming than cohort studies. Since case control studies don't track patients over time, they can't establish relative risk. The case control study can, however, calculate the exposure-odds ratio, which, mathematically, is supposed to approach the relative risk as prevalence falls. Some authors state that if the prevalence is 10% or less, the disease can be considered rare enough to allow the rare disease assumption. Unfortunately, the magnitude of discrepancy between the odds ratio and the relative risk is dependent not only on the prevalence, but also, to a great degree, on two other factors.",
+            "score": 0.681640625
+        },
+        {
+            "id": "wiki20220301en074_34643",
+            "title": "Screening (medicine)",
+            "content": "Study Design for the Research of Screening Programs The best way to minimize selection bias is to use a randomized controlled trial, though observational, naturalistic, or retrospective studies can be of some value and are typically easier to conduct. Any study must be sufficiently large (include many patients) and sufficiently long (follow patients for many years) to have the statistical power to assess the true value of a screening program. For rare diseases, hundreds of thousands of patients may be needed to realize the value of screening (find enough treatable disease), and to assess the effect of the screening program on mortality a study may have to follow the cohort for decades. Such studies take a long time and are expensive, but can provide the most useful data with which to evaluate the screening program and practice evidence-based medicine.",
+            "score": 0.66748046875
+        },
+        {
+            "id": "wiki20220301en011_122188",
+            "title": "Reference range",
+            "content": "Such further consideration can be performed, for example, by an epidemiology-based differential diagnostic procedure, where potential candidate conditions are listed that may explain the finding, followed by calculations of how probable they are to have occurred in the first place, in turn followed by a comparison with the probability that the result would have occurred by random variability. If the establishment of the reference range could have been made assuming a normal distribution, then the probability that the result would be an effect of random variability can be further specified as follows: The standard deviation, if not given already, can be inversely calculated by the fact that the absolute value of the difference between the mean and either the upper or lower limit of the reference range is approximately 2 standard deviations (more accurately 1.96), and thus: . The standard score for the individual's test can subsequently be calculated as: .",
+            "score": 0.6650390625
+        },
+        {
+            "id": "pubmed23n0383_16001",
+            "title": "A three-stage clinical trial design for rare disorders.",
+            "content": "Many clinical trials of uncommon diseases are underpowered because of the difficulty of recruiting adequate numbers of subjects. We propose a clinical trial design with improved statistical power compared to the traditional randomized trial for use in clinical trials of rare diseases. The three-stage clinical trial design consists of an initial randomized placebo-controlled stage, a randomized withdrawal stage for subjects who responded, and a third randomized stage for placebo non-responders who subsequently respond to treatment. Test level and power were assessed by computer-intensive exact calculations. The three-stage clinical trial design was found to be consistently superior to the traditional randomized trial design in all cases examined, with sample sizes typically reduced by 20 per cent to 30 per cent while maintaining comparable power. When a treatment clearly superior to placebo was considered, our design reached a power of 75 per cent with a sample of 21 patients compared with the 52 needed to attain this power when only a randomized controlled trial was used. In situations where patient numbers are limited, a three-stage clinical trial design may be a more powerful design than the traditional randomized trial for detecting clinical benefits.",
+            "score": 0.66015625
+        },
+        {
+            "id": "wiki20220301en248_25360",
+            "title": "Rare disease assumption",
+            "content": "The following example will illustrate this difficulty clearly. Consider a standard table showing the association between two binary variables with frequencies a = true positives = 49,005,929, b = false positives = 50,994,071, c = false negatives = 50,994,071 and d = true negatives = 849,005,929. In this case the odds ratio (OR) is equal to 16 and the relative risk (RR) is equal to 8.65. Although the prevalence in our example equals 10% it is very difficult to apply the rare disease assumption because OR and RR can hardly be considered to be approximately the same. However, in this example the disease is not particularly \"rare\"; a 10% prevalence value means 1 in 10 people would have it. As the prevalence drops lower and lower, OR approaches the RR much more closely. This is one of the most problematic aspects of the rare disease assumption, since there is no threshold prevalence below which a disease is considered \"rare\", and thus no strict guideline to determine when the assumption",
+            "score": 0.65966796875
+        },
+        {
+            "id": "PMC5941220_31",
+            "title": "PMC5941220",
+            "content": "Test accuracy determines how many people are detected early with true positive test results and how many are potentially harmed by false positive results. The scoring system refers to whether there is an accurate test, which can include any test accuracy metrics such as sensitivity, specificity, and positive or negative predictive value. Consideration of the existence of a test is a necessary prerequisite but does not form part of the scoring system. The benefit of early detection leading to early treatment is the primary mechanism through which screening provides benefit. The scoring system refers specifically to the benefit of early treatment, not whether there is an effective treatment, which is also a prerequisite. Overdiagnosis in this context is defined as detection of disease at screening that would never have produced symptoms within someone’s lifetime. We were inclusive in the language used to describe overdiagnosis, including asymptomatic phenotypes, penetrance, and any",
+            "score": 0.6435546875
+        },
+        {
+            "id": "Testing Two Patient Surveys for Diagnosing Rare Genetic Conditions_66",
+            "title": "Testing Two Patient Surveys for Diagnosing Rare Genetic Conditions",
+            "content": "The goal of secondary end point 3 (SE3) was to determine whether the information from completing both surveys improved the ability to identify the disorder. For group 1 (both surveys), we determined if the aggregate information from both surveys, on average, yields higher similarity scores and a tighter distribution than does GenomeConnect or Phenotypr alone (SIM 26 compared with SIM 24, and SIM 26 compared with SIM 25). We also determined whether the aggregate information identifies the disease at a rank of ≤10 compared with each method alone (RANK 16 compared with RANK 14, and RANK 16 compared with RANK 15). We used both the PhenoDigm and Bayes algorithms. To determine statistical differences between the median similarity scores for the aggregate single profiles, we used a quantile regression. To determine if the distribution of the aggregate profiles is tighter than the single method, we used a Pitman test for equality of variances. To determine statistical differences between the",
+            "score": 0.64013671875
+        },
+        {
+            "id": "Testing Two Patient Surveys for Diagnosing Rare Genetic Conditions_132",
+            "title": "Testing Two Patient Surveys for Diagnosing Rare Genetic Conditions",
+            "content": "same diagnoses. Further, participants with diagnoses are more likely to have researched their condition and to have a better understanding of the clinical terms. These surveys need to be evaluated in an undiagnosed cohort to understand how they perform in a clinical setting to inform disease diagnosis. These cohort limitations are simply the reality of working on rare diseases in general, and the diverse cohort we evaluated in the end provisioned us a reasonable spectrum of end points. We favored breadth over depth for any one disease for its better reflection of how the tools would be used clinically. Another significant limitation was the difference in the results based on the 2 algorithms (Bayes and PhenoDigm) against which we compared patient-generated phenotypic profiles. Although both algorithms returned values that have an exponential-logarithmic distribution, in reviewing the distribution of posterior probabilities returned by the Bayes algorithm, we noticed a steep drop-off",
+            "score": 0.63671875
+        },
+        {
+            "id": "wiki20220301en063_3743",
+            "title": "Genetic association",
+            "content": "Case control studies are a classical epidemiological tool. Case-control studies use subjects who already have a disease, trait or other condition and determine if there are characteristics of these patients that differ from those who do not have the disease or trait. In genetic case-control studies, the frequency of alleles or genotypes is compared between the cases and controls. The cases will have been diagnosed with the disease under study, or have the trait under test; the controls, who are either known to be unaffected, or who have been randomly selected from the population. A difference in the frequency of an allele or genotype of the polymorphism under test between the two groups indicates that the genetic marker may increase risk of the disease or likelihood of the trait, or be in linkage disequilibrium with a polymorphism which does. Haplotypes can also show association with a disease or trait. One of the earliest successes in this field was finding a single base mutation in",
+            "score": 0.61865234375
+        },
+        {
+            "id": "wiki20220301en074_34620",
+            "title": "Screening (medicine)",
+            "content": "Several types of screening exist: universal screening involves screening of all individuals in a certain category (for example, all children of a certain age). Case finding involves screening a smaller group of people based on the presence of risk factors (for example, because a family member has been diagnosed with a hereditary disease). Screening interventions are not designed to be diagnostic, and often have significant rates of both false positive and false negative results. Frequently updated recommendations for screening are provided by the independent panel of experts, the United States Preventive Services Task Force. Principles In 1968, the World Health Organization published guidelines on the Principles and practice of screening for disease, which often referred to as Wilson and Jungner criteria. The principles are still broadly applicable today:",
+            "score": 0.60986328125
+        },
+        {
+            "id": "wiki20220301en232_21031",
+            "title": "Medical diagnosis",
+            "content": "This may be the primary method used in cases where diseases are \"obvious\", or the provider's experience may enable him or her to recognize the condition quickly. Theoretically, a certain pattern of signs or symptoms can be directly associated with a certain therapy, even without a definite decision regarding what is the actual disease, but such a compromise carries a substantial risk of missing a diagnosis which actually has a different therapy so it may be limited to cases where no diagnosis can be made. Diagnostic criteria The term diagnostic criteria designates the specific combination of signs and symptoms, and test results that the clinician uses to attempt to determine the correct diagnosis. Some examples of diagnostic criteria, also known as clinical case definitions, are: Amsterdam criteria for hereditary nonpolyposis colorectal cancer McDonald criteria for multiple sclerosis ACR criteria for systemic lupus erythematosus Centor criteria for strep throat",
+            "score": 0.607421875
+        },
+        {
+            "id": "pubmed23n0671_22583",
+            "title": "Evaluation of the validity and utility of genetic testing for rare diseases.",
+            "content": "The conventional criteria for evaluating genetic tests include analytic validity, clinical validity, and clinical utility. Analytical validity refers to a test's ability to measure the genotype of interest accurately and reliably. Clinical validity refers to a test's ability to detect or predict the clinical disorder or phenotype associated with the genotype. Clinical utility of a test is a measure of its usefulness in the clinic and resulting changes in clinical endpoints. In addition, the utility to individuals and families of genomic information, or personal utility, should be considered. This chapter identifies methodological and data issues involved in assessing each type of validity or utility. The validity and utility of a test must be considered in a specific context, which include diagnostic testing, newborn screening, prenatal carrier screening, and family or cascade screening. Specific rare disorders addressed include cystic fibrosis, fragile X syndrome, Duchenne and Becker muscular dystrophy, spinal muscular atrophy, Huntington disease, as well as cancer associated with BRCA mutations.",
+            "score": 0.60498046875
+        },
+        {
+            "id": "pubmed23n0359_905",
+            "title": "The first positive: computing positive predictive value at the extremes.",
+            "content": "Computing the positive predictive value (PPV) of a wellknown test for a relatively common disease is a straight-forward exercise. However, in the case of a new test for a rare disorder; the extreme numbers involved-the very low prevalence of the disorder and the lack of previous false-positive results--make it difficult to compute the PPV. As new genetic tests become available in the next decade, more and more clinicians will have to answer questions about PPVs in cases with extreme prevalence, sensitivity, and specificity. This paper presents some tools for thinking about these calculations. First, a standard PPV calculation with rough estimates of the prevalence, sensitivity, and specificity is reviewed. The \"zero numerator\" problem posed by not having seen any false-positive results is then discussed, and a Bayesian approach to this problem is described. The Bayesian approach requires specification of a prior distribution that describes the initial uncertainty about the false-positive rate. This prior distribution is updated as new evidence is obtained, and the updated expected false-positive rate is used to calculate PPVs. The Bayesian approach provides appropriate and defensible PPVs and can be used to estimate failure rates for other rare events as well.",
+            "score": 0.60400390625
+        },
+        {
+            "id": "pubmed23n0815_3606",
+            "title": "Toward a functional definition of a \"rare disease\" for regulatory authorities and funding agencies.",
+            "content": "The designation of a disease as \"rare\" is associated with some substantial benefits for companies involved in new drug development, including expedited review by regulatory authorities and relaxed criteria for reimbursement. How \"rare disease\" is defined therefore has major financial implications, both for pharmaceutical companies and for insurers or public drug reimbursement programs. All existing definitions are based, somewhat arbitrarily, on disease incidence or prevalence. What is proposed here is a functional definition of rare based on an assessment of the feasibility of measuring the efficacy of a new treatment in conventional randomized controlled trials, to inform regulatory authorities and funding agencies charged with assessing new therapies being considered for public funding. It involves a five-step process, involving significant negotiations between patient advocacy groups, pharmaceutical companies, physicians, and public drug reimbursement programs, designed to establish the feasibility of carrying out a randomized controlled trial with sufficient statistical power to show a clinically significant treatment effect. The steps are as follows: 1) identification of a specific disease, including appropriate genetic definition; 2) identification of clinically relevant outcomes to evaluate efficacy; 3) establishment of the inherent variability of measurements of clinically relevant outcomes; 4) calculation of the sample size required to assess the efficacy of a new treatment with acceptable statistical power; and 5) estimation of the difficulty of recruiting an adequate sample size given the estimated prevalence or incidence of the disorder in the population and the inclusion criteria to be used.",
+            "score": 0.59228515625
+        },
+        {
+            "id": "Testing Two Patient Surveys for Diagnosing Rare Genetic Conditions_133",
+            "title": "Testing Two Patient Surveys for Diagnosing Rare Genetic Conditions",
+            "content": "algorithms returned values that have an exponential-logarithmic distribution, in reviewing the distribution of posterior probabilities returned by the Bayes algorithm, we noticed a steep drop-off between high and very small probabilities in comparison with the distribution of PhenoDigm scores. This may explain the opposing results when comparing variance between surveys. On closer inspection of the ranking results, we discovered that the Bayes algorithm produces large numbers of ties (diseases with the same posterior probability) when the input is 1 to 2 phenotypes, and the phenotypes are commonly annotated to diseases in the Monarch gold standard. For example, a participant with a particular chromosome deletion syndrome (16p13.11 microduplication) completed both the GenomeConnect and Phenotypr surveys; for GenomeConnect, they provided the phenotypes “behavioral abnormality” and “autistic behavior,” and for Phenotypr, they provided “behavioral abnormality” and “autism with high",
+            "score": 0.59033203125
+        },
+        {
+            "id": "Testing Two Patient Surveys for Diagnosing Rare Genetic Conditions_44",
+            "title": "Testing Two Patient Surveys for Diagnosing Rare Genetic Conditions",
+            "content": "with common genetic diseases to enroll 5 to 30 individuals with the same diagnosis, allowing us to compare the 2 methods in participants with the same diagnosis. However, we found that we could not guarantee that within any given diagnosis there would be at least 1 person who completed the GenomeConnect survey and 1 who completed the Phenotypr survey. Also, after expanding our enrollment to anyone seen in the genetics clinic, we had a much larger group of diseases for which there was only 1 participant. For participants with a newly identified or very rare disorder (the only one in the study with that condition), we planned to match participants based on the phenotypic similarities of their diagnosed diseases and create “aggregate” matched pairs. However, we realized that because obviously not everyone to whom we offered enrollment would enroll, if we created matched aggregate participant pairs before enrollment, we were limited, as we could not guarantee that both members of the",
+            "score": 0.587890625
+        },
+        {
+            "id": "Registries for Evaluating Patient Outcomes_964",
+            "title": "Registries for Evaluating Patient Outcomes",
+            "content": "at the time of diagnosis. With refinement in diagnostic techniques, including genetic, biochemical, and physiological testing, classical disease descriptions are broadened and diseases are better described in terms of the range and likelihood of specific outcomes. Unlike more common diseases, for which criteria for classification will often evolve, such evolution may not be possible for rare diseases, but the acceptance of some general criteria that derive from these studies will inform and help subsequent research. As general and specific therapies emerge, the natural history often changes and the “classical description” may no longer apply. With better therapies for treatment and supportive care, new complications may also be recognized. For treatments that extend life expectancy, what is known about the trajectory of disease can change drastically. A disease registry incorporating patients with rare diseases from many centers allows for gathering stronger and more generalizable",
+            "score": 0.5810546875
+        },
+        {
+            "id": "NCT04746794_12",
+            "title": "Early Detection of GEnetic Risk (EDGE)",
+            "content": "and testing in primary care. The total costs for each arm are presented in outcome 3 above. The incremental cost is the difference in total costs when comparing the DPE arm to the POC arm (DPE minus POC). Time frame is 2 years, Measure is Rates of Screening and Testing at Healthcare System A. Description is The table displays the percentages (i.e, proportions) of screening and testing that occurred in the study. The number of patients screened and the number tested are listed as well, but as the denominators differ, the results for Outcome 6 will be based on scaling the proportions to a theoretical healthcare system with 100,000 patients. This information will then be used along with the incremental costs for a healthcare system with 100,000 patients (Outcome 4) to determine the incremental cost-effectiveness ratios (ICERs) presented in Outcome 7. Time frame is 2 years, Measure is Incremental Patients Screened; Incremental Patients Tested. Description is This outcome is the",
+            "score": 0.58056640625
+        },
+        {
+            "id": "Registries for Evaluating Patient Outcomes_957",
+            "title": "Registries for Evaluating Patient Outcomes",
+            "content": "to participate in the study of rare diseases. Clinicians with relevant expertise and direct exposure to managing these patients are limited necessitating a broad outreach to identify and recruit enough patients to understand the epidemiology and natural history of the disease. In addition, because of knowledge gaps, the scope and objectives of rare disease registries are often broader than in a typical disease registry. The absence of standards of care or treatment guidelines in many cases, the common use of experimental and adjunctive therapies, and the incomplete understanding of how these conditions should be monitored in the absence of established or widely accessible biomarkers provide opportunities for rare disease registries to set the agenda for disease research. Since amassing a sizable population from which any patterns of rare diseases can be discerned is more difficult, novel approaches are often required to both define rare diseases and their relevant outcomes (in other",
+            "score": 0.580078125
+        },
+        {
+            "id": "Registries for Evaluating Patient Outcomes_984",
+            "title": "Registries for Evaluating Patient Outcomes",
+            "content": "for rare disease registries is similar to data collection for other types of registries. Like other registries, rare disease registries aim to collect a uniform set of data on each patient. Data elements should be clearly defined to ensure consistency in interpretation across participating sites, and data collection and management procedures should be designed to support the collection of high quality data. Other chapters in this document discuss these concepts in more detail as they apply to registries generally. However, while many of the best practices described elsewhere in this document are applicable to rare disease registries, rare disease registries face unique data collection challenges not addressed by those best practices. In particular, rare disease registries may encounter additional hurdles when attempting to use common data elements, selecting quality of life or patient-reported outcome measures, collecting biomarkers, obtaining long-term followup data, and assuring",
+            "score": 0.57763671875
+        },
+        {
+            "id": "wiki20220301en248_25362",
+            "title": "Rare disease assumption",
+            "content": "Mathematical Proof The rare disease assumption can be demonstrated mathematically using the definitions for relative risk and odds ratio. With regards to the table above, and . As prevalence decreases, the number of positive cases decreases. As approaches 0, then and , individually, also approaches 0. In other words, as approaches 0, . References Epidemiology Medical statistics Statistical hypothesis testing Statistical approximations",
+            "score": 0.57666015625
+        },
+        {
+            "id": "GeneReviews_17060",
+            "title": "GeneReviews",
+            "content": "to be diagnosed using exome or genome testing. that includes and other genes of interest is most likely to identify the genetic cause of the condition at the most reasonable cost while limiting identification of variants of uncertain significance and pathogenic variants in genes that do not explain the underlying phenotype. Note: (1) The genes included in the panel and the diagnostic sensitivity of the testing used for each gene vary by laboratory and are likely to change over time. (2) Some multigene panels may include genes not associated with the condition discussed in this . (3) In some laboratories, panel options may include a custom laboratory-designed panel and/or custom phenotype-focused exome analysis that includes genes specified by the clinician. (4) Methods used in a panel may include sequence analysis, deletion/duplication analysis, and/or other non-sequencing-based tests. Because an approximately equal number of disease-causing variants are detected by sequence analysis",
+            "score": 0.576171875
+        },
+        {
+            "id": "PMC11238031_17",
+            "title": "PMC11238031",
+            "content": "As of 2020, there were more than 10 000 known rare diseases, which together affected 1 in 16 people worldwide.1,2,3 Rare diseases disproportionately affect children, with most such diseases caused by genetic factors. Identifying these underlying genetic causes, termed etiologic diagnoses, can inform prognosis and clinical management.4,5 With more than 7000 known gene-disease associations to consider and inefficiencies across testing pipelines, the mean time of search for a genetic etiology using genetic, cytogenetic, and genomic testing is currently between 4.8 and 7.4 years, costing health care systems more than $5000 per patient in laboratory tests alone.2,6,7,8,9 Time spent searching for an etiologic diagnosis, called the diagnostic odyssey, comprises repeated health care system interactions, inconclusive or null test results, misdiagnoses, and ineffective medical interventions.1,10,11 More than half of patients with rare diseases never receive an etiologic diagnosis even after",
+            "score": 0.57373046875
+        },
+        {
+            "id": "Eyes on the Prize_28",
+            "title": "Eyes on the Prize",
+            "content": "the pressures on the current system, but there are legal and cultural aspects to be overcome. Rare disease programs often struggle to receive sufficient funding and attention. It can be difficult to collect enough data to conduct a good study. But rare disease programs deserve support. The CETT model has been successful. Can it be expanded to more common tests? Are there particular aspects of the process that need to be reminded of the unique challenges that accompany work on rare diseases? . Should there be data registries for genetic tests? Should they be voluntary or mandatory? What type of data should be deposited? Who should maintain the registries? Who has the regulatory authority for genetic testing? What should be the role of the FDA, CMS, and the FTC? How can the regulatory scheme be sculpted so that it promotes transparency, predictability, and clarity? . Reimbursement has been called the “ultimate bar.” Without adequate reimbursement, it is challenging to achieve wide",
+            "score": 0.5693359375
+        },
+        {
+            "id": "2023 Watch List Top 10 Precision Medicine Technologies and Issues_38",
+            "title": "2023 Watch List Top 10 Precision Medicine Technologies and Issues",
+            "content": "a known family history of mutations associated with an increased risk of cancer. However, using stringent criteria for genetic screening can miss a substantial proportion of people who may have high-risk mutations. It is possible that this existing targeted approach to screening may shift to become more population based. Driven by the decreasing costs of sequencing, increased availability of testing, and ongoing development of better analysis algorithmics, screening using genetic testing could see further expansion over the next 5 years and become more widely available at a population level for people of all ages, reducing the need for stringent eligibility criteria. Different pilot programs are under way to assess the value, feasibility, and implementation considerations of expanding screening programs by offering genetic testing. If certain tests are made more widely available, they could facilitate the earlier diagnosis of health conditions, prevent some health-related",
+            "score": 0.56640625
+        },
+        {
+            "id": "pubmed23n0377_20185",
+            "title": "Rare diseases and the assessment of intervention: what sorts of clinical trials can we use?",
+            "content": "There is increasing emphasis on the importance of practising evidence-based medicine. Randomized controlled trials are the standard way to assess the benefits of an intervention, and observational studies are not usually accorded much weight; the results are likely to be considered misleading. For rare diseases, there are great difficulties in obtaining adequate evidence for interventions or for the benefits of early diagnosis. This is because the disorders are not only very rare but also have variable expression, may have very long courses, and have incompletely known late effects; and surrogate end-points often have to be used. Randomized controlled trials are usually impossible because of inadequate power, and because there are preconceived notions of the effects of treatments already in use. The adoption of the best possible design for observational trials, formation of a central registry of such trials, and a greater general appreciation of the problems that rare diseases pose will help in obtaining the best possible evidence for the effects of interventions.",
+            "score": 0.56640625
+        },
+        {
+            "id": "Applications of Monte Carlo Methods in Biology, Medicine and Other Fields of Science_458",
+            "title": "Applications of Monte Carlo Methods in Biology, Medicine and Other Fields of Science",
+            "content": "settings, a screening program for potentially affected individuals has also been suggested, requiring high throughput, high sensitivity, a clear definition of the selected population, and a mechanism to manage false positives and provide confirmatory testing to those who screen positive. A final significant consideration is related to the high cost of lumasiran, raising questions about access and sustainability. As with many drugs targeting rare diseases, the trend toward high costs raises a conundrum between a utilitarian calculation, indicating that it may not be in the broader interest of the population to divert resources to benefit only a few patients with a rare disease at the cost of society at large, and obligations to protect and assist the most vulnerable, drawing on principles of beneficence, nonabandonment, and the rule of rescue. When drugs for rare diseases do not meet cost-effectiveness thresholds, nonfinancial justifications for producing and distributing these drugs",
+            "score": 0.5654296875
+        },
+        {
+            "id": "GeneReviews_12917",
+            "title": "GeneReviews",
+            "content": "for a variant based on analysis of the family history; applies to disorders inherited in an autosomal recessive or X-linked manner. The term \"obligate heterozygote\" can also refer to individuals with an autosomal dominant disorder whose position in a pedigree indicates that they must be heterozygous even though they do not manifest the phenotype. Referring to a phenotype expressed only in the presence of pathogenic variants in more than one gene; may be referred to (with less precision) as multigenic or polygenic An alteration in a gene (distinct from the reference sequence) that is associated with an abnormal phenotype or increased disease risk. A pathogenic variant meets criteria to be classified as pathogenic according to the five-tier system for describing the clinical significance of genetic variants (see Related terms). A procedure that produces millions of copies of a short segment of DNA through repeated cycles of: (1) denaturation, (2) annealing, and (3) elongation. PCR is",
+            "score": 0.56494140625
+        },
+        {
+            "id": "NEJMcpc2412513_11",
+            "title": "Case 4-2025: A 41-Year-Old Man with Syncope, Ankle Swelling, and Abnormal Chest Imaging",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.56494140625
+        },
+        {
+            "id": "NCT04746794_50",
+            "title": "Early Detection of GEnetic Risk (EDGE)",
+            "content": "Group id is OG001. Value is 21,457. Classes includes Title is Patients screened. Categories includes Measurements includes Group id is OG000. Value is 4,327, Group id is OG001. Value is 1,370, Title is Patients tested. Categories includes Measurements includes Group id is OG000. Value is 233, Group id is OG001. Value is 254, Type is SECONDARY. Title is Incremental Patients Screened; Incremental Patients Tested. Description is This outcome is the comparative (incremental) difference between the two different engagement strategies in screening and testing outcomes. The total patients screened and tested for each arm are presented in outcome 5 above. The proportions for these outcomes were then scaled to a healthcare system of 100,000 patients and the incremental difference was calculated by comparing the DPE arm to the POC arm (DPE minus POC). Scaling the numbers to a healthcare system of 100,000 patients is necessary for this component to be compatible with the costs for a healthcare",
+            "score": 0.5634765625
+        },
+        {
+            "id": "Eyes on the Prize_30",
+            "title": "Eyes on the Prize",
+            "content": "for volume (for example, the low volume of tests for rare diseases). . Patients want to play an ever-increasing role in the treatment decision-making process. But are the physicians really listening to the patients? Advocacy groups are often considered the bridge between the scientific community and the public. It is crucial that they take great care with the messages that they bring to the public. Well-designed studies streamline the process of moving a test from the research phase to standard clinical practice. Poor studies undermine the credibility of the industry. What lessons have been learned from previous studies? How can they be applied to future studies? . Who is responsible for interpreting tests? Who should be responsible for determining clinical utility? What are the most pressing medical needs of the developing world? How can the transfer of genomics technology to the developing world be streamlined? All Genetic Alliance content, except where otherwise noted, is licensed",
+            "score": 0.56298828125
+        },
+        {
+            "id": "wiki20220301en065_24276",
+            "title": "Personalized medicine",
+            "content": "Several issues must be addressed before personalized medicine can be implemented. Very little of the human genome has been analyzed, and even if healthcare providers had access to a patient's full genetic information, very little of it could be effectively leveraged into treatment. Challenges also arise when processing such large amounts of genetic data. Even with error rates as low as 1 per 100 kilobases, processing a human genome could have roughly 30,000 errors. This many errors, especially when trying to identify specific markers, can make discoveries and verifiability difficult. There are methods to overcome this, but they are computationally taxing and expensive. There are also issues from an effectiveness standpoint, as after the genome has been processed, function in the variations among genomes must be analyzed using genome-wide studies. While the impact of the SNPs discovered in these kinds of studies can be predicted, more work must be done to control for the vast amounts",
+            "score": 0.56103515625
+        },
+        {
+            "id": "Testing Two Patient Surveys for Diagnosing Rare Genetic Conditions_47",
+            "title": "Testing Two Patient Surveys for Diagnosing Rare Genetic Conditions",
+            "content": "assigned first so that equal numbers were assigned the GenomeConnect survey and the Phenotypr survey first. Participants completed : there was at least 1 person with a given diagnosis who took the GenomeConnect survey and 1 who took the Phenotypr survey. Participants in the genetics clinic were purposely assigned within a diagnosis to each method in order to assign equal numbers to each method and were matched as much as possible by sex, race, ethnicity, and age. Participants who completed : there was only 1 person with the diagnosis OR everyone with a diagnosis, by chance, took the same survey even though we assigned participants within a diagnosis to each method. Given that we were unable to match participants to create “aggregate” matched pairs prospectively, we explored the possibility of creating “cohorts” of participants with similar diseases at the end of the study. To generate cohorts, we performed single-linkage hierarchical clustering of the participants based on their",
+            "score": 0.560546875
+        },
+        {
+            "id": "PMC7907957_22",
+            "title": "PMC7907957",
+            "content": "Rare and undiagnosed diseases are paradigmatic for the era of precision medicine. Although there is no unique definition for such diseases,1 a disease is typically considered rare if its prevalence is less than 1 per 1250 in the US,2 per 2000 in Europe,3 and per 2500 and 10 000 in Japan and Australia,4 respectively. Many undiagnosed diseases are likely to include a genetic component to their pathogenesis, and yet patients will find themselves on a protracted journey from one specialist to another without diagnosis even in this era of genomic sequencing.5,6 The onset in about half of undiagnosed diseases occurs at birth or during infancy, and these diseases are often associated with premature mortality and disability that is present throughout a patient’s life.1,7,8,9 According to the Office of Rare Disease Research at the National Institutes of Health, approximately 6% of the inquiries made to the Genetic and Rare Disease Information Center are in reference to an undiagnosed",
+            "score": 0.55859375
+        },
+        {
+            "id": "Registries for Evaluating Patient Outcomes_958",
+            "title": "Registries for Evaluating Patient Outcomes",
+            "content": "sizable population from which any patterns of rare diseases can be discerned is more difficult, novel approaches are often required to both define rare diseases and their relevant outcomes (in other words, scientifically validated and accepted criteria may not exist). Lastly, patient advocacy and support groups are smaller for these often less well-known diseases and may play different roles than in a more traditional disease registry. This chapter provides an overview of the development of patient registries for rare diseases and the key stakeholders and challenges that are specific to these registries. ,and offer some descriptions of rare disease registries. The reader is directed to other chapters regarding relevant good registry practices. Rare disease registries are initiated by many organizations, such as patients and their families, patient advocacy groups, clinicians, national health systems, and biopharmaceutical product manufacturers, for many reasons. Often, rare disease",
+            "score": 0.55810546875
+        },
+        {
+            "id": "Registries for Evaluating Patient Outcomes_1000",
+            "title": "Registries for Evaluating Patient Outcomes",
+            "content": "As more is learned about a rare disease and its origins, the ability to perform exploratory analyses on existing samples is critical and should be considered when a biorepository is established. Collection of long-term followup data is often an important component of debilitating but not fatal rare disease registries. Many rare diseases are chronic and lifelong, meaning that registries may wish to track patients for several years or even until the patient's death. The collection of long-term followup data for rare diseases raises some unique challenges, including what type of providers should participate (specialist vs. general clinician), how to encourage retention, and minimizing lost-to-followup patients. Many patients with rare diseases see a specialist in the disease area on a regular but infrequent basis (e.g., annually) and see other clinicians on a more regular basis. The specialist may see several patients with the same disease and may have specialized knowledge of the",
+            "score": 0.55712890625
+        },
+        {
+            "id": "pubmed23n0878_20754",
+            "title": "Computer-assisted initial diagnosis of rare diseases.",
+            "content": "Introduction. Most documented rare diseases have genetic origin. Because of their low individual frequency, an initial diagnosis based on phenotypic symptoms is not always easy, as practitioners might never have been exposed to patients suffering from the relevant disease. It is thus important to develop tools that facilitate symptom-based initial diagnosis of rare diseases by clinicians. In this work we aimed at developing a computational approach to aid in that initial diagnosis. We also aimed at implementing this approach in a user friendly web prototype. We call this tool Rare Disease Discovery. Finally, we also aimed at testing the performance of the prototype. Methods. Rare Disease Discovery uses the publicly available ORPHANET data set of association between rare diseases and their symptoms to automatically predict the most likely rare diseases based on a patient's symptoms. We apply the method to retrospectively diagnose a cohort of 187 rare disease patients with confirmed diagnosis. Subsequently we test the precision, sensitivity, and global performance of the system under different scenarios by running large scale Monte Carlo simulations. All settings account for situations where absent and/or unrelated symptoms are considered in the diagnosis. Results. We find that this expert system has high diagnostic precision (≥80%) and sensitivity (≥99%), and is robust to both absent and unrelated symptoms. Discussion. The Rare Disease Discovery prediction engine appears to provide a fast and robust method for initial assisted differential diagnosis of rare diseases. We coupled this engine with a user-friendly web interface and it can be freely accessed at http://disease-discovery.udl.cat/. The code and most current database for the whole project can be downloaded from https://github.com/Wrrzag/DiseaseDiscovery/tree/no_classifiers. ",
+            "score": 0.55712890625
+        },
+        {
+            "id": "NCT04746794_47",
+            "title": "Early Detection of GEnetic Risk (EDGE)",
+            "content": "56,340, Title is Incremental cost from limited societal perspective (includes patient costs). Categories includes Measurements includes Group id is OG000. Value is 49,955, Type is SECONDARY. Title is Rates of Screening and Testing at Healthcare System A. Description is The table displays the percentages (i.e, proportions) of screening and testing that occurred in the study. The number of patients screened and the number tested are listed as well, but as the denominators differ, the results for Outcome 6 will be based on scaling the proportions to a theoretical healthcare system with 100,000 patients. This information will then be used along with the incremental costs for a healthcare system with 100,000 patients (Outcome 4) to determine the incremental cost-effectiveness ratios (ICERs) presented in Outcome 7. Population description is Data from only one of the participating healthcare systems were used. There were 3 clinics in the POC arm and 3 clinics in the DPE arm. The percentages",
+            "score": 0.55615234375
+        },
+        {
+            "id": "pubmed23n0599_16735",
+            "title": "Developing a national collaborative study system for rare genetic diseases.",
+            "content": "There are thousands of rare genetic diseases and many genetic and nongenetic contributors to common genetic diseases. The evidence base that is currently available about the great majority of these conditions is limited to case studies and relatively small observational study sets derived from one or several institutions. Hence, the statistical power in any one study is usually quite limited. Further, in the absence of organized registries and data collection on particular patient groups, the information available is weak and the patient resources that are available are limited. It is only through organized and coordinated clinical investigation systems that a sufficient number of patients with these diseases can be accumulated to provide the statistical power needed to inform about clinical history of treated and untreated forms, provide the resources needed for clinical trials of new tests and treatments, provide a sufficiently powered evidence base for public health decision-making and other uses. The meeting in which these issues were raised resulted in a set of proposed principles and associated recommendations as to how best to achieve the vision of creating an extensive and comprehensive collaboration of professional and lay communities to enable translational research to improve clinical care and therapies for persons with rare genetic diseases.",
+            "score": 0.55517578125
+        },
+        {
+            "id": "NEJMcpc2309347_30",
+            "title": "Case 36-2023: A 19-Year-Old Man with Diabetes and Kidney Cysts",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.552734375
+        },
+        {
+            "id": "PMC6824232_26",
+            "title": "PMC6824232",
+            "content": "==== Body Introduction The paradox of rare diseases is that any single diagnosis affects a small number of individuals, but 6% to 8% of the world population is afflicted.1 This fact renders rare diseases both difficult to study and a significant public health concern. Even basic epidemiologic studies of rare diseases are challenging given the heterogeneous, progressive clinical course of the rare disease and the geographic dispersion of patients.2 Geographic distribution requires an extensive recruitment and monitoring infrastructure, dramatically increasing the cost and time required for participant accrual. These barriers, coupled with small markets, reduce incentives for the pharmaceutical industry and funders to support rare disease research,3 constrain evidence, and result in clinical practice variation and inconsistent patient outcomes.",
+            "score": 0.5517578125
+        },
+        {
+            "id": "Testing Two Patient Surveys for Diagnosing Rare Genetic Conditions_38",
+            "title": "Testing Two Patient Surveys for Diagnosing Rare Genetic Conditions",
+            "content": "participants. All 54 were expected to complete 1 of the 2 surveys (27 participants per survey). Offered enrollment to anyone seen in the genetics clinic over the past 1 to 3 years, starting with the past year and expanding to up to 2 years if needed (IRB Amendment 6, January 26, 2019). Added enrollment sites: patient registries and clinics across BCH and participants enrolled in GenomeConnect and other external groups who had a rare disease and had agreed to be contacted about other research projects. Diagnosed with a rare genetic disease OR the parent/guardian of a child aged <18 years diagnosed with a rare genetic disease from: BCH clinics – genetic disease confirmed with the primary geneticist. (Confirmation of the diagnosis with genetic testing was not an inclusion criterion, as many genetic diagnoses are clinical and not confirmed with genetic testing.) We used i2b2 (Informatics for Integrating Biology and the Bedside) at BCH to determine the number of patients with each disease",
+            "score": 0.5517578125
+        },
+        {
+            "id": "PMC5734452_66",
+            "title": "PMC5734452",
+            "content": "Rare disorders such as RTT have a limited patient population and it is therefore crucial for patients to be stratified using phenotype and biomarkers (such as those obtained through wearable sensor monitoring). Adaptive clinical trial design using Bayesian methodology has been suggested to augment the statistical power and decrease the number of patients required for a rare disease trial.72 In this view, the TRIAL database will serve for the recruitment of patients into clinical trials, as baseline information would already be available so the clinical trial can be conducted with fewer patients and in a more cost-effective manner.",
+            "score": 0.55078125
+        },
+        {
+            "id": "Registries for Evaluating Patient Outcomes_955",
+            "title": "Registries for Evaluating Patient Outcomes",
+            "content": "of comparable patients for clinical trials. The scarcity of relevant knowledge and experience with most rare diseases creates a unique need for cooperation and infrastructure. Support is needed for research initiatives that aim to better understand the distribution and determinants of these diseases and to develop new therapies and other interventions. Innovations in genetics, molecular and computational biology, and other technological advances in basic research are rapidly evolving; however, translating this progress into clinic research and securing governmental or private funding in early stages remains challenging. Some of these challenges can be addressed efficiently through a systematic collection of clinical, genetic, and biologic data in the form of longitudinal patient registries and other coordinated data sources. The use of observational data methods, including prospective long-term patient registries, is a critical tool in building a broad and comprehensive knowledge base",
+            "score": 0.5498046875
+        },
+        {
+            "id": "PMC5959723_7",
+            "title": "PMC5959723",
+            "content": "We have developed an approach that increases the power to detect rare variant associations by leveraging the phenotypic patterns of Mendelian diseases. By mapping the clinical manifestations of a Mendelian disease to phenotypes extracted from the EHR, we can compute a “phenotype risk score” (PheRS) that expresses the degree to which an individual’s symptoms overlap with a Mendelian disease. We defined a PheRS as a weighted aggregation of genetically-related phenotypes, analogous to the genetic risk score approach for analyzing multiple variants against a single phenotype. PheRS was validated against clinically diagnosed cases and controls, and a genetic association study of PheRS profiles for 1,204 Mendelian conditions identified both known and novel associations with variants in target genes. The approach presents a method for measuring the phenotypic impact of rare variants and for identifying the heretofore under-recognized contribution of Mendelian disease genes to common medical",
+            "score": 0.54638671875
+        },
+        {
+            "id": "Registries for Evaluating Patient Outcomes_2157",
+            "title": "Registries for Evaluating Patient Outcomes",
+            "content": "understanding of the disease and supporting the development of treatment protocols and therapies. Typical goals of a rare disease registry include generating knowledge around the natural history, evolution, risk, and outcomes of a specific disease; supporting research on genetic, molecular, and physiological basis of a disease; establishing a patient base for evaluating drug, medical devices, and orphan products; and facilitating connections among affected patients, families, and clinicians. Stakeholders often play an important role in rare disease registries. Stakeholders may include patient advocacy groups, regulatory, funding, and public health agencies, clinicians, scientists, industry, payers, and individuals and families. Because of their limited patient population, rare disease registries face unique planning and design challenges. For example, little information may be available on the disease to guide development of a research plan, and diagnostic criteria may be complex or",
+            "score": 0.544921875
+        },
+        {
+            "id": "Schizophrenia_717",
+            "title": "Schizophrenia",
+            "content": "schizophrenia suggest that the disease is characterized by much more genetic heterogeneity than was previously thought. The risk alleles that have been implicated include rare copy number variants (CNVs) and common haplotypes based on single nucleotide polymorphisms (SNPs). Of particular interest in predicting risk for psychosis are mutations with moderate to high penetrance and CNVs that increase risk for schizophrenia by fivefold or more. Genetic information can also be used to inform our understanding of the mechanisms of disease and perhaps subtype individuals to specify treatment. One means of leveraging the heterogeneous genetic information is to develop a “genetic risk score” that quantifies the polygenic component of psychosis risk for each individual. Given that less than 40% of individuals who meet the prodromal syndrome criteria are likely to develop schizophrenia or an affective disorder, additional risk factors (such as those provided by genetic information) may improve",
+            "score": 0.5419921875
+        },
+        {
+            "id": "NEJMcpc2115846_13",
+            "title": "Case 9-2022: A 56-Year-Old Woman with Fever, Myalgias, Diarrhea, and Cough",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.53759765625
+        },
+        {
+            "id": "PMC6709871_6",
+            "title": "PMC6709871",
+            "content": "One rapidly emerging area of genomic medicine involves establishing a diagnosis for patients with complex phenotypes (or combinations of phenotypes) that have defied conventional medical evaluation. Initial successes were reported from the NIH Undiagnosed Diseases Program3 and more recently from the Undiagnosed Diseases Network;4 in turn, this has led to the global Undiagnosed Diseases Network International (UDNI) effort including programs in 16 countries.5 A common element in all the global undiagnosed patient programs that make up the UDNI is the utilization of genomics as an important component of the diagnostic process. The International Rare Diseases Research Consortium (IRDiRC) has also recognized the importance of diagnosis in their global rare disease goals for 2017–2027 with goal 1 seeking to have “all patients coming to medical attention with a suspected rare disease…diagnosed within one year if their disorder is known in the medical literature; [and] all currently",
+            "score": 0.53466796875
+        },
+        {
+            "id": "NCT03270891_49",
+            "title": "Pharmacogenomic Testing in Primary Care",
+            "content": "developed genetic test that differentiates common and uncommon alleles in genes that have been previously identified as being involved in either the metabolism or response of drugs used in the treatment of depression and/or anxiety. The results are provided as a report that contains information related to the allele status of the patient's genes, translates this into a phenotype, and relates this phenotype to recommendation classes for drugs. Deaths num affected is 0. Deaths num at risk is 25. Serious num affected is 0. Serious num at risk is 25. Other num affected is 0. Other num at risk is 25. More info module details: Certain agreement details: Pi sponsor employee is True. Point of contact details: Title is Laurie Buis. Organization is University of Michigan. Email is buisl@med.umich.edu. Phone is 734-998-5694. Document section details: Large document module details: Large docs includes Type abbrev is Prot_SAP. Has protocol is True. Has sap is True. Has icf is False. Label is Study",
+            "score": 0.53076171875
+        },
+        {
+            "id": "Registries for Evaluating Patient Outcomes A User’s Guide_1429",
+            "title": "Registries for Evaluating Patient Outcomes A User’s Guide",
+            "content": "absence of standards of care or treatment guidelines, and limited numbers of clinicians with relevant expertise and experience managing patients with the condition. Longitudinal, observational data captured through patient registries can provide important information about the prevalence, characteristics, and natural history of the disease. These data may be used to supplement clinical trial data and identify meaningful endpoints during drug development, and the registries may serve as vehicles for identifying potential clinical trial participants. Some rare disease registries are developed and managed by patient organizations, however, patient organizations often lack the resources needed to develop and manage a registry, underscoring the importance of a common rare disease registry infrastructure - not only to minimize the burden of conducting longitudinal research studies, but also to facilitate cross-disease analyses and community ownership of the data. NORD has partnered with",
+            "score": 0.5283203125
+        },
+        {
+            "id": "pubmed23n0615_17097",
+            "title": "Clinical research for rare disease: opportunities, challenges, and solutions.",
+            "content": "Over 7000 rare diseases, each &lt;200,000 US residents, affect nearly 30 million people in the United States. Furthermore, for the 10% of people with a rare disease and for their families, these disorders no longer seem rare. Molecular genetics have characterized the cause of many rare diseases and provide unprecedented opportunities for identifying patients, determining phenotypes, and devising treatments to prevent, stabilize, or improve each disease. Rare disease research poses challenges to investigators requiring specific approaches to: (1) the design of clinical studies; (2) the funding of research programs; (3) the discovery, testing, and approval of new treatments, and (4) the training of clinical scientists. Rigorous, statistically-valid, natural history-controlled, cross-over, and n-of-1 trials can establish efficacy and support regulatory approval of new treatments for rare diseases. The U.S. Orphan Drug Act of the U.S. FDA has stimulated industry investment in clinical trials to develop treatments for rare diseases. For trainees interested in finding a treatment for a rare disease, a commitment to longitudinal care of patients provides a base for the characterization of phenotype and natural history, a stimulus for innovation, a target population for research and helps fund training and research. The scientific methodology, financial resources, and logistics of clinical research for rare diseases have changed dramatically in the past two decades resulting in increased understanding of the pathophysiology of these disorders and direct benefit to patients.",
+            "score": 0.52783203125
+        },
+        {
+            "id": "Registries for Evaluating Patient Outcomes_989",
+            "title": "Registries for Evaluating Patient Outcomes",
+            "content": "that will be relevant to a broad mix of rare diseases and that can be used to develop new registries or to update existing registries. Ultimately, the project aims to develop tools that will support the rapid implementation of new rare disease registries, the revision of existing registries, and interoperability between rare disease registries and other data sources. , In January 2010, NIH and ORDR hosted a workshop titled “Advancing Rare Disease Research: the Intersection of Patient Registries, Biospecimen Repositories, and Clinical Data,”,which launched the development of the Global Rare Disease Registry and Data Repository, a Web-based data registry that will link existing registries, future registries, and biorepositories. Two significant work results are expected out of this initiative. The first is a 2-year pilot program in collaboration with Patient Crossroads, Children's Hospital of Philadelphia, and WebMD that will develop a Web-based template to allow any patient group to",
+            "score": 0.5244140625
+        },
+        {
+            "id": "PMC8717100_30",
+            "title": "PMC8717100",
+            "content": "Solution 4.4: create state or regional models for follow-up that provide equitable access to highly specialized treatments. Solution 4.5: raise public awareness of NBS by launching a national and sustained public information campaign about the combined public health impact of rare conditions, benefits of NBS, and the opportunity costs of not screening. Domain 5: evaluate emerging methods of screening and their consequences Solution 5.1: develop ongoing national capacity to assure that screening identifies children who require treatment and minimizes the identification of children who will never need treatment. Solution 5.2: launch a robust line of coordinated research designed to test the feasibility and benefits of genetic and genomic approaches to identify newly treatable disorders in NBS.",
+            "score": 0.52392578125
+        },
+        {
+            "id": "NEJMcpc1913475_22",
+            "title": "Case 6-2020: A 34-Year-Old Woman with Hyperglycemia",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.52392578125
+        },
+        {
+            "id": "An Inventory of Rare Disease Registries in the Canadian Landscape_210",
+            "title": "An Inventory of Rare Disease Registries in the Canadian Landscape",
+            "content": "datasets that are not related to at least 1 specific rare disease. It is possible these excluded databases collect disease information, although it is not publicly reported and not reflected in this inventory. In addition, registries that collect data on both rare and nonrare diseases may be excluded, unless the captured rare diseases were explicitly publicly mentioned. Although there is no universal definition of a rare disease, for this inventory, a disease is considered rare if it is listed in the National Organization for Rare Disorders (NORD) Rare Disease Database or the Orphanet Database. However, there is variability in rare disease prevalence thresholds within these 2 databases, and prevalence estimates may be outdated or may not fully reflect the context in Canada. Given the heterogeneity of the rare disease landscape and challenges in estimating prevalence, other facets, such as unmet need and lack of or limits to access to therapeutics, should also be considered. This",
+            "score": 0.5234375
+        },
+        {
+            "id": "pubmed23n1059_242",
+            "title": "Precision Medicine in Rare Diseases.",
+            "content": "Rare diseases are those that have a low prevalence in the population (less than 5 individuals per 10,000 inhabitants). However, infrequent pathologies affect a large number of people, since according to the World Health Organization (WHO), there are about 7000 rare diseases that affect 7% of the world's population. Many patients with rare diseases have suffered the consequences of what is called the diagnostic odyssey, that is, extensive and prolonged serial tests and clinical visits, sometimes for many years, all with the hope of identifying the etiology of their disease. For patients with rare diseases, obtaining the genetic diagnosis can mean the end of the diagnostic odyssey, and the beginning of another, the therapeutic odyssey. This scenario is especially challenging for the scientific community, since more than 90% of rare diseases do not currently have an effective treatment. This therapeutic failure in rare diseases means that new approaches are necessary. Our research group proposes that the use of precision or personalized medicine techniques can be an alternative to find potential therapies in these diseases. To this end, we propose that patients' own cells can be used to carry out personalized pharmacological screening for the identification of potential treatments.",
+            "score": 0.5234375
+        },
+        {
+            "id": "Registries for Evaluating Patient Outcomes_963",
+            "title": "Registries for Evaluating Patient Outcomes",
+            "content": "with recruitment for research and support. Patients and families often want to connect to advocate support of patients' services and financial support for patient care and research. Similarly, physicians and other clinicians may want to connect with other clinicians to learn more about the disease and possible treatment options. Most clinicians have not seen a wide spectrum of rare diseases, and little information on some diseases may be available in the literature. Registries may offer a connection to essential information and to experts in the disease area to assist health care providers with advising and counseling patients. Stakeholders often initiate registries to learn the natural history of a rare disease. Typically rare diseases are described in a general way based on their symptoms at the time of diagnosis. With refinement in diagnostic techniques, including genetic, biochemical, and physiological testing, classical disease descriptions are broadened and diseases are better",
+            "score": 0.52294921875
+        },
+        {
+            "id": "NEJMcpc1913475_21",
+            "title": "Case 6-2020: A 34-Year-Old Woman with Hyperglycemia",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.52294921875
+        },
+        {
+            "id": "PMC6501961_6",
+            "title": "PMC6501961",
+            "content": "Rare diseases named in this approach will be checked for prevalence to ensure they meet the European Union definition of a rare disease. Introduction Individual rare diseases are defined as affecting less than 5 in 10 000 people in Europe and less than 200 000 people in America at any given time (7.5 in 10 000).1 2 There are estimated to be between 5000 and 8000 different types of rare diseases and cumulatively these affect approximately 350 000 000 people worldwide.2 Due to the clinical heterogeneity of rare diseases, diagnosis is often difficult and treatment options limited. Rare conditions are often severely debilitating and/or life limiting, with 30% of patients dying before they reach their fifth birthday.3 Furthermore, approximately 80% of rare conditions have a genetic cause, such as those resulting from a single mutation, polygenic inheritance or structural chromosome abnormalities.4",
+            "score": 0.5224609375
+        },
+        {
+            "id": "pubmed23n0800_13167",
+            "title": "Important role of translational science in rare disease innovation, discovery, and drug development.",
+            "content": "Rare diseases play a leading role in innovation and the advancement of medical and pharmaceutical science. Most rare diseases are genetic disorders or atypical manifestations of infectious, immunologic, or oncologic diseases; they all provide opportunities to study extremes of human pathology and provide insight into both normal and aberrant physiology. Recently, drug development has become increasingly focused on classifying diseases largely on genetic grounds; this has allowed the identification of molecularly defined targets and the development of targeted therapies. Clinical trials are now focusing on progressively smaller subgroups within both common and rare disease populations, often based on genetic tests or biomarkers. Drug developers, researchers, and regulatory agencies face a variety of challenges throughout the life cycle of drug research and development for rare diseases. These include the small numbers of patients available for study, lack of knowledge of the disease's natural history, incomplete understanding of the basic mechanisms causing the disorder, and variability in disease severity, expression, and course. Traditional approaches to rare disease clinical research have not kept pace with advances in basic science, and increased attention to translational science is needed to address these challenges, especially diagnostic testing, registries, and novel trial designs. ",
+            "score": 0.521484375
+        },
+        {
+            "id": "Assessing Rare Variation in Complex Traits_13",
+            "title": "Assessing Rare Variation in Complex Traits",
+            "content": "while others have been implicated in a wide range of diseases—around half of the mutations implicated in human disease from the Human Gene Mutation Database (HGMD) are classified as missense (Stenson et al. ). Several computational techniques have been developed to try to discriminate damaging AASs from apparently benign variants. These approaches can be divided into two main classes: those that make predictions based on some biologically informed assumptions about properties of important residues and those that are trained by machine learning methods to discriminate between benign and damaging substitutions. A widely used example of the first class is an algorithm called SIFT (Ng and Henikoff ) which makes predictions based entirely on a protein multiple sequence alignment (MSA) by looking for evidence that a substitution at a specific residue might be tolerated because, for example, the mutant residue (or one with similar physico-chemical properties) is found at that position in a",
+            "score": 0.5205078125
+        },
+        {
+            "id": "NEJMcpc2201236_27",
+            "title": "Case 29-2022: A 33-Year-Old Man with Chronic Diarrhea and Autoimmune Enteropathy",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.5205078125
+        },
+        {
+            "id": "pubmed23n1032_15782",
+            "title": "[Is faster diagnosis of rare diseases feasible?]",
+            "content": "Not only rare diseases are uncommon. There are also rare presentations of common diseases, not to mention rare side effects of infrequently prescribed or new drugs. Not all of these rare disease presentations have a genetic causal component. Additional (genetic or non-genetic) ancillary diagnostic tests, in which some of the inevitably occurring chance findings will present us with new problems, are not the solution for this problem, nor are disease or therapy oriented centres of expertise. The solution should be sought in pattern recognition; not by the individual physician, but through collaboration of physicians who take the time to give meaning to carefully obtained clinical parameters in individual patients. The size and composition of such a - often ad hoc - partnership should be adapted to each individual situation.",
+            "score": 0.5185546875
+        },
+        {
+            "id": "PMC6709871_8",
+            "title": "PMC6709871",
+            "content": "Many patients with undiagnosed diseases are eventually found to have rare diseases. In the United States, the Orphan Drug Act of 1983 and Rare Disease Act of 2002 define rare diseases as conditions that affect fewer than 200,000 people in the United States.7,8 However, while rare diseases are individually rare, there are so many of them (estimated at ~7,000) that, altogether, they affect 25–30 million people in the United States, amounting to nearly one in ten Americans.9 Based on patient surveys,10 rare disease patients in the United States spend an average of 7.6 years on their diagnostic odyssey to reach a diagnosis, and 5.6 years in the United Kingdom. Reflecting several years spent without a diagnosis, the NIH Undiagnosed Diseases Program reported that pediatric applications peaked in children ages 4–6 with congenital onset of disease and teenagers age 16–18 with onset of symptoms at early school age11. Living with an undiagnosed disease also presents a significant burden on",
+            "score": 0.51806640625
+        },
+        {
+            "id": "NEJMcpc2309498_12",
+            "title": "Case 6-2024: A 21-Year-Old Man with Fatigue and Night Sweats",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.517578125
+        },
+        {
+            "id": "NEJMcpc2309347_31",
+            "title": "Case 36-2023: A 19-Year-Old Man with Diabetes and Kidney Cysts",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.51611328125
+        },
+        {
+            "id": "PMC7610553_46",
+            "title": "PMC7610553",
+            "content": "Rare diseases affect approximately 1 in 20 people, but only a minority of patients receive a genetic diagnosis3. Approximately 10,000 rare diseases are known, but fewer than half have a resolved genetic aetiology1. Even when the aetiology is known, the prospects for diagnosis are severely diminished by fragmentary phenotyping and the restriction of testing to disease-specific panels of genes. On average, a molecular cause is determined after three misdiagnoses and 16 physician visits over several years4. Recent development of WGS technology allows systematic, comprehensive genetic testing in integrated health systems concurrent with aetiological discovery in the coding and non-coding genome.",
+            "score": 0.5146484375
+        },
+        {
+            "id": "NEJMcps1809996_0",
+            "title": "When the Cause Is Not Crystal Clear",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.513671875
+        },
+        {
+            "id": "NCT03270891_17",
+            "title": "Pharmacogenomic Testing in Primary Care",
+            "content": "developed genetic test that differentiates common and uncommon alleles in genes that have been previously identified as being involved in either the metabolism or response of drugs used in the treatment of depression and/or anxiety. The results are provided as a report that contains information related to the allele status of the patient's genes, translates this into a phenotype, and relates this phenotype to recommendation classes for drugs, Id is BG002. Title is Physicians. Description is Physicians who practiced at 1 of the 6 UM Family Medicine clinics, Id is BG003. Title is Total. Description is Total of all reporting groups. Denoms includes Units is Participants. Counts includes Group id is BG000. Value is 26, Group id is BG001. Value is 25, Group id is BG002. Value is 24, Group id is BG003. Value is 75. Measures includes Title is Age, Continuous. Population description is Physician age is reported as a study specific outcome measure so that the total means are not mixed between",
+            "score": 0.513671875
+        },
+        {
+            "id": "PMC6368062_10",
+            "title": "PMC6368062",
+            "content": "The results of the study by Gordon et al have implications for other rare diseases. A rare disease was defined in the OrphanDrugAct of1983 as one that affects fewerthan200 000 people.17 Because there are more than 7000 individual rare diseases, most of which are genetic, rare diseases are estimated to affect 25 million to 30 million people in the United States.18 The rate of rare disease gene discovery is accelerating with the introduction of rapid exome and genome sequencing technologies. Hutchinson-Gilford progeria syndrome illustrates that a drug developed for one disease may be repurposed to treat another in this case, using a drug developed for advanced cancer to treat a disease with growth insufficiency, premature aging, skeletal abnormalities, and cardiovascular disease but only rarely cancer. In 2007, when the first clinical treatment trial for HGPS began, this was a novel approach.9 Precision medicine, by leveraging rational pathway based repurposing of drugs based on genetic",
+            "score": 0.51318359375
+        },
+        {
+            "id": "StatPearls_12240",
+            "title": "StatPearls",
+            "content": "on the patient. Physicians may not be adequately trained to look for or diagnose rare diseases, leading to delays in care. A survey study assessing European individuals with rare disease diagnoses demonstrated that 41% of patients with an orphan disease experienced one or more incorrect diagnoses before the correct diagnosis was found. The ODA aimed to decrease research and development costs and encourage the development of drug treatments for rare diseases by offering expedited regulatory reviews, tax credits, and extended market exclusivity. As new molecular entities, new formulations of existing medications, and drugs for which a secondary indication has been discovered arise, the clinical landscape has adjusted. Patient adherence to medications has improved due to the ODA enactment, and the patient reimbursement process may see improvements as secondary indication approvals accumulate as well. Before the passing of the ODA in 1983, only ten drugs for orphan diseases were",
+            "score": 0.51318359375
+        },
+        {
+            "id": "NCT05908656_7",
+            "title": "Implementation and Evaluation of a Rare Disease Algorithm to Identify Persons at Risk of Ga",
+            "content": "system in the previous 18 months) will be included in this stage. * Phase III (Diagnostic Testing): The subset of persons from Phase II who: (1) have not been diagnosed with GD or ASMD, and (2) have not had GD and ASMD conclusively ruled out, will be asked to provide consent to undergo diagnostic testing. Individuals who meet these criteria and who provide written informed consent (or those whose parents/guardians provide consent as appropriate) will be included in this stage. Exclusion Criteria: * There are no exclusion criteria for Phase I or Phase II. * Phase III (Diagnostic Testing): * Patient is unable/unwilling to provide informed consent for diagnostic testing, or * Patient is no longer under the care of the IDN The above information is not intended to contain all considerations relevant to a potential participation in a clinical trial. Healthy volunteers is False. Sex is ALL. Std ages includes CHILD, ADULT, OLDER_ADULT. Contacts locations module details: Overall officials",
+            "score": 0.51171875
+        },
+        {
+            "id": "pubmed23n1128_20991",
+            "title": "Rare diseases: human genome research is coming home.",
+            "content": "After a long and largely disappointing detour, Genome Research has reidentified Rare Diseases as a major opportunity for improving health care and a clue to understanding gene and genome function. In this Special Issue of <iCSH Molecular Case Studies</i on Rare Diseases, several invited Perspectives, numerous Case Reports, and this Editorial itself address recent breakthroughs as well as unsolved problems in this wide field. These range from exciting prospects for gap-free diagnostic whole-genome sequencing to persisting problems related to identifying and distinguishing pathogenic and benign variants; and from the good news that soon, the United Kingdom will no longer be the only country to have introduced whole-genome sequencing into health care to the sobering conclusion that in many countries the clinical infrastructure for bringing Genome Medicine to the patient is still lacking. With less than 5000 genes firmly implicated in disease, the identification of at least twice as many disease genes is a major challenge, and the elucidation of their function is an even larger task. But given the renewed interest in rare diseases, their importance for health care, and the vast and growing spectrum of concepts and methods for studying them, the future of Human Genome Research is bright.",
+            "score": 0.51025390625
+        },
+        {
+            "id": "NEJMcps2113517_27",
+            "title": "Craving Answers",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.50830078125
+        },
+        {
+            "id": "NEJMcpc2107345_10",
+            "title": "Case 24-2021: A 63-Year-Old Woman with Fever, Sore Throat, and Confusion",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.5068359375
+        },
+        {
+            "id": "pubmed23n0353_8104",
+            "title": "[Rare diseases: general principles, specific problems, and health interventions].",
+            "content": "Rare diseases are a large group of about 5000 diseases, 90% of which are genetically determined, which potentially involve all human organs and are characterized by a low prevalence in the population; this is frequently associated to problems in achieving a rapid and correct diagnosis and an adequate treatment. Up to now, a generally accepted definition or classification of rare diseases is not available. The Programme of Community Action 1999-2003 on rare diseases within the framework for action in the field of public health gives the following definition for rare diseases: diseases with a prevalence in the European Union (EU) population of less than 5 per 10,000. Notwithstanding the low prevalence of each disorder, rare diseases are very numerous and, when considered overall, they are a significant public health problem in many countries (e.g. Italy, Europe, USA); in fact rare diseases are often chronic and invalidating or cause early mortality. In this report, we illustrate some general concepts and specific problems regarding rare diseases as well as public health activities being undertaken in the USA, EU and Italy.",
+            "score": 0.5068359375
+        },
+        {
+            "id": "PMC10758954_15",
+            "title": "PMC10758954",
+            "content": "unveil the mechanisms of a given disease, find out biological targets for treatments, and develop drugs. However, the very first step towards the development of medicines—elucidation of pathological mechanisms—has been taken in only about 1.000 of all (up to 8.000) rare diseases.23 The necessary research infrastructures are also missing, as patient registries for natural disease course studies or collection of cohorts for clinical studies, and biobanks are lacking for most conditions.24 For this reason, for most of the remaining 7.000 rare diseases, specific treatments are not even on the horizon, with some rare diseases appearing currently “undruggable” (like chromosomal disorders).",
+            "score": 0.505859375
+        },
+        {
+            "id": "NCT03270891_48",
+            "title": "Pharmacogenomic Testing in Primary Care",
+            "content": "test: A laboratory developed genetic test that differentiates common and uncommon alleles in genes that have been previously identified as being involved in either the metabolism or response of drugs used in the treatment of depression and/or anxiety. The results are provided as a report that contains information related to the allele status of the patient's genes, translates this into a phenotype, and relates this phenotype to recommendation classes for drugs. Deaths num affected is 0. Deaths num at risk is 26. Serious num affected is 0. Serious num at risk is 26. Other num affected is 0. Other num at risk is 26, Id is EG001. Title is PGx Test. Description is Patients in this arm will have PGx test results made available to physicians as soon available after enrollment. PGx test: A laboratory developed genetic test that differentiates common and uncommon alleles in genes that have been previously identified as being involved in either the metabolism or response of drugs used in the",
+            "score": 0.50390625
+        },
+        {
+            "id": "wiki20220301en017_27901",
+            "title": "Odds ratio",
+            "content": "The odds ratio is different. The odds of getting the disease if exposed is and the odds if not exposed is The odds ratio is the ratio of the two, . As illustrated by this example, in a rare-disease case like this, the relative risk and the odds ratio are almost the same. By definition, rare disease implies that and . Thus, the denominators in the relative risk and odds ratio are almost the same ( and .",
+            "score": 0.501953125
+        },
+        {
+            "id": "wiki20220301en101_20721",
+            "title": "Human Genome Project",
+            "content": "Developments With the sequence in hand, the next step was to identify the genetic variants that increase the risk for common diseases like cancer and diabetes. It is anticipated that detailed knowledge of the human genome will provide new avenues for advances in medicine and biotechnology. Clear practical results of the project emerged even before the work was finished. For example, a number of companies, such as Myriad Genetics, started offering easy ways to administer genetic tests that can show predisposition to a variety of illnesses, including breast cancer, hemostasis disorders, cystic fibrosis, liver diseases and many others. Also, the etiologies for cancers, Alzheimer's disease and other areas of clinical interest are considered likely to benefit from genome information and possibly may lead in the long term to significant advances in their management.",
+            "score": 0.501953125
+        },
+        {
+            "id": "pubmed23n1145_22969",
+            "title": "Estimating the number of diseases - the concept of rare, ultra-rare, and hyper-rare.",
+            "content": "At the dawn of the personalized medicine era, the number of rare diseases has been estimated at 10,000. By considering the influence of environmental factors together with genetic variations and our improved diagnostic capabilities, an assessment suggests a considerably larger number. The majority would be extremely rare, and hence, we introduce the term \"hyper-rare,\" defined as affecting &lt;1/10<sup8</sup individuals. Such disorders would potentially outnumber all currently known rare diseases. Because autosomal recessive disorders are likely concentrated in consanguineous populations, and rare toxicities in rural areas, establishing their existence necessitates a greater reach than is currently viable. Moreover, the randomness of X-linked and gain-of-function mutations greatly compound this challenge. However, whether <iconcurrent</i diseases actually cause a <idistinct illness</i will depend on if their pathological mechanisms interact (phenotype conversion) or not (phenotype maintenance). The hyper-rare disease concept will be important in precision medicine with improved diagnosis and treatment of rare disease patients.",
+            "score": 0.499267578125
+        },
+        {
+            "id": "NEJMcps1813093_22",
+            "title": "Repetition",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.4990234375
+        },
+        {
+            "id": "PMC5588988_49",
+            "title": "PMC5588988",
+            "content": "Discussion Our meta-analysis of 19 cohort studies including 2 458 456 unique individuals found an FH prevalence of 0.40% in the general population. This suggests that as many as 1 in 250 individuals may be affected by FH (95% CI 1 in 345 to 1 in 192), equating to nearly 30 million people worldwide.60 This is a higher frequency than observed in prior reports and supports current thinking that FH is underdiagnosed, and thus likely undertreated in the general population.61 This is further supported by sensitivity analyses in which patient cohort studies were found to report lower prevalence estimates than those using large population databases.",
+            "score": 0.491455078125
+        },
+        {
+            "id": "PMC8717100_15",
+            "title": "PMC8717100",
+            "content": "As new treatments are being developed, patient advocacy groups are becoming more active at both the state and national level, arguing that as soon as a treatment becomes available for a particular condition, it should be added to the RUSP. However, a critical feature of NBS policy is that an effective treatment is necessary but insufficient to justify screening for virtually any disorder. Information is needed about natural history, screening methods, follow-up protocols, and long-term outcomes. Although novel therapies could be transformative, their clinical utility will be complicated because of variable penetrance and phenotypic heterogeneity, the lack of predictive biomarkers, and uncertainties about long-term benefits and risks.",
+            "score": 0.490234375
+        },
+        {
+            "id": "NEJMcpc2004992_39",
+            "title": "Case 20-2021: A 69-Year-Old Man with Ataxia",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.487548828125
+        },
+        {
+            "id": "PMC10668274_9",
+            "title": "PMC10668274",
+            "content": "Most rare diseases are chronic, cause disabilities, affect the quality of life of patients and their families, and may result in early death. According to the Orphanet database, 6000 clinically defined rare diseases are estimated, that affect at least 3.5%–5.9% of the worldwide population; 71.9% of which are genetic and 69.9% are exclusively paediatric onset.2 Despite the heterogeneity of each health condition, patients with rare diseases may share similar difficulties, such as the obstacles to being diagnosed correctly; the absence of specific pharmacological therapies; the difficulties in accessing technologies due to patents and/or legislations and regulations.5–8",
+            "score": 0.484619140625
+        },
+        {
+            "id": "NEJMcpc2004992_35",
+            "title": "Case 20-2021: A 69-Year-Old Man with Ataxia",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.484619140625
+        },
+        {
+            "id": "pubmed23n1060_4952",
+            "title": "Expediting rare disease diagnosis: a call to bridge the gap between clinical and functional genomics.",
+            "content": "Approximately 400 million people throughout the world suffer from a rare disease. Although advances in whole exome and whole genome sequencing have greatly facilitated rare disease diagnosis, overall diagnostic rates remain below 50%. Furthermore, in cases where accurate diagnosis is achieved the process requires an average of 4.8 years. Reducing the time required for disease diagnosis is among the most critical needs of patients impacted by a rare disease. In this perspective we describe current challenges associated with rare disease diagnosis and discuss several cutting-edge functional genomic screening technologies that have the potential to rapidly accelerate the process of distinguishing pathogenic variants that lead to disease.",
+            "score": 0.484375
+        },
+        {
+            "id": "Understanding Genetics_50",
+            "title": "Understanding Genetics",
+            "content": "likely to be involved in complex, chronic diseases. New technologies are enabling faster and more accurate detection of genetic variants in hundreds or thousands of genes in a single experiment. All Genetic Alliance content, except where otherwise noted, is licensed under a Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited. This chapter contains contact information for genetics resources and services in New England, including health centers that provide genetic counseling and testing services. Selected genetic resources located outside of New England are also provided. Funded by the NIH, the GeneTests web site offers expert-authored reviews of genetic conditions as well as searchable directories of genetic testing laboratories and genetics clinics. Genetic Alliance is an international coalition comprised of more than 600 advocacy, research, and healthcare organizations. The",
+            "score": 0.483154296875
+        },
+        {
+            "id": "pubmed23n0793_9393",
+            "title": "Where are we now in the investigation of rare diseases in the Republic of Macedonia?",
+            "content": "In Europe Rare Disease (RD) is the one which affects less than 1/2000, in the USA 1/1250, while in Japan RD is the one that affects fewer than 1/50,000 patients. EU estimates that 5-8000 distinct rare diseases affect 6-8% of the Population. The impact of rare diseases in the health systems is impresssive: at least 3 million patients in the UK, 4 million in Germany, and between 27 and 36 million EU citizens. There is not a precise register for rare diseases in the Republic of Macedonia. Rare diseases are becoming increasingly important as possible targets of new forms of treatment, as a valuable source of a novel insight in fundamental lows of biology, and in the specific mechanisms of many diseases. Molecular methods have created a better diagnosis and oftentimes treatment. Rare diseases pose significant problem for the patients, since their problems are often not recognized by the medical community and shunned by the health insurance. The cumulative costs of diagnosis and treatment of rare diseases is significant for any society and oftentimes not acceptable for developing countries.",
+            "score": 0.48095703125
+        },
+        {
+            "id": "pubmed23n1088_12779",
+            "title": "Progress, challenges and global approaches to rare diseases.",
+            "content": "Rare diseases occur globally at every stage of life. Patients, families and caregivers have many unmet medical and social needs leading to extraordinary psychosocial and economic burdens. Efforts to improve diagnostic capabilities and to develop therapies for an estimated 7000 rare diseases have met with considerable success. In the United States, a rare disease or condition is one affecting fewer than 200,000 people. In the European Union (EU), a rare disease is any disease affecting fewer than 5 people in 10,000 (less than 1 in 2000 people). However, there are no effective treatments for 90 per cent of rare diseases. There is a need to expand awareness, advocacy and outreach to everyone including those with low incomes, poor literacy, minority ethnic status and living in underserved and marginalised populations in urban and rural areas as well as in developing nations throughout the world. The acceptance of patients as research partners complements the increased research emphasis and major regulatory initiatives leading to expedited review and approval programmes for products for serious or life-threatening conditions. The pipeline of new therapies provides hope to untreated patients. Advances in medical bioinformatics, artificial intelligence and machine learning with access to big data continue to identify novel therapeutics for screening and evaluation. Advanced analytics can identify the patterns of disease occurrence, predict disease progression, identify patient response to treatments, establish optimal care guidelines and generate research hypotheses with the narrowly identified research patient populations.",
+            "score": 0.47802734375
+        },
+        {
+            "id": "NEJMcpc1916254_8",
+            "title": "Case 13-2020: A 29-Year-Old Man with High Blood Pressure, Renal Insufficiency, and Hematuria | New E.webarchive",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.4775390625
+        },
+        {
+            "id": "NEJMcps1405984_25",
+            "title": "Too Much of a Good Thing",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.477294921875
+        },
+        {
+            "id": "StatPearls_144043",
+            "title": "StatPearls",
+            "content": "explain approximately 80% of the risk for schizophrenia. While linked common genetic variants have less impact on risk, rare mutations have a more significant impact. One such rare mutation is the chromosome 22q11.2 deletion, which increases lifetime risk 25-fold. Genome-wide association studies have identified 130 genes predominantly associated with neural differentiation, organization, and transmission, which increase the risk of schizophrenia. Most of these genes are not found in coding regions but exert their influence through gene expression modulation. Notably, nearly 30% of these genes are involved in the functioning of the presynaptic and postsynaptic elements of the glutamatergic synapse by impacting -methyl-D-aspartic acid (NMDA) receptor transmission. Thus, schizophrenia is a polygenic disorder resulting from the combined effects of multiple genes spread across the genome, each contributing modestly. The approximately 60% concordance rate for schizophrenia in monozygotic",
+            "score": 0.476806640625
+        },
+        {
+            "id": "pubmed23n1072_22372",
+            "title": "Rare versus common diseases: a false dichotomy in precision medicine.",
+            "content": "Precision medicine initiatives are being launched worldwide, each with the capacity to sequence many thousands to millions of human genomes. At the strategic planning level, all are debating the extent to which these resources will be directed towards rare diseases (and cancers) versus common diseases. However, these are not mutually exclusive choices. The organizational and governmental infrastructure created for rare diseases is extensible to common diseases. As we will explain, the underlying technology can also be used to identify drug targets for common diseases with a strategy focused on naturally occurring human knockouts. This flips on its head the prevailing modus operandi of studying people with diseases of interest, shifting the onus to defining traits worth emulating by pharmaceuticals, and searching phenotypically for people with these traits. This also shifts the question of what is rare or common from the many underlying causes to the possibility of a common final pathway.",
+            "score": 0.476318359375
+        },
+        {
+            "id": "NEJMcps2305278_22",
+            "title": "A Race to the Finish",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.474365234375
+        },
+        {
+            "id": "NEJMcps1813093_21",
+            "title": "Repetition",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.47412109375
+        },
+        {
+            "id": "NEJMcpc2201233_5",
+            "title": "Case 13-2022: A 56-Year-Old Man with Myalgias, Fever, and Bradycardia",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.47216796875
+        },
+        {
+            "id": "pubmed23n1084_4546",
+            "title": "[The utility of whole genome sequencing in rare disease diagnostics].",
+            "content": "If a disease affects fewer than 1 in 2 000, the European Union defines it as a rare disease. Globally, about 300 million people live with a rare disease, and in Sweden about 400 000. There are approximately 7 000 different rare diseases. The clinical picture varies from a single symptom to complex patterns with multiple organs affected, often combined with cognitive and motor impairment. At least 72 % of all rare diseases are genetic and 70% have childhood onset. Many patients are undiagnosed and do not receive optimal treatment. Today, only 5% of rare diseases have an approved treatment option. With modern genetic high throughput techniques, many disease-causing mutations are identified, increasing the possibility of personalized treatment and prevention strategies, designed by the individual's genetic conditions, i.e. precision medicine.",
+            "score": 0.47216796875
+        },
+        {
+            "id": "NEJMcps1414259_0",
+            "title": "Testing Limits",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.471923828125
+        },
+        {
+            "id": "NCT05908656_1",
+            "title": "Implementation and Evaluation of a Rare Disease Algorithm to Identify Persons at Risk of Ga",
+            "content": "access is False. Start date struct details: Date is 2024-04-02. Type is ACTUAL. Primary completion date struct details: Date is 2024-08-26. Type is ACTUAL. Completion date struct details: Date is 2024-08-26. Type is ACTUAL. Study first submit date is 2023-06-08. Study first submit qc date is 2023-06-08. Study first post date struct details: Date is 2023-06-18. Type is ACTUAL. Last update submit date is 2024-11-14. Last update post date struct details: Date is 2024-11-19. Type is ACTUAL. Sponsor collaborators module details: Responsible party details: Type is SPONSOR. Lead sponsor details: Name is Sanofi. Class is INDUSTRY. Oversight module details: Oversight has dmc is False. Is fda regulated drug is False. Is fda regulated device is False. Description module details: Brief summary is This is a three-phase study comprising both retrospective and prospective components, as follows: Phase I: Deployment of Rare Disease Algorithm: A diagnostic screening algorithm was developed using",
+            "score": 0.4716796875
+        },
+        {
+            "id": "NCT04746794_15",
+            "title": "Early Detection of GEnetic Risk (EDGE)",
+            "content": "first strategy (the standard, which is POC in this case). A negative ICER can be misinterpreted, making this clarification necessary. Time frame is 2 years. Eligibility module details: Eligibility criteria is Inclusion Criteria for Patients: * Age 25 or older * An active patient at a participating clinic (had at least one visit in the past 12 months) * Comfortable reading and writing in English Exclusion Criteria: * Those who do not meet inclusion criteria. Healthy volunteers is True. Sex is ALL. Minimum age is 25 Years. Std ages includes ADULT, OLDER_ADULT. Contacts locations module details: Overall officials includes Name is Elizabeth M Swisher, MD. Affiliation is University of Washington. Role is PRINCIPAL_INVESTIGATOR. Locations includes Facility is Billings Clinic. City is Billings. State is Montana. Zip is 59101. Country is United States. Geo point details: Lat is 45.78329. Lon is -108.50069, Facility is MultiCare Health System. City is Tacoma. State is Washington. Zip is 98405.",
+            "score": 0.471435546875
+        },
+        {
+            "id": "NCT00478933_71",
+            "title": "DISCOVERY Diagnostic Data and Genetic Polymorphisms in ICD Patients.",
+            "content": "Group id is EG000. Num events is 2. Num affected is 2. Num at risk is 1145, Term is cardiac failure acute. Organ system is Cardiac disorders. Source vocabulary is MedDRA (20.0). Assessment type is NON_SYSTEMATIC_ASSESSMENT. Stats includes Group id is EG000. Num events is 1. Num affected is 1. Num at risk is 1145, Term is cardiac tamponade. Organ system is Cardiac disorders. Source vocabulary is MedDRA (20.0). Assessment type is NON_SYSTEMATIC_ASSESSMENT. Stats includes Group id is EG000. Num events is 1. Num affected is 1. Num at risk is 1145, Term is carpal tunnel syndrome. Organ system is Nervous system disorders. Source vocabulary is MedDRA (20.0). Assessment type is NON_SYSTEMATIC_ASSESSMENT. Stats includes Group id is EG000. Num events is 1. Num affected is 1. Num at risk is 1145, Term is cerebrovascular accident. Organ system is Nervous system disorders. Source vocabulary is MedDRA (20.0). Assessment type is NON_SYSTEMATIC_ASSESSMENT. Stats includes Group id is EG000. Num events",
+            "score": 0.47021484375
+        },
+        {
+            "id": "NEJMcpc2004992_36",
+            "title": "Case 20-2021: A 69-Year-Old Man with Ataxia",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.468994140625
+        },
+        {
+            "id": "NCT00478933_62",
+            "title": "DISCOVERY Diagnostic Data and Genetic Polymorphisms in ICD Patients.",
+            "content": "is 1. Num affected is 1. Num at risk is 1145, Term is pneumonia. Organ system is Infections and infestations. Source vocabulary is MedDRA (20.0). Assessment type is NON_SYSTEMATIC_ASSESSMENT. Stats includes Group id is EG000. Num events is 1. Num affected is 1. Num at risk is 1145, Term is pneumothorax. Organ system is Respiratory, thoracic and mediastinal disorders. Source vocabulary is MedDRA (20.0). Assessment type is NON_SYSTEMATIC_ASSESSMENT. Stats includes Group id is EG000. Num events is 7. Num affected is 7. Num at risk is 1145, Term is pocket erosion. Organ system is Injury, poisoning and procedural complications. Source vocabulary is MedDRA (20.0). Assessment type is NON_SYSTEMATIC_ASSESSMENT. Stats includes Group id is EG000. Num events is 2. Num affected is 2. Num at risk is 1145, Term is presyncope. Organ system is Nervous system disorders. Source vocabulary is MedDRA (20.0). Assessment type is NON_SYSTEMATIC_ASSESSMENT. Stats includes Group id is EG000. Num events is 1.",
+            "score": 0.46875
+        },
+        {
+            "id": "NEJMcpc2115847_34",
+            "title": "Case 2-2022: A 70-Year-Old Man with a Recurrent Left Pleural Effusion",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.465087890625
+        },
+        {
+            "id": "NEJMcps1800926_0",
+            "title": "A Tricky Diagnosis",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.46484375
+        },
+        {
+            "id": "NCT00478933_35",
+            "title": "DISCOVERY Diagnostic Data and Genetic Polymorphisms in ICD Patients.",
+            "content": "is MedDRA (20.0). Assessment type is NON_SYSTEMATIC_ASSESSMENT. Stats includes Group id is EG000. Num events is 1. Num affected is 1. Num at risk is 1145, Term is arrhythmia. Organ system is Cardiac disorders. Source vocabulary is MedDRA (20.0). Assessment type is NON_SYSTEMATIC_ASSESSMENT. Stats includes Group id is EG000. Num events is 1. Num affected is 1. Num at risk is 1145, Term is arrhythmia supraventricular. Organ system is Cardiac disorders. Source vocabulary is MedDRA (20.0). Assessment type is NON_SYSTEMATIC_ASSESSMENT. Stats includes Group id is EG000. Num events is 1. Num affected is 1. Num at risk is 1145, Term is arteriogram coronary. Organ system is Investigations. Source vocabulary is MedDRA (20.0). Assessment type is NON_SYSTEMATIC_ASSESSMENT. Stats includes Group id is EG000. Num events is 1. Num affected is 1. Num at risk is 1145, Term is asthenia. Organ system is General disorders. Source vocabulary is MedDRA (20.0). Assessment type is NON_SYSTEMATIC_ASSESSMENT.",
+            "score": 0.464599609375
+        },
+        {
+            "id": "pubmed23n1063_22164",
+            "title": "An online compendium of treatable genetic disorders.",
+            "content": "More than 4,000 genes have been associated with recognizable Mendelian/monogenic diseases. When faced with a new diagnosis of a rare genetic disorder, health care providers increasingly turn to internet resources for information to understand the disease and direct care. Unfortunately, it can be challenging to find information concerning treatment for rare diseases as key details are scattered across a number of authoritative websites and numerous journal articles. The website and associated mobile device application described in this article begin to address this challenge by providing a convenient, readily available starting point to find treatment information. The site, Rx-genes.com (https://www.rx-genes.com/), is focused on those conditions where the treatment is directed against the mechanism of the disease and thereby alters the natural history of the disease. The website currently contains 633 disease entries that include references to disease information and treatment guidance, a brief summary of treatments, the inheritance pattern, a disease frequency (if known), nonmolecular confirmatory testing (if available), and a link to experimental treatments. Existing entries are continuously updated, and new entries are added as novel treatments appear in the literature.",
+            "score": 0.46435546875
+        },
+        {
+            "id": "wiki20220301en074_34618",
+            "title": "Screening (medicine)",
+            "content": "Screening, in medicine, is a strategy used to look for as-yet-unrecognised conditions or risk markers. This testing can be applied to individuals or to a whole population. The people tested may not exhibit any signs or symptoms of a disease, or they might exhibit only one or two symptoms, which by themselves do not indicate a definitive diagnosis.",
+            "score": 0.46337890625
+        },
+        {
+            "id": "NCT03954652_1",
+            "title": "Whole Genome Trio Sequencing as a Standard Routine Test in Patients With Rare Diseases - \"G",
+            "content": "Type is ACTUAL. Study first submit date is 2019-05-09. Study first submit qc date is 2019-05-16. Study first post date struct details: Date is 2019-05-17. Type is ACTUAL. Last update submit date is 2022-10-17. Last update post date struct details: Date is 2022-10-18. Type is ACTUAL. Sponsor collaborators module details: Responsible party details: Type is SPONSOR. Lead sponsor details: Name is University Hospital Tuebingen. Class is OTHER. Oversight module details: Oversight has dmc is False. Is fda regulated drug is False. Is fda regulated device is False. Description module details: Brief summary is The GENOME FIRST APPROACH project will enroll patients (n = 450) and their healthy parents with unclear molecular cause of the disease, suspected genetic cause of the disease and the healthy parents of those affected for trio analysis (N in total 1350). Detailed description is In the GENOME FIRST APPROACH (monocentric, prospective, open-label diagnostic) project, patients with molecularly",
+            "score": 0.463134765625
+        },
+        {
+            "id": "NCT04746794_59",
+            "title": "Early Detection of GEnetic Risk (EDGE)",
+            "content": "time constraints in-clinic. Certain agreement details: Pi sponsor employee is True. Point of contact details: Title is Faith Beers. Organization is University of Washington. Email is fabeers@uw.edu. Phone is 206-543-1733. Document section details: Large document module details: Large docs includes Type abbrev is Prot_SAP. Has protocol is True. Has sap is True. Has icf is False. Label is Study Protocol and Statistical Analysis Plan. Date is 2023-11-16. Upload date is 2024-05-21T13:32. Filename is Prot_SAP_000.pdf. Size is 210599. Derived section details: Misc info module details: Version holder is 2025-03-28. Condition browse module details: Meshes includes Id is D020022. Term is Genetic Predisposition to Disease. Ancestors includes Id is D004198. Term is Disease Susceptibility, Id is D020969. Term is Disease Attributes, Id is D010335. Term is Pathologic Processes. Browse leaves includes Id is M21875. Name is Genetic Predisposition to Disease. As found is Genetic Predisposition.",
+            "score": 0.460693359375
+        },
+        {
+            "id": "2023 Watch List Top 10 Precision Medicine Technologies and Issues_9",
+            "title": "2023 Watch List Top 10 Precision Medicine Technologies and Issues",
+            "content": "precision medicine has opened up new opportunities to prevent, diagnose, and treat many health conditions using genomic information (DNA or RNA). For example, it has led to new technologies that can identify people with an increased risk of chronic health conditions such as Alzheimer disease, the development of tools that can improve the detection and diagnosis of rare diseases, and the proliferation of drug therapies targeted to specific mutations within cancer care. Advancements in sequencing technology and data analytics, along with investments into research and large genomic-based initiatives in Canada and internationally, are accelerating the pace of innovation of precision medicine technologies. While the increased development of precision medicine technologies raises an appealing proposition for delivering more targeted care that could improve outcomes, the transformation also brings more complexity to and for health systems. Should these technologies see increased adoption",
+            "score": 0.460205078125
+        },
+        {
+            "id": "PMC4242670_5",
+            "title": "PMC4242670",
+            "content": "Web Extra Extra material supplied by the author Details of search strategy Click here for additional data file. ==== Body Introduction Though an individual rare disease is by definition uncommon, according to the statutory definitions set in the United States (prevalence <200 000 people each year; equating to a prevalence of approximately <64 per 100 000 people) and European Union (<50 per 100 000 people), more than 6800 different conditions qualify as rare diseases and 6-8% of the population is affected.1 2 3 This translates to about 60 million people in the United States and EU alone. Rare diseases comprise a heterogeneous set of conditions that afflict various organ systems, have wide ranging prognoses, and even vary along a gradient of rareness.",
+            "score": 0.4599609375
+        },
+        {
+            "id": "An Inventory of Rare Disease Registries in the Canadian Landscape_226",
+            "title": "An Inventory of Rare Disease Registries in the Canadian Landscape",
+            "content": "Feb = February; Jan = January; Jul = July; Mar = March; MB = Manitoba; NB = New Brunswick; NL = Newfoundland and Labrador; Nov = November; NR = not reported or not available; NS = Nova Scotia; NT = Northwest Territories; NU = Nunavut; Oct = October; ON = Ontario; PE = Prince Edward Island; QC = Quebec; Sep = September; SK = Saskatchewan; YT = Yukon. Not reported or available because of reliance on information available in a literature and/or public search or partial completion of registry holder survey. If the registry holder did not complete information, literature and/or public search information was inputted if available. Registry has a total of 6204 participants in our registry as have registrants who participate on two levels: contact or research registrants. Additionally, FTD disorders is a complex set of diseases, therefore, participants may display symptoms from multiple FTD disorders on the spectrum. It is possible a participant may not know their diagnosis when joining the",
+            "score": 0.459228515625
+        },
+        {
+            "id": "NCT03270891_18",
+            "title": "Pharmacogenomic Testing in Primary Care",
+            "content": "BG003. Value is 75. Measures includes Title is Age, Continuous. Population description is Physician age is reported as a study specific outcome measure so that the total means are not mixed between participants and physicians. Param type is MEAN. Dispersion type is STANDARD_DEVIATION. Unit of measure is years. Classes includes Denoms includes Units is Participants. Counts includes Group id is BG000. Value is 26, Group id is BG001. Value is 25, Group id is BG002. Value is 0, Group id is BG003. Value is 51. Categories includes Measurements includes Group id is BG000. Value is 39.2. Spread is 13.2, Group id is BG001. Value is 42.0. Spread is 14.6, Group id is BG003. Value is 40.5. Spread is 13.9, Title is Sex/Gender, Customized. Param type is COUNT_OF_PARTICIPANTS. Unit of measure is Participants. Classes includes Title is Male. Denoms includes Units is Participants. Counts includes Group id is BG000. Value is 26, Group id is BG001. Value is 25, Group id is BG002. Value is 24, Group id",
+            "score": 0.459228515625
+        },
+        {
+            "id": "NEJMcps2028560_0",
+            "title": "Stalking the Diagnosis",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.456787109375
+        },
+        {
+            "id": "NEJMcps1404086_0",
+            "title": "A Complementary Affair",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.45361328125
+        },
+        {
+            "id": "NCT00478933_60",
+            "title": "DISCOVERY Diagnostic Data and Genetic Polymorphisms in ICD Patients.",
+            "content": "General disorders. Source vocabulary is MedDRA (20.0). Assessment type is NON_SYSTEMATIC_ASSESSMENT. Stats includes Group id is EG000. Num events is 1. Num affected is 1. Num at risk is 1145, Term is pain. Organ system is General disorders. Source vocabulary is MedDRA (20.0). Assessment type is NON_SYSTEMATIC_ASSESSMENT. Stats includes Group id is EG000. Num events is 1. Num affected is 1. Num at risk is 1145, Term is pain in extremity. Organ system is Musculoskeletal and connective tissue disorders. Source vocabulary is MedDRA (20.0). Assessment type is NON_SYSTEMATIC_ASSESSMENT. Stats includes Group id is EG000. Num events is 1. Num affected is 1. Num at risk is 1145, Term is palpitations. Organ system is Cardiac disorders. Source vocabulary is MedDRA (20.0). Assessment type is NON_SYSTEMATIC_ASSESSMENT. Stats includes Group id is EG000. Num events is 3. Num affected is 3. Num at risk is 1145, Term is paroxysmal arrhythmia. Organ system is Cardiac disorders. Source vocabulary is",
+            "score": 0.453369140625
+        },
+        {
+            "id": "NEJMcps2305278_0",
+            "title": "A Race to the Finish",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.45263671875
+        },
+        {
+            "id": "NCT04746794_2",
+            "title": "Early Detection of GEnetic Risk (EDGE)",
+            "content": "sponsor details: Name is University of Washington. Class is OTHER. Collaborators includes Name is National Cancer Institute (NCI). Class is NIH. Oversight module details: Oversight has dmc is True. Is fda regulated drug is False. Is fda regulated device is False. Description module details: Brief summary is The study intervention involves having patients complete a familial cancer risk assessment survey. Those who are found to be at high risk will be offered genetic testing for a panel of hereditary cancers. A \"previvor\" plan will be created to assist patients and their providers in completing the appropriate follow-up for those with a mutation identified. Detailed description is Current practice guidelines from ACMG (American College of Medical Genetics and Genomics) provide referral indications for cancer predisposition assessment. Identifying patients with high genetic risk for breast, ovary, colon, or other cancers has important clinical ramifications for an individual's",
+            "score": 0.45263671875
+        },
+        {
+            "id": "wiki20220301en078_12726",
+            "title": "Medical genetics",
+            "content": "Another possibility is that common diseases arise in part through the action of combinations of variants that are individually rare. Most of the disease-associated alleles discovered to date have been rare, and rare variants are more likely than common variants to be differentially distributed among groups distinguished by ancestry. However, groups could harbor different, though perhaps overlapping, sets of rare variants, which would reduce contrasts between groups in the incidence of the disease.",
+            "score": 0.451904296875
+        },
+        {
+            "id": "NEJMcps2209057_0",
+            "title": "A Breathtaking Discovery",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.44970703125
+        },
+        {
+            "id": "wiki20220301en000_187930",
+            "title": "Genetic disorder",
+            "content": "There are well over 6,000 known genetic disorders, and new genetic disorders are constantly being described in medical literature. More than 600 genetic disorders are treatable. Around 1 in 50 people are affected by a known single-gene disorder, while around 1 in 263 are affected by a chromosomal disorder. Around 65% of people have some kind of health problem as a result of congenital genetic mutations. Due to the significantly large number of genetic disorders, approximately 1 in 21 people are affected by a genetic disorder classified as \"rare\" (usually defined as affecting less than 1 in 2,000 people). Most genetic disorders are rare in themselves.",
+            "score": 0.44970703125
+        },
+        {
+            "id": "pubmed23n0768_14695",
+            "title": "Rare-disease genetics in the era of next-generation sequencing: discovery to translation.",
+            "content": "Work over the past 25 years has resulted in the identification of genes responsible for ~50% of the estimated 7,000 rare monogenic diseases, and it is predicted that most of the remaining disease-causing genes will be identified by the year 2020, and probably sooner. This marked acceleration is the result of dramatic improvements in DNA-sequencing technologies and the associated analyses. We examine the rapid maturation of rare-disease genetic analysis and successful strategies for gene identification. We highlight the impact of discovering rare-disease-causing genes, from clinical diagnostics to insights gained into biological mechanisms and common diseases. Last, we explore the increasing therapeutic opportunities and challenges that the resulting expansion of the 'atlas' of human genetic pathology will bring. ",
+            "score": 0.448974609375
+        },
+        {
+            "id": "PMC6861117_7",
+            "title": "PMC6861117",
+            "content": "Rare diseases are defined by the European Commission as conditions which affect fewer than 1 in 2000 people, and in America as one which affects less than 200 000 people.1 Rare diseases affect 3.5 million people in the UK, 30 million people across Europe, 25–30 million people in the USA and 350 million people worldwide.2 To put this in perspective, 2.5 million people are living with cancer in the UK,3 and in 2015, a total of 101 200 people were diagnosed with HIV.4 Cumulatively, this is still less than the 1 in 17 people affected by a rare disease in the UK. While individual disorders are rare, collectively rare diseases pose a significant healthcare problem. These conditions are often life threatening and debilitating with ~30% of these patients with rare disease dying before they reach their fifth birthday.5 A significant issue for patients is in obtaining a diagnosis, with two in five individuals struggling to obtain an accurate and timely diagnosis, often encumbered by several",
+            "score": 0.448486328125
+        },
+        {
+            "id": "wiki20220301en013_41688",
+            "title": "Syndrome",
+            "content": "If an underlying genetic cause is suspected but not known, a condition may be referred to as a genetic association (often just \"association\" in context). By definition, an association indicates that the collection of signs and symptoms occurs in combination more frequently than would be likely by chance alone. Syndromes are often named after the physician or group of physicians that discovered them or initially described the full clinical picture. Such eponymous syndrome names are examples of medical eponyms. Recently, there has been a shift towards naming conditions descriptively (by symptoms or underlying cause) rather than eponymously, but the eponymous syndrome names often persist in common usage.",
+            "score": 0.447021484375
+        },
+        {
+            "id": "wiki20220301en255_2024",
+            "title": "National Organization for Rare Disorders",
+            "content": "Since its founding in 1983, NORD continued to grow with the help of federal grants and donations. Scope NORD's operations include funding research on treatment and cures for rare diseases; lobbying for legislation to benefit the rare diseases community (in addition to the Orphan Drug Act, NORD has helped bring about legislation on publicizing clinical trials on the Internet, to give the public and medical professionals warning about projected drug shortages, and on the development of medical devices); spreading information about rare diseases; and helping individuals with rare diseases afford medication and treatment. In February 2009, NORD sponsored Rare Disease Day in the United States; this was the first time Rare Disease Day was observed in the United States (it was first observed in Europe in February 2008). NORD has also helped other countries to develop orphan drug legislation in their nations. See also Rare Diseases Act of 2002 References",
+            "score": 0.446044921875
+        },
+        {
+            "id": "NCT00478933_77",
+            "title": "DISCOVERY Diagnostic Data and Genetic Polymorphisms in ICD Patients.",
+            "content": "Assessment type is NON_SYSTEMATIC_ASSESSMENT. Stats includes Group id is EG000. Num events is 1. Num affected is 1. Num at risk is 1145, Term is Medical device site haematoma. Organ system is General disorders. Source vocabulary is MedDRA (20.0). Assessment type is NON_SYSTEMATIC_ASSESSMENT. Stats includes Group id is EG000. Num events is 1. Num affected is 1. Num at risk is 1145, Term is pneumonia. Organ system is Infections and infestations. Source vocabulary is MedDRA (20.0). Assessment type is NON_SYSTEMATIC_ASSESSMENT. Stats includes Group id is EG000. Num events is 1. Num affected is 1. Num at risk is 1145, Term is pneumothorax. Organ system is Respiratory, thoracic and mediastinal disorders. Source vocabulary is MedDRA (20.0). Assessment type is NON_SYSTEMATIC_ASSESSMENT. Stats includes Group id is EG000. Num events is 1. Num affected is 1. Num at risk is 1145, Term is presyncope. Organ system is Nervous system disorders. Source vocabulary is MedDRA (20.0). Assessment type is",
+            "score": 0.444580078125
+        },
+        {
+            "id": "NCT02748044_0",
+            "title": "Validation of the Utility of Rare Disease Intelligence Platform",
+            "content": "Protocol section details: Identification module details: Nct id is NCT02748044. Org study id info details: Id is CCPMOH2016-China3. Organization details: Full name is Sun Yat-sen University. Class is OTHER. Brief title is Validation of the Utility of Rare Disease Intelligence Platform. Official title is Validation of the Utility of Rare Disease Intelligence Platform: A Multicenter Cluster Clinical Trial. Status module details: Status verified date is 2016-04. Overall status is COMPLETED. Expanded access info details: Has expanded access is False. Start date struct details: Date is 2012-01. Primary completion date struct details: Date is 2016-04. Type is ACTUAL. Completion date struct details: Date is 2016-04. Type is ACTUAL. Study first submit date is 2016-04-13. Study first submit qc date is 2016-04-21. Study first post date struct details: Date is 2016-04-22. Type is ESTIMATED. Last update submit date is 2016-04-21. Last update post date struct details: Date is 2016-04-22. Type is",
+            "score": 0.443115234375
+        },
+        {
+            "id": "wiki20220301en504_24225",
+            "title": "Clinicogenomics",
+            "content": "Clinicogenomics, also referred to as clinical genomics, is the study of clinical outcomes with genomic data. Genomic factors have a causal effect on clinical data. Clinicogenomics uses the entire genome of a patient in order to diagnose diseases or adjust medications exclusively for that patient. Whole genome testing can detect more mutations and structural anomalies than targeted gene testing. Furthermore, targeted gene testing can only test for the diseases for which the doctor screens, whereas testing the whole genome screens for all diseases with known markers at once.",
+            "score": 0.44140625
+        },
+        {
+            "id": "wiki20220301en010_53733",
+            "title": "Rare disease",
+            "content": "A rare disease is any disease that affects a small percentage of the population. In some parts of the world, an orphan disease is a rare disease whose rarity means there is a lack of a market large enough to gain support and resources for discovering treatments for it, except by the government granting economically advantageous conditions to creating and selling such treatments. Orphan drugs are ones so created or sold. Most rare diseases are genetic and thus are present throughout the person's entire life, even if symptoms do not immediately appear. Many rare diseases appear early in life, and about 30% of children with rare diseases will die before reaching their fifth birthday. With only four diagnosed patients in 27 years, ribose-5-phosphate isomerase deficiency is considered the rarest known genetic disease.",
+            "score": 0.4365234375
+        },
+        {
+            "id": "NEJMcps2304844_0",
+            "title": "A Bumpy Road to Diagnosis",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.435546875
+        },
+        {
+            "id": "PMC6028924_9",
+            "title": "PMC6028924",
+            "content": "Finally, rare diseases manifesting during childhood, some of which may affect fewer than 100 people worldwide, generally can’t be studied using large medical record–based databases. Disease-based registries that include clinical details are needed to assess treatment and disease-based outcomes, including adverse effects associated with drugs.",
+            "score": 0.4345703125
+        },
+        {
+            "id": "wiki20220301en010_53738",
+            "title": "Rare disease",
+            "content": "The European Organization for Rare Diseases (EURORDIS) also includes both rare diseases and neglected diseases into a larger category of \"orphan diseases\". Prevalence Prevalence (number of people living with a disease at a given moment), rather than incidence (number of new diagnoses in a given year), is used to describe the impact of rare diseases. The Global Genes Project estimates some 300 million people worldwide are affected by a rare disease. The European Organization for Rare Diseases (EURORDIS) estimates that as many as 5,000 to 7,000 distinct rare diseases exist, and as much as 6% to 8% of the population of the European Union is affected by one. Only about 400 rare diseases have therapies and about 80% have a genetic component according to Rare Genomics Institute.",
+            "score": 0.43408203125
+        },
+        {
+            "id": "PMC7907957_23",
+            "title": "PMC7907957",
+            "content": "the Office of Rare Disease Research at the National Institutes of Health, approximately 6% of the inquiries made to the Genetic and Rare Disease Information Center are in reference to an undiagnosed disease.10 In addition, although a large number of rare diseases exist (>7000 different types10), only a small fraction of these diseases (approximately 350 rare diseases) affect more than 80% of all patients with rare diseases.11",
+            "score": 0.432861328125
+        },
+        {
+            "id": "NCT05908656_9",
+            "title": "Implementation and Evaluation of a Rare Disease Algorithm to Identify Persons at Risk of Ga",
+            "content": "State is Wisconsin. Zip is 53233-1306. Country is United States. Geo point details: Lat is 43.0389. Lon is -87.90647. Ipd sharing statement module details: Ipd sharing is YES. Description is Qualified researchers may request access to patient level data and related study documents including the clinical study report, study protocol with any amendments, blank case report form, statistical analysis plan, and dataset specifications. Patient level data will be anonymized and study documents will be redacted to protect the privacy of trial participants. Further details on Sanofi's data sharing criteria, eligible studies, and process for requesting access can be found at: https://vivli.org. Derived section details: Misc info module details: Version holder is 2025-03-28. Condition browse module details: Meshes includes Id is D005776. Term is Gaucher Disease, Id is D035583. Term is Rare Diseases. Ancestors includes Id is D020969. Term is Disease Attributes, Id is D010335. Term is Pathologic",
+            "score": 0.431396484375
+        },
+        {
+            "id": "NCT03954652_9",
+            "title": "Whole Genome Trio Sequencing as a Standard Routine Test in Patients With Rare Diseases - \"G",
+            "content": "Zip is 72076. Country is Germany. Geo point details: Lat is 48.52266. Lon is 9.05222. Ipd sharing statement module details: Ipd sharing is NO. Derived section details: Misc info module details: Version holder is 2025-03-28. Condition browse module details: Meshes includes Id is D035583. Term is Rare Diseases, Id is D004198. Term is Disease Susceptibility, Id is D020022. Term is Genetic Predisposition to Disease. Ancestors includes Id is D020969. Term is Disease Attributes, Id is D010335. Term is Pathologic Processes. Browse leaves includes Id is M21875. Name is Genetic Predisposition to Disease. As found is Genetic Predisposition. Relevance is HIGH, Id is M24518. Name is Rare Diseases. As found is Rare disease. Relevance is HIGH, Id is M7380. Name is Disease Susceptibility. As found is Predisposition. Relevance is HIGH, Id is M22700. Name is Disease Attributes. Relevance is LOW. Browse branches includes Abbrev is BC23. Name is Symptoms and General Pathology, Abbrev is All. Name is All",
+            "score": 0.428466796875
+        },
+        {
+            "id": "wiki20220301en010_53739",
+            "title": "Rare disease",
+            "content": "Rare diseases can vary in prevalence between populations, so a disease that is rare in some populations may be common in others. This is especially true of genetic diseases and infectious diseases. An example is cystic fibrosis, a genetic disease: it is rare in most parts of Asia but relatively common in Europe and in populations of European descent. In smaller communities, the founder effect can result in a disease that is very rare worldwide being prevalent within the smaller community. Many infectious diseases are prevalent in a given geographic area but rare everywhere else. Other diseases, such as many rare forms of cancer, have no apparent pattern of distribution but are simply rare. The classification of other conditions depends in part on the population being studied: All forms of cancer in children are generally considered rare, because so few children develop cancer, but the same cancer in adults may be more common.",
+            "score": 0.428466796875
+        },
+        {
+            "id": "PMC6368062_12",
+            "title": "PMC6368062",
+            "content": "For numerous other rare diseases, the example of HGPS highlights the importance of a solid basic research foundation in understanding the disease, the vital role of patient registries and engagement of patients and families, the need to foster close, ongoing, multidisciplinary collaboration between scientists and clinicians, and support from governmental agencies. Conflict of Interest Disclosures: The authors have completed and submitted the ICMJE Form for Disclosure of Potential Conflicts of Interest and none were reported. REFERENCES",
+            "score": 0.425537109375
+        },
+        {
+            "id": "PMC6500220_13",
+            "title": "PMC6500220",
+            "content": "Rare disease A rare disease is defined as a disease or a disorder that affects fewer than 200 000 people in the USA.2 7 For this study, diagnoses were identified as a rare disease using the list provided by the GARD Information Center.2 Two independent researchers and (ie, Dr Jo and Larson) and one family medicine physician (ie, Dr Carek) reviewed all new diagnosis in designated study years and identified rare diseases by comparing the list of GARD. With consensus agreements, rare diseases for the study were determined.",
+            "score": 0.4248046875
+        },
+        {
+            "id": "A Guide to Genetics and Health_13",
+            "title": "A Guide to Genetics and Health",
+            "content": "this may be related to a genetic mutation. If you have a family history of a single gene disorder, discuss it with your healthcare provider. Your provider may refer you to a specialist. For thousands of conditions, advocacy organizations provide support services, information, and ways to get involved in the discovery of treatment options. For more information on single gene disorders, contact the Genetic and Rare Diseases (GARD) Information Center at gardinfo@nih.gov or 888-205-2311. All Genetic Alliance content, except where otherwise noted, is licensed under a Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited. The “Does It Run In the Family?” toolkit includes two pieces that can help you summarize your health information for your provider—the family health portrait and healthcare provider card. You may also hear your healthcare provider call a Family Health Portrait a",
+            "score": 0.4248046875
+        },
+        {
+            "id": "pubmed23n0732_2454",
+            "title": "Rare diseases: the bane of modern society and the quest for cures.",
+            "content": "The enormous progress in the development of drugs for rare diseases may be attributed to advances in genomic technology, molecular profiling, improved target and biomarker selection, an improved understanding of the natural history and pathophysiology of several orphan diseases, use of integrated quantitative analysis techniques in drug development, and a favorable regulatory climate, but major challenges still remain. Most rare diseases manifest during childhood; about 30% of affected children die before their fifth birthday, and the health and economic burden on survivors can be tremendous.",
+            "score": 0.420166015625
+        },
+        {
+            "id": "pubmed23n0894_18150",
+            "title": "Turning the Unknown into Known: Data Mining Is Increasingly Used to Prospect for Rare-Disease Biology and Treatments.",
+            "content": "Taken as a whole, rare diseases are not very rare. Even though a rare disease by definition is one that affects fewer than 200,000 Americans or fewer than one in 2,000 Europeans at any time, when rare diseases are considered together, they affect some 350 million people worldwide, or about 5% of the population (Figure 1). What is even more alarming is that 7,800 of the approximately 8,000 known rare diseases have no treatments available. It's not that rare diseases are harder to treat than more widespread illnesses. Rather, compared to more common disorders, rare diseases simply do not draw the same level of attention from granting agencies, pharmaceutical companies, medical professionals, and researchers, so they languish in the shadows.",
+            "score": 0.4169921875
+        },
+        {
+            "id": "wiki20220301en010_53735",
+            "title": "Rare disease",
+            "content": "In the United States, the Rare Diseases Act of 2002 defines rare disease strictly according to prevalence, specifically \"any disease or condition that affects fewer than 200,000 people in the United States\", or about 1 in 1,500 people. This definition is essentially the same as that of the Orphan Drug Act of 1983, a federal law that was written to encourage research into rare diseases and possible cures. In Japan, the legal definition of a rare disease is one that affects fewer than 50,000 patients in Japan, or about 1 in 2,500 people.",
+            "score": 0.4150390625
+        },
+        {
+            "id": "PMC11784410_34",
+            "title": "PMC11784410",
+            "content": "Canada (3) 2(2%) CORD Rare disease as one that afflicts less than 1 person in 200 000. Estimated that 1 in 12 Canadians, or about 2.8 million individuals, may be living with a rare disease UK (3) 2(2%) the Rare Disease Framework Defined RD based on prevalence, as a condition affecting fewer than 1 in 2000 people. (ie, a prevalence of 5 or less per 10,000) 2021 NHS Some countries use additional definitions in situations where a condition is not officially defined as rare. classifies all conditions that require specialized medical care as rare if they occur in <500 citizens yearly",
+            "score": 0.412353515625
+        },
+        {
+            "id": "NCT05908656_8",
+            "title": "Implementation and Evaluation of a Rare Disease Algorithm to Identify Persons at Risk of Ga",
+            "content": "relevant to a potential participation in a clinical trial. Healthy volunteers is False. Sex is ALL. Std ages includes CHILD, ADULT, OLDER_ADULT. Contacts locations module details: Overall officials includes Name is Clinical Sciences & Operations. Affiliation is Sanofi. Role is STUDY_DIRECTOR. Locations includes Facility is University of Florida 655 W 8th St- Site Number : 8400003. City is Gainesville. State is Florida. Zip is 32610-3003. Country is United States. Geo point details: Lat is 29.65163. Lon is -82.32483, Facility is Metropolitan Hospital Center- Site Number : 8400001. City is New York. State is New York. Zip is 10029-7494. Country is United States. Geo point details: Lat is 40.71427. Lon is -74.00597, Facility is Aurora Research Institute LLC- Site Number : 8400002. City is Milwaukee. State is Wisconsin. Zip is 53233-1306. Country is United States. Geo point details: Lat is 43.0389. Lon is -87.90647. Ipd sharing statement module details: Ipd sharing is YES. Description is",
+            "score": 0.411865234375
+        },
+        {
+            "id": "PMC6858200_7",
+            "title": "PMC6858200",
+            "content": "For many decades, studies have quoted a prevalence rate of 1 in 5000 for EDS, although the origin of this figure is unclear, seeming to appear first in a medical textbook1 2 as an unreferenced ‘reasonable estimate’. Thus, these syndromes have long been categorised as rare diseases, defined in the European Union as those affecting fewer than 50 in 100 000 people.3 Kulas Søborg et al",
+            "score": 0.410888671875
+        },
+        {
+            "id": "NCT00478933_16",
+            "title": "DISCOVERY Diagnostic Data and Genetic Polymorphisms in ICD Patients.",
+            "content": "for analysis. Param type is NUMBER. Unit of measure is participants. Classes includes Title is Austria. Categories includes Measurements includes Group id is BG000. Value is 40, Title is Denmark. Categories includes Measurements includes Group id is BG000. Value is 57, Title is Spain. Categories includes Measurements includes Group id is BG000. Value is 189, Title is Finland. Categories includes Measurements includes Group id is BG000. Value is 25, Title is France. Categories includes Measurements includes Group id is BG000. Value is 84, Title is Germany. Categories includes Measurements includes Group id is BG000. Value is 491, Title is Greece. Categories includes Measurements includes Group id is BG000. Value is 26, Title is Hungary. Categories includes Measurements includes Group id is BG000. Value is 59, Title is Italy. Categories includes Measurements includes Group id is BG000. Value is 54, Title is Norway. Categories includes Measurements includes Group id is BG000. Value is",
+            "score": 0.409423828125
+        },
+        {
+            "id": "PMC9615979_8",
+            "title": "PMC9615979",
+            "content": "Introduction Rare disease is a major public health challenge. There are over 10 000 rare conditions that affect an estimated 8% of the population,1 many of which have their onset in childhood and a genetic cause. In December 2021, the United Nations (UN) adopted the first ever UN ‘Resolution on Addressing the Challenges of Persons Living with a Rare Disease and Their Families’2 as part of a global movement to improve care for people living with rare diseases. The Australian government also released a National Strategic Action Plan for Rare Diseases in 2020,3 highlighting the importance of improved rare disease awareness, support, management and research.",
+            "score": 0.40771484375
+        },
+        {
+            "id": "NCT05908656_12",
+            "title": "Implementation and Evaluation of a Rare Disease Algorithm to Identify Persons at Risk of Ga",
+            "content": "Relevance is LOW, Id is M23686. Name is Genetic Diseases, Inborn. Relevance is LOW, Id is M11064. Name is Lipidoses. Relevance is LOW, Id is M11054. Name is Lipid Metabolism, Inborn Errors. Relevance is LOW, Id is M11639. Name is Metabolic Diseases. Relevance is LOW, Id is M27029. Name is Lipid Metabolism Disorders. Relevance is LOW, Id is T2449. Name is Gaucher Disease. As found is Gaucher Disease. Relevance is HIGH, Id is T5335. Name is Sphingolipidosis. Relevance is LOW. Browse branches includes Abbrev is BC23. Name is Symptoms and General Pathology, Abbrev is All. Name is All Conditions, Abbrev is BC10. Name is Nervous System Diseases, Abbrev is BC16. Name is Diseases and Abnormalities at or Before Birth, Abbrev is BC18. Name is Nutritional and Metabolic Diseases, Abbrev is Rare. Name is Rare Diseases. Has results is False.",
+            "score": 0.40380859375
+        },
+        {
+            "id": "pubmed23n0972_25125",
+            "title": "Diagnosing rare diseases after the exome.",
+            "content": "High-throughput sequencing has ushered in a diversity of approaches for identifying genetic variants and understanding genome structure and function. When applied to individuals with rare genetic diseases, these approaches have greatly accelerated gene discovery and patient diagnosis. Over the past decade, exome sequencing has emerged as a comprehensive and cost-effective approach to identify pathogenic variants in the protein-coding regions of the genome. However, for individuals in whom exome-sequencing fails to identify a pathogenic variant, we discuss recent advances that are helping to reduce the diagnostic gap.",
+            "score": 0.40380859375
+        },
+        {
+            "id": "NEJMcps2113517_28",
+            "title": "Craving Answers",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.403564453125
+        },
+        {
+            "id": "wiki20220301en010_53734",
+            "title": "Rare disease",
+            "content": "No single cut-off number has been agreed upon for which a disease is considered rare. A disease may be considered rare in one part of the world, or in a particular group of people, but be common in another. The US organisation Global Genes has estimated that more than 300 million people worldwide are living with one of the approximately 7,000 diseases they define as \"rare\" in the United States. Definition There is no single, widely accepted definition for rare diseases. Some definitions rely solely on the number of people living with a disease, and other definitions include other factors, such as the existence of adequate treatments or the severity of the disease.",
+            "score": 0.40087890625
+        },
+        {
+            "id": "pubmed23n0984_3365",
+            "title": "A Diagnosis for All Rare Genetic Diseases: The Horizon and the Next Frontiers.",
+            "content": "The introduction of exome sequencing in the clinic has sparked tremendous optimism for the future of rare disease diagnosis, and there is exciting opportunity to further leverage these advances. To provide diagnostic clarity to all of these patients, however, there is a critical need for the field to develop and implement strategies to understand the mechanisms underlying all rare diseases and translate these to clinical care.",
+            "score": 0.400146484375
+        },
+        {
+            "id": "NCT05908656_11",
+            "title": "Implementation and Evaluation of a Rare Disease Algorithm to Identify Persons at Risk of Ga",
+            "content": "Diseases, Id is D008659. Term is Metabolic Diseases, Id is D052439. Term is Lipid Metabolism Disorders. Browse leaves includes Id is M24518. Name is Rare Diseases. As found is Rare disease. Relevance is HIGH, Id is M8891. Name is Gaucher Disease. As found is Gaucher Disease. Relevance is HIGH, Id is M22700. Name is Disease Attributes. Relevance is LOW, Id is M15904. Name is Sphingolipidoses. Relevance is LOW, Id is M18871. Name is Lysosomal Storage Diseases. Relevance is LOW, Id is M5204. Name is Brain Diseases. Relevance is LOW, Id is M5205. Name is Brain Diseases, Metabolic. Relevance is LOW, Id is M22498. Name is Brain Diseases, Metabolic, Inborn. Relevance is LOW, Id is M5742. Name is Central Nervous System Diseases. Relevance is LOW, Id is M11641. Name is Metabolism, Inborn Errors. Relevance is LOW, Id is M23686. Name is Genetic Diseases, Inborn. Relevance is LOW, Id is M11064. Name is Lipidoses. Relevance is LOW, Id is M11054. Name is Lipid Metabolism, Inborn Errors. Relevance",
+            "score": 0.398193359375
+        },
+        {
+            "id": "PMC11784410_10",
+            "title": "PMC11784410",
+            "content": "A lack of sufficient data on which diseases are categorised as rare creates an obstacle in understanding these conditions and proportions and disease coding; ensuring accurate diagnoses; and encouraging pharmaceutical companies11 to invest in the research and development of medications for these diseases and manufacture orphan drugs (ODs), which, consequently, constitute a considerable challenge in making treatments available and accessible.",
+            "score": 0.397705078125
+        },
+        {
+            "id": "NCT05908656_10",
+            "title": "Implementation and Evaluation of a Rare Disease Algorithm to Identify Persons at Risk of Ga",
+            "content": "details: Meshes includes Id is D005776. Term is Gaucher Disease, Id is D035583. Term is Rare Diseases. Ancestors includes Id is D020969. Term is Disease Attributes, Id is D010335. Term is Pathologic Processes, Id is D013106. Term is Sphingolipidoses, Id is D020140. Term is Lysosomal Storage Diseases, Nervous System, Id is D020739. Term is Brain Diseases, Metabolic, Inborn, Id is D001928. Term is Brain Diseases, Metabolic, Id is D001927. Term is Brain Diseases, Id is D002493. Term is Central Nervous System Diseases, Id is D009422. Term is Nervous System Diseases, Id is D008661. Term is Metabolism, Inborn Errors, Id is D030342. Term is Genetic Diseases, Inborn, Id is D008064. Term is Lipidoses, Id is D008052. Term is Lipid Metabolism, Inborn Errors, Id is D016464. Term is Lysosomal Storage Diseases, Id is D008659. Term is Metabolic Diseases, Id is D052439. Term is Lipid Metabolism Disorders. Browse leaves includes Id is M24518. Name is Rare Diseases. As found is Rare disease. Relevance",
+            "score": 0.39208984375
+        },
+        {
+            "id": "PMC7705519_53",
+            "title": "PMC7705519",
+            "content": "High quality, patient centred and coordinated care for Alstrom syndrome: a model of care for an ultra-rare disease . Orphanet J Rare Dis 2015 ;10 :149 10.1186/s13023-015-0366-y 26603037 21 Grigull L , Mehmecke S , Rother A-K , et al Common pre-diagnostic features in individuals with different rare diseases represent a key for diagnostic support with computerized pattern recognition?",
+            "score": 0.389404296875
+        },
+        {
+            "id": "wiki20220301en065_24278",
+            "title": "Personalized medicine",
+            "content": "See also Chemogenomics Drug discovery Elective genetic and genomic testing Foundation Medicine Next-generation sequencing Personal genomics Pharmacodiagnostic testing Pharmacogenetics Pharmacogenomics Phenotypic screening Race and health References Biomarkers Biotechnology Chemical pathology Medical signs Medical models Emerging technologies Personalized medicine",
+            "score": 0.384521484375
+        },
+        {
+            "id": "PMC10758954_13",
+            "title": "PMC10758954",
+            "content": "even through the usage of all available diagnostic measures in clinical practice, as their etiology has not yet been determined18; on average, 300 novel rare diseases are being described each year, therefore, a large part of PLWRD live with an undiagnosed disease and suffer an even greater burden of uncertainty.19",
+            "score": 0.380126953125
+        },
+        {
+            "id": "PMC7705519_9",
+            "title": "PMC7705519",
+            "content": "Introduction According to the European definition, a disease is defined as rare if ≤5 in 10 000 people are diagnosed with that disease.1 Currently, about 30 million people in the European Union (EU)1 and about 2.4–5 million people in Germany2 are affected by one of about 6000 to 8000 known rare diseases.1",
+            "score": 0.37939453125
+        },
+        {
+            "id": "NCT00478933_82",
+            "title": "DISCOVERY Diagnostic Data and Genetic Polymorphisms in ICD Patients.",
+            "content": "Removed countries includes Germany. Condition browse module details: Meshes includes Id is D001281. Term is Atrial Fibrillation, Id is D013610. Term is Tachycardia, Id is D014693. Term is Ventricular Fibrillation, Id is D012804. Term is Sick Sinus Syndrome, Id is D016757. Term is Death, Sudden, Cardiac, Id is D003645. Term is Death, Sudden. Ancestors includes Id is D001145. Term is Arrhythmias, Cardiac, Id is D006331. Term is Heart Diseases, Id is D002318. Term is Cardiovascular Diseases, Id is D010335. Term is Pathologic Processes, Id is D000075224. Term is Cardiac Conduction System Disease, Id is D003643. Term is Death, Id is D001146. Term is Arrhythmia, Sinus, Id is D006327. Term is Heart Block, Id is D006323. Term is Heart Arrest. Browse leaves includes Id is M16355. Name is Syndrome. Relevance is LOW, Id is M4586. Name is Atrial Fibrillation. As found is Atrial Fibrillation. Relevance is HIGH, Id is M4453. Name is Arrhythmias, Cardiac. Relevance is LOW, Id is M16384. Name is",
+            "score": 0.378662109375
+        },
+        {
+            "id": "wiki20220301en010_53740",
+            "title": "Rare disease",
+            "content": "About 40 rare diseases have a far higher prevalence in Finland; these are known collectively as Finnish heritage disease. Similarly, there are rare genetic diseases among the Amish religious communities in the US and among ethnically Jewish people. Characteristics A rare disease is defined as one that affects fewer than 200,000 people across a broad range of possible disorders. Chronic genetic diseases are commonly classified as rare. Among numerous possibilities, rare diseases may result from bacterial or viral infections, allergies, chromosome disorders, degenerative and proliferative causes, affecting any body organ. Rare diseases may be chronic or incurable, although many short-term medical conditions are also rare diseases. Public research and government policy",
+            "score": 0.37548828125
+        },
+        {
+            "id": "NCT00478933_83",
+            "title": "DISCOVERY Diagnostic Data and Genetic Polymorphisms in ICD Patients.",
+            "content": "Relevance is LOW, Id is M4586. Name is Atrial Fibrillation. As found is Atrial Fibrillation. Relevance is HIGH, Id is M4453. Name is Arrhythmias, Cardiac. Relevance is LOW, Id is M16384. Name is Tachycardia. As found is Tachycardia. Relevance is HIGH, Id is M19118. Name is Death, Sudden, Cardiac. As found is Death, Sudden, Cardiac. Relevance is HIGH, Id is M6845. Name is Death. Relevance is LOW, Id is M6847. Name is Death, Sudden. As found is Death, Sudden. Relevance is HIGH, Id is M17439. Name is Ventricular Fibrillation. As found is Ventricular Fibrillation. Relevance is HIGH, Id is M15610. Name is Sick Sinus Syndrome. As found is Sick Sinus Syndrome. Relevance is HIGH, Id is M9419. Name is Heart Diseases. Relevance is LOW, Id is M1472. Name is Cardiac Conduction System Disease. Relevance is LOW, Id is M4454. Name is Arrhythmia, Sinus. Relevance is LOW, Id is M9415. Name is Heart Block. Relevance is LOW, Id is M9411. Name is Heart Arrest. Relevance is LOW, Id is T4437. Name is",
+            "score": 0.374755859375
+        },
+        {
+            "id": "wiki20220301en369_500",
+            "title": "Rare Diseases Clinical Research Network",
+            "content": "Established by Congress under the Rare Diseases Act in 2002, the RDCRN has included more than 350 sites in the United States and more than 50 in 22 other countries. To date, they have encompassed 237 research protocols and included more than 56,000 participants in studies ranging from immune system disorders and rare cancers to heart and lung disorders, brain development diseases and more.",
+            "score": 0.372802734375
+        },
+        {
+            "id": "NCT00478933_84",
+            "title": "DISCOVERY Diagnostic Data and Genetic Polymorphisms in ICD Patients.",
+            "content": "is LOW, Id is M4454. Name is Arrhythmia, Sinus. Relevance is LOW, Id is M9415. Name is Heart Block. Relevance is LOW, Id is M9411. Name is Heart Arrest. Relevance is LOW, Id is T4437. Name is Paroxysmal Ventricular Fibrillation. As found is Ventricular Fibrillation. Relevance is HIGH. Browse branches includes Abbrev is BC23. Name is Symptoms and General Pathology, Abbrev is All. Name is All Conditions, Abbrev is BC14. Name is Heart and Blood Diseases, Abbrev is Rare. Name is Rare Diseases. Has results is True.",
+            "score": 0.37255859375
+        },
+        {
+            "id": "PMC4242670_25",
+            "title": "PMC4242670",
+            "content": "16 17 Gupta and colleagues also provide a framework for selecting among these approaches for studies of rare diseases.",
+            "score": 0.367919921875
+        },
+        {
+            "id": "NCT00423202_7",
+            "title": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled Study to Assess Safety and Efficacy",
+            "content": "Rare. Name is Rare Diseases. Intervention browse module details: Meshes includes Id is C467894. Term is Ambrisentan. Ancestors includes Id is D000959. Term is Antihypertensive Agents. Browse leaves includes Id is M352297. Name is Ambrisentan. As found is Sit-to-stand. Relevance is HIGH, Id is M4277. Name is Antihypertensive Agents. Relevance is LOW. Browse branches includes Abbrev is AnAg. Name is Antihypertensive Agents, Abbrev is All. Name is All Drugs and Chemicals. Has results is False.",
+            "score": 0.36328125
+        },
+        {
+            "id": "pubmed23n0930_6286",
+            "title": "Addressing challenges in the diagnosis and treatment of rare genetic diseases.",
+            "content": "The past 5 years have seen an unprecedented rate of discovery of genes that cause rare diseases and with it a commensurate increase in the number of diagnosable but nevertheless untreatable disorders. Here, we discuss the increasing opportunity for diagnosis and therapy of rare diseases and how to tackle the associated challenges.",
+            "score": 0.3603515625
+        },
+        {
+            "id": "PMC5959723_8",
+            "title": "PMC5959723",
+            "content": "The approach presents a method for measuring the phenotypic impact of rare variants and for identifying the heretofore under-recognized contribution of Mendelian disease genes to common medical conditions.",
+            "score": 0.353271484375
+        },
+        {
+            "id": "NCT03954652_10",
+            "title": "Whole Genome Trio Sequencing as a Standard Routine Test in Patients With Rare Diseases - \"G",
+            "content": "Relevance is HIGH, Id is M22700. Name is Disease Attributes. Relevance is LOW. Browse branches includes Abbrev is BC23. Name is Symptoms and General Pathology, Abbrev is All. Name is All Conditions. Has results is False.",
+            "score": 0.337158203125
+        },
+        {
+            "id": "NEJMcps2107002_26",
+            "title": "A Rocky Resurgence 2",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.33349609375
+        },
+        {
+            "id": "PMC7613219_1",
+            "title": "PMC7613219",
+            "content": "34758253 7613219 EMS151082 10.1056/NEJMoa2035790 Article The 100,000 Genomes Pilot on Rare Disease Diagnosis in Healthcare − A Preliminary Report The 100,000 Genomes Project Pilot Investigators Smedley Damian Ph.D 12 Smith Katherine R Ph.D 12 Martin Antonio Rueda M.Sc 1 Thomas Ellen A M.D 1 McDonagh Ellen M Ph.D 13 Cipriani Valentina Ph.D 2456 Ellingford Jamie M Ph.D 78 Arno Gavin Ph.D 45 Tucci Arianna M.D 12 Vandrovcova Jana Ph.D 9 Chan Georgia Ph.D 1 Williams Hywel J Ph.D 1011 Ratnaike Thiloka MBBS, Ph.D 121314 Wei Wei Ph.D 1213 Stirrups Kathleen Ph.D 1516 Ibanez Kristina Ph.D 1 Moutsianas Loukas Ph.D 12 Wielscher Matthias Ph.D 1 Need Anna Ph.D 1 Barnes Michael R Ph.D 2 Vestito Letizia M.Sc 171819 Buchanan James D.Phil 2021 Wordsworth Sarah Ph.D 2021 Ashford Sofie B.Sc 15 Rehmstrom Karola Ph.D 22 Li Emily Ph.D 22 Fuller Gavin MMedSci 23 Twiss Philip M.Sc 23 Spasic-Boskovic Olivera M.Sc 23 Halsall Sally Ph.D 23 Floto R. Andres M.D.,Ph.D 22 Poole Kenneth M.D.,Ph.D 2223",
+            "score": 0.329833984375
+        },
+        {
+            "id": "wiki20220301en000_187948",
+            "title": "Genetic disorder",
+            "content": "approach, starts by identifying genetic variants within patients and then determining the associated clinical manifestations. This is opposed to the more traditional phenotype-first approach, and may identify causal factors that have previously been obscured by clinical heterogeneity, penetrance, and expressivity.",
+            "score": 0.329833984375
+        },
+        {
+            "id": "wiki20220301en248_25361",
+            "title": "Rare disease assumption",
+            "content": "problematic aspects of the rare disease assumption, since there is no threshold prevalence below which a disease is considered \"rare\", and thus no strict guideline to determine when the assumption applies.",
+            "score": 0.326416015625
+        },
+        {
+            "id": "pubmed23n1125_21938",
+            "title": "Why rare disease needs precision medicine-and precision medicine needs rare disease.",
+            "content": "With one in ten suffering from one of 10,000 rare diseases, precision medicine opens a path toward identifying therapies for rare patients. Conversely, it is rare patients-through their collective experience and the knowledge captured in their genetics-who open the path toward identifying therapies for common patients.",
+            "score": 0.316650390625
+        },
+        {
+            "id": "pubmed23n0775_14998",
+            "title": "[Rare diseases, definitions and epidemiology].",
+            "content": "There are between 6 000 to 8 000 rare diseases, of which 80% are of genetic origin. Most of them appear very early in life. Patients and their families are faced with diagnostic delays, inadequate management as well as a lack of information and resources.A large number of these pathologies are also sometimes called orphan diseases because the populations concerned do not find any treatments.",
+            "score": 0.314453125
+        },
+        {
+            "id": "wiki20220301en164_36023",
+            "title": "Genome-wide association study",
+            "content": "coronary heart disease, type 1 diabetes, type 2 diabetes, rheumatoid arthritis, Crohn's disease, bipolar disorder, and hypertension) and 3,000 shared controls. This study was successful in uncovering many new disease genes underlying these diseases.",
+            "score": 0.30859375
+        },
+        {
+            "id": "pubmed23n0726_23902",
+            "title": "Challenges in clinical genomics.",
+            "content": "A report on the Genomic Disorders 2012: Genomics of Rare Diseases meeting, Hinxton, UK, 21-23 March 2012.",
+            "score": 0.306884765625
+        },
+        {
+            "id": "NEJMcps2311297_25",
+            "title": "The Meat of the Matter",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.29345703125
+        },
+        {
+            "id": "pubmed23n1066_25571",
+            "title": "Biomarkers in Rare Diseases.",
+            "content": "There is no single global definition of a rare disease, and for different geographical areas the definition is based on the disease occurrence in that population [...].",
+            "score": 0.263671875
+        },
+        {
+            "id": "wiki20220301en255_2458",
+            "title": "Rare Disease Day",
+            "content": "History The first Rare Disease Day was coordinated by the European Organisation for Rare Diseases (EURORDIS) and held on February 29, 2008 in numerous European nations and in Canada through the Canadian Organization for Rare Disorders. The date was chosen because February 29 is a \"rare day,\" and 2008 was the 25th anniversary of the passing of the Orphan Drug Act in the United States.",
+            "score": 0.260498046875
+        },
+        {
+            "id": "NEJMcpc2402482_29",
+            "title": "Case 19-2024: A 46-Year-Old Man with Arthritis and Rash",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.25927734375
+        },
+        {
+            "id": "wiki20220301en499_30029",
+            "title": "List of rare disease organisations",
+            "content": "Care™, 7,000 Bracelets for Hope™ to represent the 7,000 different rare diseases and Unite 1 Million For RARE™ disease. Other nonprofit organizations in the United States include the Rare Undiagnosed Network (RUN) and the Undiagnosed Diseases Network.",
+            "score": 0.240234375
+        },
+        {
+            "id": "NCT00401414_64",
+            "title": "Study to Develop a Reliable Nomogram That Incorporates Clinical and Genetic Information",
+            "content": "T433. Name is Tannic Acid. Relevance is LOW. Browse branches includes Abbrev is CNSDep. Name is Central Nervous System Depressants, Abbrev is All. Name is All Drugs and Chemicals, Abbrev is AnCoag. Name is Anticoagulants, Abbrev is Ot. Name is Other Dietary Supplements. Has results is True.",
+            "score": 0.233154296875
+        },
+        {
+            "id": "pubmed23n1132_21641",
+            "title": "Genetic Testing for Rare Diseases.",
+            "content": "The term rare disease was coined in the 1970s to refer to diseases that have a low prevalence [...].",
+            "score": 0.2271728515625
+        },
+        {
+            "id": "pubmed23n0958_6797",
+            "title": "Targeting rare diseases.",
+            "content": "Is working on genetic mutations that affect only a few in every thousand people a risky strategy?",
+            "score": 0.2210693359375
+        },
+        {
+            "id": "wiki20220301en255_2025",
+            "title": "National Organization for Rare Disorders",
+            "content": "See also Rare Diseases Act of 2002 References External links Official site NORD profile on GuideStar Medical and health organizations based in Connecticut Health charities in the United States Patients' organizations Charities based in Connecticut",
+            "score": 0.2200927734375
+        },
+        {
+            "id": "wiki20220301en554_29447",
+            "title": "C. Nash Herndon",
+            "content": "as the editorial board of Steadman's Medical Dictionary. He retired from Bowman Gray in 1989. A rare genetic disorder, Allan–Herndon–Dudley syndrome, is named after Allan, Herndon, and Florence C. Dudley.",
+            "score": 0.1588134765625
+        }
+    ]
+}

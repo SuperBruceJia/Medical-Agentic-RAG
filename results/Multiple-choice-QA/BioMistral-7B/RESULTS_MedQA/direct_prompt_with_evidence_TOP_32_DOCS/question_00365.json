@@ -1,0 +1,17 @@
+{
+    "background": "A 26-year-old man presents to his physician with a history of diarrhea and vomiting for the past 24 hours. On physical examination, his temperature is 36.9\u00baC (98.4\u00baF), pulse rate is 110/min, blood pressure is 102/74 mm Hg, and respiratory rate is 16/min. A resident working under the physician plots a Darrow-Yannet diagram for the patient. The diagram is shown in the picture where the green dotted line represents the new fluid status. Which of the following is most likely to show increased secretion in this patient?",
+    "option": "\nA. B-type natriuretic peptide \nB. Bradykinin \nC. Renin \nD. Vasoactive intestinal peptide\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: If severe, the loss of fluid and electrolytes can result in cardiac arrhythmias, myopathy, tetany, and hypovolemic shock. Diagnosis of VIPoma is made in patients with secretory diarrhea usually greater than 3.0 liters per day with a serum VIP level around 250 to 500 pg/ml (reference range is less than 190 pg/ml). Secretory diarrhea has a low fecal osmotic gap of less than 50 mOsm/kg. It is important to repeat levels of VIP to confirm diagnosis since levels may not be elevated between episodes of watery diarrhea. It is also imperative to determine VIP levels when the patient is symptomatic, as the VIPoma may only secrete VIP intermittently. Hence, a normal level may be a false negative. Among children suspected of having VIPoma, catecholamine levels should also need to be measured. Levels of pancreatic polypeptide are elevated in tumors originating from the pancreas. Electrolyte abnormalities include hypokalemia, hypochlorhydria, hypomagnesemia, hyperglycemia, and hypercalcemia."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> Vasoactive intestinal peptide (VIP) is a peptide hormone secreted from the intestinal enterochromaffin cells and the pancreatic islet cells. It is involved in the regulation of gastrointestinal secretion, vasodilation, and smooth muscle contraction. VIP is also involved in the immune system, regulating cell proliferation and cytokine production. The release of VIP is regulated by the autonomic nervous system, with the sympathetic nervous system being the main reg",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

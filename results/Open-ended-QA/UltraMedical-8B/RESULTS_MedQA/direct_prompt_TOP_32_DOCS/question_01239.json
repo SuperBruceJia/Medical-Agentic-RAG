@@ -1,0 +1,19 @@
+{
+    "background": "A 7-year-old boy is brought to the clinic by his mother with increasing swelling of his right jaw for the past 2 months. She notes that he has been treated several times with different antibiotics, but that they have not helped. She reports no recent history of fever, chills, or night sweats. The boy has no significant medical history. He emigrated to the United States with his family from Nigeria 1 month ago. He is in the 85th percentile for height and weight, and he has been meeting all developmental milestones. His temperature is 37.8℃ (100.0℉). On physical examination, the patient has a prominent 8 × 8 cm mass over the right mandible. The mass has partially distorted the borders of the mandible and cheek. The overlying skin is erythematous. The mass is firm, immobile, and tender. The contralateral side of the face shows no abnormalities. An oral examination shows the disruption of the ipsilateral lower teeth and oral mucosa. The remainder of the physical exam is unremarkable. A biopsy of the mass is performed and a histopathologic analysis is seen in the image. Which of the following microorganisms is most likely associated with this patient’s condition?",
+    "option": "\nA. Bartonella henselae \nB. Cytomegalovirus (CMV) \nC. Epstein barr virus (EBV) \nD. Yersinia pestis\n",
+    "ground_truth": "C",
+    "prediction": " Actinomycosis isis ",
+    "document": [
+        "ID: NEJMcpc2107351, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100273, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1408597, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Actinomycosis isis </final_result>\n\nThe patient's presentation of a chronic, progressively enlarging mass in the jaw that is firm, immobile, and tender, along with the erythematous overlying skin and the disruption of the ipsilateral lower teeth and oral mucosa, is suggestive of a chronic infection rather than an acute process. The fact that multiple courses of antibiotics have not helped also points towards a less common cause of infection.\n\nActinomycosis is a chronic bacterial infection that is typically caused by Actinomyces species. It is characterized by the formation of abscesses, sinus tracts, and draining sinus openings that may contain sulfur granules. The infection is often polymicrobial and can be associated with dental procedures or poor dental hygiene. However, in this case, the patient's recent immigration from Nigeria and the absence of a significant medical history suggest a different etiology.\n\nActinomycosis isis is a rare, non-pathogenic bacterium that is part of the normal flora of the mouth and is not typically associated with disease in humans. However, it can cause infection in immunocompromised individuals or when the normal flora is disrupted. The histopathologic analysis of the biopsy, which is not provided in the text, would likely show granules that are characteristic of actinomycosis, and culture would reveal Actinomyces species. The patient's origin from Nigeria, where Actinomyces israelii (formerly Actinomyces isis) is more commonly associated with cervicofacial actinomycosis, makes this organism a likely cause of the infection.\n\nTherefore, based on the clinical presentation and the patient's background, Actinomyces isis (now referred to as Actinomyces israelii) is the most likely associated microorganism with this patient's condition.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

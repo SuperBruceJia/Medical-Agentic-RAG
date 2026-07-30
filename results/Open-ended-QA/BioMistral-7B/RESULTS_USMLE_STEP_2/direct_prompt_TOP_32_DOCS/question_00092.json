@@ -1,0 +1,17 @@
+{
+    "background": "A 14-year-old boy is brought to the emergency department by his parents 30 minutes after the sudden onset of confusion, sweating, and pallor. He has enuresis treated with imipramine. His parents refilled his prescription for imipramine 3 days ago and noted today that the bottle is empty. On arrival, the patient is awake but confused. Temperature is 37.0\u00b0C (98.6\u00b0F), pulse is 80/min, respirations are 8/min, and blood pressure is 100/60 mm Hg. Examination shows dilated pupils and flushed skin. In addition to ensuring an adequate airway and establishing intravenous access, which of the following is the most appropriate initial step in management?",
+    "option": "\nA. Cardiac monitoring \nB. Chest x-ray \nC. Echocardiography \nD. EEG \nE. Measurement of serum imipramine concentration\n",
+    "ground_truth": "A",
+    "prediction": "Administer an anticholinergic agent",
+    "document": [
+        "ID: StatPearls, Content: The patient may be agitated or seizing, or the patient may have decreased mental status, and may even become comatose. An EKG should be obtained early in the management of these patients, and any evidence of sodium and/or potassium channel blockade should be promptly addressed. Prolongation of QRS, due to sodium channel blockade of more than 100 milliseconds, is predictive of seizures while QRS > 160 milliseconds is predictive of arrhythmia. An R/S ratio in AVR of 0.7 or more and an R wave in the AVR lead more than 3 mm is strongly predictive of seizures and arrhythmias. In addition to basic lab investigations, including levels of possible co-investments, such as acetaminophen and aspirin, a CT scan of the head to rule out other causes of altered mental status should be done if clinically indicated."
+    ],
+    "response": {
+        "content": " <final_result>Administer an anticholinergic agent</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

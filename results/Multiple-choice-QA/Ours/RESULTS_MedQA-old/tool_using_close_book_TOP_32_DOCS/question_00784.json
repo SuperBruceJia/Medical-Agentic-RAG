@@ -1,0 +1,51 @@
+{
+    "background": "A 42-year-old woman presents to her obstetrician for a prenatal care appointment at 10 weeks gestation. The patient recently found out she was pregnant after having unprotected intercourse with her husband for the past year. She states that she is feeling well and has experienced some nausea and vomiting. She is currently taking prenatal vitamins and folate supplements. Her temperature is 99.5°F (37.5°C), blood pressure is 127/68 mmHg, pulse is 90/min, respirations are 19/min, and oxygen saturation is 98% on room air. On physical exam, you notice a gravid uterus 10 cm above the pubic symphysis. The patient's external genitalia appear within normal limits. Which of the following is the next best step in management?",
+    "option": "\nA. Amniocentesis \nB. Cell-free DNA testing \nC. Chorionic villus sampling \nD. Regular follow up appointments\n",
+    "ground_truth": "B",
+    "prediction": "D",
+    "document": [
+        "ID: PMC10583107, Content: A gravida 1 para 0 woman in her early 40s was admitted for a scheduled induction of labour to the prenatal department in a large tertiary maternity unit at 39+4 weeks gestation. Her history was notable for irritable bowel syndrome and gestational anaemia for which she was taking oral iron supplementation. Her body mass index (BMI) was 23.4 kg/m2 (weight 67 kg, height 168 cm). During her pregnancy, she had routine antenatal care including an early pregnancy ultrasound at 9 weeks gestation, a low-risk non-invasive prenatal test, a booking ultrasound at 12 weeks gestation, an anomaly scan at 20+6 weeks gestation and routine antenatal visits from 28 weeks gestation. During the early pregnancy ultrasound scan, the crown-rump-length (9+4 weeks gestation) was noted not to match the estimated gestation (11+4 weeks gestation), though it was acknowledged that her usual cycle length was 35 days.",
+        "ID: NEJMcpc1900596, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1516451, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Consent should be obtained from your patient before beginning. When performing a transvaginal ultrasound exam, an appropriate chaperone should be present. Patient comfort should be considered throughout the evaluation. Establish the date of the last menstrual period by obtaining a history from the patient. From this date, add 1 year and 7 days, then subtract 3 months. This will approximate the estimated delivery date. The date of the last known menstrual period will give the approximate start date for age of the fetus. The uterus has been described as a soft and globular pelvic organ. In pregnancy, the uterus increases in size to accommodate the developing fetus. At approximately 12 weeks gestation the uterus becomes large enough to be palpable just above the pubic symphysis. At 16 weeks gestation, the fundus of the uterus can be palpated at the midpoint between the umbilicus and the pubic symphysis.",
+        "ID: NEJMcpc1703511, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904046, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 42-year-old woman presents to her obstetrician for a prenatal care appointment at 10 weeks gestation. The patient recently found out she was pregnant after having unprotected intercourse with her husband for the past year. She states that she is feeling well and has experienced some nausea and vomiting. She is currently taking prenatal vitamins and folate supplements. Her temperature is 99.5°F (37.5°C), blood pressure is 127/68 mmHg, pulse is 90/min, respirations are 19/min, and oxygen saturation is 98% on room air. On physical exam, you notice a gravid uterus 10 cm above the pubic symphysis. The patient's external genitalia appear within normal limits. Which of the following is the next best step in management?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Amniocentesis \nB. Cell-free DNA testing \nC. Chorionic villus sampling \nD. Regular follow up appointments\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-24acdea3f8a8458f8f613e2271f07b2f",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Amniocentesis: This procedure is typically performed between 15-20 weeks of gestation to detect chromosomal abnormalities, neural tube defects, and other genetic disorders. Given that the patient is only 10 weeks pregnant, amniocentesis is not the appropriate next step at this time.\\n\\nB. Cell-free DNA testing: This non-invasive test can be performed as early as 10 weeks of gestation to screen for certain chromosomal abnormalities, such as Down syndrome. It is a good option for women who are at increased risk for these conditions or who want more information about their pregnancy. However, it is not a diagnostic test and should be followed by confirmatory testing if results are positive.\\n\\nC. Chorionic villus sampling (CVS): This invasive procedure can be performed between 10-13 weeks of gestation to diagnose chromosomal abnormalities and certain genetic disorders. It provides definitive results but carries a small risk of miscarriage. Given the patient's current gestational age and lack of high-risk factors, CVS may not be necessary at this stage.\\n\\nD. Regular follow-up appointments: This is a routine part of prenatal care and involves monitoring the health of the mother and the developing fetus. Given that the patient is currently feeling well and has no significant risk factors, regular follow-up appointments are the most appropriate next step in management.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "<final_result>D</final_result>\n\nThe best next step in management for this patient is regular follow-up appointments. The patient is currently feeling well, has no significant risk factors, and is at 10 weeks gestation. Regular follow-up appointments will allow for ongoing monitoring of both the mother's and the fetus's health. While other options like cell-free DNA testing or chorionic villus sampling (CVS) could be considered, they are not indicated at this stage without additional risk factors. Amniocentesis is typically performed later in pregnancy and is not appropriate at 10 weeks.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

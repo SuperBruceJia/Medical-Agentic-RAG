@@ -1,0 +1,24 @@
+{
+    "background": "A 28-year-old man comes to the physician because of diarrhea and crampy abdominal pain for 5 weeks. He has had up to 4 bowel movements per day. Several times he noticed mucoid strings with the stool. He has abdominal bloating. Over the past month, has had a 3.2-kg (7-lb) weight loss. He has not had fever, cough, or bloody stools. He had a painful rash on his lower extremity 3 weeks ago that resolved spontaneously. He works as a pharmacy technician. His temperature is 37.3°C (98.8°F), pulse is 85/min, and blood pressure is 115/77 mm Hg. The abdomen is soft and nontender. His hemoglobin concentration is 11.9 g/dL, MCV is 79 fL, ferritin is 106 ng/dL, and platelet count is 410,000/mm3; serum concentrations of glucose, creatinine, and electrolytes are within the reference range. This patient's condition is most likely associated with which of the following findings?",
+    "option": "\nA. Increased serum VIP \nB. Stool leukocytes \nC. Melanosis coli \nD. Normal intestinal mucosa\n",
+    "ground_truth": "B",
+    "prediction": "\\nPresence of noncaseating granulomas on intestinal biopsy\\n",
+    "document": [
+        "ID: NEJMcpc2211367, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1712223, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115849, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1902741, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1902741, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107354, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115850, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402499, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>\nPresence of noncaseating granulomas on intestinal biopsy\n</final_result>\n\nThe patient's symptoms of chronic diarrhea, abdominal pain, weight loss, and mucoid stools, along with the absence of fever and bloody stools, suggest a chronic inflammatory condition rather than an acute infectious process. The history of a painful rash on the lower extremity that resolved spontaneously could be indicative of erythema nodosum, which is often associated with inflammatory bowel diseases (IBD) such as Crohn's disease.\n\nThe laboratory findings show a mild anemia with a low mean corpuscular volume (MCV), which could be indicative of iron deficiency anemia, possibly secondary to chronic intestinal inflammation and malabsorption. The elevated platelet count is a nonspecific finding that can be associated with inflammation. The normal serum concentrations of glucose, creatinine, and electrolytes rule out some metabolic causes of diarrhea and weight loss.\n\nThe presence of noncaseating granulomas on intestinal biopsy is a hallmark finding in Crohn's disease, which is a type of IBD. Crohn's disease can affect any part of the gastrointestinal tract and often presents with the symptoms described in the patient's history. The biopsy finding of noncaseating granulomas would help confirm the diagnosis of Crohn's disease in the context of the patient's clinical presentation.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

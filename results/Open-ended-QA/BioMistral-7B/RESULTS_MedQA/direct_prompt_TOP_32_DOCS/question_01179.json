@@ -1,0 +1,17 @@
+{
+    "background": "A 17-year-old male presents to the emergency department after a motor vehicle accident. The patient was an unrestrained driver in a head-on collision. He has a past medical history of asthma, depression, and anxiety. He is not currently taking any medications. His temperature is 99.5\u00b0F (37.5\u00b0C), blood pressure is 90/60 mmHg, pulse is 115/min, respirations are 22/min, and oxygen saturation is 99% on room air. The patient's cardiopulmonary exam is within normal limits. The patient is breathing on his own and has strong distal pulses. Ultimately, the patient is discharged with follow up instructions after no significant fractures or injuries are found. The patient then presents 4 months later to his primary doctor with weakness. The patient's strength in his upper extremities is 1/5. He has reduced sensation in his upper extremities as well. The patient's lower extremities reveal 5/5 strength with intact sensation. A chest radiograph and basic labs are ordered. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Cervical spine fracture \nB. Intracranial hemorrhage \nC. Syringomyelia \nD. Conversion disorder\n",
+    "ground_truth": "C",
+    "prediction": "Cervical spinal cord injury",
+    "document": [
+        "ID: pubmed23n0387, Content: A 26 year old motorcyclist was received by the trauma team in our accident and emergency department after a head on collision with a motor vehicle. He had been correctly immobilised and his primary survey was essentially normal. He was alert and orientated with a Glasgow Coma score of 15 and had no symptoms or signs of spinal injury. His cervical spine radiography was also normal. Neurological examination however, revealed anisocoria, his left pupil being smaller than his right, and a Brown-Sequard syndrome, with a sensory level at C6. Immobilisation was maintained and he was transferred to the regional neurosurgical centre where magnetic resonance imaging revealed a contusion of the left half of the spinal cord adjacent to the 6th cervical vertebrae. Computed tomography revealed no bony injury but spinal column instability was demonstrated after flexion-extension spinal views and he underwent surgery to fuse his spine at the C5-C6 level. This report highlights the necessity to observe strict ATLS guidelines. This must include a thorough examination of the central and peripheral nervous system where spinal injury is suspected, even in the absence of radiographic abnormality and neck pain. This article also presents the unusual phenomena of Brown-Sequard syndrome and unilateral Horner's syndrome after blunt traumatic injury to the cervical spine."
+    ],
+    "response": {
+        "content": " <final_result>Cervical spinal cord injury</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

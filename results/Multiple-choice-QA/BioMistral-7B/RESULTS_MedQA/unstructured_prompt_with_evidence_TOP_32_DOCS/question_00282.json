@@ -1,0 +1,17 @@
+{
+    "background": "A 16-year-old girl is brought to the physician by her father because of concerns about her behavior during the past 2 years. She does not have friends and spends most of the time reading by herself. Her father says that she comes up with excuses to avoid family dinners and other social events. She states that she likes reading and feels more comfortable on her own. On mental status examination, her thought process is organized and logical. Her affect is flat. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Schizoid personality disorder \nB. Antisocial personality disorder \nC. Schizophreniform disorder \nD. Autism spectrum disorder\n",
+    "ground_truth": "A",
+    "prediction": "D",
+    "document": [
+        "ID: Autism Spectrum Disorders, Content: She has been seeing social workers since the age of 13 and has followed various (clinical) treatments aimed at mood and anxiety symptoms and eating problems. She was diagnosed with ASD only recently. She lives with her parents and brother and has had no further education or work after graduating from high school. She always felt excluded by other pupils at school. At the time of her admission to a specialized outpatient autism clinic when she was 25 years old, mood and anxiety symptoms were prominent. She also had a negative and empty self-image. In daily life, she experiences problems around daily activities, social contacts, and home situations. Traditionally, autism has been associated with three cognitive styles: a limited theory of mind, weak central coherence, and executive functioning disorders. Recently, however, the enactive approach for autism, coined by Klin in 2003, has shown to be helpful in understanding where difficulties originate from."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> The most likely diagnosis is Autism Spectrum Disorder.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

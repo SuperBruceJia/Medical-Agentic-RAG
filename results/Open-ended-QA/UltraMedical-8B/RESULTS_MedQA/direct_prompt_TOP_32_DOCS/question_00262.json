@@ -1,0 +1,19 @@
+{
+    "background": "A 70-year-old man is brought to the emergency department by staff of the group home where he resides because of worsening confusion for the past week. He has a history of major depressive disorder and had an ischemic stroke 4 months ago. Current medications are aspirin and sertraline. He is lethargic and disoriented. His pulse is 78/min, and blood pressure is 135/88 mm Hg. Physical examination shows moist oral mucosa, normal skin turgor, and no peripheral edema. While in the waiting room, he has a generalized, tonic-clonic seizure. Laboratory studies show a serum sodium of 119 mEq/L and an elevated serum antidiuretic hormone concentration. Which of the following sets of additional laboratory findings is most likely in this patient?\n $$$ Serum osmolality %%% Urine sodium %%% Serum aldosterone $$$",
+    "option": "\nA. ↓ ↓ ↓ \nB. ↑ ↓ normal \nC. ↓ ↑ ↑ \nD. ↓ ↑ ↓\n",
+    "ground_truth": "D",
+    "prediction": "\\nSerum osmolality: Decreased\\nUrine sodium: High\\nSerum aldosterone: Normal or low\\n",
+    "document": [
+        "ID: NEJMcpc1600838, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: The patient may be agitated or seizing, or the patient may have decreased mental status, and may even become comatose. An EKG should be obtained early in the management of these patients, and any evidence of sodium and/or potassium channel blockade should be promptly addressed. Prolongation of QRS, due to sodium channel blockade of more than 100 milliseconds, is predictive of seizures while QRS > 160 milliseconds is predictive of arrhythmia. An R/S ratio in AVR of 0.7 or more and an R wave in the AVR lead more than 3 mm is strongly predictive of seizures and arrhythmias. In addition to basic lab investigations, including levels of possible co-investments, such as acetaminophen and aspirin, a CT scan of the head to rule out other causes of altered mental status should be done if clinically indicated."
+    ],
+    "response": {
+        "content": "<final_result>\nSerum osmolality: Decreased\nUrine sodium: High\nSerum aldosterone: Normal or low\n</final_result>\n\nThe patient's presentation of confusion, lethargy, and a seizure in the context of hyponatremia (serum sodium of 119 mEq/L) and an elevated serum antidiuretic hormone (ADH) concentration is suggestive of the syndrome of inappropriate antidiuretic hormone secretion (SIADH). SIADH can be caused by various conditions, including malignancies, pulmonary disorders, central nervous system disorders, and certain medications. In this case, the patient's recent history of a stroke and his current medication regimen (aspirin and sertraline) could be contributing factors.\n\nIn SIADH, despite the low serum sodium, the body retains water due to the action of ADH on the kidneys, which leads to concentrated urine and dilutional hyponatremia. The serum osmolality is low because of the dilutional effect of the retained water. The urine sodium is high because the kidneys are excreting sodium in an attempt to get rid of the excess water. Serum aldosterone is typically normal or low in SIADH because the body is not in a state of volume depletion; therefore, there is no need to activate the renin-angiotensin-aldosterone system, which would otherwise increase aldosterone secretion to conserve sodium and water.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

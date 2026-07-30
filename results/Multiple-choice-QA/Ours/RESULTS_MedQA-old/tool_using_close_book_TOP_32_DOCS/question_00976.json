@@ -1,0 +1,51 @@
+{
+    "background": "A 25-year-old, G2P2L2 woman presents with a complaint of missed menstrual cycle for 4 weeks. Her previous menstrual cycles were regular, occurring every 28–35 days consistently. The patient does not have any other complaints currently. Her past medical history reveals two uncomplicated and normal vaginal deliveries at term. She has a 2-year-old boy and a 6-month-old girl. The patient and her partner use the withdrawal method for contraception. The urine pregnancy test result is positive. The patient returns to the clinic after 1 week expressing her desire to discontinue with the pregnancy and inquires about the possibility of an elective abortion. Which of the following procedures is the most appropriate for elective termination of pregnancy in this patient?",
+    "option": "\nA. Dilatation and evacuation (D&E) \nB. Oxytocin-induced labor \nC. Manual uterine aspiration \nD. Oral mifepristone + misoprostol\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: Approximately 80% of women achieve complete passage of intrauterine contents within 8 weeks. Medical management can be used in the absence of contraindications, including severe anemia, bleeding disorders, or infection. Misoprostol, a prostaglandin analog, is given in 1 or 2 doses to achieve induced passage of intrauterine contents. Misoprostol can be taken in the oral form, sublingual, or as a vaginal suppository. Most women will achieve complete expulsion within 3 days, and very few need subsequent uterine curettage. Surgical evacuation is another option in the treatment of early pregnancy loss and is achieved either with sharp curettage or suction curettage. Surgical evacuation is preferred in women who present with hemorrhage, hemodynamic instability, or signs of infection because these conditions require urgent treatment.",
+        "ID: PMC5589052, Content: Treatment After extensive counselling at the out-of-state facility, she received 200 mg of oral mifepristone and 2 mg of transabdominally administered intrafetal digoxin. Fetal demise was confirmed by ultrasound the following day. On attempted laminaria insertion for cervical preparation, the provider was unable to adequately visualise the cervix. Given the advanced gestational age, posterior placenta previa and difficulty visualising the cervix, the provider transferred the patient to a local tertiary-care university teaching hospital with specialists in family planning. At the university hospital, pelvic examination demonstrated a posterior and left-deviated cervix. Bedside transabdominal ultrasound confirmed fetal demise and gestational age of 22 weeks. The patient reaffirmed her choice for dilation and evacuation, and synthetic cervical dilators were placed under intravenous and local anaesthesia.",
+        "ID: NEJMcpc2211363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: However, it is important to consider heterotopic pregnancy, which is defined as the simultaneous presence of intrauterine and ectopic pregnancies; this condition is more common in women undergoing in-vitro fertilization or women who have a history of tubal disease. The incidence of ectopic pregnancy is 0.006 to 0.001% in spontaneous cases, while in assisted reproductive techniques, such as in-vitro fertilization, it is 1 to 3%. Once ectopic pregnancy is ruled out, other causes of vaginal bleeding or pelvic pain may be considered, such as spontaneous abortion, threatened abortion, gestational trophoblastic neoplasm, trauma, or, most commonly, normal pregnancy. Management of a stable patient with minimal bleeding in early pregnancy includes outpatient follow-up within 1 to 2 days and strict return precautions.",
+        "ID: wiki20220301en041, Content: In theory, the recently pregnant uterus is particularly soft under the influence of hormones and hence, easily injured. D&C (including dilation and curettage, dilation and evacuation/suction curettage and manual vacuum aspiration) is a blind, invasive procedure, making it difficult to avoid endometrial trauma. Medical alternatives to D&C for evacuation of retained placenta/products of conception exist including misoprostol and mifepristone. Studies show this less invasive and cheaper method to be an efficacious, safe and an acceptable alternative to surgical management for most women. It was suggested as early as in 1993 that the incidence of IUA might be lower following medical evacuation (e.g. Misoprostol) of the uterus, thus avoiding any intrauterine instrumentation. So far, one study supports this proposal, showing that women who were treated for missed miscarriage with misoprostol did not develop IUA, while 7.7% of those undergoing D&C did.",
+        "ID: NEJMcpc1904046, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: An incomplete miscarriage is primarily diagnosed when POC are visible within the cervical canal or vaginal vault on examination. Expectant management is highly effective in these patients. It is unclear if medical management adds any benefit, but it can be offered if the patient desires. Surgical management is indicated in patients with hemodynamic instability, signs of infection, patients who cannot tolerate a significant drop in hemoglobin, and those who have failed expectant or medical management. According to some guidelines, including those from the US, surgical management is also appropriate as a first-line treatment option if the patient desires. Patients with pregnancy loss tend to have better mental health outcomes if they can choose their treatment plans.",
+        "ID: NEJMcpc1703511, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 25-year-old, G2P2L2 woman presents with a complaint of missed menstrual cycle for 4 weeks. Her previous menstrual cycles were regular, occurring every 28–35 days consistently. The patient does not have any other complaints currently. Her past medical history reveals two uncomplicated and normal vaginal deliveries at term. She has a 2-year-old boy and a 6-month-old girl. The patient and her partner use the withdrawal method for contraception. The urine pregnancy test result is positive. The patient returns to the clinic after 1 week expressing her desire to discontinue with the pregnancy and inquires about the possibility of an elective abortion. Which of the following procedures is the most appropriate for elective termination of pregnancy in this patient?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Dilatation and evacuation (D&E) \nB. Oxytocin-induced labor \nC. Manual uterine aspiration \nD. Oral mifepristone + misoprostol\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-854b4d713ae549189d1f53ac18a6c0fd",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Dilatation and evacuation (D&E): This procedure is typically used for second-trimester abortions or in cases of fetal demise. Given that the patient is at 4 weeks of gestation, this option is not appropriate.\\nB. Oxytocin-induced labor: This method is used for second-trimester abortions or to induce labor at term. It is not suitable for early pregnancy termination.\\nC. Manual uterine aspiration: This is a first-trimester procedure that can be used up to 10 weeks of gestation. It is a safe and effective method for early pregnancy termination.\\nD. Oral mifepristone + misoprostol: This is a non-surgical method used for early pregnancy termination, typically up to 10 weeks of gestation. It is effective and has a high success rate.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the patient's gestational age of 4 weeks and her desire to discontinue the pregnancy, the most appropriate option for elective termination of pregnancy is:\n\n<final_result>D. Oral mifepristone + misoprostol</final_result>\n\nThis method is non-surgical, effective, and suitable for early pregnancy termination, typically up to 10 weeks of gestation. Manual uterine aspiration (Option C) is also a viable option for early pregnancy termination, but the non-surgical approach with mifepristone and misoprostol is often preferred for its convenience and lower risk of complications.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

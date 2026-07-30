@@ -1,0 +1,19 @@
+{
+    "background": "A patient admitted for acute pancreatitis starts with tachypnea, tachycardia, sweating and progressive cyanosis. PaO2 is 55 mm Hg (PaO2/FiO2 ratio<200). CXR shows bilateral alveolar pulmonary infiltrates. Pulmonary capillary wedge pressure is normal. Oxygen therapy does not improve the situation. What is the most probable diagnosis:",
+    "option": "\nA. Nosocomial pneumonia \nB. Cardiac failure \nC. Carcinomatous lymphangitis \nD. Pulmonary thromboembolism \nE. Respiratory distress\n",
+    "ground_truth": "E",
+    "prediction": "Acute Respiratory Distress Syndrome",
+    "document": [
+        "ID: pubmed23n0059, Content: The two basic mechanisms underlying most of the pleuropulmonary complications of severe acute pancreatitis include pulmonary atelectasis and alveolar flooding. Like in any abdominal catastrophe, pleural effusion and limited diaphragmatic excursion due to pain and intestinal atony are the main factors responsible for alveolar collapse and secondary infection. Physical therapy and needle pleural evacuation are the cornerstones of management. Owing to its pathophysiologic mechanisms adult respiratory distress syndrome is peculiar to acute pancreatitis. Alveolar capillary membrane injury is related to pancreatic necrosis, to its regional extent and to the subsequent over-amplification of the inflammatory reaction. Diversion of those potential mediators of the syndrome either surgically or by thoracic duct drainage is essential in order to improve survival in these patients.",
+        "ID: pubmed23n0005, Content: Pulmonary edema, cardiac enlargement, and respiratory insufficiency may occur in patients with acute pancreatitis. The mechanisms are complex and incompletely understood, but probable etiologic factors include fluid overload, left ventricular failure, impaired respiratory excursion and microatelectasis, and a nonspecific response of the lung to various types of pulmonary injury including hypotension, intravenous crystalloids, and the effects of circulating pancreatic enzymes. Recognition of the association of pulmonary edema and respiratory insufficiency with pancreatitis is importance because early treatment with positive pressure breathing, careful fluid management and diuretics, and corticosteroids may prevent the development of irreversible respiratory failure.",
+        "ID: NEJMcps1610072, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Acute Respiratory Distress Syndrome</final_result> The patient's symptoms of tachypnea, tachycardia, cyanosis, and bilateral alveolar pulmonary infiltrates on CXR are indicative of Acute Respiratory Distress Syndrome (ARDS). The normal pulmonary capillary wedge pressure suggests that the underlying cause is not cardiac in origin, which is consistent with ARDS. Additionally, the lack of response to oxygen therapy further supports this diagnosis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

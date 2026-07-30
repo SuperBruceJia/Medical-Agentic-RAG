@@ -1,0 +1,17 @@
+{
+    "background": "A 33-year-old woman consults for repeated epistaxis, petechiae and ecchymosis. Laboratory tests show thrombocytopenia with a platelet count of 4000 platelets/microliter. The initial presumptive diagnosis is chronic immune thrombocytopenic purpura (ITP). Which of the following statements is FALSE regarding the diagnosis of ITP?",
+    "option": "\nA. The presence of lymphadenopathy or splenomegaly in the physical examination suggests a different diagnosis of ITP \nB. Bone marrow analysis shows a decreased number of megakaryocytes without other alterations \nC. Complete blood count shows isolated thrombocytopenia with often large platelets, without anemia unless there is significant bleeding or associated autoimmune hemolysis (Evans syndrome) \nD. The diagnosis of ITP is established by exclusion of other processes causing thrombocytopenia \nE. The determination of antiplatelet antibodies is not accurate to establish the diagnosis\n",
+    "ground_truth": "B",
+    "prediction": "E",
+    "document": [
+        "ID: wiki20220301en016, Content: Despite the destruction of platelets by splenic macrophages, the spleen is normally not enlarged. In fact, an enlarged spleen should lead to a search for other possible causes for the thrombocytopenia. Bleeding time is usually prolonged in ITP patients. However, the use of bleeding time in diagnosis is discouraged by the American Society of Hematology practice guidelines and a normal bleeding time does not exclude a platelet disorder. Bone marrow examination may be performed on patients over the age of 60 and those who do not respond to treatment, or when the diagnosis is in doubt. On examination of the marrow, an increase in the production of megakaryocytes may be observed and may help in establishing a diagnosis of ITP. An analysis for anti-platelet antibodies is a matter of clinician's preference, as there is disagreement on whether the 80 percent specificity of this test is sufficient to be clinically useful."
+    ],
+    "response": {
+        "content": " <final_result>E.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

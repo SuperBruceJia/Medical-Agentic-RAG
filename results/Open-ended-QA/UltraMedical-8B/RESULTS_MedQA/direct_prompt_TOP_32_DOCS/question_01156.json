@@ -1,0 +1,19 @@
+{
+    "background": "A 7-month-old boy is brought to the physician because of a 2-month history of fatigue, weakness, and difficulty feeding. He was delivered at term to a 32-year-old woman. He is not able to sit upright on his own. He is at the 75th percentile for height and 25th percentile for weight. His temperature is 37.7°C (99.8°F), blood pressure is 110/68 mm Hg, pulse is 150/min, and respirations are 50/min. His tongue protrudes beyond the teeth. Neck veins are distended. Crackles are heard at both lung bases. Cardiac examination shows an S3 gallop. The liver is palpated 2 cm below the right costal margin. Neurologic examination shows profound weakness in proximal and distal muscles of the upper and lower extremities. He has 2+ reflexes bilaterally. A chest x-ray shows cardiomegaly. Serum glucose is 105 mg/dL. Which of the following is the enzyme most likely to be defective in this patient?",
+    "option": "\nA. Muscle glycogen phosphorylase \nB. Very-long-chain acyl-CoA dehydrogenase \nC. Lysosomal acid maltase \nD. Glycogen debranching enzyme\n",
+    "ground_truth": "C",
+    "prediction": "Alpha-glucosidase (Pompe disease)",
+    "document": [
+        "ID: NEJMcpc2309725, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115852, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211357, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Alpha-glucosidase (Pompe disease)</final_result>\n\nThe clinical presentation of the infant, including hypotonia, feeding difficulties, cardiomegaly with an S3 gallop, and the tongue protruding beyond the teeth (which could be due to generalized muscle weakness), along with the laboratory findings, suggest a glycogen storage disease (GSD). The specific symptoms of muscle weakness and cardiomegaly are characteristic of Pompe disease, which is caused by a deficiency in the lysosomal enzyme acid alpha-glucosidase (GAA). This enzyme is responsible for breaking down glycogen into glucose within lysosomes. When GAA is deficient, glycogen accumulates in lysosomes, particularly affecting muscle tissue, including the heart muscle.\n\nThe other GSDs have different clinical presentations and would not typically present with the combination of muscle weakness, cardiomegaly, and the described tongue protrusion. For example, GSD type II (McArdle disease) primarily affects skeletal muscles and would not typically present with cardiomegaly. GSD type I (von Gierke disease) primarily affects the liver and kidneys and presents with hypoglycemia and lactic acidosis.\n\nGiven the clinical findings and the characteristic features of Pompe disease, the most likely defective enzyme in this patient is alpha-glucosidase.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

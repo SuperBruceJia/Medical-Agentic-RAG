@@ -1,0 +1,19 @@
+{
+    "background": "The most likely diagnosis of a 74-year-old patient who since two months ago begins with lumbar pain radiating to lower limbs, neurogenic claudication and limitation to extension the trunk is:",
+    "option": "\nA. L4-L5 disc herniation \nB. Lumbar vertebral fracture \nC. L5-S1 vertebral instability \nD. Lumbar canal stenosis\n",
+    "ground_truth": "D",
+    "prediction": "{'content': 'The most likely diagnosis for the patient described is lumbar spinal stenosis.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: PMC6196848, Content: Introduction Neurogenic claudication (NC) is a condition that frequently affects older adults.1 The burden of symptoms is substantial. NC presents as pain, discomfort or other symptoms radiating from the spine into the buttocks and legs, which are provoked by walking or prolonged standing and relieved by sitting or lumbar flexion.2 Other signs and symptoms include weakness, altered sensation, fatigue and gait changes.2 Pain in the lower back is usual but not a necessary diagnostic feature. The symptoms of NC are thought to arise from pressure on the nerves and blood vessels in the spinal canal caused by degenerative changes narrowing the volume of the spinal canal. Narrowing may or may not be evident on radiological imaging.2 3 When narrowing is evident radiologically, the condition is termed lumbar spinal stenosis (LSS).",
+        "ID: PMC3898636, Content: Lumbar degenerative spinal stenosis is caused by arthrosis of the facet joints and development stenosis, which can result in lumbar nerve root compression.7 As in other acquired diseases, intermittent neurogenic claudication is usually seen in older people.8 Severe stenosis is common in older people\u2019s spines: 30.4% of the Japanese population had a severe stenosis (average age 67.3 (range 40-93) years).9 Why only 17.5% of these patients have typical symptoms is not yet known.",
+        "ID: PMC3260477, Content: "
+    ],
+    "response": {
+        "content": "The most likely diagnosis for the patient described is lumbar spinal stenosis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

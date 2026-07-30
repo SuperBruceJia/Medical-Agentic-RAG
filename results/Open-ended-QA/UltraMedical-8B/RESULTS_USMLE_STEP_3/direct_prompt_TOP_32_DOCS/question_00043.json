@@ -1,0 +1,19 @@
+{
+    "background": "A 24-year-old woman, gravida 1, para 1, comes to the office because she and her husband have been trying to conceive for the past year without success. She gave birth to her first child at age 18 years by cesarean delivery following fetal distress. She then developed postpartum endometritis that resolved with intravenous antibiotic therapy. She used an intrauterine device (IUD) for 1 year following her first pregnancy but had the device removed because of intermenstrual bleeding. Medical history is also remarkable for chlamydial cervicitis treated with antibiotic therapy as an outpatient at age 21 years, and recurrent bacterial vaginosis that had been treated with metronidazole therapy during her pregnancy and on two other occasions. Vital signs today are within normal limits. Breast and pelvic examinations disclose no abnormalities. Hysterosalpingography shows bilateral hydrosalpinx. Which of the following factors in this patient's history most increased her risk for development of her condition?",
+    "option": "\nA. Bacterial vaginosis \nB. Cesarean delivery \nC. Chlamydial cervicitis \nD. Postpartum endometritis \nE. Use of an IUD\n",
+    "ground_truth": "C",
+    "prediction": "Chlamydial cervicitis",
+    "document": [
+        "ID: NEJMcpc2211363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: The increased risk of postpartum infection should be discussed with patients before cesarean delivery as part of the informed consent process. Outside of pregnancy, recommended endometritis and PID prevention strategies include treatment of symptomatic BV, appropriate screening for STIs in all women younger than 25 years or those 25 years or older who are at increased risk for STIs (eg, a new sex partner, more than one sex partner, a sex partner with concurrent partners, or a sex partner who has an STI), and providing behavioral counseling for all adolescents and adults at increased risk of sexually transmitted infections. Postpartum endometritis is the most common postpartum infection and should be suspected in any postpartum patient with unexplained fever. Purulent or foul-smelling lochia supports the diagnosis."
+    ],
+    "response": {
+        "content": "<final_result>Chlamydial cervicitis</final_result>\n\nExplanation:\nThe patient's history of chlamydial cervicitis is a significant risk factor for the development of bilateral hydrosalpinx, which is a condition where the fallopian tubes are blocked with fluid. Chlamydia infection can lead to pelvic inflammatory disease (PID), which can cause scarring and blockage of the fallopian tubes. The patient's history of recurrent bacterial vaginosis and the use of an IUD could also contribute to her risk, but chlamydial infection is a well-known risk factor for PID and subsequent tubal damage. The history of postpartum endometritis could also contribute to her risk, but the chlamydial cervicitis is more directly associated with PID and tubal damage. The cesarean delivery and the use of an IUD for contraception are less likely to be direct risk factors for the development of bilateral hydrosalpinx.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

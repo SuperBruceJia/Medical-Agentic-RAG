@@ -1,0 +1,17 @@
+{
+    "background": "A 23-year-old woman presents to her psychiatrist concerned about her mood. She has felt tired and unwilling to engage in any activities lately. She states that her limbs feel heavy all the time and that completing any activity takes tremendous effort. She no longer finds any happiness in activities that she previously enjoyed. She also states that she really struggles to sleep and at times can't sleep for several days. The patient is started on appropriate first-line therapy and sent home. She returns 1 week later stating that her symptoms have not improved. She is requesting help as her performance at work and school is suffering. Which of the following is the best next step in management?",
+    "option": "\nA. Add lithium to treatment regimen \nB. Change treatment to lithium \nC. Continue current therapy \nD. Electroconvulsive therapy\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: PMC6754669, Content: Subsequently, she was prescribed the antipsychotic agent, olanzapine, to augment the SSRI escitalopram. This combination of medications did improve her symptoms for several weeks. However, a few weeks later while on escitalopram and olanzapine, the patient suddenly developed severe restlessness, inability to sit down and had to constantly pace around to feel more at ease. This would last until late at night affecting her sleep. Symptoms continued for weeks and as a result the patient became exhausted, severely distressed and exhibited suicidal thoughts and actions. For this reason, the patient was admitted as an inpatient in a psychiatric ward. After several weeks of suffering, the objective motor symptoms and inner restlessness were attributed to tardive akathisia using the Barnes Akathisia Rating Scale. It is important to note that although the patient was depressed, she displayed important signs of akathisia."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> Electroconvulsive therapy is the best next step in management.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

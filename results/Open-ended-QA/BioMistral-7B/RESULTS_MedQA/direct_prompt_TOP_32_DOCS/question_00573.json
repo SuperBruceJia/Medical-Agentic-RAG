@@ -1,0 +1,17 @@
+{
+    "background": "A previously healthy 46-year-old woman comes to the physician because of progressive shortness of breath, fatigue, and chest pain during exercise for the last 6 months. She does not smoke. Her maternal uncle had similar symptoms. Cardiac examination shows wide splitting of S2. The second component of S2 is loud and best heard at the 2nd left intercostal space. The lungs are clear to auscultation. Which of the following is the most likely cause of this patient's cardiac findings?",
+    "option": "\nA. Increased right ventricular preload \nB. Increased left ventricular preload \nC. Increased right ventricular afterload \nD. Increased left-to-right shunting\n",
+    "ground_truth": "C",
+    "prediction": "The most likely cause of this patient's cardiac findings is a patent ductus arteriosus (PDA).",
+    "document": [
+        "ID: pubmed23n0213, Content: A 22-year-old woman is seen for progressive dyspnea on exertion experienced for the past six months. She has no dyspnea at rest, orthopnea, cough, or other symptoms. There is no history of heart murmurs, rheumatic fever, or pulmonary disease. Physical examination shows a healthy-appearing young woman with no cyanosis or clubbing. The jugular venous pulse shows a prominent A wave, with normal mean venous pressure. The lungs are clear to examination. The cardiac examination is normal except for a loud second heart sound that is narrowly split in expiration and a little more widely split in inspiration. The chest roentgenogram shows slight cardiac enlargement of nonspecific contour, with a considerably enlarged main pulmonary artery segment and moderately prominent central pulmonary artery branches. The peripheral lung fields are unremarkable. The electrocardiogram is shown."
+    ],
+    "response": {
+        "content": " <final_result>The most likely cause of this patient's cardiac findings is a patent ductus arteriosus (PDA).</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

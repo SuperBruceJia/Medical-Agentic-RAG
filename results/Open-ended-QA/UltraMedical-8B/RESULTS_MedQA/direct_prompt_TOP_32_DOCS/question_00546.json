@@ -1,0 +1,19 @@
+{
+    "background": "Twelve hours after undergoing an exploratory laparotomy for a perforated duodenal ulcer, a 36-year-old man has shortness of breath. He has asthma well controlled with an albuterol inhaler. His father died of lung cancer at 62 years of age. He has smoked one pack of cigarettes daily for 14 years. He does not drink alcohol. He appears uncomfortable. His temperature is 37.4°C (99.3°F), pulse is 98/min, respirations are 19/min, and blood pressure is 122/76 mm Hg. Examination shows reduced breath sounds over the left lung base. Cardiac examination shows no abnormalities. There is a clean, dry surgical incision over the midline of the abdomen. Bowel sounds are hypoactive. The calves are soft and nontender. His hemoglobin concentration is 12.9 g/dL, leukocyte count is 10,600/mm3, and platelet count is 230,000/mm3. An x-ray of the chest in supine position is shown. Which of the following is the most likely cause of this patient's symptoms?",
+    "option": "\nA. Asthma exacerbation \nB. Pneumonitis \nC. Pulmonary embolism \nD. Atelectasis\n",
+    "ground_truth": "D",
+    "prediction": "Left-sided atelectasis or pleural effusion secondary to postoperative ileus or pneumonia.",
+    "document": [
+        "ID: NEJMcpc2300903, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1711048, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMicm1814551, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Left-sided atelectasis or pleural effusion secondary to postoperative ileus or pneumonia.</final_result>\n\nThe patient's history of recent exploratory laparotomy for a perforated duodenal ulcer, along with the physical examination findings of reduced breath sounds over the left lung base and hypoactive bowel sounds, suggest the possibility of a postoperative ileus. A postoperative ileus is a temporary cessation of bowel motility that can occur after abdominal surgery, leading to gas and fluid accumulation in the intestines. This can cause abdominal distension and can also affect the diaphragm, leading to atelectasis (collapse of part of the lung) or pleural effusion (fluid accumulation in the pleural space) on the affected side.\n\nThe patient's history of asthma and smoking, as well as the recent surgery, increase the risk for respiratory complications. The chest x-ray would be essential to confirm the diagnosis, but given the clinical context and the physical exam findings, left-sided atelectasis or pleural effusion is the most likely cause of the patient's shortness of breath. The patient's leukocyte count is slightly elevated, which could also be consistent with a postoperative infection, such as pneumonia, which could further complicate the clinical picture. However, the absence of fever and the presence of hypoactive bowel sounds make a primary infectious process less likely than a postoperative complication such as ileus with secondary atelectasis or pleural effusion.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

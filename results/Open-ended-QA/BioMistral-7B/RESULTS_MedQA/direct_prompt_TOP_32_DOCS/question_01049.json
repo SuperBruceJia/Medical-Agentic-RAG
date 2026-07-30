@@ -1,0 +1,17 @@
+{
+    "background": "An investigator is studying bacterial adaptations to the environment in an infectious isolate and a noninfectious isolate of Hemophilus influenzae type B. Animals exposed to the noninfectious isolate do not develop symptoms of infection. The investigator cultivates the noninfectious isolate in a culture with lysed bacteria from the infectious isolate. Some of the animals exposed to these bacteria develop symptoms of infection. Which of the following processes is most likely responsible for the described findings?",
+    "option": "\nA. Conjugation \nB. Reassortment \nC. Transformation \nD. Recombination\n",
+    "ground_truth": "C",
+    "prediction": "The process most likely responsible for the described findings is horizontal gene transfer (HGT).",
+    "document": [
+        "ID: wiki20220301en200, Content: Of the 59 species listed in the table with their clinical characteristics, 11 species (or 19%) are known to be capable of natural genetic transformation. Natural transformation is a bacterial adaptation for transferring DNA from one cell to another. This process includes the uptake of exogenous DNA from a donor cell by a recipient cell and its incorporation into the recipient cell's genome by recombination. Transformation appears to be an adaptation for repairing damage in the recipient cell's DNA. Among pathogenic bacteria, transformation capability likely serves as an adaptation that facilitates survival and infectivity. The pathogenic bacteria able to carry out natural genetic transformation (of those listed in the table) are Campylobacter jejuni, Enterococcus faecalis, Haemophilus influenzae, Helicobacter pylori, Klebsiella pneumoniae, Legionella pneumophila, Neisseria gonorrhoeae, Neisseria meningitidis, Staphylococcus aureus, Streptococcus pneumoniae and Vibrio cholerae."
+    ],
+    "response": {
+        "content": " <final_result>The process most likely responsible for the described findings is horizontal gene transfer (HGT).</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,51 @@
+{
+    "background": "A 29-year-old female presents to her primary care provider with an aching pain in her left leg that has progressively gotten worse over several days. She recently had an unfortunate sporting incident resulting in large bruises along both legs and lower thighs. An X-ray after the event was negative for fracture. Past medical history is positive for systemic lupus erythematosus. She also has a history of one spontaneous abortion at 12 weeks gestation. Today, her heart rate is 90/min, respiratory rate is 17/min, blood pressure is 119/80 mm Hg, and temperature is 37.0°C (98.6°F). On physical examination, her left leg appears pink and slightly swollen. Homan’s sign is positive. A Doppler ultrasound reveals a thrombus in the left popliteal vein. Her lab results are as follows:\nPlatelets 250,000/mm3\nProthrombin Time 14 sec\nPartial Thromboplastin Time 90 sec\nMixing study (PTT) 89 sec\nWhat is the most likely cause of the patient’s condition?",
+    "option": "\nA. Antibodies directed against platelet glycoprotein IIb/IIIa \nB. Antibodies directed against phospholipids \nC. Antibodies directed against endothelial cells \nD. Vitamin K deficiency\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcpc1616023, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: wiki20220301en114, Content: In another case reported in 2013, a 48-year-old female patient reported 4 days of mild dyspnea, dry cough, bilateral popliteal fossae pain, and diffuse upper abdominal pain. She had no history of liver disease or alcohol or illicit substance abuse. Initial physical examination was remarkable only for mildly pale conjunctivae and mild abdominal tenderness and pain in the left popliteal fossa. A complete blood count and complete metabolic panel were normal. Prothrombin time (PT) was above 100 s, partial thromboplastin time (PTT) was above 200 s and international normalized ratio (INR) was reported as above 12.0. Urinalysis revealed hematuria (blood in the urine). Venous Doppler ultrasound of lower extremities demonstrated left popliteal vein thrombosis. Computed tomography scan of the abdomen demonstrated transmural hematoma, and a fecal occult blood test was positive.",
+        "ID: NEJMcpc1710565, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107347, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100281, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC5073913, Content: A 24-year-old man with a medical history of SLE, stage IV lupus nephritis, antiphospholipid syndrome (aPL) and recurrent deep vein thromboses (DVTs) requiring life-long anticoagulation presented to the emergency department after the acute onset of a cool, painful, numb right leg and foot. The patient's home medications included low-dose prednisone, hydroxychloroquine and mycophenolate for SLE as well as rivaroxaban after multiple DVTs. On physical examination, the patient had both a grade II/VI systolic and diastolic murmur and did not have palpable or Doppler ultrasound-detectable pulses in the right foot. Arterial ultrasonography revealed an acute occlusion in the distal common femoral artery, and the patient was taken to the operating room for an emergent embolectomy for acute limb ischaemia. On admission, the prothrombin and partial thromboplastin times were prolonged, and the International Normalised Ratio was 1.8. Rivaroxaban was stopped and the patient was placed on heparin.",
+        "ID: StatPearls, Content: His other medical co-morbidities include hypertension, gastroesophageal reflux disease (GERD), and hyperlipidemia. He denied shortness of breath, prior leg swelling, pain at rest, or foot discoloration. The physical exam was remarkable for regular cardiac rhythm and palpable bilateral femoral, popliteal, and pedal pulses. Notably, the left popliteal pulse was very prominent, with a visible pulsatile mass in the left popliteal fossa. Lower extremity edema 1+ was noted from the patient’s left ankle to his knee. The patient was neurologically intact at the time of presentation. Initial left lower extremity venous duplex ultrasound (US) revealed normal flow and compressibility of the left lower extremity veins and was negative for deep or superficial venous thrombosis.",
+        "ID: NCT04616846, Content: * ECG (the day of peripheral venous ultrasound) * Computed-tomography scan with iodin contrast injection: if suspicion of pulmonary embolism * Transthoracic ultrasound (the day of peripheral venous ultrasound): if pulmonary emboly signs and no availability or possibility to do computed-tomography scan: clinical emboly sign are dyspnea, hemoptysis, chest pain, tachycardia, palpitations, ECG signs. * Ancillary study = thrombophilia analysis if occurrence of VTE, five 10ml citrate tubes and two 10 ml EDTA tubes : anti-thrombin 3, protein S deficit, protein C deficit, homocystein, circulating anticoagulant, Antibody against beta 2 gp1, Antibody against cardiolopin, Activated protein C resistance, mutation of Factor V and II of Leiden."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 29-year-old female presents to her primary care provider with an aching pain in her left leg that has progressively gotten worse over several days. She recently had an unfortunate sporting incident resulting in large bruises along both legs and lower thighs. An X-ray after the event was negative for fracture. Past medical history is positive for systemic lupus erythematosus. She also has a history of one spontaneous abortion at 12 weeks gestation. Today, her heart rate is 90/min, respiratory rate is 17/min, blood pressure is 119/80 mm Hg, and temperature is 37.0°C (98.6°F). On physical examination, her left leg appears pink and slightly swollen. Homan’s sign is positive. A Doppler ultrasound reveals a thrombus in the left popliteal vein. Her lab results are as follows:\nPlatelets 250,000/mm3\nProthrombin Time 14 sec\nPartial Thromboplastin Time 90 sec\nMixing study (PTT) 89 sec\nWhat is the most likely cause of the patient’s condition?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Antibodies directed against platelet glycoprotein IIb/IIIa \nB. Antibodies directed against phospholipids \nC. Antibodies directed against endothelial cells \nD. Vitamin K deficiency\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-d01e63e71e904ec5b38e800cc9b03bee",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Antibodies directed against platelet glycoprotein IIb/IIIa: This option is less likely as the platelet count is normal and there are no signs of thrombocytopenia. B. Antibodies directed against phospholipids: This is a strong possibility given the patient's history of systemic lupus erythematosus, a known risk factor for antiphospholipid syndrome, and the presence of a thrombus in the left popliteal vein. The prolonged PTT and mixing study suggest the presence of an inhibitor, likely an antiphospholipid antibody. C. Antibodies directed against endothelial cells: While possible, there is no specific evidence in the case to suggest this as the primary cause. D. Vitamin K deficiency: This is less likely as the prothrombin time (PT) is within the normal range, and vitamin K deficiency typically presents with prolonged PT and PTT.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the analysis, the most likely cause of the patient’s condition is:\n\n<final_result>B. Antibodies directed against phospholipids</final_result>\n\nThis is supported by the patient's history of systemic lupus erythematosus, a known risk factor for antiphospholipid syndrome, and the presence of a thrombus in the left popliteal vein. The prolonged PTT and mixing study suggest the presence of an inhibitor, likely an antiphospholipid antibody.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

@@ -1,0 +1,51 @@
+{
+    "background": "A 76-year-old woman visits a physician for a general medical examination. She is asymptomatic. Six months prior, she had a cerebral stroke with left hemiparesis, from which she has almost completely recovered with physiotherapy. She has a history of hypertension and atrial fibrillation (AF). She has no significant ischemic, valvular, or structural heart disease. She takes metoprolol, amlodipine, warfarin, and atorvastatin. Blood pressure is 125/70 mm Hg, pulse is 75/min with an irregular rhythm. Respirations are 13/min. She has a minor limp and weakness in her left arm and leg. Heart exam shows no abnormalities other than irregular beats. To assess adherence and therapeutic efficacy in this patient, which of the following studies should be ordered?",
+    "option": "\nA. Echocardiogram \nB. International normalized ratio \nC. Partial thromboplastin time \nD. Serum drug levels\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcpc2312731, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC7643464, Content: This patient was admitted to the Acute Geriatric Unit (AGU) in Calgary, Alberta, Canada, for the assessment and management of subacute bilateral leg pain and weakness, which cumulated in complete loss of independent ambulation. Her past medical history was significant for atrial fibrillation, right frontal cerebrovascular cortical infarction, subcortical lacunar infarctions and well-controlled diabetes mellitus type 2 (haemoglobin A1c was 7.5% within 1 month of presentation). Her atrial fibrillation was initially rate-controlled with a combination of verapamil, metoprolol and digoxin. Prior to AGU admission, these medications were discontinued due to an episode of atrial fibrillation with rapid ventricular response as well as adverse drug reactions and perceived risk with continued use. Subsequently amiodarone was started for rhythm-control with a 200 mg by mouth three times a day dose for 14 days, and then followed by 200 mg by mouth daily.",
+        "ID: PMC7517578, Content: Stroke evaluation Patients were evaluated with a carefully taken patients’ history, physical examination, routine laboratory tests and standard evaluation using 12-lead ECG, 24-hour Holter, carotid Doppler ultrasonography and/or CT angiography, CT, and, when applicable, MRI, echocardiography or transesophageal echocardiography, as well as extended coagulation tests. Outcome measurements AF or atrial flutter with a duration of at least 30 s. The date and time of each episode were recorded. Study endpoint The endpoint was 28-day cumulative incidence of AF or atrial flutter. Chest and thumb ECG Patients were asked to use the chest and thumb ECG monitor device two times per day, once between the hours of 06:00 and 10:00 and again between 18:00 and 22:00. The monitoring was planned to start within a few days after the diagnosis of stroke had been confirmed and standard evaluation was complete.",
+        "ID: NEJMcpc2100281, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900589, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC7550974, Content: Patients were assessed by a neurologist or stroke physician, and all presentations and investigations were reviewed by the senior study neurologist (P.M.R.). Demographic data, history of atrial fibrillation, atherosclerotic risk factors (ie, male sex, as well as history of hypertension, diabetes, smoking, hypercholesterolemia, and coronary or peripheral vascular disease) were recorded during face-to-face interviews and cross-referenced with primary care medical records.11 Patients routinely had 12-lead electrocardiography (ECG) and routine blood tests (ie, complete blood cell count, clotting profile, C-reactive protein, erythrocyte sedimentation rate, liver function, kidney function, thyroid function, electrolytes, and lipid profile) after the event.",
+        "ID: NEJMcpc1800340, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: This should not be aggressively treated. A baseline electrocardiogram is recommended. The following labs would be indicated when a diagnosis of stroke is entertained: Coagulation profile: prothrombin time (PT), international normalized ratio (INR), and activated partial thromboplastin time (aPTT) A transthoracic echocardiogram, telemetry monitoring, and neck vessel imaging are necessary to elucidate the etiology of stroke. Acute ischemic stroke patients who meet the criteria for rtPA and do not have any contraindications should receive IV rtPA. Patients who have large vessel occlusions should be evaluated for possible endovascular intervention. All patients suspected of having an acute ischemic stroke should be admitted for a full neurological workup. Neurology consultation should be obtained."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 76-year-old woman visits a physician for a general medical examination. She is asymptomatic. Six months prior, she had a cerebral stroke with left hemiparesis, from which she has almost completely recovered with physiotherapy. She has a history of hypertension and atrial fibrillation (AF). She has no significant ischemic, valvular, or structural heart disease. She takes metoprolol, amlodipine, warfarin, and atorvastatin. Blood pressure is 125/70 mm Hg, pulse is 75/min with an irregular rhythm. Respirations are 13/min. She has a minor limp and weakness in her left arm and leg. Heart exam shows no abnormalities other than irregular beats. To assess adherence and therapeutic efficacy in this patient, which of the following studies should be ordered?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Echocardiogram \nB. International normalized ratio \nC. Partial thromboplastin time \nD. Serum drug levels\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-451aa9a0605f443e9d79b090b841b406",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Echocardiogram: This study is useful for assessing structural heart disease, valvular disease, and cardiac function. However, the patient has no significant ischemic, valvular, or structural heart disease, and her history of atrial fibrillation is already known. Therefore, an echocardiogram is not necessary for assessing adherence or therapeutic efficacy in this case.\\nB. International normalized ratio (INR): This test measures the effectiveness of anticoagulation therapy, particularly for patients on warfarin. Given that the patient is on warfarin for atrial fibrillation and has a history of stroke, monitoring the INR is crucial to ensure therapeutic levels and prevent recurrent strokes or bleeding complications.\\nC. Partial thromboplastin time (PTT): This test is typically used to monitor heparin therapy or to evaluate coagulation disorders, but it is not relevant for patients on warfarin. Therefore, PTT is not the appropriate test for this patient.\\nD. Serum drug levels: This test measures the levels of specific drugs in the blood, which can be useful for monitoring adherence and therapeutic efficacy. However, for the medications the patient is taking (metoprolol, amlodipine, warfarin, and atorvastatin), routine serum drug levels are not typically required, especially since the patient is asymptomatic and her blood pressure is well-controlled.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the patient's history of atrial fibrillation and the need to monitor the effectiveness of warfarin therapy, the best option is:\n\n<final_result>B. International normalized ratio (INR)</final_result>\n\nThe INR is the most appropriate test to assess adherence and therapeutic efficacy in this patient, as it directly measures the anticoagulation effect of warfarin, which is crucial for preventing recurrent strokes and managing bleeding risks.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

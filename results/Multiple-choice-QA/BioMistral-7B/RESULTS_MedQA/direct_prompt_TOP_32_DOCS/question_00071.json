@@ -1,0 +1,17 @@
+{
+    "background": "A 27-year-old man presents to the emergency department after a motor vehicle collision. The patient was the front seat unrestrained driver in a head on collision. The patient\u2019s echocardiogram (ECG) is notable only for sinus tachycardia. His temperature is 99.5\u00b0F (37.5\u00b0C), blood pressure is 107/58 mmHg, pulse is 120/min, respirations are 17/min, and oxygen saturation is 98% on room air. The patient is given 2 liters of Ringer lactate solution and morphine. Initial workup demonstrates that the patient\u2019s pulmonary capillary wedge pressure and troponins are elevated. The patient is currently complaining of chest pain. Physical exam is notable for an uncomfortable young man with bruising over his chest wall. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Cardiac contusion \nB. Hemorrhage \nC. Pulmonary contusion \nD. Takotsubo cardiomyopathy\n",
+    "ground_truth": "A",
+    "prediction": "D",
+    "document": [
+        "ID: PMC10826487, Content: Figure 1 Initial ECG of the patient at presentation to the emergency department. On a focused ultrasound, there was no sign of pneumothorax with bilateral lung sliding, no cardiac tamponade and no abdominal free fluid. A CT of the brain, cervical spine, chest and abdomen did not reveal any traumatic injuries. The blood results showed an elevated troponin-T 0.105mcg/L (normal range <0.014 \u03bcg/L) and CK 335 U/L, (normal range < 171 U/L). Because of the supraventricular tachycardia, elevated troponin and low blood pressure, a myocardial contusion was suspected and the cardiologist was consulted. A transthoracic echocardiogram (TTE) showed a non-dilated left ventricle with good systolic function, a D-shaped septum, an enlarged right ventricle (RV) with reduced function, severe tricuspid regurgitation and a dilated right atrium. The TTE was strongly suggestive of a myocardial contusion of the RV with secondary RV dilatation and tricuspid regurgitation."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

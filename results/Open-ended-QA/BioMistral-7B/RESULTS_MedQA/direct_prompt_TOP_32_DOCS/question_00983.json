@@ -1,0 +1,17 @@
+{
+    "background": "A 56-year-old man recently diagnosed with cirrhosis secondary to alcohol use presents to the clinic for a follow up evaluation. He states that he has abstained from alcohol and attends a support group regularly. He has not taken any new medications or encountered any sick contacts. The patient's blood pressure is 110/70 mmHg, pulse is 65/min, and respirations are 15/min. His physical exam is grossly unremarkable. He has brought an gastroduodenoscopy report for review, which reveals that the patient has small esophageal varices with red spots. What is the next best step to prevent bleeding?",
+    "option": "\nA. Endoscopic sclerotherapy \nB. Metoprolol \nC. Nadolol \nD. Repeat endoscopy\n",
+    "ground_truth": "C",
+    "prediction": "The best step to prevent bleeding is to perform a band ligation of the varices. ",
+    "document": [
+        "ID: StatPearls, Content: To prevent complications, patients with chronic liver disease will need surveillance. These patients should undergo routine monitoring of their CBC, CMP, and prothrombin time at least 3 to 4 times per year. Routine diagnostic endoscopy should be performed for asymptomatic esophageal varices, and a follow-up endoscopy should be done in 2 years if varices are not present. Treatment with a nonselective beta-blocker to reduce heart rate by 25% in patients with esophageal varices, offers primary prophylaxis with variceal bleeding. Patients with large esophageal varices should have prophylactic endoscopic variceal banding to avoid the risk of rupture and bleeding."
+    ],
+    "response": {
+        "content": " <final_result>The best step to prevent bleeding is to perform a band ligation of the varices. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

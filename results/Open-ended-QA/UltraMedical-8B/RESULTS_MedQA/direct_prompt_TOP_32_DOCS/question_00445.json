@@ -1,0 +1,19 @@
+{
+    "background": "Three days after undergoing a laparoscopic Whipple's procedure, a 43-year-old woman has swelling of her right leg. She does not have pain. She has nausea but has not vomited. She was diagnosed with pancreatic cancer 1 month ago. She has been using an incentive spirometer every 6 hours since recovering from her surgery. Prior to admission, her only medications were a multivitamin and an herbal weight-loss preparation. She appears uncomfortable. Her temperature is 38°C (100.4°F), pulse is 90/min, and blood pressure is 118/78 mm Hg. Examination shows mild swelling of the right thigh to the ankle; there is no erythema or pitting edema. Homan's sign is negative. The abdomen is soft and shows diffuse tenderness to palpation. There are five abdominal laparoscopic incisions with no erythema or discharge. The lungs are clear to auscultation. The remainder of the examination shows no abnormalities. Which of the following is the most appropriate next step in management?",
+    "option": "\nA. CT pulmonary angiography \nB. Compression ultrasonography \nC. D-dimer level \nD. 2 sets of blood cultures\n\"\n",
+    "ground_truth": "B",
+    "prediction": " Start low-molecular-weight heparin (LMWH) therapy ",
+    "document": [
+        "ID: NEJMcpc2027087, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100278, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616023, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Start low-molecular-weight heparin (LMWH) therapy </final_result>\n\nThe patient presents with unilateral leg swelling and fever following abdominal surgery, which raises suspicion for deep vein thrombosis (DVT). The absence of pain, erythema, and pitting edema makes the diagnosis less clear, but the fever and recent surgery are risk factors for DVT. Given that Homan's sign is negative (which is not a reliable test for DVT), further investigation is warranted.\n\nIn this case, the most appropriate next step in management is to start prophylactic anticoagulation with low-molecular-weight heparin (LMWH) due to the high risk of thromboembolic events post-surgery, especially after a major abdominal procedure like a Whipple's procedure. The patient's history of pancreatic cancer and use of an herbal weight-loss preparation may have affected her coagulation status, further increasing her risk for thrombosis.\n\nIt is important to note that the patient's nausea and the fever could be signs of postoperative complications, and her abdominal tenderness could indicate an infection or other intra-abdominal issue. However, the immediate concern given the clinical scenario is to address the potential DVT and prevent pulmonary embolism. The patient should be monitored closely, and further diagnostic testing (e.g., ultrasound of the leg) may be necessary to confirm the diagnosis of DVT and guide subsequent management.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

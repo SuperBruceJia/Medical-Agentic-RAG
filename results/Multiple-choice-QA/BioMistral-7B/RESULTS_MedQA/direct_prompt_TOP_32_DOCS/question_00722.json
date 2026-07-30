@@ -1,0 +1,17 @@
+{
+    "background": "A 20-day-old child is brought to the emergency department by her parents. They are concerned about lethargy and easy bruising. Her mother reports that she has been eating less for the past few days. Today she was difficult to arouse. She normally nurses four-five times a day, but ate less yesterday and this morning. The girl was born at 39 weeks gestation via spontaneous vaginal delivery at home with minimal prenatal or postnatal care. This is her first visit to a physician of any type. The family is carefully questioned and child abuse is ruled out. The daughter\u2019s pulse is 97/min, respirations are 35/min, temperature is 35.8\u00b0C (96.4\u00b0F), and blood pressure is 71/46 mm Hg. Physical examination shows diffuse petechiae and bruising. Which of the following is the most likely cause?",
+    "option": "\nA. Group B streptococcus (GBS) infection \nB. Hepatitis B infection \nC. Thyroid stimulating hormone deficiency \nD. Vitamin K deficiency\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: PMC10928738, Content: The Bbaby was noted to be jaundiced on first day of life and had prolonged bleeding following venipuncture. Mother did not report history of fever or convulsions. On examination, the baby had a slightly bulging and tense anterior fontanelle, petechiae on the face and upper trunk and palmar pallor. He had reduced primitive reflexes with inability to suck, and slightly increased truncal and appendicular tone. There were no skin blisters, vesicles or scars and no hepatosplenomegaly. He had normal occipital frontal circumference of 35.2 cm and length of 49 cm. Investigations Full blood picture on first day of life revealed normal WBC white cell count of 7.8\u00d7109/L, severe anaemia with Hhaemoglobin of 9.6 g/dL and severe thrombocytopaenia with platelet count of 30.5\u00d7109 /L. The baby\u2019s blood group is O and Rrhesus Ppositive. Blood culture done twice at birth and on day 7 of life, both were negative."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> The most likely cause of the child\u2019s lethargy, bruising, and petechiae is vitamin K deficiency.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

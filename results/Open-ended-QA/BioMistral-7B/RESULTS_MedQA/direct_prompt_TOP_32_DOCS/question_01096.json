@@ -1,0 +1,17 @@
+{
+    "background": "A 7-year-old woman presents shortly after her birthday with red scaly plaques over both ears. Her mother reports that the patient recently received a pair of fashionable silver earrings from her older sister as a birthday present. Physical examination is only significant for erythema and tenderness over the lobules of the ears bilaterally. Her vital signs show a blood pressure of 121/73 mm Hg, heart rate of 72/min, and a respiratory rate of 21/min. Her medical history is non-significant. Of the following options, which is the mechanism of this reaction?",
+    "option": "\nA. Type I\u2013anaphylactic hypersensitivity reaction \nB. Type III\u2013immune complex-mediated hypersensitivity reaction \nC. Type IV\u2013cell-mediated (delayed) hypersensitivity reaction \nD. Type III and IV\u2013mixed immune complex and cell-mediated hypersensitivity reactions\n",
+    "ground_truth": "C",
+    "prediction": "Allergic reaction",
+    "document": [
+        "ID: pubmed23n0105, Content: A case presentation describes a young woman with a history of two reactions to ampicillin therapy and a reproducible skin test reaction of intermediate timing that disappeared within 48 hours. The skin test response was to ampicillin only and not to other penicillin-related skin test reagents. Tests for serum IgE and IgG antibody to ampicillin were negative. The histology was that of a mononuclear and neutrophilic cellular infiltrate with neutrophil margination in the vessels. There was no immunoglobulin, complement, or fibrin deposition. The skin test reaction began and ended earlier than would be expected for a classic delayed hypersensitivity reaction. It is considered to be an isolated late cutaneous response but cannot yet be designated a late cutaneous allergic response. Reactants characteristic of an Arthus reaction were not present, and no alternative immunologic basis was confirmed."
+    ],
+    "response": {
+        "content": " <final_result>Allergic reaction</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 45-year-old female presents to the emergency department with gross hematuria and acute, colicky flank pain. She denies any previous episodes of hematuria. She reports taking high doses of acetaminophen and aspirin over several weeks due to persistent upper back pain. The patient\u2019s blood pressure and temperature are normal, but she is found to have proteinuria. Physical examination is negative for palpable flank masses. Which of the following is the most likely diagnosis:",
+    "option": "\nA. Diffuse cortical necrosis \nB. Chronic pyelonephritis \nC. Papillary necrosis \nD. Acute Nephrolithiasis\n",
+    "ground_truth": "C",
+    "prediction": "The most likely diagnosis is acute glomerulonephritis (AGN).",
+    "document": [
+        "ID: pubmed23n1095, Content: Acute flank pain associated with hematuria and unilateral hydronephrosis is a classic presentation for an obstructing ureteral stone. However, in the setting of hemorrhagic cystitis, blood can acutely obstruct the distal ureter and infrequently result in hydronephrosis. We present a case of an adult female patient with hemorrhagic cystitis who presented with acute right flank pain associated with unilateral hydronephrosis and perinephric fluid on point-of-care ultrasound (PoCUS) in the absence of renal or ureteral abnormality on CT scan hours earlier. Her symptoms resolved, urine cultures showed no growth, and her outpatient follow-up was unremarkable. We suspect given the acute onset of right obstructive uropathy, an unremarkable CT just hours earlier, and the brief nature of her symptoms, that blood obstructed her distal UVJ leading to acute and transient obstructive uropathy."
+    ],
+    "response": {
+        "content": " <final_result>The most likely diagnosis is acute glomerulonephritis (AGN).</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

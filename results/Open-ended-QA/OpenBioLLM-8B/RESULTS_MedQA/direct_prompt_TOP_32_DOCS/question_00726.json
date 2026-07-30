@@ -1,0 +1,19 @@
+{
+    "background": "A 56-year-old woman is brought to the emergency department because of a 2-day history of fever, chills, nausea, and flank pain. She has multiple sclerosis and a chronic indwelling bladder catheter for neurogenic bladder dysfunction. One week ago, she was discharged from the hospital after treatment for a multiple sclerosis flare. Her temperature is 39.3°C (102.8°C). Physical examination shows marked tenderness in the right costovertebral area. Urine cultures grow a non-lactose fermenting, oxidase-positive, gram-negative rod. The causal organism of this patient's current condition most likely produces which of the following substances?",
+    "option": "\nA. Lipoteichoic acid \nB. K capsule \nC. Toxin B \nD. Pyoverdine\n",
+    "ground_truth": "D",
+    "prediction": "{'content': \"The causal organism of this patient's current condition most likely produces pyoverdine.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc2100273, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: There is a spectrum of presentations for this condition depending on the severity and duration of infection. On examination of the abdomen, there may be a palpable, tender suprapubic mass and inguinal lymphadenopathy. On inspection of the genitalia, malodorous discharge or frank pus may come from the urethra. The clinician may find tachycardia, hypotension, and pyrexia when taking basic vital signs. Blood tests often show leukocytosis and a raised C-reactive protein (CRP). Blood cultures should be taken; however, these often do not isolate an organism. All patients with a differential of pyocytis should be catheterized. This has dual diagnostic and therapeutic benefits. A sample of the bladder contents should be taken for microbiology, cultures, and sensitivities. Most common organisms isolated are .,and . have also been isolated.",
+        "ID: pubmed23n0398, Content: A formerly healthy 32-year-old woman was hospitalized for a closer examination of undiagnosed fever with mild headache. Despite lack of distinct findings on physical and laboratory examinations at admission, she suddenly developed anuresis due to acontractile neurogenic bladder. On the basis of her symptoms and the faint nuchal rigidity revealed later, as well as the results of cerebrospinal fluid analyses, a diagnosis of aseptic meningitis was eventually reached. While aseptic meningitis subsided within 3 weeks, about 10 weeks, including a 26-day period of anuria, was necessary for complete restoration of normal voiding function, necessitating intermittent self-catheterization. Acute urinary retention should be considered an uncommon but critical manifestation of aseptic meningitis."
+    ],
+    "response": {
+        "content": "The causal organism of this patient's current condition most likely produces pyoverdine.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

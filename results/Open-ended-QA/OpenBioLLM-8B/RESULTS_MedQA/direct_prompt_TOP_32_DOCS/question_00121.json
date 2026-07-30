@@ -1,0 +1,19 @@
+{
+    "background": "A 40-year-old man presents to the physician with progressive weight loss for the last 3 months. He also says he frequently sweats profusely at night and has a recurring low-grade fever, for which he takes acetaminophen. The patient denies any symptoms like cough, breathlessness, or gastrointestinal symptoms. His temperature is 37.1ºC  (98.8ºF), pulse is 76/min, blood pressure is 116/78 mm Hg, and respiratory rate is 13/min. On physical examination, he has generalized pallor. Bilateral cervical lymphadenopathy is present. Examination of his abdomen reveals non-tender hepatosplenomegaly in the right upper quadrant. Laboratory evaluation confirms the diagnosis of Hodgkin’s lymphoma. Which of the following viral infections is most likely to have played a role in the pathogenesis of this patient’s malignancy?",
+    "option": "\nA. Epstein-Barr virus \nB. Human T-cell leukemia virus type 1 \nC. Human herpesvirus-8 \nD. Human papillomavirus type 16\n",
+    "ground_truth": "A",
+    "prediction": "Epstein-Barr virus",
+    "document": [
+        "ID: PMC9844545, Content: Four months later (14 months after the onset of fever), the patient had abdominal pain, early satiety, nausea, and abdominal distention. He continued to have daily fevers, night sweats, fatigue, and cough. He spent most of the day in bed. His family detected intermittent forgetfulness, and he was readmitted to the hospital. On admission, his temperature was 39.3°C, and he had a pulse of 100 beats per minute, a blood pressure of 115/69 mm Hg, a respiratory rate of 18 breaths per minute, and oxygen saturation of 92% while he was breathing ambient air. Examination revealed a tired-appearing man with a distended abdomen. There was mild tenderness over the left upper quadrant without rebound or guarding. The spleen was not palpable. He had difficulty remembering details of his medical history, and multiple prompts were needed in order for him to complete simple tasks. A detailed neurologic examination was not performed. He had no rash.",
+        "ID: NEJMcpc2004979, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC9624448, Content: Clinical Question: A 46-year-old male presented with two weeks of abdominal pain and fever. Physical exam was remarkable for anasarca, with bilateral pleural effusions, ascites, and dependent edema. Lab investigations revealed thrombocytopenia, cholestatic liver enzyme elevation, renal dysfunction and markedly elevated inflammatory markers (C-reactive protein 498 mg/L, ferritin 1211 μg/L, soluble interleukin-2 receptor alpha 1556 U/mL, interleukin-6 52.9 pg/mL, D-dimer 38,533 μg/L. Computed tomography showed lymphadenopathy up to 1.3 cm in the cervical chains and hepatosplenomegaly. Liver biopsy showed prominent hemophagocytosis and very reactive arterial endothelial cells. Which statement is correct?"
+    ],
+    "response": {
+        "content": "<final_result>Epstein-Barr virus</final_result> The Epstein-Barr virus is known to be associated with various malignancies, including Hodgkin’s lymphoma. This virus can cause persistent infection of lymphocytes, leading to the development of malignant cells. The patient's symptoms of night sweats, low-grade fever, and generalized pallor, along with the physical findings of cervical lymphadenopathy and hepatosplenomegaly, are consistent with Hodgkin’s lymphoma. Epstein-Barr virus infection is a well-established risk factor for this type of lymphoma. Other viral infections such as HIV, HTLV-1, and Molluscum contagiosum are not typically associated with Hodgkin’s lymphoma.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

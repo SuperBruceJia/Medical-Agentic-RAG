@@ -1,0 +1,17 @@
+{
+    "background": "A 30-year-old woman comes to the office because of a 4-day history of an increasingly severe, painful rash over her body and in her mouth. The rash began over her trunk area but spread within a day to her face and extremities. Two days before development of the rash, she had flu-like symptoms with muscle aches and fatigue as well as a nonproductive cough, sore throat, and runny nose. Ten days ago, she began treatment with trimethoprim- sulfamethoxazole for a urinary tract infection; she takes no other medications. Temperature is 39.0\u00b0C (102.2\u00b0F), pulse is 120/min, respirations are 25/min, and blood pressure is 165/105 mm Hg. Physical examination shows diffuse brownish red macular exanthema with bullous lesions. Epidermis at an uninvolved site can be removed with mild tangential pressure. Examination of a biopsy specimen of one of the lesions shows necrosis of keratinocytes throughout the epidermis. There is minimal lymphocytic infiltration within the superficial dermis. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Erythema multiforme \nB. Linear IgA bullous dermatosis \nC. Pemphigus vulgaris \nD. Staphylococcal scalded skin syndrome \nE. Toxic epidermal necrolysis\n",
+    "ground_truth": "E",
+    "prediction": "E",
+    "document": [
+        "ID: pubmed23n0885, Content: Between 62 and 90% of cases of acute generalized exanthematous pustulosis are caused by drugs. Its onset is rapid with generalized pustules, fever, and blood neutrophil count over 7000; pustules resolve spontaneously in less than 15 days. A case associated with piroxicam described. A 36-year-old with initial erythema of the thorax and abdomen, accompanied by burning, without fever, which later spread to his forearms, upper arms, and thighs, with face edema. A week earlier he had taken piroxicam for low back pain; at the time of hospitalization he received antihistamines, and topical and systemic steroids. Full blood count showed leukocytes at 8920, eosinophils at 600, neutrophils at 6600, total serum IgE at 188 UI, C-reactive protein at 2.9 mg/L, and no liver, kidney, or lung involvement. Treatment was initiated with intravenous antihistamines and ranitidine, saline, topical Vaseline plus topical mupirocin, and systemic steroids. On the second day of hospitalization neutrophils increased to 9000 and PCR to 3.3. The score to evaluate acute exanthematous pustulosis in the patient was 8, giving a definitive diagnosis. The differential diagnosis should be established primarily with pustular psoriasis. The prognosis is generally good, as reported."
+    ],
+    "response": {
+        "content": " <final_result>E</final_result> Erythema multiforme",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 42-year-old man presents to establish care with a family physician after having progressively worsening back pain. He has recently migrated from Sweden and has not had any checkups in the last 3 years. He first started having back pain 3 years ago, but his pain has begun to be excruciating in the mornings. He is no longer able to get relief with over the counter medications. He also feels stiff every morning and this usually lasts between 30 minutes and an hour. Both of his knees are also very painful, particularly upon standing up from a seated position. His pain improves when he moves around, so he tries to be somewhat physically active. He also reports that he cannot use his hands for long periods of time due to joint pain and stiffness. His father and sister also have joint issues, and his mother was recently diagnosed with osteoporosis. He has been a smoker for 13 years. Upon physical examination, his wrist and proximal interphalangeal (PIP) joints are warm and swollen. Which of the following is the next best step in management?",
+    "option": "\nA. Testing for serum Ca and PTH \nB. Calcium and Vitamin D prescription \nC. Testing for serum ESR and autoantibodies \nD. Testing for serum ferritin\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: PMC7103822, Content: A 38-year-old man presented with complaints of pain and stiffness in the bilateral wrist for 2 months. The symptoms were more pronounced in the right wrist than the left wrist. The pain was insidious in onset, dull boring, which gradually increased in the last 2 months. The location of the pain was over the dorsum of both the wrists and the intensity of pain increased with the wrist movements. There was no diurnal variation in pain intensity. The patient used to take tablet paracetamol (1 g) whenever he felt an increase in pain intensity. There was no medical history of corticosteroids intake, occupation causing repetitive microtrauma, collagen disorder or prior history of pain in the first metatarsophalangeal (MTP) joint. There was minimal swelling and tenderness over the dorsal aspect of the right wrist. There was mild tenderness over the dorsum of the left wrist, and the range of motion of the left wrist was normal. The range of motion of the right wrist was painful and restricted."
+    ],
+    "response": {
+        "content": " <final_result>C</final_result> The next best step in management would be to test for serum ESR and autoantibodies. The patient's symptoms of pain and stiffness in the bilateral wrists are consistent with rheumatoid arthritis (RA), which is a chronic autoimmune disorder that causes joint pain, swelling, and stiffness. RA can affect joints in the hands, wrists, knees, hips, and feet. It can also affect the tissues that line the joints, causing a pannus (a type of granulation",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

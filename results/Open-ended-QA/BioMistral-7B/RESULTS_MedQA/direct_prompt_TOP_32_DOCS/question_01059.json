@@ -1,0 +1,17 @@
+{
+    "background": "A chronic opioid abuser undergoes emergency surgery. Following the operation, the man is started on a patient controlled analgesia (PCA) thought to be dosed adequately to control his pain in the face of his opioid tolerance. He reports intense pain 6 hours after the conclusion of the surgery. Which agent could have been given intraoperatively to reduce this patient's risk of developing postoperative hyperalgesia?",
+    "option": "\nA. Ketamine \nB. Midazolam \nC. Propofol \nD. Etomidate\n",
+    "ground_truth": "A",
+    "prediction": "Ketamine could have been given intraoperatively to reduce this patient's risk of developing postoperative hyperalgesia.",
+    "document": [
+        "ID: StatPearls, Content: With PCA analgesia, avoid a basal infusion of opioid medication in opioid-na\u00efve patients. Adding acetaminophen or NSAIDs is associated with reduced opioid consumption and better pain control than using opioids alone. Gabapentin or pregabalin are recommended for administration preoperatively, especially in opioid-tolerant patients, as they have been shown to reduce opioid requirements. Due to its extensive side effect profile, ketamine is only for major surgeries in highly opioid-tolerant or opioid-intolerant patients. Intraoperative IV lidocaine infusions have associations with a shorter duration of ileus and better analgesic control compared to placebo."
+    ],
+    "response": {
+        "content": " <final_result>Ketamine could have been given intraoperatively to reduce this patient's risk of developing postoperative hyperalgesia.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

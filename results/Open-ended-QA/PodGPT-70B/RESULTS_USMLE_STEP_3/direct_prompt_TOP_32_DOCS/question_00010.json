@@ -1,0 +1,24 @@
+{
+    "background": "A 32-year-old man comes to the office because of a 10-day history of a red rash that has spread over his entire torso. He says the rash is not itchy or painful. He reports having a flu-like illness nearly 5 weeks ago, with associated headache, neck stiffness, muffled hearing, and a canker sore on his tongue. All of these symptoms have resolved without treatment. Additional medical history is unremarkable and he takes no medications. BMI is 18 kg/m². Vital signs are normal. Specific additional history should be obtained to determine whether which of the following has occurred during the past 6 months?",
+    "option": "\nA. Blood transfusions \nB. Exposure to toxic chemicals \nC. International travel \nD. Tobacco use \nE. Unprotected sexual intercourse\n",
+    "ground_truth": "E",
+    "prediction": "Sexual history",
+    "document": [
+        "ID: NEJMcps2400493, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1710565, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1807494, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900419, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211421, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC5990099, Content: The patient was readmitted as she continued to have fever despite completing the course of antibiotics prescribed. The history was reviewed in detail with special attention being given to social, sexual and travel history. She had been working in a glass factory for a number of years and had not left the country in recent months. There was no family or sexual history of note and she had no contact with animals apart from her healthy pet dog. The fever had been going on for a total of 7 weeks, and she had also been experiencing drenching night sweats, joint pains and myalgias, with recent development of dizziness and hearing impairment. She denied any gastrointestinal symptoms. On examination she was noted to have conjunctival injection secondary to episcleritis and a non-pruritic maculopapular rash over the upper limbs (figure 1), as well as nodular, tender lesions over her lower limbs. There were no orogenital ulcerations or joint swellings and she was neurologically intact.",
+        "ID: NEJMcpc2107345, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211421, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Sexual history</final_result>\n\nThe patient's symptoms, including a red rash on the torso, flu-like illness, and a canker sore on the tongue, could be indicative of secondary syphilis. Secondary syphilis often presents with a rash on the trunk, palms, and soles, and can be accompanied by systemic symptoms such as fever, headache, and lymphadenopathy. The patient's history of a flu-like illness and a canker sore on the tongue, which resolved without treatment, is also consistent with the symptoms of secondary syphilis. To determine whether the patient has been exposed to syphilis, it is essential to obtain a detailed sexual history, including the number of sexual partners, use of protection, and any history of sexually transmitted infections (STIs). This information will help guide further testing and management, including serologic testing for syphilis and other STIs.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

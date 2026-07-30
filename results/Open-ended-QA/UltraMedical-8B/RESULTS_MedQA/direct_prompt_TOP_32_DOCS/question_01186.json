@@ -1,0 +1,19 @@
+{
+    "background": "A 65-year-old man presents with pain in his left thigh for a week. He describes the pain as dull and constant, boring in nature, and localized deep below the thigh muscle. He says it is worse at night. Physical examination is significant for tenderness and warmth over the anterior aspect of the left thigh. A plain radiograph of the left femur shows increased cortical thickness with widened intercortical space. Laboratory studies show:\nAlkaline phosphatase\n925 U/L\nSerum calcium\n9.2 mg/dL\nSerum phosphorus 4.4 mg/dL\nFindings on bone biopsy are shown in the image. Which of the following is the most likely diagnosis in this patient?",
+    "option": "\nA. Ewing's sarcoma \nB. Osteitis deformans \nC. Osteochondritis dissecans \nD. Osteitis fibrosa cystica\n",
+    "ground_truth": "B",
+    "prediction": " Paget's disease of bone ",
+    "document": [
+        "ID: NEJMicm1502815, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: The patient's gait may be altered, and there may be balance problems. Incomplete fractures are common in Paget disease and are seen in the tibia and femur. Even mild injuries can result in fractures. Femur fractures often involve the subtrochanteric region. Osteosarcoma is a rare complication but should be suspected in a patient with a sudden increase in swelling or bone pain. This disorder can be fatal. Giant cell tumors may also arise in pagetic bone and involve the facial bones. With vertebral fractures, acute spinal cord compression may occur. An increase in cardiac output is noted in 20% of patients when the axial skeleton is involved. In addition, calcified aortic stenosis is common in this population. Measurement of serum ALP is useful, as are urine levels of hydroxyproline, C-telopeptide, and N-telopeptide. Secondary hyperparathyroidism occurs in approximately 10% of patients due to inadequate calcium in the face of increased demand.",
+        "ID: NEJMcps1913599, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Paget's disease of bone </final_result>\n\nThe patient's symptoms and laboratory findings are consistent with Paget's disease of bone. This condition is characterized by the abnormal breakdown and formation of bone, leading to bone that is denser but weaker than normal bone. The clinical presentation often includes bone pain, which can be worse at night, and the physical examination may reveal tenderness and warmth over the affected bone.\n\nThe radiographic findings of increased cortical thickness and widened intercortical space are typical for Paget's disease. The laboratory studies show a markedly elevated alkaline phosphatase level, which is a common finding in Paget's disease due to increased osteoblastic (bone-forming) activity. The serum calcium and phosphorus levels are within normal limits, which is also typical for Paget's disease.\n\nThe bone biopsy would likely show a mosaic pattern of bone remodeling, which is a characteristic histological finding in Paget's disease. This pattern reflects the chaotic bone resorption and formation that occurs in the disease.\n\nThe most likely diagnosis for this patient, given the clinical presentation, radiographic findings, and laboratory studies, is Paget's disease of bone. Treatment options may include bisphosphonates, pain management, and monitoring of disease progression.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,51 @@
+{
+    "background": "A 40-year-old patient is brought into the emergency department after suffering a motor vehicle crash where he was pinned underneath his motorcycle for about 30 minutes before a passerby called 911. While evaluating him per your institution's trauma guidelines, you discover pain upon palpation of his right lower extremity which is much larger than his left counterpart. The patient admits to decreased sensation over his right lower extremity and cannot move his leg. There are no palpable dorsalis pedis or posterior tibial pulses on this extremity, and it is colder and paler in comparison to his left side. Measured compartment pressure of his distal right leg is 35 mm Hg. What is the next best step in this patient's care?",
+    "option": "\nA. Emergent fasciotomy \nB. Venous doppler \nC. Arteriogram \nD. External fixation\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: NEJMicm1701729, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMicm1904635, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1909619, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Generally, standard trauma workup will be a requirement in most instances, and stabilization of a critically ill patient must be first before any intervention to musculoskeletal complaints. Once the patient is stable and other life-threatening injuries have been dealt with or ruled out, focusing on other injuries, such as the floating knee, is indicated. Ensuring the patient is neurovascularly intact is one of the most important things to check for. Examining sensation in all dermatomes of the lower extremity, as well as pulses of the dorsalis pedis and posterior tibial artery, should be tested first after addressing any circulation matters. Posterior displacement of the distal femur may also cause damage to the adjacent popliteal artery. If this is suspected, a Doppler ultrasound should be conducted to rule out intimal tears.",
+        "ID: wiki20220301en082, Content: Injury to extremities (like arms, legs, hands, feet) is extremely common. Falls are the most common etiology, making up as much as 30% of upper and 60% of lower extremity injuries. The most common mechanism for solely upper extremity injuries is machine operation or tool use. Work related accidents and vehicle crashes are also common causes. The injured extremity is examined for four major functional components which include soft tissues, nerves, vessels, and bones. Vessels are examined for expanding hematoma, bruit, distal pulse exam, and signs/symptoms of ischemia, essentially asking, “Does blood seem to be getting through the injured area in a way that enough is getting to the parts past the injury?” When it is not obvious that the answer is “yes”, an injured extremity index or ankle-brachial index may be used to help guide whether further evaluation with computed tomography arteriography.",
+        "ID: PMC11791891, Content: A healthy woman in her 20s presented to the emergency department (ED) after she endured a high-energy trauma during a dirt bike race. She collided in mid-air with another dirt biker, fell from a 2 m height and landed with her pubic bone on the dirt bike. There was no head or neck trauma, and she had not lost consciousness. The patient wore a protective suit and helmet. In the ED, the patient was awake and was examined according to the Advanced Trauma Life Support principles. Her heart rate was 90 beats per minute, with a blood pressure of 95/60 mm Hg. Intravenous fluid therapy with a bolus (500 mL) of isotonic solution was initiated by the ambulance. Physical examination showed no signs of thoracic or abdominal injury. Her pubic bone was painful at palpation, and there was a large amount of vaginal bleeding.",
+        "ID: NEJMcpc1810391, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1909619, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 40-year-old patient is brought into the emergency department after suffering a motor vehicle crash where he was pinned underneath his motorcycle for about 30 minutes before a passerby called 911. While evaluating him per your institution's trauma guidelines, you discover pain upon palpation of his right lower extremity which is much larger than his left counterpart. The patient admits to decreased sensation over his right lower extremity and cannot move his leg. There are no palpable dorsalis pedis or posterior tibial pulses on this extremity, and it is colder and paler in comparison to his left side. Measured compartment pressure of his distal right leg is 35 mm Hg. What is the next best step in this patient's care?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Emergent fasciotomy \nB. Venous doppler \nC. Arteriogram \nD. External fixation\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-f8d8f6a1fa1c485a84232697efe14f85",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Emergent fasciotomy: The patient's symptoms, including pain, decreased sensation, inability to move the leg, and the absence of palpable pulses, suggest a high likelihood of compartment syndrome. The measured compartment pressure of 35 mm Hg is significantly elevated, indicating a need for immediate decompression to prevent muscle and nerve damage. Emergent fasciotomy is the definitive treatment for acute compartment syndrome.\\nB. Venous doppler: This test is used to evaluate venous flow and identify potential deep vein thrombosis (DVT). While the patient's leg is swollen, the absence of palpable pulses and the cold, pale appearance of the limb are more indicative of arterial compromise rather than venous insufficiency. Therefore, a venous doppler is not the appropriate next step.\\nC. Arteriogram: An arteriogram can help identify arterial occlusions or injuries. However, given the clinical presentation of acute compartment syndrome with elevated compartment pressure, an arteriogram would delay necessary treatment and is not the most urgent intervention.\\nD. External fixation: This is a method used to stabilize fractures. While the patient may have a fracture, the primary concern is the elevated compartment pressure and the signs of compartment syndrome. External fixation does not address the immediate need for decompression.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "<final_result>A. Emergent fasciotomy</final_result>\n\nThe patient's symptoms, including pain, decreased sensation, inability to move the leg, and the absence of palpable pulses, suggest a high likelihood of compartment syndrome. The measured compartment pressure of 35 mm Hg is significantly elevated, indicating a need for immediate decompression to prevent muscle and nerve damage. Emergent fasciotomy is the definitive treatment for acute compartment syndrome.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

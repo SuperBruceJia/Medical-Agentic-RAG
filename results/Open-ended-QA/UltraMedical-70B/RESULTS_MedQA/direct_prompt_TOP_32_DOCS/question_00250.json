@@ -1,0 +1,24 @@
+{
+    "background": "A 35-year-old woman is brought into the clinic by a concerned neighbor who says that the patient is often seen setting up bear traps all around her property because of an impending ‘invasion of the mole people.’ The patient has come to the clinic wearing a garlic necklace. She vaguely explains that the necklace is to mask her scent from the moles tracking her. She has no past psychiatric history and she denies hearing voices or seeing objects. No significant past medical history. Although she has lived in the same community for years, she says she usually keeps to herself and does not have many friends. She holds a regular job at the local hardware store and lives alone. Which of the following is the best initial course of treatment for this patient?",
+    "option": "\nA. Cognitive behavioral therapy (CBT) \nB. The patient does not require any intervention \nC. Electroconvulsive therapy (ECT) \nD. Refer to outpatient group therapy\n",
+    "ground_truth": "A",
+    "prediction": "\\nAntipsychotic medication\\n",
+    "document": [
+        "ID: NEJMcpc2004981, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115857, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2004981, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1816407, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1807495, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2004981, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1712229, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100272, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>\nAntipsychotic medication\n</final_result>\n\nThe patient's behavior and beliefs, as described, suggest a delusional disorder, particularly given the absence of hallucinations and the presence of non-bizarre delusions (i.e., situations that could occur in real life, such as an invasion, even though they are not actually happening). The fact that she is functioning relatively well in other areas of her life (holding a job, living independently) is also consistent with this diagnosis.\n\nThe first-line treatment for delusional disorder is antipsychotic medication, which can help to alleviate the delusional thinking. In addition to pharmacotherapy, psychotherapy, particularly cognitive-behavioral therapy (CBT), can be beneficial in helping the patient to cope with and challenge her delusional beliefs. However, the initiation of antipsychotic medication is typically the best initial course of treatment to address the delusions directly.\n\nIt is important to note that the treatment should be tailored to the patient's specific needs and that a thorough assessment by a mental health professional is necessary to confirm the diagnosis and to rule out other possible causes of her symptoms, such as a mood disorder with psychotic features or a medical condition that could be contributing to her delusions.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

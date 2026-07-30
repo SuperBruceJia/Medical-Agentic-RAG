@@ -1,0 +1,19 @@
+{
+    "background": "A 79-year-old man presents to the office due to shortness of breath with moderate exertion and a slightly productive cough. He has a medical history of 25 years of heavy smoking. His vitals include: heart rate 89/min, respiratory rate 27/min, and blood pressure 120/90 mm Hg. The physical exam shows increased resonance to percussion, decreased breath sounds, and crackles at the lung base. Chest radiography shows signs of pulmonary hyperinflation. Spirometry shows a forced expiratory volume in the first second (FEV1) of 48%, a forced vital capacity (FVC) of 85%, and an FEV1/FVC ratio of 56%. According to these results, what is the most likely diagnosis?",
+    "option": "\nA. Asthma \nB. Lymphangioleiomyomatosis \nC. Chronic obstructive pulmonary disease (COPD) \nD. Heart failure\n",
+    "ground_truth": "C",
+    "prediction": "{'content': 'The most likely diagnosis for this patient is Chronic Obstructive Pulmonary Disease (COPD).', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: StatPearls, Content: Patients will often present with a productive cough, frequently called a \"smoker's cough,\" usually worse in the morning. If a patient presents later on in the disease's progression, they may complain of dyspnea with exertion or wheezing. Physical findings will often include barrel-shaped chest and an increased anterior-posterior diameter of the chest. There is often a loud P2 heart sound which is a sign of pulmonary hypertension. Finger clubbing may also be present. Edema may be a sign of decreased right ventricular output and cor pulmonale. Pulmonary function testing is the standard for emphysema evaluation. Forced expiratory volume in one second (FEV1)/forced vital capacity FVC) ratios will typically be <0.7. FVC decreases because of loss of elastic recoil of the lung. There will be an increase in total lung capacity, residual volume, and functional residual capacity, as well as a decrease in vital capacity.",
+        "ID: StatPearls, Content: In the case of coal workers’ pneumoconiosis, black-pigmented sputum may be produced. On physical exam, tachypnea and end-inspiratory crackles may be noted. Friction rubbing or wheezing may be heard when auscultating lungs. Cardiac auscultation may reveal accentuation of P2 at the left upper sternal border. Pulmonary function tests may show a typical restrictive pattern with chronic airflow obstruction, reduction in forced vital capacity (FVC) but the preservation of the FEV1-to-FVC ratio. The diffusion capacity is often reduced and may precede the reduction in lung volumes. Patients’ forced vital capacity, forced expiratory volume in one second are proportionally reduced, and their forced expiratory flow is between 25% and 75% of the FVC.",
+        "ID: NEJMcpc1904041, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The most likely diagnosis for this patient is Chronic Obstructive Pulmonary Disease (COPD).",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

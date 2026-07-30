@@ -1,0 +1,17 @@
+{
+    "background": "A 31-year-old woman is brought to the emergency department with fever, right upper quadrant pain, and myalgia. Her boyfriend says she recently returned from a trip to Southeast Asia. She appears ill and is lethargic. Her temperature is 39\u00b0C (102.2\u00b0F). Physical examination shows jaundice and tender hepatomegaly. Laboratory studies show the presence of anti-hepatitis A IgM antibodies. A liver biopsy performed at this time would most likely show which of the following histopathological findings?",
+    "option": "\nA. Hepatocytes with shrunken, eosinophilic cytoplasm and pyknotic nuclei \nB. Cystic spaces with scattered areas of cellular debris \nC. Basophilic adipocyte remnants, filled with calcifications \nD. Engorged hepatocytes with red blood cell infiltration\n\"\n",
+    "ground_truth": "A",
+    "prediction": "D",
+    "document": [
+        "ID: LiverTox, Content: Laboratory testing showed increased bilirubin values (8.9 mg/dL) and marked elevations in serum aminotransferase levels (ALT 1480 U/L, AST 711 U/L), with minimal increase in alkaline phosphatase (265 U/L) (Table). Tests for acute hepatitis A, B, C and E were negative. Serum antinuclear antibody was borderline positive (titer 1:40). Abdominal ultrasound showed no evidence of biliary obstruction. A liver biopsy showed an acute hepatitis, with portal and parenchymal infiltrates including plasma cells and eosinophils and bridging necrosis with cholestasis. The aloe vera was stopped and her symptoms rapidly resolved. The biochemical abnormalities resolved more slowly; serum enzymes were still elevated 5 months later but were near normal at one year. This was the first published report of hepatitis from aloe vera."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> This patient most likely has hepatitis A, which is characterized by hepatocyte degeneration and necrosis, with apoptotic bodies and inflammatory cell infiltration. The histopathological findings of hepatitis A include lobular necrosis with hepatocyte apoptosis and inflammatory cell infiltration.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

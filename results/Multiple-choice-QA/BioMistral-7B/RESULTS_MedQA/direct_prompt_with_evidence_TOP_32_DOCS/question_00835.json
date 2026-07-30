@@ -1,0 +1,17 @@
+{
+    "background": "A 45-year-old woman with hypothyroidism comes to the physician because of progressive fatigue, lethargy, and epigastric pain after eating. Physical examination shows pale conjunctivae. Laboratory studies show decreased serum hemoglobin levels and increased serum gastrin levels. Esophagogastroduodenoscopy shows inflammation of the gastric body and fundus. A photomicrograph of a biopsy specimen taken from the gastric antrum is shown. Which of the following is the most likely cause of this patient's symptoms?",
+    "option": "\nA. Mucosal cell hyperplasia \nB. Enterochromaffin-like cell hyperplasia \nC. Parietal cell destruction \nD. Chief cell destruction\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: Endotext, Content: Complete achlorhydria occurs in more than half of myxedematous patients . As many as 25 percent of patients with myxedema, like those with Hashimoto's thyroiditis, have circulating antibodies directed against the gastric parietal cells. This finding explains, at least in part, the frequency of achlorhydria and impaired absorption of vitamin B12. It is reported that up to 14 percent of patients with idiopathic myxedema have coincident pernicious anemia . Dysphagia or heartburn may be due to disordered esophageal motility . Dyspepsia, nausea or vomiting may be due to delayed gastric emptying. Abdominal discomfort, flatulence and bloating occur in patients with small intestinal bacterial overgrowth: its prevalence (as demonstrated by a positive hydrogen glucose breath test) in hypothroid patients is rather high (54% vs 5% in a control group) (4)."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result> The most likely cause of this patient's symptoms is parietal cell destruction.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 27-year-old graduate student is bitten by a coral snake while he was hiking alone through the woods and dies 2 hours later from respiratory failure. His body was discovered 7 hours later by a group of campers who promptly called the police. On arrival, the police found his body to be cold and stiff. Which of the following processes is responsible for the rigidity observed?",
+    "option": "\nA. Activation of muscle contraction by neurotoxins \nB. Effect of low temperature on muscle proteins \nC. Inhibition of cross-bridge cycling \nD. Depletion of intracellular calcium\n",
+    "ground_truth": "C",
+    "prediction": "The rigidity observed is due to a neurogenic process, not a muscle-based process. This is because the patient did not have any signs of muscle damage and the rigidity was observed soon after the bite, suggesting that it is not due to muscle spasms or contractions. Instead, it is more likely that the rigidity is due to neurogenic processes such as excessive stimulation of the motor neurons or spinal cord. Therefore, the best answer is neurogenic process.",
+    "document": [
+        "ID: StatPearls, Content: However, it is first apparent generally in smaller muscles such as the jaw and the eyelids due to quicker depletion of ATP relative to larger muscles in the trunk and limbs. Rigor mortis occurs in both voluntary and involuntary muscles, including the cardiac muscle. It is first evident in the facial muscles at 1 to 4 hours after death. The gelling of the muscle proteins is apparent as muscle stiffening in about 6 hours after death in the rest of the muscles and is complete about 12 hours after death. This rigidity of the muscles lasts for about another 12 hours or so. The body then returns to a flaccid state after the enzymatic breakdown of actin and myosin binding sites. The rate at which rigor mortis passes off will be rapid in a hot environment as the onset of putrefaction is hastened in such an environment. Cold temperatures lengthen the duration of rigor."
+    ],
+    "response": {
+        "content": " <final_result>The rigidity observed is due to a neurogenic process, not a muscle-based process. This is because the patient did not have any signs of muscle damage and the rigidity was observed soon after the bite, suggesting that it is not due to muscle spasms or contractions. Instead, it is more likely that the rigidity is due to neurogenic processes such as excessive stimulation of the motor neurons or spinal cord. Therefore, the best answer is neurogenic process.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

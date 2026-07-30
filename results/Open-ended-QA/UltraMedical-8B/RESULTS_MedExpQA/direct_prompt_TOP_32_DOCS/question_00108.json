@@ -1,0 +1,19 @@
+{
+    "background": "A 19-year-old female university student comes to the clinic accompanied by her parents, reporting feeling progressively more asthenic in the last two months, with loss of appetite and weight and with greater difficulty in concentrating on her studies. The anamnesis also highlights that she has lost interest in going out with friends, has ideas of death without self-harming ideation and pessimistic cognitions of the future. Her weight is 90% of that considered ideal for age and gender. She does not present weight phobia or body image distortion. The most appropriate diagnosis is:",
+    "option": "\nA. Anorexia nervosa \nB. Anxiety disorder \nC. Borderline personality disorder \nD. Dysthymia \nE. Major depressive disorder\n",
+    "ground_truth": "E",
+    "prediction": "Major Depressive Disorder (MDD)",
+    "document": [
+        "ID: NEJMcpc1802833, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: Management of Eating Disorders, Content: Evidence of an endocrine disorder, amenorrhea in the female, and loss of sexual potency and interest in the male Patient manifests the characteristic psychopathology of a morbid fear of becoming fat.",
+        "ID: NEJMcpc2107350, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Major Depressive Disorder (MDD)</final_result>\n\nThe patient's symptoms include progressive asthenia (weakness), loss of appetite and weight, difficulty concentrating, anhedonia (loss of interest in activities once enjoyed), social withdrawal, recurrent thoughts of death without self-harm ideation, and pessimistic thoughts about the future. These symptoms are indicative of a depressive episode.\n\nThe criteria for Major Depressive Disorder, according to the Diagnostic and Statistical Manual of Mental Disorders (DSM-5), include a depressed mood or loss of interest or pleasure in daily activities for more than two weeks, along with at least four additional symptoms from a specific list that may include significant weight loss or decrease in appetite, insomnia or hypersomnia, psychomotor agitation or retardation, fatigue or loss of energy, feelings of worthlessness or excessive guilt, diminished ability to think or concentrate, or indecisiveness, and recurrent thoughts of death, recurrent suicidal ideation without a specific plan, or a suicide attempt or a specific plan for committing suicide.\n\nThe patient does not have weight phobia or body image distortion, which would be more indicative of an eating disorder like anorexia nervosa. Additionally, her symptoms have been present for two months, which meets the duration criterion for MDD.\n\nIt is important to note that a comprehensive evaluation should include a full psychiatric assessment, and consideration of other differential diagnoses such as thyroid dysfunction, chronic fatigue syndrome, or other medical conditions that could present with similar symptoms. However, based on the information provided, Major Depressive Disorder is the most appropriate diagnosis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 48-year-old man seeks evaluation at a clinic with a complaint of breathlessness for the past couple of weeks. He says that he finds it difficult to walk a few blocks and has to rest. He also complains of a cough for the past 3 months, which is dry and hacking in nature. The medical history is relevant for an idiopathic arrhythmia for which he takes amiodarone daily. He is a non-smoker and does not drink alcohol. He denies any use of illicit drugs. The vital signs are as follows: heart rate 98/min, respiratory rate 16/min, temperature 37.6°C (99.68°F), and blood pressure 132/70 mm Hg. The physical examination is significant for inspiratory crackles over the lung bases. An echocardiogram shows a normal ejection fraction. A chest radiograph is performed and shown below. Which of the following findings will most likely be noted on spirometry?",
+    "option": "\nA. Decreased FEV1 and normal FVC \nB. Decreased FEV1 and FVC with decreased FEV1/FVC ratio \nC. Decreased FEV1 and FVC with normal FEV1/FVC ratio \nD. Increased FEV1 and FVC\n",
+    "ground_truth": "C",
+    "prediction": " The spirometry will most likely show an obstructive pattern. ",
+    "document": [
+        "ID: PMC3815613, Content: Mr. V. had difficulty in talking because of his shortness of breath when evaluated in the Emergency, Department He was feeling fine the night before but awoke feeling very short of breath. Physical examination revealed vital signs of: T 98.4 F; P 114; BP 169/80; and R 30. He was observed to be experiencing moderate respiratory distress. Apart from his lungs, which showed poor air movement with bilateral expiratory wheezes, his physical examination was unremarkable. Mr V had a tachycardic regular rhythm with a normal S1 and S2, no murmurs on his heart examinaton. He scored 9/15 on the Geriatric Depression Scale and 29/30 on the Mini-Mental State Examination. His hemoglobin was 11.4 g/dL, hematocrit 33.6%, MCV 81.8, and WBC 23,300. Serum electrolytes, creatinine and BUN were normal. Chest radiography showed large lung fields, but no infiltrates or effusions. The pH was 7.19, pCO2 66.1 mm Hg, pO2 55.8 mm Hg, O2 saturation 80.3%.",
+        "ID: NEJMcpc2100283, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1810386, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> The spirometry will most likely show an obstructive pattern. </final_result>  Explanation: The patient's symptoms of dyspnea, dry cough, and the physical examination finding of inspiratory crackles over lung bases suggest a respiratory condition. The normal ejection fraction on echocardiogram and the absence of symptoms consistent with heart failure (such as peripheral edema or jugular venous distention) make a primary cardiac cause less likely. The chest radiograph is crucial for evaluating the lungs. The most common causes of an obstructive pattern on spirometry include asthma, chronic obstructive pulmonary disease (COPD), and bronchiectasis. Given the patient's use of amiodarone, it is important to consider drug-induced lung injury, which can present with an obstructive pattern on spirometry. However, in this case, the patient's clinical presentation is more suggestive of an obstructive lung disease rather than a drug-induced injury. Therefore, the most likely finding on spirometry would be an obstructive pattern, characterized by a decreased forced expiratory volume in 1 second (FEV1) and/or a decreased FEV1/FVC ratio, where FVC is the forced vital capacity.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

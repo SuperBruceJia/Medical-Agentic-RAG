@@ -1,0 +1,12 @@
+{
+    "background": "A 76-year-old woman comes to the physician for a routine examination. She has a history of hypertension well controlled with diet and exercise. She has no history of smoking or illicit drug use. She walks one mile daily. Her pulse is 68/min, respirations are 16/min, and blood pressure is 119/76 mm Hg. Physical examination shows no abnormalities. When compared to a healthy 20-year-old woman, which of the following changes in respiratory function is most likely present in this patient?",
+    "option": "\nA. Increased lung compliance \nB. Decreased residual volume \nC. Increased chest wall compliance \nD. Decreased A-a gradient\n",
+    "ground_truth": "A",
+    "prediction": "Decreased total lung capacity",
+    "document": [
+        "ID: PMC5539768, Content: A 67-year-old man with a 45-pack-year smoking history presented with worsening dyspnea. His resting oxygen saturation was 94%, declining to 86% after walking for 60 meters. A pulmonary examination revealed inspiratory crackles at the bases and diminished breath sounds at the apices. A cardiovascular examination showed normal results, without peripheral edema. A chest x-ray showed hyperinflation and increased interstitial markings. Pulmonary function tests were obtained (Table; Figure). Test Characteristics Pulmonary function tests are essential for diagnosing and assessing severity of many pulmonary disorders (eTable in the Supplement).",
+        "ID: NEJMcpc1904041, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300906, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': '<final_result>Decreased total lung capacity</final_result> In a 76-year-old woman compared to a healthy 20-year-old woman, the most likely change in respiratory function would be decreased total lung capacity. This is due to the natural aging process, which leads to stiffening of the lung tissue and decreased elastic recoil, resulting in reduced lung volumes.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

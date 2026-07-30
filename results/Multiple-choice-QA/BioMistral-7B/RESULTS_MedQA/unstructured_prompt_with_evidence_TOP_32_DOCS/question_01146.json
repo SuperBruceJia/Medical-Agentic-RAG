@@ -1,0 +1,17 @@
+{
+    "background": "A 27-year-old male presents for emergency surgery to reattach his left arm, severed during a high-speed car accident, and has lost significant amounts of blood. His wife arrives within minutes to the hospital exclaiming that under no circumstance should he receive any blood transfusions during surgery. After reviewing his medical chart, you see also see an annotation indicating no blood transfusions for religious reasons. Knowing that he needs a blood transfusion to save his life, what do you do?",
+    "option": "\nA. Administer a blood transfusion to save the patient's life \nB. Call the ethics board of the hospital to discuss the issue \nC. Respect the patient's written instructions and do not adminster a blood transfusion \nD. Convince the wife to administer a blood transfusion to her husband\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: pubmed23n0747, Content: An elderly woman was brought to the emergency room (ER) hypotensive in a confused mental state from what turned out at exploration to be a ruptured splenic artery aneurysm. You are in the operating room, and the anesthesiologist has just hung the first unit of blood but has not started infusion when the ER calls. The patient and her husband were visiting their children and live in another state. Her husband, an elder in a Jehovah's Witness congregation, arrived and is adamant that she have no transfusions. Her blood pressure is dangerously low. It is being maintained by a high-dose Levophed (leave-um dead) drip and continues to slip. You have avoided operating on Jehovah's Witness patients because of the added unnecessary risk they pose. Your assistant is of like mind. What is the best ethical course at this time?"
+    ],
+    "response": {
+        "content": " <final_result>D</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

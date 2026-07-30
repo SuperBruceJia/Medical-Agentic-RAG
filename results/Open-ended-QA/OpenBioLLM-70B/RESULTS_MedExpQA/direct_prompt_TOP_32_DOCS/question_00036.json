@@ -1,0 +1,12 @@
+{
+    "background": "A 32-year-old woman requests preconception counseling. The patient reports that she underwent cervical conization for a high-grade intraepithelial lesion (H-SIL) and subsequently had three miscarriages between 20 and 22 weeks gestation. She has no living children. On all three occasions she came to the emergency department with a feeling of weight in the hypogastrium, where she was found to be 8 cm dilated and with prominent amniotic membranes. She had never felt contractions before, what advice would you give her for the next pregnancy?",
+    "option": "\nA. I would prescribe oral atosiban prophylaxis throughout the pregnancy \nB. I would offer lung maturation with corticosteroids from 19-20 weeks of gestation \nC. I would recommend a cervical cerclage at 14 weeks gestation \nD. I would advise her not to attempt any more pregnancies because of the high risk of recurrence \nE. I would recommend resorting to assisted reproductive techniques\n",
+    "ground_truth": "C",
+    "prediction": "Recommendation",
+    "document": [
+        "ID: NEJMcpc1703511, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1703511, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Although the procedure becomes more technically difficult as the cervix dilates, reports of successful exam-indicated cerclage placements at advanced dilations of 4 cm or greater and effacement have been documented. Amnioreduction before cerclage placement may improve outcomes in these situations; shared decision-making and an individualized approach are recommended. Vaginal progesterone is also appropriate to consider in patients receiving an exam-based cerclage based on the results of a meta-analysis that found the combination of cerclage plus vaginal progesterone reduced the risk of preterm birth more than either cerclage or progesterone alone in patients with a cervical length less than 10 mm or history- or ultrasound-indicated cerclage."
+    ],
+    "response": "{'content': '<final_result>Recommendation</final_result>', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

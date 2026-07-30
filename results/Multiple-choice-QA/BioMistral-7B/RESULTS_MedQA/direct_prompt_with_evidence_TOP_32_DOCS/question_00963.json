@@ -1,0 +1,17 @@
+{
+    "background": "A 72-year-old man with hypertension and type 2 diabetes mellitus is admitted to the hospital for the evaluation of breathlessness and fatigue. His pulse is 100/min, and blood pressure is 90/60 mm Hg. Further evaluation shows a systemic vascular resistance of 35 mm Hg \u00d7 min/L with an end-systolic volume of 80 mL. Which of the following describes the ejection fraction in this patient?",
+    "option": "\nA. 30% \nB. 15% \nC. 25% \nD. 20%\n",
+    "ground_truth": "D",
+    "prediction": "B",
+    "document": [
+        "ID: PMC4356453, Content: Box 2\u2014A new diagnosis of type 2 diabetes A 72 year old man attends with his wife for follow-up by his general practitioner regarding a new diagnosis of type 2 diabetes. He has not managed to control HbA1C with a trial of lifestyle interventions, despite strictly adhering to diet. Examination showed mild ankle oedema. Short of breath after about half flight stairs. Results show HbA1c 60 mmol/mol (normal range 31-44 mmol/mol, equivalent to HbaA1c 8% normal range 5.0-6.2%) BMI 24, blood pressure 102/68 mm Hg, pulse 50 beats/min. Medical history He has longstanding hypertension and atrial fibrillation. He was investigated for increased shortness of breath two years ago and found to have moderate left ventricular systolic dysfunction. He has chronic kidney disease with a most recent eGFR of 37 mL/min/1.73 m2 (previously fluctuating between 34 and 39) and creatinine 129 \u00b5mol/L (normal range 50-120 \u00b5mol/L)."
+    ],
+    "response": {
+        "content": " <final_result>B. 15%</final_result>The patient is a 72-year-old man with a history of hypertension and type 2 diabetes mellitus. He presents with breathlessness and fatigue. His pulse is 100/min, and blood pressure is 90/60 mm Hg. Further evaluation shows a systemic vascular resistance of 35 mm Hg \u00d7 min/L with an end-systolic volume of 80 mL. The patient's blood pressure is normal, and his pulse is high.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

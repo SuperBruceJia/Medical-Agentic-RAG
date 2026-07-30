@@ -1,0 +1,19 @@
+{
+    "background": "Two hours after undergoing open cholecystectomy for complicated cholecystitis, a 48-year-old woman develops dizziness, lethargy, abdominal pain, and nausea. She has systemic lupus erythematosus and hypertension. Prior to hospitalization, her medications included nifedipine and prednisolone. Her pulse is 112/min and blood pressure is 90/64 mm Hg. Examination shows central obesity. The abdomen is soft and non-tender, and the laparoscopic incisions have no discharge. Her serum cortisol and serum ACTH are decreased. Which of the following additional findings is most likely in this patient?",
+    "option": "\nA. Normal anion gap metabolic acidosis \nB. Hyperkalemia \nC. Hyperglycemia \nD. Hyponatremia\n",
+    "ground_truth": "D",
+    "prediction": "Hyponatremia and hyperkalemia",
+    "document": [
+        "ID: NEJMcpc1900598, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616020, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1613467, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Hyponatremia and hyperkalemia</final_result>\n\nExplanation:\nThe clinical presentation of the patient suggests an adrenal crisis, likely precipitated by the stress of surgery in the context of her underlying systemic lupus erythematosus (SLE) and chronic steroid use for prednisolone. This is supported by the decreased serum cortisol and ACTH levels. Adrenal crisis is a life-threatening condition that requires immediate treatment with glucocorticoids.\n\nIn adrenal crisis, the lack of cortisol production leads to a compensatory increase in ACTH, which stimulates the adrenal glands to produce more cortisol. However, because the adrenal glands are damaged or exhausted, they cannot produce adequate amounts of cortisol. Additionally, the lack of aldosterone (another adrenal hormone) leads to hyponatremia (due to renal sodium loss) and hyperkalemia (due to renal potassium retention).\n\nThe patient's symptoms of dizziness, lethargy, abdominal pain, and nausea, along with hypotension and tachycardia, are consistent with adrenal insufficiency. Central obesity is also a feature that can be associated with chronic steroid use, which can contribute to secondary adrenal insufficiency.\n\nTherefore, the most likely additional findings in this patient would be hyponatremia and hyperkalemia, which are classic laboratory findings in adrenal insufficiency. Immediate treatment with intravenous hydrocortisone and addressing the electrolyte imbalances are critical for this patient's recovery.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

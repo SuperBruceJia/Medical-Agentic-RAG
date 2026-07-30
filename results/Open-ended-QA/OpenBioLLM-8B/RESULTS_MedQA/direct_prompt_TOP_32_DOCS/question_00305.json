@@ -1,0 +1,19 @@
+{
+    "background": "A 48-year-old homeless male is brought to the emergency department, by the police, for altered mental status. Past medical records are unavailable. A physical exam on admission reveals scleral icterus and a flapping tremor of the wrists during extension. The patient is admitted to the hospital and his treatment is started after appropriate investigation. The next morning on rounds, he complains of eleven episodes of diarrhea and near-constant flatulence overnight. His mental status has improved and his hand tremor has resolved. Which of the following medications did this patient most likely receive after admission?",
+    "option": "\nA. Thiamine \nB. Lactulose \nC. Naloxone \nD. Rifaximin\n",
+    "ground_truth": "B",
+    "prediction": "{'content': \"The patient's presentation is consistent with Wernicke encephalopathy, which is commonly seen in homeless populations and can be associated with alcohol withdrawal. The most likely medication the patient received is thiamine (vitamin B1). This medication is used to treat Wernicke encephalopathy and prevent progression to Korsakoff syndrome.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc1600838, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1600838, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: pubmed23n0890, Content: A woman in her 60s with a history of hepatitis C with cirrhosis and major depressive disorder with psychotic features was admitted to the inpatient psychiatric unit for suicidal ideation. She was initially treated with a combination of sertraline and paliperidone. The paliperidone was subsequently changed to risperidone and ultimately to olanzapine. She developed worsening mental status and was then treated for catatonia with benzodiazepines. Over 2 days, her mental status continued to worsen and she developed fever and tachycardia. She was transferred to the ICU and endotracheally intubated for inability to protect her airway. She was started on lactulose via orogastric tube but showed no improvement in her mental status after 2 days despite having two or three bowel movements per day."
+    ],
+    "response": {
+        "content": "The patient's presentation is consistent with Wernicke encephalopathy, which is commonly seen in homeless populations and can be associated with alcohol withdrawal. The most likely medication the patient received is thiamine (vitamin B1). This medication is used to treat Wernicke encephalopathy and prevent progression to Korsakoff syndrome.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

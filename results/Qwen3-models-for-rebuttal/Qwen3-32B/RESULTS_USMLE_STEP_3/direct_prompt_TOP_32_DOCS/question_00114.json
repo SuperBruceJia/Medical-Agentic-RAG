@@ -1,0 +1,25 @@
+{
+    "background": "A 39-year-old woman, gravida 6, para 5, is admitted to the hospital at 39 weeks' gestation for a scheduled induction of labor for delivery of twins. Her prior pregnancies were uncomplicated. Her current pregnancy has been complicated by well- controlled gestational diabetes. Vital signs are temperature 36.7°C (98.1°F), pulse 80/min, respirations 16/min, and blood pressure 134/84 mm Hg. Uterine size is consistent with a 36-week gestation. The fetuses are estimated to weigh 1814 g (4 lb) each. The patient delivers healthy twins. After the delivery of the placenta, examination discloses decreased uterine tone, increased bleeding, and increased hypotension. Which of the following is the most appropriate initial pharmacotherapy?",
+    "option": "\nA. Ergonovine \nB. Intramuscular vitamin K \nC. 15-Methylprostaglandin F2α \nD. Misoprostol \nE. Oxytocin\n",
+    "ground_truth": "E",
+    "prediction": "E",
+    "document": [
+        "ID: NEJMcpc2211363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904046, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027086, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027086, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900596, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115855, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904046, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "\n\n<final_result>E</final_result>\n\nThe patient is experiencing postpartum hemorrhage (PPH) due to uterine atony, a common cause of PPH after twin delivery. The first-line pharmacologic treatment for uterine atony is **oxytocin (E)**, which promotes uterine contractions to control bleeding. Other options (A, C, D) are second-line agents used if oxytocin fails. Vitamin K (B) is irrelevant for PPH management.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning_content": "\nOkay, let's see. The patient is a 39-year-old woman who had a scheduled induction for twins at 39 weeks. She had gestational diabetes but it was well-controlled. Now, after delivering the twins and the placenta, she's experiencing decreased uterine tone, increased bleeding, and hypotension. That sounds like postpartum hemorrhage, probably due to uterine atony since that's the most common cause.\n\nThe question is asking for the most appropriate initial pharmacotherapy. The options are Ergonovine, Vitamin K, 15-Methylprostaglandin F2α, Misoprostol, and Oxytocin.\n\nFirst, I remember that the first-line treatment for uterine atony is oxytocin. Oxytocin is usually given immediately after delivery to help the uterus contract. If that doesn't work, then other options like methylergonovine, carboprost (which is 15-methylprostaglandin F2α), or misoprostol might be used. \n\nVitamin K is for neonatal prophylaxis against bleeding disorders, not for the mother's postpartum hemorrhage. So B is out. \n\nErgonovine (A) is another uterotonic, but it's typically used if oxytocin isn't sufficient. Same with 15-Methylprostaglandin F2α (C) and misoprostol (D), which are prostaglandin analogs. The initial step is oxytocin, so E is the first choice. The patient is already showing signs of PPH, so starting with oxytocin makes sense. The other options are second-line. So the answer should be E. Oxytocin.\n"
+    }
+}

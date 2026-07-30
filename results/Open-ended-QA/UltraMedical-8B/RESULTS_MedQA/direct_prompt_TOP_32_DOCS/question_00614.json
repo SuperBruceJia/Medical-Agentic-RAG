@@ -1,0 +1,19 @@
+{
+    "background": "A 75-year-old man presents to the emergency department with a racing heart and lightheadedness for 3 hours. He has had similar episodes in the past, but the symptoms never lasted this long. He denies chest pain, shortness of breath, headaches, and fevers. He had a myocardial infarction 4 years ago and currently takes captopril, metoprolol, and atorvastatin. His pulse is irregular and cardiac auscultation reveals an irregular heart rhythm. Laboratory reports show:\nSerum glucose 88 mg/dL\nSodium 142 mEq/L\nPotassium 3.9 mEq/L\nChloride 101 mEq/L\nSerum creatinine 0.8 mg/dL\nBlood urea nitrogen 10 mg/dL\nCholesterol, total 170 mg/dL\nHDL-cholesterol 40 mg/dL\nLDL-cholesterol 80 mg/dL\nTriglycerides 170 mg/dL\nHematocrit 38%\nHemoglobin 13 g/dL\nLeucocyte count 7,500/mm3\nPlatelet count 185,000 /mm3\nActivated partial thromboplastin time (aPTT) 30 seconds\nProthrombin time (PT) 12 seconds\nCardiac enzymes Negative\nAn ECG shows the absence of P-waves with an irregular RR complex. A few hours later, his symptoms subside and he is discharged with an additional anticoagulation drug. Which of the following mechanisms explains how this new medication will exert its effects?",
+    "option": "\nA. Activation of the antithrombin enzyme \nB. Inhibition of the cyclooxygenase enzyme \nC. Inhibition of vitamin K-dependent clotting factors \nD. Blockage of glycoprotein IIb/IIIa receptors\n",
+    "ground_truth": "C",
+    "prediction": "Warfarin",
+    "document": [
+        "ID: PMC3082056, Content: ",
+        "ID: PMC8905888, Content: On admission, her vital signs were temperature 39.9°C, pulse 120 bpm, blood pressure 83/47 mm Hg and respiratory rate 26/min. Her body weight was 56 kg. A physical examination revealed swelling and tenderness without erythematous changes over her right lower neck and shoulder, along with limited movement of the right shoulder and neck. The overlying skin was warm and no neck lymphadenopathy was palpable. There was no active cutaneous or mucosal sign of lupus, no arthritis and no leg oedema.",
+        "ID: NEJMcpc2027094, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Warfarin</final_result>\n\nWarfarin is an anticoagulant that works by inhibiting the synthesis of vitamin K-dependent clotting factors, which include Factors II, VII, IX, and X, as well as the anticoagulant proteins C and S. It does not directly affect the clotting cascade but rather reduces the body's ability to form clots by decreasing the production of these clotting factors. Warfarin's anticoagulant effect is monitored using the International Normalized Ratio (INR), which is a standardized measure of the prothrombin time (PT). The INR helps to adjust the dose of warfarin to maintain the patient within a therapeutic range that balances the risk of thrombosis with the risk of bleeding.\n\nThe ECG findings described in the background information suggest that the patient is experiencing an episode of atrial fibrillation (AF), which is characterized by the absence of P-waves and an irregular RR complex. AF increases the risk of stroke due to the potential for blood clots to form in the atria and embolize to the brain. Therefore, anticoagulation is indicated to reduce this risk. Warfarin is a common choice for long-term anticoagulation in patients with AF, although other anticoagulants such as direct oral anticoagulants (DOACs) like apixaban, dabigatran, edoxaban, and rivaroxaban are also used, especially in patients with certain risk profiles or contraindications to warfarin.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

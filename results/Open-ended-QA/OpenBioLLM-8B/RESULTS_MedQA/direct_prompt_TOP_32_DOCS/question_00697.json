@@ -1,0 +1,19 @@
+{
+    "background": "A 35-year-old male presents to the emergency department for evaluation of hemoptysis. A chest X-ray reveals bilateral focal pulmonary consolidation. On further questioning, he admits having hematuria. Urinalysis shows RBC casts and 400 mL of urine is excreted in 24 hours. What is the most likely cause of hemoptysis and hematuria in this patient?",
+    "option": "\nA. Anti-Smith antibodies \nB. Anti-neutrophil antibodies \nC. Anti-mitochondrial antibodies \nD. Anti-glomerular basement membrane antibodies\n",
+    "ground_truth": "D",
+    "prediction": "{'content': 'The most likely cause of hemoptysis and hematuria in this patient is renal vein thrombosis.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: PMC6229221, Content: A review of her outpatient laboratories 3 months prior showed a baseline creatinine of 2.4 mg/dL with corresponding eGFR of 21 mL/min/1.73 m2 (MDRD). Prior urinalysis was positive for 100 of protein with no RBC or blood. Prior serologies including Hepatitis B Ag, Hepatitis C Ab, HIV and antinuclear antibody (ANA) were all negative. Her spot urine protein creatinine ratio was 2.1 g. Investigations Serological work up, bronchoscopy, CT and renal biopsy. Differential diagnosis Acute renal failure with pulmonary oedema and uremic haemoptysis. Acute heart failure. Respiratory tract infection with prerenal renal failure and or postinfectious GN. Systemic lupus erythematosus.",
+        "ID: NEJMcps1711048, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211356, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The most likely cause of hemoptysis and hematuria in this patient is renal vein thrombosis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

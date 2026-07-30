@@ -1,0 +1,19 @@
+{
+    "background": "A 22-year-old woman presents to the emergency department with a headache. She has had episodic headaches like this in the past and states that her headache today is severe, worse when laying down, and not responding to ibuprofen. She also reports a transient episode of vision loss and current blurry vision. She states she has a ringing in her ears as well. The patient has a past medical history of headaches, obesity, polycystic ovarian syndrome, and constipation. Her temperature is 98.7°F (37.1°C), blood pressure is 149/92 mmHg, pulse is 83/min, respirations are 15/min, and oxygen saturation is 99% on room air. Physical exam is not remarkable and an initial head CT is within normal limits. Which of the following is the best next step in management for the most likely diagnosis?",
+    "option": "\nA. Ibuprofen \nB. Lumbar puncture \nC. MRI \nD. Tissue plasminogen activator\n",
+    "ground_truth": "B",
+    "prediction": " Magnetic Resonance Imaging (MRI) of the brain with and without contrast ",
+    "document": [
+        "ID: NEJMcpc2402484, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1706099, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402484, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Magnetic Resonance Imaging (MRI) of the brain with and without contrast </final_result>\n\nThe patient's presentation with a severe headache that is worse when lying down, transient vision loss, blurry vision, and tinnitus (ringing in the ears), in conjunction with a high blood pressure reading, raises concern for a secondary cause of headache such as intracranial hemorrhage, venous sinus thrombosis, or a mass lesion. Although the initial head CT was within normal limits, the CT scan can miss certain conditions, especially if the bleed is small or if the patient has a baseline of high blood pressure that may have caused the bleeding to appear more chronic. An MRI is more sensitive than a CT for detecting certain types of brain pathology, including ischemic stroke, venous sinus thrombosis, and some forms of intracranial hemorrhage, such as subarachnoid hemorrhage or chronic microbleeds. Additionally, MRI can provide detailed images of the brain's structures and can help identify other potential causes of her symptoms, such as a tumor or arteriovenous malformation. Given the severity and atypical features of her headache, along with her transient vision loss, an MRI is warranted to rule out any serious underlying pathology.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

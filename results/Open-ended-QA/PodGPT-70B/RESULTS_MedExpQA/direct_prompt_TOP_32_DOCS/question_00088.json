@@ -1,0 +1,24 @@
+{
+    "background": "A 52-year-old man comes to the Emergency Department with headache and fever (37.8°C) of 2 days' evolution. In the last few hours, he also had difficulty in nomination and comprehension. The examination did not show nuchal rigidity, the most striking finding being the presence of a mixed aphasia. The cranial CT shows a faint hypodensity in the left temporal lobe without mass effect and without contrast uptake. Which of the following statements is correct?",
+    "option": "\nA. Bacterial meningitis is the first diagnostic impression and treatment with 3rd generation cephalosporin should be initiated as soon as possible \nB. Most likely this patient's CSF shows a lymphocyte-predominant pleocytosis with normal glycorrhachia \nC. We would suspect limbic encephalitis \nD. This is an early stage brain abscess\n",
+    "ground_truth": "B",
+    "prediction": "\\nThe patient's symptoms and imaging findings are most consistent with herpes simplex encephalitis (HSE).\\n",
+    "document": [
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMicm2002401, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1516450, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312732, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201241, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: Diseases of the Brain, Head and Neck, Spine 2020–2023, Content: MRI is key to diagnosis; ependymal enhancement after IV contrast injection is usually very prominent. DWI/DTI may show restricted diffusion with reduced ADC values, especially if pus is collecting within the ventricles. Subdural empyema is an infectious fluid collection between dura and arachnoidea (Fig. ). The acute form develops as a result of spread from, e.g., a paranasal sinus infection and is characterized by high fever, headache, meningismus or focal neurological deficits, more rarely seizures. The complications include CVST, cerebral infarction, cerebral edema, or cerebritis. MRI with contrast is the diagnostic modality of choice. Other acute pediatric CNS infections include: (1) viral meningitis and its complications which include ADEM, transverse myelitis, Guillain–Barré syndrome, and cranial neuritis; (2) fungal CNS infections which are most commonly seen in premature or immunocompromised children; and (3) parasitic CNS infections.",
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>\nThe patient's symptoms and imaging findings are most consistent with herpes simplex encephalitis (HSE).\n</final_result>\n\nThe patient's presentation of headache, fever, difficulty with nomination and comprehension, and mixed aphasia, along with the cranial CT showing a faint hypodensity in the left temporal lobe, is highly suggestive of herpes simplex encephalitis (HSE). HSE is a viral infection that typically affects the temporal lobes and can cause a range of symptoms including fever, headache, confusion, and aphasia. The absence of nuchal rigidity and mass effect on the CT scan does not rule out HSE, as these findings can be variable. The temporal lobe involvement and the presence of aphasia are key clues that point towards HSE. Further diagnostic testing, such as MRI and CSF analysis, including PCR for HSV DNA, would be necessary to confirm the diagnosis. Early recognition and treatment with antiviral medication are crucial to improve outcomes in HSE.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

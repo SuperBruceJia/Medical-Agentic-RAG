@@ -1,0 +1,19 @@
+{
+    "background": "A 31-year-old man, who was hospitalized for substance-induced psychosis two days prior, has had episodic neck stiffness and pain for the past 8 hours. These episodes last for approximately 25 minutes and are accompanied by his neck rotating to the right. During the last episode, he was able to relieve the stiffness by lightly touching his jaw. He has received six doses of haloperidol for auditory hallucinations since his admission. He appears anxious. His temperature is 37.3°C (99.1°F), pulse is 108/min, and blood pressure is 128/86 mm Hg. Examination shows a flexed neck rotated to the right. The neck is rigid with limited range of motion. Which of the following is the most appropriate therapy for this patient's symptoms?",
+    "option": "\nA. Benztropine \nB. Physical therapy \nC. Dantrolene \nD. Baclofen\n",
+    "ground_truth": "A",
+    "prediction": "{'content': \"The most appropriate therapy for this patient's symptoms is a dose of dantrolene.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: StatPearls, Content: Physical exam findings include hyperthermia, hyperreflexia, and myoclonus. Treatment includes stopping the offending drug, cooling methods, and administering cyproheptadine, a 5HT-2 receptor antagonist. develops from using neuroleptics (dopamine antagonists), with signs and symptoms typically occurring within the first few weeks of treatment. Physical exam findings include hyperthermia, lead pipe rigidity, and hyporeflexia. Treatment includes stopping the offending drug, cooling methods, and administering a D2 agonist (bromocriptine). is caused by ingesting medications with anticholinergic properties, including antihistamines, antidepressants, Parkinson drugs, mydriatics, antispasmodics, and antipsychotics. Physical exam findings include hyperthermia, flushing, anhidrosis, dry mucous membranes, mydriasis, urinary retention, and altered mental status.",
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: Assessment and Treatment of Patients with Coexisting Mental Illness and Alcohol and Other Drug Abuse, Content: Compliance with neuroleptic medications is worsened because of the onset of these drug-induced symptoms. A class of medications called anticholinergic agents can eliminate the muscle spasms in the neck, oral, facial, cheek, and tongue regions. Several other types of medications may also be helpful, including amantadine and beta-blockers. Anticholinergic agents can also reduce the extrapyramidal movement disorder called akathisia, which consists of purposeless movements, usually of the lower extremities, often accompanied by the experience of severe, uncomfortable restlessness. These medications include benztropine (Cogentin), biperiden (Akineton), diphenhydramine (Benadryl), trihexyphenidyl (Antitrem), and procyclidine (Kemadrin). Patient response should be monitored because some anticholinergic medications may be mildly psychoactive for some AOD patients."
+    ],
+    "response": {
+        "content": "The most appropriate therapy for this patient's symptoms is a dose of dantrolene.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

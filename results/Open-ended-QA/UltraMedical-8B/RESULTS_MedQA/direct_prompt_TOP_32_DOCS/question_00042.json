@@ -1,0 +1,19 @@
+{
+    "background": "A one-day-old male is evaluated in the hospital nursery for bilious vomiting. The patient has urinated multiple times since birth but has not yet passed meconium. He was born at 38 weeks gestation to a 36-year-old gravida 3 via vaginal delivery. The pregnancy was complicated by gestational diabetes. The patient’s mother received routine prenatal care and declined first trimester screening. She subsequently underwent a quadruple screen at 15 weeks gestation that demonstrated decreased maternal serum alpha-fetoprotein (AFP), increased beta-hCG, decreased unconjugated estriol, and increased inhibin A. Her last ultrasound prior to onset of labor demonstrated an amniotic fluid index (AFI) of 28 cm. The patient’s two older siblings are both healthy. The patient’s temperature is 97.8°F (36.6°C), blood pressure is 58/37 mmHg, pulse is 166/min, and respirations are 38/min. On physical exam, the patient is in moderate distress. His abdomen is firm and distended with hypoactive bowel sounds.\n\nWhich of the following is the most likely etiology of this fetus’s presentation?",
+    "option": "\nA. Duodenal atresia \nB. Meconium ileus \nC. Necrotizing enterocolitis \nD. Pyloric stenosis\n",
+    "ground_truth": "A",
+    "prediction": "Trisomy 21 (Down syndrome)",
+    "document": [
+        "ID: NEJMcpc1516451, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402487, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1703512, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Trisomy 21 (Down syndrome)</final_result>\n\nThe clinical presentation and prenatal screening results suggest a diagnosis of Trisomy 21, also known as Down syndrome. The decreased maternal serum alpha-fetoprotein (AFP) and increased beta-hCG, unconjugated estriol, and inhibin A on the quadruple screen are consistent with this diagnosis. Additionally, the ultrasound finding of an increased amniotic fluid index (AFI) can be associated with duodenal atresia, which is a common gastrointestinal abnormality in Down syndrome. The failure to pass meconium and bilious vomiting may indicate a bowel obstruction, which is also a feature of duodenal atresia or other gastrointestinal abnormalities that can be seen in Down syndrome.\n\nThe presence of gestational diabetes in the mother does not directly contribute to the diagnosis of the fetus's condition but is relevant to the patient's overall health and management in the nursery. The patient's vital signs indicate tachycardia and tachypnea, which could be due to the stress of bowel obstruction or another underlying condition.\n\nIn summary, the combination of prenatal screening results, ultrasound findings, and the clinical presentation of bilious vomiting and failure to pass meconium in a newborn with a mother who had gestational diabetes points towards Trisomy 21 as the most likely etiology of this fetus's presentation.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

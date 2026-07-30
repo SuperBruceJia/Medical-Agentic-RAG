@@ -1,0 +1,17 @@
+{
+    "background": "A 3-year-old boy is brought to the office because of a 2-day history of bulging of his left eye. He says his eye hurts. He has no history of major medical illness or recent trauma to the area, and he receives no medications. Vital signs are within normal limits. Physical examination shows exophthalmos of the left eye. MRI of the brain shows a 2-cm mass involving the ocular muscles of the left eye. A biopsy specimen of the mass shows malignant cells, some of which have striations. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Neuroblastoma \nB. Pheochromocytoma \nC. Retinoblastoma \nD. Rhabdomyosarcoma \nE. Thyroid cancer\n",
+    "ground_truth": "D",
+    "prediction": "Lymphoma",
+    "document": [
+        "ID: StatPearls, Content: It is important to ask about family history of ocular malignancies. The most common presenting features are the following: Leucocoria: (whitish pupillary reflex): It is the most common presenting feature and accounts for 60% of cases. Strabismus: It is the second common presenting feature, and it is therefore important to perform fundus examination in all patients of childhood squint. Painful red eye: Painful red along with secondary glaucoma and associated buphthalmos can be present. Inflammation: Orbital inflammation resembling pre-septal or orbital cellulitis can also be a presenting feature. Metastatic disease: Metastatic disease involving lymph nodes, liver, lungs, brain, and bones is rare before ocular involvement. Intraretinal tumor: Intraretinal retinoblastoma is homogenous, dome-shaped whitish lesion along with calcification."
+    ],
+    "response": {
+        "content": " <final_result>Lymphoma</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

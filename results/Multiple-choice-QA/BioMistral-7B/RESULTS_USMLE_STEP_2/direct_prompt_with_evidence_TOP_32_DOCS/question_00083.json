@@ -1,0 +1,17 @@
+{
+    "background": "A 50-year-old woman is brought to the emergency department because of a 3-day history of severely painful lesions over her right leg and temperatures to 38.7\u00b0C (101.7\u00b0F). She has a 12-year history of type 2 diabetes mellitus. Her only medication is insulin. On arrival, temperature is 39.3\u00b0C (102.8\u00b0F). Examination of the right lower extremity shows exquisite tenderness to palpation, edema, and warmth. The extremity appears shiny and diffusely erythematous without sharp margins. The subcutaneous tissue is firm, and there are areas of notable skin breakdown with bullae containing thick purple fluid. Examination of the left lower extremity shows no abnormalities. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Cellulitis \nB. Dermatophytosis \nC. Erysipelas \nD. Erythema nodosum \nE. Herpes zoster \nF. Necrotizing fasciitis\n",
+    "ground_truth": "F",
+    "prediction": "A",
+    "document": [
+        "ID: pubmed23n0983, Content: A 47-year-old homeless male presents to the emergency department (ED) with right lower extremity swelling, erythema and pain. He has diabetes mellitus, and had one prior episode of cellulitis three months ago affecting the same leg. He has a history of medication noncompliance. At triage, his temperature is 38.3\u00b0C but the remaining vital signs are unremarkable. On examination of the affected leg, there is an approximately 10 \u00d7 10 cm area of erythema, induration and increased warmth. There is mild tenderness to palpation and you wonder if there is a small degree of fluctuance. There is no lymphangitis, crepitus, necrosis or pain out of proportion to clinical findings."
+    ],
+    "response": {
+        "content": " <final_result>A. Cellulitis</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

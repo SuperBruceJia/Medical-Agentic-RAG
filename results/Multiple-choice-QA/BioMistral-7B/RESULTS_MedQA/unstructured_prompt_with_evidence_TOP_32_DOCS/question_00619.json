@@ -1,0 +1,17 @@
+{
+    "background": "Eight weeks after starting a new weight-loss medication, a 43-year-old woman with obesity comes to the physician because of greasy diarrhea, excessive belching, and flatulence. She also complains of progressively worsening night-time vision. She has had no fever, chills, or vomiting. Physical examination shows dry, scaly skin on her extremities and face. Which of the following is the most likely mechanism of action of the drug she is taking?",
+    "option": "\nA. Stimulation of monoamine neurotransmitter release \nB. Inhibition of serotonin reuptake \nC. Stimulation of norepinephrine release \nD. Inhibition of lipase\n",
+    "ground_truth": "D",
+    "prediction": "B",
+    "document": [
+        "ID: Behavioral and Pharmacotherapy Weight Loss Interventions to Prevent Obesity-Related Morbidi, Content: An Endocrine Society clinical practice guideline states that medication should be discontinued if weight loss is less than 5 percent of body weight within the first 3 months. Orlistat has been approved by the FDA as a chronic weight loss medication since 1999. It blocks absorption of 25 to 30 percent of fat calories by inhibiting pancreatic lipases. Ingested fat is not completely hydrolyzed, resulting in increased fecal fat excretion. The recommended prescription dose is one 120 mg capsule three times a day (TID) with each main meal containing fat. A lower dose of 60 mg TID is available as an over-the-counter medication. The predominant side effects are gastrointestinal, and there may be decreased absorption of some vitamins. Severe liver injury and oxalate-induced kidney injury have been reported rarely in orlistat users."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result>Inhibition of serotonin reuptake is the most likely mechanism of action of the drug the patient is taking.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

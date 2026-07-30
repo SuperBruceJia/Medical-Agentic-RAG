@@ -1,0 +1,24 @@
+{
+    "background": "A 32-year-old woman comes to the emergency department because a 5-week history of abdominal pain and bloody diarrhea that has worsened in the past 24 hours. She was diagnosed with ulcerative colitis 1 year ago but has had difficulty complying with her drug regimen. Her temperature is 38.2°C (100.8°F), pulse is 120/min, and blood pressure is 92/56 mm Hg. Examination shows a distended, rigid abdomen and hypoactive bowel sounds. Fluid resuscitation is initiated. In addition to complete bowel rest, which of the following is the most appropriate next step in management of this patient?",
+    "option": "\nA. Abdominal CT scan with contrast \nB. CT angiography \nC. Abdominal x-ray \nD. Colonoscopy\n",
+    "ground_truth": "C",
+    "prediction": "A",
+    "document": [
+        "ID: NEJMcpc1810391, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913476, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900594, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900594, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1501306, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Perhaps the most important use of plain radiography is to measure the degree of initial colonic dilatation and for serial imaging during observation after diagnosis. CT scan with oral and intravenous (IV) contrast is the preferred modality for diagnosis. Rectal contrast is helpful but has been associated with iatrogenic perforation. Gastrografin or other water-soluble enteral contrast should be used. CT rules out anatomic or mechanical bowel obstruction as well as evaluates for more obscure causes of dilatation, such as retroperitoneal hematoma or abdominal abscess. CT scans can also show signs of ischemia, such as mucosal wall thickening, submucosal edema, or gas. Classically, ACPO on CT scan shows isolated dilatation of the cecum and ascending colon with a gradual transition zone or \"cut off\" at the splenic flexure. Suppose a CT scan is unavailable, and peritonitis is not appreciated during the examination.",
+        "ID: NEJMcpc1616020, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Typically a \"transition point\" will be observed where proximal bowel is dilated and distal bowel compressed. If contrast is administered either by mouth or by enema, a cut-off may be seen. In addition to abdominal distension on physical exam and abdominal radiograph, patients with toxic megacolon typically exhibit systemic inflammatory response syndrome (SIRS) criteria including fever, tachycardia, tachypnea, and altered mental status. The patients also more commonly have abdominal pain and bloody diarrhea. Toxic megacolon is commonly seen with ulcerative colitis but may also be seen with other types of colitis, e.g., ischemic, infectious, pseudomembranous. Clinical deterioration requires surgical evaluation for total colectomy with end ileostomy. A dilated rectum and colon is commonly seen with fecal impaction. Patients with these findings should have a digital rectal exam to rule out impacted stool. Additionally, fecal matter can be seen on radiograph and CT imaging."
+    ],
+    "response": {
+        "content": "<final_result>A</final_result>\n\nAn abdominal CT scan with contrast is the most appropriate next step in management for this patient. Given the clinical presentation of worsening abdominal pain, bloody diarrhea, signs of peritonitis (distended, rigid abdomen, and hypoactive bowel sounds), and hemodynamic instability, there is a high suspicion for a complication of ulcerative colitis such as toxic megacolon or a perforation. A CT scan with contrast can help identify these complications and guide further management, including the need for surgical intervention.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

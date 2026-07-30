@@ -1,0 +1,17 @@
+{
+    "background": "An 18-year-old female patient with a history of absences between 6 and 9 years of age, generalized tonic-clonic seizures of recent onset and violent jumping of the upper limbs at breakfast. The clinical manifestations worsen with nighttime weekend outings. An EEG shows acute polyp spike discharges at 6 cycles/second. The most likely diagnosis is:",
+    "option": "\nA. Great epileptic disease \nB. Lennox-Gastaut syndrome \nC. Symptomatic epilepsy due to mesial temporal sclerosis \nD. Small atypical disease \nE. Juvenile myoclonic epilepsy\n",
+    "ground_truth": "E",
+    "prediction": "E",
+    "document": [
+        "ID: StatPearls, Content: In most cases, the underlying genetic defect has autosomal recessive inheritance. Lennox-Gastaut Syndrome (LGS): LGS describes a severe epilepsy syndrome with onset usually in infancy or early childhood. LGS is characterized by multiple and overlapping general seizure types (most commonly atonic, tonic, and atypical absence), a pathognomonic signature on electroencephalogram (EEG), cognitive dysfunction, and refractoriness to many anti-epileptic drugs. Epilepsy with myoclonic atonic seizures (EMAS): EMAS is a rare epileptiform syndrome of early childhood, first described by Doose in 1970. EMAS is characterized by multiple types of generalized seizures, which are often followed by drop attacks that can cause falls and injuries. In some cases, persistent seizures do not respond to treatment, with resultant intellectual disability. In others, complete seizure remission can occur, often after several years and, in some cases, can lead to eventual normalization."
+    ],
+    "response": {
+        "content": " <final_result>E</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 65-year-old man with a longstanding history of poorly-controlled hypertension and no recent illness or cardiac disease presents to clinic complaining of chest pain that is worse on inspiration and relieved by sitting forward. Vital signs are stable. On exam, you detect a friction rub. Routine labs show K 7.5 and Cr 5.1. If this patient's clinical signs and laboratory findings are indicative of a chronic condition, what would be expected on urinary analysis?",
+    "option": "\nA. Muddy brown granular casts \nB. Red blood cell casts \nC. Fatty casts \nD. Broad and waxy casts\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: PMC2846298, Content: The CBC, electrolytes, creatinine, BUN, and a random glucose were normal. Urinalysis and PSA were normal. A fasting, calculated LDL was 104 mg/dl. An electrocardiogram revealed voltage criteria and St-T changes compatible with left ventricular hypertrophy. A chest film revealed mild cardiomegaly, with left ventricular predominance, as well as a tortuous or dilated ascending aorta, for which further evaluation was scheduled. Mr R was prescribed lisinopril, 10 mg, once daily, and nifedipine, 90 mg, extended-release, once daily by his physician. His level of adherence to these medications is unknown. MR R: My boss noticed blood dripping on the paperwork, and he said, \u201cGo to the hospital.\u201d So I went to the emergency room. This was the early \u201890s, and I don\u2019t think there was a lot known about blood pressure at that time. The doctor gave me some medication and sent me back to work. I pretty much ignored the problem from there."
+    ],
+    "response": {
+        "content": " <final_result>D. Broad and waxy casts</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

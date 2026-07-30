@@ -1,0 +1,19 @@
+{
+    "background": "A 46-year-old woman, gravida 1, para 1, comes to the office because of a 2-week history of black discharge from her right nipple. The patient had mammography and ultrasonography of the breasts 2 months ago for evaluation of increased glandularity, palpated in the upper outer quadrant of the right breast, noted at her most recent annual examination. The studies showed likely benign findings with recommended follow-up in 6 months. Medical history is otherwise unremarkable and she takes no medications. BMI is 30 kg/m2 . Vital signs are normal. Palpation of the right breast discloses glandularity in the upper outer quadrant but no other masses. There is scant, black discharge from the right nipple. Which of the following is the most appropriate next step in diagnosis?",
+    "option": "\nA. Ductography \nB. Excisional biopsy of glandular tissue \nC. Repeat mammography \nD. Repeat ultrasonography of the right breast \nE. No further workup is indicated\n",
+    "ground_truth": "A",
+    "prediction": "{'content': 'The most appropriate next step in diagnosis is to express the breast.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: Endotext, Content: For women with bloody discharge from a single duct, galactography is warranted. Filling defects can be due to intraductal papilloma, intraductal carcinoma, papillomatosis, debris, or air bubbles. A detailed history and physical exam systematically evaluates the entire breast and chest wall and focuses on areas involving the patient’s symptoms (Table 3). Diagnostic studies may then be ordered. For lumps, “The Triple Test” is recommended which includes palpation, imaging and percutaneous biopsy (either core or fine needle aspirate <FNA>). Mammography, often in conjunction with ultrasound examination (44-47) is required for evaluation of discrete palpable lesions in women over 35 whereas ultrasound provides an optional substitute in younger women (43). Round dense lesions on mammography often represent cysts which require only ultrasonography to distinguish them from solid lesions.",
+        "ID: NEJMcpc1609109, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC7970286, Content: A 31-year-old patient was admitted at the Institut Curie hospital centre in Paris, France after self-palpating nodules in her right breast. She had no personal or family history of malignancy or significant medical problems. She had stopped breast feeding her 16-month-old child 3 months prior to hospital admission. The patient was 159 cm tall and weighed 57 kg, with an E cup bra size. Clinical breast examination revealed a main mass of 50 mm in the lower inner quadrant of the right breast and a second mass located 25 mm lower in the submammary fold. Mammography was classified as American College of Radiology (ACR) category 2 on the left breast and ACR category 5 on the right breast. In the right breast, the mammography showed the presence of four irregular masses: a single bilobed mass in the lower inner quadrant and three masses at the union of the lower quadrants. There was no evidence of calcifications."
+    ],
+    "response": {
+        "content": "The most appropriate next step in diagnosis is to express the breast.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

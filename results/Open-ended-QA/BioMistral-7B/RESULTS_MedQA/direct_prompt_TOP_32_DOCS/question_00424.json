@@ -1,0 +1,17 @@
+{
+    "background": "A 45-year-old Caucasian male presents to a gastroenterologist complaining of heartburn and difficulty swallowing. He recalls that he has been told by his primary care physician that he suffers from gastroesophageal reflux disease (GERD). The gastroenterologist decides to perform an upper endoscopy with biopsy. Which of the following findings would be consistent with Barrett's esophagus?",
+    "option": "\nA. Presence of Paneth cells in the lower esophagus \nB. Metaplasia in the upper esophagus \nC. A small region of red, velvet-like mucosa in the lower esophagus \nD. Esophageal varices\n",
+    "ground_truth": "C",
+    "prediction": "Metaplasia of the lower esophagus with intestinal-type columnar epithelium",
+    "document": [
+        "ID: wiki20220301en010, Content: Diagnosis Both macroscopic (from endoscopy) and microscopic positive findings are required to make a diagnosis. Barrett's esophagus is marked by the presence of columnar epithelia in the lower esophagus, replacing the normal squamous cell epithelium\u2014an example of metaplasia. The secretory columnar epithelium may be more able to withstand the erosive action of the gastric secretions; however, this metaplasia confers an increased risk of adenocarcinoma. Screening Screening endoscopy is recommended among males over the age of 60 who have reflux symptoms that are of long duration and not controllable with treatment. Among those not expected to live more than 5 years screening is not recommended. The Seattle protocol is used commonly in endoscopy to obtain endoscopic biopsies for screening, taken every 1 to 2 cm from the gastroesophageal junction."
+    ],
+    "response": {
+        "content": " <final_result>Metaplasia of the lower esophagus with intestinal-type columnar epithelium</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

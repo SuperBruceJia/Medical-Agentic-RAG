@@ -1,0 +1,51 @@
+{
+    "background": "A 14-year-old boy is brought to the emergency department by his parents 30 minutes after the sudden onset of confusion, sweating, and pallor. He has enuresis treated with imipramine. His parents refilled his prescription for imipramine 3 days ago and noted today that the bottle is empty. On arrival, the patient is awake but confused. Temperature is 37.0°C (98.6°F), pulse is 80/min, respirations are 8/min, and blood pressure is 100/60 mm Hg. Examination shows dilated pupils and flushed skin. In addition to ensuring an adequate airway and establishing intravenous access, which of the following is the most appropriate initial step in management?",
+    "option": "\nA. Cardiac monitoring \nB. Chest x-ray \nC. Echocardiography \nD. EEG \nE. Measurement of serum imipramine concentration\n",
+    "ground_truth": "A",
+    "prediction": "E",
+    "document": [
+        "ID: StatPearls, Content: The patient may be agitated or seizing, or the patient may have decreased mental status, and may even become comatose. An EKG should be obtained early in the management of these patients, and any evidence of sodium and/or potassium channel blockade should be promptly addressed. Prolongation of QRS, due to sodium channel blockade of more than 100 milliseconds, is predictive of seizures while QRS > 160 milliseconds is predictive of arrhythmia. An R/S ratio in AVR of 0.7 or more and an R wave in the AVR lead more than 3 mm is strongly predictive of seizures and arrhythmias. In addition to basic lab investigations, including levels of possible co-investments, such as acetaminophen and aspirin, a CT scan of the head to rule out other causes of altered mental status should be done if clinically indicated.",
+        "ID: NEJMcpc2201237, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Airway, breathing, circulation and glycemic status should immediately be evaluated. History should include attention to medication and prescription access, possible discussion with family members and friends, a local, physician, drug-monitoring program inquiry, and review of prior presentations. A physical exam should include close attention to vital signs, including temperature, heart rate, and respiration rate and depth (i.e., minute ventilation and tidal volume) to identify bradypnea and hypopnea. A thorough neurological exam should also be done. All toxicology patients should also have an electrocardiogram, basic metabolic panel, and an acetaminophen concentration. Other considerations are salicylate concentration, transaminases, and pregnancy status. Neuroimaging should be considered if other possible traumatic or medical etiologies are contributing to the presentation. A chest x-ray should be considered if aspiration is of concern.",
+        "ID: NEJMcpc1616024, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Central nervous system effects may include delirium, hallucinations, agitation, restlessness, confusion, staccato speech, and picking at clothing and bedding. Seizures and jerking movements are possible. Diphenhydramine, in particular, has been reported to be associated with wide-complex tachycardia and QT prolongation. The clinician should utilize a standard approach to any suspected poisoned patient. As with any potentially critically ill patient, evaluation of the patient’s airway, respiratory, and circulatory status should immediately be performed. Vital signs, including temperature, heart rate, respiratory rate, blood pressure, and oxygen saturation, should be obtained. The patient should be fully exposed to assess for topical sources of toxicity, such as a hyoscine patch. The patient should also be placed on continuous cardiac monitoring and have intravenous (IV) access established.",
+        "ID: PMC7802700, Content: He was febrile at 41°C, tachycardic at 115 beats per minute, normotensive at 119/76 mm Hg and mentally alert. He had an intermittently raised respiratory rate varying between 12 and 22 breaths per minute and a peripheral oxygen saturation of 100% on room air. Systemic examination, including auscultation of the heart and lungs, was unremarkable. A routine ECG showed sinus tachycardia with moderately flattened T-waves (figure 1). His chest X-ray was unremarkable. Figure 1 ECG on admission showing sinus tachycardia with moderately flattened T-waves. Due to the combination of fever and mild respiratory distress, we performed an arterial blood gas. This showed a picture of respiratory alkalosis (on room air: pH 7.55; partial pressure of carbon dioxide 3.9 kPa; partial pressure of oxygen 8.4 kPa; bicarbonate 23 mmol/L).",
+        "ID: PMC8568064, Content: Dr. Henson: Initial laboratory test results obtained 25 minutes after the patient arrived at this hospital are shown in Table 1. Cardiac ultrasound images obtained at the bedside showed marked global left ventricular dysfunction. Spontaneous circulation was restored; the heart rate was 108 beats per minute and the blood pressure 139/92 mm Hg while the patient was receiving intravenous epinephrine and norepinephrine. A repeat ECG (Figure 1B) showed findings similar to those seen on presentation. The neurology service was consulted. A repeat examination, performed after the medications used for sedation were discontinued, revealed anisocoria and sluggishly reactive pupils (the left was 7 mm in diameter, and the right was 5 mm); corneal reflexes and response to noxious stimuli were absent. Therapeutic hypothermia was not initiated."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 14-year-old boy is brought to the emergency department by his parents 30 minutes after the sudden onset of confusion, sweating, and pallor. He has enuresis treated with imipramine. His parents refilled his prescription for imipramine 3 days ago and noted today that the bottle is empty. On arrival, the patient is awake but confused. Temperature is 37.0°C (98.6°F), pulse is 80/min, respirations are 8/min, and blood pressure is 100/60 mm Hg. Examination shows dilated pupils and flushed skin. In addition to ensuring an adequate airway and establishing intravenous access, which of the following is the most appropriate initial step in management?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Cardiac monitoring \nB. Chest x-ray \nC. Echocardiography \nD. EEG \nE. Measurement of serum imipramine concentration\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-ac0e36812c4f46be870b02720a349197",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Cardiac monitoring: Imipramine overdose can cause cardiac toxicity, including arrhythmias and conduction abnormalities. Cardiac monitoring is important but not the first step in this scenario.\\\\nB. Chest x-ray: This is not typically indicated for an imipramine overdose unless there are signs of aspiration or respiratory distress.\\\\nC. Echocardiography: This is more specific for evaluating cardiac function and structure, which is not the immediate concern in this acute setting.\\\\nD. EEG: While imipramine can cause seizures, the patient's presentation does not suggest active seizure activity, and an EEG is not the initial step.\\\\nE. Measurement of serum imipramine concentration: This is a critical step in confirming the overdose and guiding treatment, especially in the context of the patient's symptoms and history.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the patient's history of imipramine use and the symptoms of confusion, sweating, pallor, dilated pupils, and flushed skin, the most appropriate initial step in management is to measure the serum imipramine concentration. This will confirm the overdose and guide further treatment decisions.\n\n<final_result>E. Measurement of serum imipramine concentration</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

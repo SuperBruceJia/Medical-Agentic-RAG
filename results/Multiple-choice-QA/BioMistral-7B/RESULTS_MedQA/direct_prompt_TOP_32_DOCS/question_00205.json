@@ -1,0 +1,17 @@
+{
+    "background": "A 34-year-old woman is assaulted and suffers a number of stab wounds to her abdomen. Bystanders call paramedics and she is subsequently taken to the nearest hospital. On arrival to the emergency department, her vitals are T: 36 deg C, HR: 110 bpm, BP: 100/60, RR: 12, SaO2: 99%. A FAST and abdominal CT are promptly obtained which are demonstrated in Figures A and B, respectively. Her chart demonstrates no other medical problems and vaccinations/boosters up to date. The patient is diagnosed with a Grade V splenic laceration and is immediately brought to the OR for emergent splenectomy. The splenectomy is successfully performed with removal of the damaged spleen (Figure C). Following the operation, the patient should receive which of the following vaccines: (I) H. influenzae (II) Tetanus (III) N. meningitidis (IV) S. pneumoniae (V) Hepatitis B",
+    "option": "\nA. I, II \nB. I, III, IV \nC. I, V \nD. III, IV\n",
+    "ground_truth": "B",
+    "prediction": "C",
+    "document": [
+        "ID: pubmed23n0960, Content: Unlike penetrating abdominal injuries where the decision to operate is relatively straight forward, those combat casualties that sustain blunt abdominal trauma offer more of a diagnostic and clinical challenge. For unstable patients with a positive focused abdominal sonography in trauma or diagnostic peritoneal lavage, exploratory laparotomy should be undertaken immediately. All grade IV-V splenic injuries should undergo splenectomy, patients undergoing attempted splenic salvage should be monitored in the Role 3 facility and embolization of such splenic injuries may be considered if available. Patients who fail non-operative management of the spleen require splenectomy at the Role 3 prior to aeromedical evacuation. Overwhelming post-splenectomy infection is a serious disease that can progress from a mild flu-like illness to fulminant sepsis in a short period of time. Although relatively rare, it has a high mortality rate with delayed or inadequate treatment. All splenectomized patients and those deemed to be functionally asplenic should be vaccinated within 14 days from splenectomy and prior to aeromedical evacuation."
+    ],
+    "response": {
+        "content": " <final_result>C</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

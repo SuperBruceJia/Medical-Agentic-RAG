@@ -1,0 +1,51 @@
+{
+    "background": "A 36-year-old woman with hypertension comes to the office because she thinks she may be “going through early menopause.” She has not had a menstrual period since her most recent office visit 6 months ago. During this time, she also has been “gaining weight around the middle” despite increased exercise; she has had a 6.3-kg (14-lb) weight gain. She has no other history of major medical illness. Her only medication is lisinopril. She does not smoke, drink alcohol, or use illicit drugs. She is 168 cm (5 ft 6 in) tall and weighs 107 kg (236 lb); BMI is 38 kg/m². Vital signs are within normal limits. Examination shows a uterus consistent in size with a 24-week gestation. Pelvic ultrasonography shows oligohydramnios and a fetus with a misshapen cranium, pericardial effusion, small bladder, and echogenic bowel. The most likely cause of the fetal abnormalities in this patient’s pregnancy is interference with which of the following?",
+    "option": "\nA. Fetal lung/epithelial differentiation \nB. Fetal lung/surfactant development \nC. Fetal renal hemodynamics \nD. Maternal placental perfusion \nE. Maternal prostaglandin synthesis\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: NEJMcpc2115855, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402498, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402498, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps2215388, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904046, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913475, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027086, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: pubmed23n0247, Content: Hypertension is a sign, not a disease. As with other signs, its appearance may be attributable to a variety of causes. Whenever possible, a cause should be sought. Guidelines for the rational management of hypertension in pregnancy include appropriate use of hospitalization, avoidance of medications not contributing directly to the amelioration of the problem without physiologic handicap, appropriate fetal assessment for continued well-being and appropriately timed and designed intervention when maternal or fetal compromise due to continuation of the pregnancy occurs. Since maternal and fetal morbidity and mortality can be linearly related to maternal blood pressure, particularly maternal diastolic values, a certain threshold for intervention must be established that bears a rational relationship to the risk:benefit ratio of intervention versus nonintervention. Arbitrarily, a persistent maternal diastolic blood pressure of 110 torr or more would seem to demand some control. This is particularly true if the woman also has thrombocytopenia, since in the modern era the leading cause of maternal death from hypertensive diseases is intracranial hemorrhage. If maternal blood pressures cannot be adequately controlled below this value with the appropriate medications or if uncorrectable fetal distress is observed, delivery becomes mandatory. In modern perinatal centers, delivery after 26 to 28 weeks' gestation should generally be expected to be associated with a good overall outcome for mother and baby."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 36-year-old woman with hypertension comes to the office because she thinks she may be “going through early menopause.” She has not had a menstrual period since her most recent office visit 6 months ago. During this time, she also has been “gaining weight around the middle” despite increased exercise; she has had a 6.3-kg (14-lb) weight gain. She has no other history of major medical illness. Her only medication is lisinopril. She does not smoke, drink alcohol, or use illicit drugs. She is 168 cm (5 ft 6 in) tall and weighs 107 kg (236 lb); BMI is 38 kg/m². Vital signs are within normal limits. Examination shows a uterus consistent in size with a 24-week gestation. Pelvic ultrasonography shows oligohydramnios and a fetus with a misshapen cranium, pericardial effusion, small bladder, and echogenic bowel. The most likely cause of the fetal abnormalities in this patient’s pregnancy is interference with which of the following?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Fetal lung/epithelial differentiation \nB. Fetal lung/surfactant development \nC. Fetal renal hemodynamics \nD. Maternal placental perfusion \nE. Maternal prostaglandin synthesis\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-a3d2bc0ed47b4b549f69b583a6541425",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Fetal lung/epithelial differentiation: This option is less likely as the described fetal abnormalities do not specifically point to issues with lung or epithelial differentiation. B. Fetal lung/surfactant development: This option is also less likely as the abnormalities described are not primarily related to lung function or surfactant production. C. Fetal renal hemodynamics: This option is plausible as the small bladder and echogenic bowel can be indicative of renal issues. D. Maternal placental perfusion: This option is possible as poor placental perfusion can lead to oligohydramnios and multiple fetal abnormalities. E. Maternal prostaglandin synthesis: This option is less likely as the described abnormalities do not specifically point to issues with prostaglandin synthesis.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the analysis of the case details and the fetal abnormalities observed, the most likely cause of the fetal abnormalities in this patient’s pregnancy is interference with:\n\n<final_result>D. Maternal placental perfusion</final_result>\n\nThe key clues in the text include the presence of oligohydramnios, a misshapen cranium, pericardial effusion, a small bladder, and echogenic bowel. These findings suggest a global issue affecting multiple organ systems, which is consistent with poor placental perfusion. Poor placental perfusion can lead to inadequate oxygen and nutrient supply to the fetus, resulting in the observed abnormalities.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

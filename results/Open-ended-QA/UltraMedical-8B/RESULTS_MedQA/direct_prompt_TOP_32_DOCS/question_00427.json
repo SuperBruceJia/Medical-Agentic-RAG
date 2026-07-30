@@ -1,0 +1,19 @@
+{
+    "background": "A 45-year-old African-American male presents to the family medicine physician to assess the status of his diabetes. After reviewing the laboratory tests, the physician decides to write the patient a prescription for miglitol and states that it must be taken with the first bite of the meal. Which of the following bonds will no longer be cleaved when the patient takes miglitol?",
+    "option": "\nA. Phosphodiester bonds \nB. Glycosidic bonds \nC. Cystine bonds \nD. Hydrogen bonds\n",
+    "ground_truth": "B",
+    "prediction": "α(1→6) bond in glycogen ",
+    "document": [
+        "ID: NEJMcpc2115848, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: pubmed23n0559, Content: Ms M, a 74-year-old woman with type 2 diabetes of 6 years' duration, has a glycated hemoglobin (HbA1C) value of 7.4% despite taking 3 oral antidiabetic medications, as well as coexistent hypertension and abdominal obesity. She has no known microvascular or macrovascular complications of diabetes and is otherwise healthy. She is reluctant to commence insulin treatment as she dislikes the idea of injections and wonders if there are any alternate options if she is to get her HbA(1C) value below 7%. The natural history of type 2 diabetes, reasons why many patients begin requiring insulin over time, rationale for tight glycemic control, and therapeutic options for Ms M are discussed.",
+        "ID: NEJMcpc2312729, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>α(1→6) bond in glycogen </final_result>\n\nMiglitol is an alpha-glucosidase inhibitor. Alpha-glucosidase inhibitors work by blocking the enzyme alpha-glucosidase in the intestinal brush border. This enzyme is responsible for breaking down complex carbohydrates into simple sugars during digestion. By inhibiting this enzyme, miglitol delays the digestion of carbohydrates, which in turn slows down the absorption of glucose into the bloodstream, helping to manage postprandial (after meal) blood glucose levels in patients with type 2 diabetes.\n\nAlpha-glucosidase specifically cleaves the α(1→6) glycosidic bonds at the branch points of glycogen, as well as the α(1→4) bonds in the linear chains of glycogen. Miglitol's action is to inhibit the enzyme's activity on the α(1→4) bonds in the linear chains of glycogen, thus preventing the breakdown of the glycogen into glucose. However, the question specifically asks about the bond that will no longer be cleaved with the first bite of the meal, which is when the alpha-glucosidase inhibitors are most effective. This would be the α(1→6) bond, which is at the branch points of glycogen and is less accessible to the enzyme compared to the α(1→4) bonds in the linear chains. By delaying the enzyme's access to the glycogen, miglitol effectively reduces the rate of glucose absorption by preventing the cleavage of both α(1→4) and α(1→6) bonds, but the question seems to be pointing towards the α(1→6) bond as the one that is no longer cleaved with the first bite of the meal.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

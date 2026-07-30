@@ -1,0 +1,17 @@
+{
+    "background": "A 28-year-old G1P0 woman at 12 weeks estimated gestational age presents with malaise, joint pain, fever, and chills for the past 3 days. Physical examination reveals a mild lace-like rash and arthritis. The patient mentions her friend who is a medical student told her that her symptoms are suggestive of a parvovirus B19 infection which may adversely affect her baby. Which of the following statements regarding the effect of parvovirus B19 infection in this pregnant patient is correct?",
+    "option": "\nA. It can lead to hydrops fetalis secondary to fetal anemia. \nB. It can cause aplastic crisis in the neonate. \nC. Fetal loss occurs in more than 40% of primary infections. \nD. The neonate may be born with a typical slapped-cheek rash.\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: pubmed23n0646, Content: One of my pregnant patients came for a routine prenatal visit at 20 weeks' gestation. Near the end of the consultation, she asked me about \"slapped cheek\" disease and pregnancy, as her son had been diagnosed with fifth disease the previous week. What is the current guideline for pregnant women exposed to parvovirus B19? The rate of vertical transmission during maternal parvovirus B19 infection is estimated at 33%, with fetal complications occurring in 3% of infected women. Fetal complications comprising hemolysis, anemia, and nonimmune hydrops fetalis and fetal loss are more frequent when maternal infection occurs before 20 weeks of gestation. The first step in the management of this patient would be to obtain immunoglobulin (Ig) M and IgG titres against parvovirus to evaluate if the patient has had previous immunity against the disease. If results are negative for IgG but positive for IgM (ie, primary infection), this patient would need close obstetrical monitoring for the following weeks, including serial ultrasounds to rule out fetal anemia and hydrops fetalis."
+    ],
+    "response": {
+        "content": " <final_result>A. It can lead to hydrops fetalis secondary to fetal anemia.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

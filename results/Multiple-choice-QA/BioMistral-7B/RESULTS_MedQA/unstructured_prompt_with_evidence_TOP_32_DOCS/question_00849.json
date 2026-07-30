@@ -1,0 +1,17 @@
+{
+    "background": "Two weeks after starting chemotherapy with etoposide, a 66-year-old man with small cell lung cancer comes to the physician because of persistent nausea and vomiting. His symptoms improve significantly after the administration of metoclopramide. This patient's symptoms were most likely due to the effect of chemotherapy on which of the following structures?",
+    "option": "\nA. Vestibular nerve \nB. Intestinal smooth muscle \nC. Vagus nerve \nD. Area postrema\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: PDQ Cancer Information Summaries, Content: Trimethobenzamide is believed to act centrally on the CTZ by blocking emetic impulses. It has been studied in a limited number of oncology patients experiencing nausea from various chemotherapy regimens. Compared with placebo, trimethobenzamide, 200 mg IM every 6 hours for 2 days, significantly reduced episodes of N&V. Four serotonin receptor antagonists\u2014ondansetron, granisetron, dolasetron, and palonosetron\u2014are available in the United States. Agents in this class are thought to prevent N&V by preventing serotonin, which is released from enterochromaffin cells in the gastrointestinal (GI) mucosa, from initiating afferent transmission to the CNS via vagal and spinal sympathetic nerves. [ - ] The 5-HT receptor antagonists may also block serotonin stimulation at the CTZ and other CNS structures."
+    ],
+    "response": {
+        "content": " <final_result>D. Area postrema</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

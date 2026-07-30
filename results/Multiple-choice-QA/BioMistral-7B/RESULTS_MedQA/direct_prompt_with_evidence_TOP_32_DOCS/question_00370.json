@@ -1,0 +1,17 @@
+{
+    "background": "A 15-year-old boy with poorly controlled asthma presents to the emergency room complaining of severe shortness of breath. His mother reports that he had trouble breathing soon after he started playing soccer with some friends and was unable to use his inhaler as it was empty. His family history is notable for emphysema in his paternal uncle and cirrhosis in his maternal grandfather. The child\u2019s temperature is 99.0\u00b0F (37.2\u00b0C), blood pressure is 130/90 mmHg, pulse is 130/min, respirations are 28/min, and oxygen saturation is 91% on room air. Physical examination demonstrates wheezing bilaterally in all lung fields. The child is started on supplemental oxygen and a nebulized bronchodilator. Which of the following is a downstream effect of this medication?",
+    "option": "\nA. Decreased leukotriene activity \nB. Activation of muscarinic receptors \nC. Decreased phosphodiesterase activity \nD. Increased adenylate cyclase activity\n",
+    "ground_truth": "D",
+    "prediction": "A",
+    "document": [
+        "ID: PMC5041533, Content: An 11-year-old boy with sickle-cell anaemia presented to the clinic with complaint of an acute body pain for 3 weeks with no relief after oxycodone at home. He had a diagnosis of asthma and was prescribed albuterol to use as needed. On presentation to clinic during his episode of pain, he was afebrile with haemoglobin oxygen saturation 94% in ambient room air, lower than his usual 97%. He was sent to have pulmonary function testing based on his previous history of asthma, even though examination demonstrated only tenderness to palpation of his back, chest, and extremities, with no wheeze. On spirometry, his forced expiratory volume in 1 s (FEV1) was 66% predicted and improved by 23% to 82% predicted after administration of albuterol via metered-dose-inhaler. His pain resolved after the administration of the albuterol."
+    ],
+    "response": {
+        "content": " <final_result>A. Decreased leukotriene activity</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

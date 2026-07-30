@@ -1,0 +1,17 @@
+{
+    "background": "A 54-year-old man presents with the acute onset of seizures and hallucinations. The patient\u2019s wife says that he had been on a camping trip a few months earlier to study bats but otherwise has not traveled recently. Past medical history is significant for hypertension, managed medically with hydralazine and enalapril. The patient\u2019s condition rapidly deteriorates, and he passes away. An autopsy is performed and a histologic stained section of the brain is shown in the image. Which of the following receptors are targeted by the pathogen most likely responsible for this patient\u2019s condition?",
+    "option": "\nA. CCR5 \nB. Acetylcholine receptor \nC. ICAM-1 \nD. GABA\n",
+    "ground_truth": "B",
+    "prediction": "The pathogen most likely responsible for this patient\u2019s condition targets the ACh and GABA-A receptors.",
+    "document": [
+        "ID: StatPearls, Content: Patients with PAM typically have a history of swimming, diving, bathing, or playing in warm, generally stagnant freshwater during the previous 1 through 9 days. On physical examination, meningismus and cranial nerve palsies can be seen. The disease progresses rapidly with increased intracranial pressure leading to uncal herniation and death. The clinical presentation of GAE differs from that of PAM considerably. GAE presents as a subacute to chronic disease process with weeks to months of progressive headache, low-grade fevers, visual disturbances, behavioral abnormalities, and focal neurologic deficits. Ultimately, the patient develops increased intracranial pressure, seizures, coma, and death. Among patients with human immunodeficiency virus, focal neurologic lesions mimicking toxoplasma encephalitis have also been reported. Lumbar puncture for CSF analysis is the primary diagnostic tool for PAM, whereas tissue diagnosis is essential for GAE."
+    ],
+    "response": {
+        "content": " <final_result>The pathogen most likely responsible for this patient\u2019s condition targets the ACh and GABA-A receptors.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

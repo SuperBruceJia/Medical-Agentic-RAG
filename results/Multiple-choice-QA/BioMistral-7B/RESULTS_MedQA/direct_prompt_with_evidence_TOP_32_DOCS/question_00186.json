@@ -1,0 +1,17 @@
+{
+    "background": "A laboratory primarily involved with studying cellular proofreading mechanisms is investigating the question of whether the ribosome can recognize a mischarged amino acid and still be incorporated into the growing peptide. In order to do so, they biochemically charge a Lys-tRNA with valine instead of lysine and insert the tRNA into the cell. They design an mRNA sequence that contains only codons for lysine. Which of the following will most likely occur?",
+    "option": "\nA. The ribosome will recognize the mischarged tRNA and prevent its incorporation by removing the valine \nB. The mischarged tRNA with valine will be incorporated in the codons that specificy for lysine \nC. The mischarged tRNA will be degraded by the proteasome \nD. The mischarged tRNA will be removed by the lysyl-tRNA synthetase\n",
+    "ground_truth": "B",
+    "prediction": "A",
+    "document": [
+        "ID: wiki20220301en001, Content: Ribosomes are the workplaces of protein biosynthesis, the process of translating mRNA into protein. The mRNA comprises a series of codons which are decoded by the ribosome so as to make the protein. Using the mRNA as a template, the ribosome traverses each codon (3 nucleotides) of the mRNA, pairing it with the appropriate amino acid provided by an aminoacyl-tRNA. Aminoacyl-tRNA contains a complementary anticodon on one end and the appropriate amino acid on the other. For fast and accurate recognition of the appropriate tRNA, the ribosome utilizes large conformational changes (conformational proofreading). The small ribosomal subunit, typically bound to an aminoacyl-tRNA containing the first amino acid methionine, binds to an AUG codon on the mRNA and recruits the large ribosomal subunit."
+    ],
+    "response": {
+        "content": " <final_result>A. The ribosome will recognize the mischarged tRNA and prevent its incorporation by removing the valine</final_result>The ribosome is the workplace of protein biosynthesis, the process of translating mRNA into protein. The mRNA comprises a series of codons which are decoded by the ribosome so as to make the protein. Using the mRNA as a template, the ribosome traverses each codon (3 nucleotides) of the mRNA, pairing it with the appropriate amino acid",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

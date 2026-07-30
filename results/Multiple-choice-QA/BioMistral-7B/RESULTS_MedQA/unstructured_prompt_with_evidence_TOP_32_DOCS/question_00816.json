@@ -1,0 +1,17 @@
+{
+    "background": "A 65-year-old woman comes to the physician for a routine bone mineral density screening. She does not have any children. Menopause was at age 55. Her mother died of breast cancer at the age of 48 years. She has hypertension for which she takes ramipril. Dual-energy x-ray absorptiometry at the femoral neck shows a T-score of -2.7 SD. The physician considers treatment with raloxifene. This medication would put her at increased risk of developing which of the following conditions?",
+    "option": "\nA. Pulmonary embolism \nB. Cellulitis \nC. Breast cancer \nD. Hypercholesterolemia\n",
+    "ground_truth": "A",
+    "prediction": "B",
+    "document": [
+        "ID: Endotext, Content: This domino effect causes a postmenopausal woman to lose 20 to 60 mg of calcium daily. It is a challenging public health problem to provide a cost-effective approach to identify women who are most likely to fracture, and to preferentially target them for screening and therapy. An important and sensitive test to identify bone loss is a Dual Energy X Ray Absorptiometry (DEXA) scan. Usually two sites are analyzed-- the lumbar spine and the femoral neck (occasionally the radius is also checked). Scoring systems for evaluating Bone Mineral Density (BMD) are based on the T-score and Z-score. The T-score compares the patient's BMD to young women at peak bone mass whereas the Z-score compares the patient to women her own age."
+    ],
+    "response": {
+        "content": " <final_result>B. Cellulitis</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

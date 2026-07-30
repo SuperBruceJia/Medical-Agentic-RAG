@@ -1,0 +1,19 @@
+{
+    "background": "A 37-year-old-woman presents to her primary care physician requesting a new form of birth control. She has been utilizing oral contraceptive pills (OCPs) for the past 8 years, but asks to switch to an intrauterine device (IUD). Her vital signs are: blood pressure 118/78 mm Hg, pulse 73/min and respiratory rate 16/min. She is afebrile. Physical examination is within normal limits. Which of the following past medical history statements would make copper IUD placement contraindicated in this patient?",
+    "option": "\nA. A history of stroke or venous thromboembolism \nB. Active or recurrent pelvic inflammatory disease (PID) \nC. Past medical history of breast cancer \nD. Known liver neoplasm\n",
+    "ground_truth": "B",
+    "prediction": " B. She has had a recent pelvic infection ",
+    "document": [
+        "ID: NCT03490617, Content: ",
+        "ID: NCT00613366, Content: Healthy volunteers is True. Sex is FEMALE. Minimum age is 18 Years. Maximum age is 45 Years. Std ages includes ADULT. Contacts locations module details: Overall officials includes Name is Alison Edelman, M.D, M.P.H. Affiliation is Oregon Health and Science University.",
+        "ID: NCT03492034, Content: 2. Scheduled for elective cesarean section at gestational age between 37 to 42 weeks. 3. Body mass index between 19-30 kg/m2 4. Seeking contraception after delivery. Exclusion Criteria: 1. History of menorrhagia or severe dysmenorrhea. 2. History of pelvic inflammatory disease or current pelvic infection (ex: puerperal sepsis, purulent cervicitis). 3. Patients who have bleeding disorders. 4. Anemia (Hb \\< 9 g %). 5. Chronic depilating diseases reducing immunity such as Diabetes. 6. Structural uterine anomaly or large uterine fibroids distorting anatomy. 7. History of previous IUD expulsion or removal for complications. 8. Unexplained uterine bleeding. 9. Copper allergy or Wilson disease. 10. Gestational trophoblastic disease with persistently elevated Beta HCG. 11. Predisposing factor to postoperative infection (e.g. rupture of membranes prior to admission or delivery of a stillborn baby at cesarean section). 12."
+    ],
+    "response": {
+        "content": "<final_result> B. She has had a recent pelvic infection </final_result>\n\nExplanation:\nThe use of a copper intrauterine device (IUD) is contraindicated in the presence of certain risk factors that could increase the risk of complications such as pelvic infections. According to the Centers for Disease Control and Prevention (CDC) and other clinical guidelines, the use of a copper IUD is contraindicated in women with the following conditions:\n\n- Known or suspected pregnancy\n- Current or recent (within the past three months) pelvic infection, endometritis, or pelvic inflammatory disease\n- Known or suspected uterine or cervical malignancy\n- Unexplained uterine bleeding\n- Suspected or diagnosed ectopic pregnancy\n- Women with acute liver disease or hepatitis\n- Women with a history of cervical cancer or significant cervical dysplasia\n\nIn the case of a recent pelvic infection, the placement of a copper IUD could exacerbate the infection or lead to a new infection. The IUD could serve as a nidus for bacterial growth, and the inflammatory response to the IUD could spread the infection within the uterus or fallopian tubes, potentially leading to pelvic inflammatory disease (PID), which can have serious long-term reproductive health consequences. Therefore, it is important to ensure that a patient does not have an active infection before placing an IUD.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

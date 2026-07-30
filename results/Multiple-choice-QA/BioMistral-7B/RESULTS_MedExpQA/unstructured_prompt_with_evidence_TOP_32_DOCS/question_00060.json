@@ -1,0 +1,17 @@
+{
+    "background": "A 64-year-old patient, farmer, former smoker (5 years), COPD and afflicted with rheumatoid arthritis on corticosteroid therapy. He consults the emergency department for presenting intense headache of 2 days of evolution with deviation of the oral commissure. As background, he reports that after a month of influenza, he persists with cough, purulent and occasionally hemoptotic expectoration, febrile fever, anorexia, asthenia and weight loss. On arrival, the patient had a fever of 38.2\u00baC, multiple skin abscesses on the hands, back and buttocks (some with fistulous tracts) and right central facial paralysis, apical infiltrates with small associated pleural effusion on chest X-ray and leukocytosis with neutrophilia. Among the following suspected diagnoses I would consider MOST likely:",
+    "option": "\nA. Lung neoplasm with brain metastases \nB. Disseminated tuberculosis \nC. Nocardiosis \nD. Aspergillosis\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: PMC5720315, Content: Case presentation The presenting symptoms of this 62-year-old woman included 2 years of symmetrical polyarthritis in hands, xerostomia and conjunctiva sicca. After the diagnosis of RA with Sj\u00f6gren\u2019s syndrome was made, she took MTX 5 mg three times a week regularly for several weeks but developed insidiously intermittent fevers up to 39\u00b0C, oral ulcers and productive cough with copious mucopurulent sputum within 2 weeks after start of the medications. There was no chest tightness, abdominal pain, diarrhoea or dysuria. On presentation to the hospital, body temperature was 37.9\u00b0C, heart rate 103/min, respiratory rate 20/min and blood pressure 115/67 mm Hg. Physical examination revealed neck and axillary lymphadenopathies (LAP) as well as fine crackles in bilateral lower lungs. After initial exclusion of neoplasm (such as alveolar cell carcinoma or metastatic lung cancers), empirical antibiotics was given for 1 week but could not alleviate fever."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> Disseminated tuberculosis is the best option for this patient. The patient presented with symptoms such as deviation of the oral commissure, apical infiltrates with small associated pleural effusion on chest X-ray, leukocytosis with neutrophilia, and skin abscesses on the hands, back, and buttocks. These symptoms are consistent with disseminated tuberculosis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

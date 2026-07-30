@@ -1,0 +1,17 @@
+{
+    "background": "A patient is unresponsive in the emergency department following a motor vehicle accident. The patient's written advance directive states that he does not wish to be resuscitated in the event of a cardiac arrest. The patient's wife arrives and demands that \"everything\" be done to keep him alive because she \"can't go on living without him.\" The patient's adult son is on his way to the hospital. If the patient arrests, which of the following should occur?",
+    "option": "\nA. Respect the wife's wishes and resuscitate the patient \nB. Respect the patient's prior wishes and do not resuscitate \nC. Consult a judge for the final decision on whether or not to resuscitate \nD. Consult the hospital ethics committee\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: StatPearls, Content: Utilizing resources to initiate care is not without drawbacks and potential harm. One goal of resuscitation protocols is to identify futile care where the patient is unlikely to survive or benefit. In general, since 1990, if the benefits of survival due to an intervention or drug treatment are under 1%, it is considered medically futile. This threshold remains a reasonable decision point for determining the benefit of a medical intervention balanced against harm. The benefits of not transporting certain types of cardiac arrest patients are as previously discussed. Additionally, transporting a patient in CPR may be dangerous to EMS personnel, patients, and others on the road regarding vehicular accidents. Initiating treatment in those who have an exceedingly low chance of survival may also pose ethical, moral, and emotional issues for patients' families."
+    ],
+    "response": {
+        "content": " <final_result>B. Respect the patient's prior wishes and do not resuscitate</final_result>The patient's written advance directive clearly states that he does not wish to be resuscitated in the event of a cardiac arrest. The patient's wife's wishes are irrelevant since the patient's written advance directive supersedes any decisions made by his wife. Although the patient's adult son is on his way to the hospital, the patient's wishes are still the most important factor to consider.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

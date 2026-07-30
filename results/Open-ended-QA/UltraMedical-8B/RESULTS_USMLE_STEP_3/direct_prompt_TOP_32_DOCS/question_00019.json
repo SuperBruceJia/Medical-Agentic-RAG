@@ -1,0 +1,19 @@
+{
+    "background": "A 23-year-old man comes to the office because of a 7-day history of fever, crampy abdominal pain, and diarrhea. He says the abdominal pain worsens with oral intake. He has been having 8 to 10 episodes of diarrhea daily. He has not traveled recently and has had no sick contacts. Medical history is unremarkable and he takes no medications. He does not smoke cigarettes, drink alcoholic beverages, or use illicit drugs. He is not sexually active. Vital signs are temperature 38.3°C (101.0°F), pulse 118/min, respirations 18/min, and blood pressure 108/58 mm Hg. Bowel sounds are hyperactive. The abdomen is diffusely tender to palpation; no masses are palpated. Neither the liver edge nor the spleen can be palpated. Digital rectal examination shows grossly bloody stool. A stool culture is obtained, and empiric pharmacotherapy is initiated. Which of the following microorganisms is the most likely cause of this patient's condition?",
+    "option": "\nA. Campylobacter jejuni \nB. Candida albicans \nC. Enterovirus \nD. Giardia lamblia\n",
+    "ground_truth": "A",
+    "prediction": "Escherichia coli O157:H7",
+    "document": [
+        "ID: NEJMcpc1810391, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913476, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211367, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Escherichia coli O157:H7</final_result>\n\nThe patient presents with fever, crampy abdominal pain, diarrhea, and a positive digital rectal examination for grossly bloody stool. The absence of recent travel and sick contacts, along with the clinical presentation, is suggestive of a bacterial enteric infection rather than a parasitic or viral cause. The hyperactive bowel sounds and diffuse abdominal tenderness further support an acute infectious process.\n\nThe most common bacterial causes of bloody diarrhea include Shigella, Salmonella, Campylobacter, and certain strains of Escherichia coli (E. coli), such as O157:H7. The latter is known to cause hemorrhagic colitis, which can present with bloody diarrhea, abdominal pain, and sometimes fever. E. coli O157:H7 is particularly associated with undercooked beef and contaminated produce, but it can also spread in other ways, including person-to-person contact.\n\nGiven the patient's age, lack of recent travel, and the absence of other risk factors or exposures, E. coli O157:H7 is a likely cause. The stool culture will help to confirm the diagnosis, and empiric treatment with antibiotics like fluoroquinolones or aminoglycosides is often initiated while awaiting culture results. However, antibiotics may not be beneficial and could potentially worsen outcomes in infections caused by Shiga toxin-producing E. coli, such as O157:H7. Supportive care is important, and in severe cases, blood transfusions or renal dialysis may be required due to the risk of hemolytic uremic syndrome (HUS).",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

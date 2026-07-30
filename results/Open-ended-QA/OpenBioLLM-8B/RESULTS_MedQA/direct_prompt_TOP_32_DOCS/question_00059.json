@@ -1,0 +1,19 @@
+{
+    "background": "A 17-year-old girl is referred by her dentist for a suspected eating disorder. She has been visiting the same dentist since childhood and for the past 2 years has had at least 2 visits for dental caries. She eventually admitted to him that she regularly induces vomiting by putting her fingers down her throat. She says she has been doing this for the last few years and purging at least once a week. More recently, she has been inducing emesis more often and even looked into diuretics as she feels that she is gaining more and more weight compared to her ‘skinny friends’. Her BMI is at the 50th percentile for her age and sex. Which of the following features is most consistent with this patient’s condition?",
+    "option": "\nA. Patients with this disorder are not further sub-typed \nB. Patients do not usually initiate treatment \nC. Patients can have a history of both anorexia and bulimia \nD. Patients will typically have a BMI between 17–18.5 kg/m2\n",
+    "ground_truth": "A",
+    "prediction": "{'content': \"The feature most consistent with this patient’s condition is 'Engaging in behaviors to prevent weight gain'. This is indicative of bulimia nervosa, where individuals engage in behaviors to prevent weight gain despite being within a normal weight range, which is the case for this patient with a BMI at the 50th percentile for her age and sex.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: pubmed23n0219, Content: Bulimia is an eating disorder characterized by the ingestion of large amounts of food, usually followed by self-induced vomiting or laxative abuse. Although sometimes a symptom of obesity or anorexia nervosa, bulimia is often associated with borderline weight and nutritional status and thus may be difficult to detect. Since secrecy and shame accompany this syndrome, patients are reluctant to seek treatment. We present ten diagnostic clues for identifying bulimic patients: (1) preoccupation with weight, (2) gastrointestinal complaints, (3) dental and oropharyngeal changes, (4) salivary gland enlargement, (5) edema and bloating, (6) amenorrhea, (7) dermatologic complaints, (8) substance abuse, (9) laboratory changes, and (10) serious consequences. A case study illustrates the major features of the disorder and its treatment.",
+        "ID: NEJMcpc1616394, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Many people with an atypical eating disorder will later develop a typical eating disorder. is characterized by the purging behaviors like vomiting, excessive exercising, using laxatives or diuretics to control weight. They do not have binge eating. The complications of Purging disorders are similar to Bulimia nervosa like metabolic disturbances, electrolyte imbalances, dental issues, oral bleeding due to esophageal tears, and swollen parotid glands. The management of purging disorder is similar to bulimia nervosa. is characterized by overeating, often after awakening from sleep. It has a strong association with sleep disturbance. The management is similar to Binge eating disorder. has similar features to anorexia nervosa except for BMI in the ‘adequate’ range of 20–25 kg/m2 or higher. Management is similar to anorexia nervosa."
+    ],
+    "response": {
+        "content": "The feature most consistent with this patient’s condition is 'Engaging in behaviors to prevent weight gain'. This is indicative of bulimia nervosa, where individuals engage in behaviors to prevent weight gain despite being within a normal weight range, which is the case for this patient with a BMI at the 50th percentile for her age and sex.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

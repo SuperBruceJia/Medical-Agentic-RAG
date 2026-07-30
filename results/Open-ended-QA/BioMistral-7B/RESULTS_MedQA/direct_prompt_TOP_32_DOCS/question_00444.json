@@ -1,0 +1,17 @@
+{
+    "background": "A 61-year-old man complaining of unexplained bleeding by from the mouth is escorted to the emergency department by corrections officers. Upon examination patient states he feels nauseated as he begins to retch violently and vomit bright red blood. His past medical history is remarkable for cirrhosis secondary to alcohol abuse and untreated hepatitis C. His current blood pressure is 90/50 mm Hg, heart rate is 128/min, and oxygen saturation in room air is 88%. On further questioning, he states that he is scared to die and wants everything done to save his life. IV fluids are initiated and packed RBCs are ordered. You begin to review his labs and notice and he has elevated beta-hydroxybutyrate, ammonia, and lactate. What would be the appropriate response to the patient?",
+    "option": "\nA. Consult an ethics committee to determine whether to resuscitate the patient \nB. Accept the patient's wishes and appoint and get a psych evaluation. \nC. Accept the patient's wishes and ensure he receives appropriate care. \nD. Obtain an emergency order from a judge to initiate resuscitation.\n",
+    "ground_truth": "C",
+    "prediction": " The patient likely has spontaneous bacterial peritonitis (SBP) and requires urgent antibiotics and paracentesis. ",
+    "document": [
+        "ID: Textbook of Patient Safety and Clinical Risk Management, Content: He was drowsy and confused when roused and was peripherally cold with cyanosis. The systemic arterial blood pressure was 75/50 mm Hg, and the heart rate was 125 beats/min. The abdomen was tense and distended. After the administration of 20 mL/kg of intravenous crystalloid, the blood pressure was not restored, so the EM physician decided to start vasopressor infusion to support blood pressure. In order to avoid phlebitis or sclerosis, the doctor decided to place a central venous line in the right internal jugular vein. Considering the urgent clinical scenario, he did the procedure without ultrasound using anatomical landmarks. He was very scared about the patient\u2019s vital parameters that were getting worse, so he settled on to not prepare the site in a sterile fashion neither wear sterile dressing nor place the patient in the appropriate position for the site selected (IJV)."
+    ],
+    "response": {
+        "content": " <final_result> The patient likely has spontaneous bacterial peritonitis (SBP) and requires urgent antibiotics and paracentesis. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

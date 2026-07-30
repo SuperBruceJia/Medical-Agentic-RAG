@@ -1,0 +1,19 @@
+{
+    "background": "A 24-year-old woman consults after noticing inguinal lymphadenopathy. The interrogation does not reveal the presence of any local discomfort or data suggestive of sexually transmitted infection. The examination revealed two lymphadenopathies, one in each groin, 1 cm in diameter, soft, mobile, non-painful. There are no skin lesions on the lower limbs, anus or perineum. Which test do you consider essential?",
+    "option": "\nA. A lues serology since it is most likely a Treponema pallidum infection \nB. A gynecological examination to rule out ovarian cancer \nC. By the clinical characteristics it seems to be normal lymph nodes and complementary explorations should not be done \nD. A Paul-Bunnell test should be performed in order to rule out infectious mononucleosis\n",
+    "ground_truth": "C",
+    "prediction": "HPV DNA test and HIV test",
+    "document": [
+        "ID: NEJMcpc2004979, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2004979, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100273, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>HPV DNA test and HIV test</final_result>\n\nExplanation:\nIn a young adult presenting with inguinal lymphadenopathy without signs of infection or sexually transmitted diseases (STDs), it is important to consider a broad differential diagnosis. The absence of pain and the mobile nature of the lymph nodes are reassuring, but the presence of lymphadenopathy warrants further investigation.\n\nThe human papillomavirus (HPV) DNA test is important because HPV can cause lymphadenopathy, although it is more commonly associated with genital warts and cervical cancer. The HPV DNA test can identify high-risk strains of HPV that are more likely to cause significant disease.\n\nTesting for HIV is also essential in the evaluation of lymphadenopathy in sexually active individuals, as HIV can present with lymphadenopathy as one of its initial symptoms. Early diagnosis and treatment of HIV are crucial for the patient's health and to prevent further transmission of the virus.\n\nOther considerations for the differential diagnosis of inguinal lymphadenopathy include tuberculosis (TB), mononucleosis (caused by Epstein-Barr virus), toxoplasmosis, and other bacterial or viral infections. However, the HPV DNA test and HIV test are particularly relevant given the patient's age and the presentation.\n\nFurther workup may include a complete blood count (CBC), blood cultures, and tests for other infections based on the patient's risk factors and clinical presentation. A biopsy of the lymph node may be considered if there is a high suspicion of malignancy or if the lymphadenopathy persists or worsens despite negative infectious workup.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

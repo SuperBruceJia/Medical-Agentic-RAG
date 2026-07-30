@@ -1,0 +1,19 @@
+{
+    "background": "A 5-year-old boy is brought to the emergency department by his mother because of an episode of bloody stool 3 hours ago. The mother says the stool was hard \"like pebbles\" and she noted bright red blood on the tissue when the patient cleaned himself. His previous bowel movement was 5 days ago. The patient has no abdominal or rectal pain now, but he did have abdominal pain during his bowel movement 5 days ago. He has no history of major medical illness and receives no medications. Vaccinations are up-to-date. The patient has no recent history of travel. He is at the 5th percentile for height and the 10th percentile for weight; BMI is at the 50th percentile. Vital signs are within normal limits. Abdominal examination shows hypoactive bowel sounds and a soft, slightly distended abdomen that is not tender to palpation. Rectal examination shows 1 cm of bright red rectal mucosa protruding from the right side of the anus; there is no rectal bleeding. The remainder of the examination shows no abnormalities. Which of the following is the most likely cause of this patient's physical findings?",
+    "option": "\nA. Constipation \nB. Cystic fibrosis \nC. Hirschsprung disease \nD. Hookworm infestation \nE. Intussusception\n",
+    "ground_truth": "A",
+    "prediction": "Rectal prolapse",
+    "document": [
+        "ID: NEJMcpc1616020, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1408597, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107346, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Rectal prolapse</final_result>\n\nThe clinical presentation of a 5-year-old boy with a history of infrequent bowel movements (once every 5 days), hard stools, and an episode of bright red rectal bleeding following a bowel movement is suggestive of a rectal prolapse. The finding of 1 cm of bright red rectal mucosa protruding from the right side of the anus during the rectal examination further supports this diagnosis. Rectal prolapse can be associated with chronic constipation and straining, which may lead to the development of a prolapse due to the increased intra-abdominal pressure and weakened rectal wall. The child's poor growth (5th percentile for height and 10th percentile for weight) may also be related to chronic constipation and its impact on nutrition and overall health. The hypoactive bowel sounds and soft, slightly distended abdomen that is not tender to palpation are consistent with this diagnosis and do not indicate an acute abdomen or inflammatory process.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

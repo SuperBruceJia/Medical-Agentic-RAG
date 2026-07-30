@@ -1,0 +1,19 @@
+{
+    "background": "An 18-month-old boy, with complete immunization schedule to date, who consults the Emergency Department for right knee swelling after playing in the park, without obvious trauma. In the directed anamnesis, the mother refers that an uncle of hers had similar problems. The ultrasound examination is compatible with hemarthrosis and in the analytical analysis only an APTT lengthening of 52'' (normal 25-35'') stands out. What is the most probable diagnostic hypothesis?",
+    "option": "\nA. Marfan syndrome \nB. Von-Willebrand's disease \nC. Ehlers-Danlos disease \nD. Hemophilia A \nE. Bernard-Soulier disease\n",
+    "ground_truth": "D",
+    "prediction": "{'content': 'The most probable diagnostic hypothesis is Hemophilia.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: GeneReviews, Content: Sports with heavy joint strain should be avoided (contact sports, fighting sports, football, running). It is appropriate to clarify the genetic status of apparently asymptomatic older and younger at-risk relatives of an affected individual by molecular genetic testing of the pathogenic variant in the family in order to identify as early as possible those who would benefit from prompt initiation of treatment and preventive measures. Because of the increased risk for skin lacerations, postpartum hemorrhages, and prolapse of the uterus and/or bladder, monitoring of women throughout pregnancy and in the postpartum period is recommended. Ascorbic acid (vitamin C) may reduce easy bruising. In general, 2 g per day is recommended for adults; however, no strict guidelines exist regarding recommended dose during the third trimester of pregnancy.",
+        "ID: GeneReviews, Content: The majority (60%) of individuals with vEDS who are diagnosed before age 18 years are identified because of a positive family history. Neonates may present with clubfoot, hip dislocation, limb deficiency, and/or amniotic bands. Approximately half of children tested for vEDS in the absence of a positive family history present with a major complication at an average age of 11 years. Four minor diagnostic features \u2013 distal joint hypermobility, easy bruising, thin skin, and clubfeet \u2013 are most often present in those children ascertained without a major complication. The diagnosis of vEDS is established in a proband by identification of a heterozygous pathogenic variant in,or, when molecular genetic testing does not identify a pathogenic variant, on biochemical analysis of type III procollagen from cultured fibroblasts. Affected individuals are instructed to seek immediate medical attention for sudden, unexplained pain.",
+        "ID: pubmed23n0629, Content: The occurrence of autoimmune hemolytic anemia and immune thrombocytopenia in the absence of a known underlying cause led to the diagnosis of Evans syndrome in a 9-month-old male. Subsequently, a similar diagnosis was made in two siblings (a 3-year-old boy and a 1-day-old girl). The 9-month-old had a chronic course with exacerbations. He was treated with steroids, intravenous immunoglobulin and colchicine with a variable response. He died of congestive heart failure at the age of 8 years. The brother\u00e2s disease course was one of remission and exacerbation. With time, remissions were prolonged and paralleled an improvement in joint hypermobility. The sister died of sepsis after a chronic course with severe exacerbations. Only two families with Evans syndrome have been reported in the English medical literature. In one report (in a Saudi Arab family), the disease was associated with hereditary spastic paraplegia."
+    ],
+    "response": {
+        "content": "The most probable diagnostic hypothesis is Hemophilia.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

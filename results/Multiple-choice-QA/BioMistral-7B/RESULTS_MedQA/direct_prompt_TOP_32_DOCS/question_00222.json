@@ -1,0 +1,17 @@
+{
+    "background": "A 60-year-old woman presents to a physician for worsening shortness of breath and increasing abdominal distention over the last 3 months. She says that the shortness of breath is worse on exertion and improves with rest. While she could previously walk to the nearby store for her groceries, she now has to drive because she gets ''winded'' on the way. The patient was diagnosed with diabetes 5 years ago and is compliant with her medications. The medical history is otherwise unremarkable. The physical examination reveals gross ascites and visibly engorged periumbilical veins. Bilateral pitting edema is noted around the ankles. The finger-prick blood glucose level is 100 mg/dL. What is the mechanism of action of the anti-diabetic medication this patient is most likely taking?",
+    "option": "\nA. Binding to the alpha subunit of the insulin receptor \nB. Closure of ATP-sensitive K-channels in the pancreatic beta-cell \nC. Increased gene expression of GLUT-4 \nD. Glucagon-like peptide-1 receptor agonist\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: NEJMcpc1913477, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> This patient is most likely taking a GLucagon-like pEptid-1 rEceptor (GLP-1R) agonist. GLP-1R agonists are a class of anti-diabetic medications that increase the secretion of insulin from pancreatic beta cells in response to glucose and inhibit the secretion of glucagon from alpha cells in response to hypoglycemia. They also reduce gastric emptying, which slows the rate at which food is emptied from the stomach",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

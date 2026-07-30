@@ -1,0 +1,19 @@
+{
+    "background": "An otherwise healthy 15-year-old boy presents to the emergency department with extreme fatigue and shortness of breath. His temperature is 36.5°C (97.7°F), the blood pressure is 100/60 mm Hg and the pulse is 100/min. Past medical history is noncontributory and he takes no medication. His father and aunt both suffer from mild anemia. On examination, he is very pale and his spleen is enlarged. His hemoglobin is 5 g/dL and platelet count is slightly reduced. His peripheral blood smear is shown in the picture. Over the next 2 weeks, the patient recovers, and his hemoglobin is 11 g/dL. Which of the following best represents the pattern of inheritance of this patient underlying disorder?",
+    "option": "\nA. Autosomal dominant \nB. X-linked recessive \nC. X-linked dominant \nD. Multifactorial\n",
+    "ground_truth": "A",
+    "prediction": "Autosomal dominant",
+    "document": [
+        "ID: NEJMcpc2309498, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904048, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107354, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Autosomal dominant</final_result>\n\nThe clinical presentation of the patient suggests a hemolytic anemia, likely hereditary spherocytosis (HS), given the extreme fatigue, shortness of breath, mild splenomegaly, and the peripheral blood smear findings (which, although not shown here, typically reveal spherocytes). HS is characterized by the presence of spherocytes on the blood smear and is caused by defects in the red blood cell membrane proteins, leading to increased red blood cell destruction and hemolysis.\n\nThe family history of mild anemia in the father and aunt, who may also have HS or a related condition, suggests a hereditary pattern. The fact that the patient's hemoglobin recovered to 11 g/dL over the next 2 weeks after an acute episode also supports a diagnosis of HS, as this condition often presents with episodic hemolysis and can be self-limited.\n\nThe pattern of inheritance for hereditary spherocytosis is typically autosomal dominant, meaning that only one copy of the mutated gene is necessary for the condition to manifest. The presence of anemia in the father and aunt (on the same side of the family) is consistent with this pattern of inheritance. However, it is important to note that in some cases, HS can be inherited in an autosomal recessive manner, particularly in populations where the condition is more common, such as in certain Mediterranean and African populations. Without more information on the specific population background or genetic testing, it is difficult to definitively determine the pattern of inheritance. Nonetheless, given the information provided and the common inheritance pattern, autosomal dominant is the best answer.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

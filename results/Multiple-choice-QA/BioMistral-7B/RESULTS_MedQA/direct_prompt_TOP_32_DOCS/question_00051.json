@@ -1,0 +1,17 @@
+{
+    "background": "A 56-year-old man with a history of hypertension presents to his physician with progressive fatigue and new onset muscle cramps. He has had no recent changes to his medication regimen, which includes hydrochlorothiazide, lisinopril, and amlodipine. His temperature is 98.0\u00b0F (36.7\u00b0C), blood pressure is 174/111 mmHg, pulse is 70/min, respirations are 12/min, and oxygen saturation is 98% on room air. The patient's cardiopulmonary and abdominal exams are unremarkable. Laboratory values are ordered as seen below.\n\nSerum:\nNa+: 138 mEq/L\nCl-: 100 mEq/L\nK+: 3.3 mEq/L\nHCO3-: 33 mEq/L\nBUN: 20 mg/dL\nGlucose: 129 mg/dL\n\nWhat is the most likely underlying etiology of this patient's hypertension?",
+    "option": "\nA. Aldosterone excess \nB. Catecholamine-secreting mass \nC. Cortisol excess \nD. Impaired kidney perfusion\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: PMC5675534, Content: The patient had minimal symptoms and reported having only mild muscle cramps and weakness during the summer months, which usually did not interfere with his work or activities. The blood pressure was 108/72 mm Hg, the pulse 68 beats per minutes and regular, and the respiratory rate 14 breaths per minute and unlabored; the patient was afebrile. The patient was a muscular man with no abnormalities on physical examination. Electrolytes values were as follows: sodium, 141 mmol per liter; potassium, 2.8 mmol per liter; chloride, 95 mmol per liter; bicarbonate, 31 mmol per liter; creatinine, 0.7 mg per deciliter (62 \u03bcmol per liter); blood urea nitrogen, 14 mg per deciliter (5.0 mmol per liter); glucose, 92 mg per deciliter (5.1 mmol per liter); calcium, 9.2 mg per deciliter (2.3 mmol per liter); phosphorus, 4.6 mg per deciliter (1.5 mmol per liter); and magnesium, 1.1 mg per deciliter (0.45 mmol per liter). Urinalysis and renal ultrasonography were normal."
+    ],
+    "response": {
+        "content": " <final_result>A</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

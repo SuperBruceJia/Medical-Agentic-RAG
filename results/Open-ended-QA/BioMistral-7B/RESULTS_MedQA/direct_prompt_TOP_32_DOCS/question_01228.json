@@ -1,0 +1,17 @@
+{
+    "background": "An 8-year-old boy is brought to the physician by his parents for short stature. Neither his clothing nor his shoe size have changed over the past year. He also frequently bumps into obstacles such as furniture and has headaches at night. He is always thirsty for cold water and has been urinating more frequently. Three years ago, he had an asthma attack that was treated with albuterol and a one-week course of steroids. His mother has Hashimoto's thyroiditis and had precocious puberty. His mother's height is 147 cm (4 ft 10 in) and his father's height is 160 cm (5 ft 3 in). He is at the 5th percentile for height and 5th percentile for weight. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 98/min, respirations are 16/min, and blood pressure is 100/64 mm Hg. Examination shows a soft and nontender abdomen. The genitals and pubic hair are both Tanner stage 1. Axillary hair is absent. Patellar reflexes are 1+ bilaterally. Laboratory studies show:\nNa+ 145 mEq/L\nK+ 4.1 mEq/L\nCl- 102 mEq/L\nHCO3- 25 mEq/L\nCa2+ 9.4 mg/dL\nGlucose 110 mg/dL\nThyroid-stimulating hormone 0.3 \u03bcU/mL\nThyroxine 3.9 \u03bcg/dL\nInsulin-like growth factor 1 24 ng/mL (N=61\u2013356 ng/mL)\nInsulin-like growth factor binding protein 3 2.1 mcg/mL (N=1.6\u20136.5 \u03bcg/mL)\nWhich of the following is the most likely diagnosis?\"",
+    "option": "\nA. Rathke cleft cyst \nB. Craniopharyngioma \nC. Multiple endocrine neoplasia \nD. Pituitary adenoma\n",
+    "ground_truth": "B",
+    "prediction": "The most likely diagnosis is growth hormone deficiency (GHD).",
+    "document": [
+        "ID: Endotext, Content: The patient's height had declined from 25th percentile to 10th percentile over 1.5 years, BMI was 40th percentile, growth velocity was 3.8 cm per year, and he was prepubertal. The parental target height was 176.7 cm (50th percentile). Laboratory tests showed that the testosterone level was 12 ng/dL, IGF-1 level was 125ng/mL (-2.06 SD), and bone age study was consistent with 12 years of age. Because of the low growth velocity and IGF1 level, the patient had a growth hormone (GH) stimulation test with provocative agents, arginine, and clonidine. The results showed a peak GH level of 16.9 ng/ml. At 13.5 years old, the patient\u2019s height further declined to be at -2.25 SD and growth velocity was 2.84 cm per year. shows patient 2\u2019s growth trajectory during follow-up."
+    ],
+    "response": {
+        "content": " <final_result>The most likely diagnosis is growth hormone deficiency (GHD).</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 42-year-old man comes to the physician to establish care. He recently moved to the area and has not been to a primary care physician for over 5 years. He has no history of serious illness, but has intermittent bilateral knee pain for which he takes 650 mg acetaminophen every other day. He is married with three children and is sexually active with his wife. During the past 10 years, he has unsuccessfully tried to lose weight. He has smoked one half pack of cigarettes daily for 15 years. About 2\u20133 times per week he has 1\u20132 glasses of wine with dinner. He is 160 cm (5 ft 3 in) tall and weighs 93 kg (205 lb); BMI is 36.3 kg/m2. Vital signs are within normal limits. On abdominal examination, the liver is palpated 2 to 3 cm below the right costal margin. Laboratory studies show:\nHemoglobin 12.6 g/dL\nPlatelet count 360,000/mm3\nHemoglobin A1c 6.3%\nSerum\nFerritin 194 ng/mL\nTotal bilirubin 0.7 mg/dL\nAlkaline phosphatase 52 U/L\nAspartate aminotransferase 92 U/L\nAlanine aminotransferase 144 U/L\nHepatitis B surface antigen Negative\nHepatitis B core IgM antibody Negative\nHepatitis B surface antibody Positive\nHepatitis C antibody Negative\nAntinuclear antibody titers 1:20 (N = < 1:60)\nSmooth muscle antibody titers Negative\nAnti-LKM1 antibody titers Negative\nTransabdominal ultrasonography shows a mildly enlarged, diffusely hyperechoic liver. Which of the following is the most likely underlying cause of these liver abnormalities?\"",
+    "option": "\nA. Autoimmune liver damage \nB. Congestive hepatopathy \nC. Insulin resistance \nD. Acetaminophen use\n",
+    "ground_truth": "C",
+    "prediction": "The most likely underlying cause of these liver abnormalities is nonalcoholic steatohepatitis (NASH).",
+    "document": [
+        "ID: PMC4424929, Content: A 57-year-old white man presents for evaluation of an asymptomatic elevation in bilirubin detected on a chemistry panel during an annual physical examination. Thirty years ago, he had abnormal liver function tests attributed to use of an unknown medication that resolved when the drug was discontinued. He reports no jaundice, pruritus, or family history of liver disease and takes no medications. He drinks 1 alcoholic beverage daily (\u2248100 g/week). On physical examination, blood pressure was 108/63 mm Hg, pulse rate was 61 beats per minute, and body mass index (calculated as weight in kilograms divided by height in meters squared) was 23.4. His liver was 7.0 cm by percussion and nontender, sclera were anicteric, there was no stigmata of chronic liver disease, and splenomegaly was absent. The examination was otherwise unremarkable. His laboratory values are reported in the Table."
+    ],
+    "response": {
+        "content": " <final_result>The most likely underlying cause of these liver abnormalities is nonalcoholic steatohepatitis (NASH).</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

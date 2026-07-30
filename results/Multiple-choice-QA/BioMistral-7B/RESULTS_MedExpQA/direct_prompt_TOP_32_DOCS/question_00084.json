@@ -1,0 +1,17 @@
+{
+    "background": "A 47-year-old man with myopia magna, who underwent cataract surgery 2 years ago, comes to the emergency room reporting a profound and painless loss of vision in his right eye. Which of the following diagnoses can cause this symptomatology?",
+    "option": "\nA. Post-surgical endophthalmitis \nB. Retinal detachment \nC. Age-related macular degeneration, wet form \nD. Posterior vitreous detachment\n",
+    "ground_truth": "B",
+    "prediction": "A",
+    "document": [
+        "ID: wiki20220301en036, Content: Complications Complications after cataract surgery are relatively uncommon. PVD \u2013 Posterior vitreous detachment does not directly threaten vision. Even so, it is of increasing interest because the interaction between the vitreous body and the retina might play a decisive role in the development of major pathologic vitreoretinal conditions. PVD may be more problematic with younger patients, since many patients older than 60 have already gone through PVD. PVD may be accompanied by peripheral light flashes and increasing numbers of floaters."
+    ],
+    "response": {
+        "content": " <final_result>A</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

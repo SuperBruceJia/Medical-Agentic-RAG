@@ -1,0 +1,51 @@
+{
+    "background": "A 3-month-old infant is brought to her pediatrician because she coughs and seems to have difficulty breathing while feeding. In addition, she seems to have less energy compared to other babies and appears listless throughout the day. She was born by cesarean section to a G1P1 woman with no prior medical history and had a normal APGAR score at birth. Her parents say that she has never been observed to turn blue. Physical exam reveals a high-pitched holosystolic murmur that is best heard at the lower left sternal border. The most likely cause of this patient's symptoms is associated with which of the following abnormalities?",
+    "option": "\nA. 22q11 deletion \nB. Deletion of genes on chromosome 7 \nC. Lithium exposure in utero \nD. Maternal alcohol consumption\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: GeneReviews, Content: Pregnant women must be monitored medically, taking into account any preexisting conditions including congenital heart disease, scoliosis, and reactive airway disease. Additional surveillance should include calcium, thyroid, and platelet levels. In addition, individuals with changes in mental status/behavior should be referred for immediate evaluation by a mental health care provider.",
+        "ID: NEJMcpc2100277, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1613465, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: : Nasogastric tube feeding and gastrostomy feeding are considered to address the feeding issues. Gastroesophageal reflux can be initially managed with medical therapy and later with surgical options if refractory. : Diuretics, digoxin are used for heart failure. Palliative and corrective cardiac surgery are recommended for complex congenital heart defects. : Treat infections like respiratory infections, pneumonia, Urinary tract infection, and otitis media with the standard approach. : Psychosocial support should be given to the family, including information on support organizations. Fetal akinesia sequence (Pena-Shokeir syndrome type I), is an autosomal recessive condition characterized by facial anomalies, including micrognathia, multiple joint contractures, intrauterine growth restriction, polyhydramnios, and lung hypoplasia.",
+        "ID: GeneReviews, Content: Only three cases have presented after the neonatal period [,]. Two neonates presented prenatally with microcephaly detected by antenatal ultrasound [,]. Head circumference is often 2 standard deviations (SD) below the mean at birth but may decline to 9 SD below the mean by early childhood. Axial hypotonia followed by spastic quadriplegia leading to severe contractures of all limbs and neurogenic scoliosis The most common features are summarized in ; other reported abnormalities (in <80%) include the following [ ,]: reported in approximately 50% of affected individuals include brachycephaly, pear-like head shape, sloping forehead, widely spaced eyes, big fleshy ears, prominent nasal tip, and micrognathia. Feeding difficulties are a major problem for most affected individuals. Contributing factors include hypotonia, gastroesophageal reflux disease, frequent vomiting, swallowing dysfunction, and gastroesophageal incoordination.",
+        "ID: PMC8915381, Content: The first patient (infant A) was a 4-month-old female infant brought to medical attention with faltering growth and persistent cough since early infancy. The acute presentation was due to the worsening respiratory distress and apathy for 3 days without fever. She had a persistent nonproductive cough since the late neonatal period, which was not further investigated for it was attributed to episodes of uncomplicated respiratory infections. During the physical examination, she was not febrile, pale, or icteric, nor did she have any dysmorphic features. However, her mouth was visibly open at rest, possibly due to mild macroglossia. She was tachypneic (respiratory rate: 60/min, the normal range for 3–6 months: 30–55) and had subcostal and intercostal recessions with nasal flaring. Her heart rate was 136 bpm (the normal range for 3–6 months: 120–160) with an oxygen saturation >92% on nasal prong oxygen.",
+        "ID: GeneReviews, Content: Other observations include a two vessel umbilical cord in two individuals with PORD; Arnold-Chiari malformation and a frontal capillary hemangioma have each been reported in one individual. There is a paucity of data on cognitive function and developmental outcomes in individuals with PORD. Developmental delays have been reported in a number of children with PORD, mainly delayed speech and language development and fine motor skills, presumably secondary to conductive hearing loss, skeletal abnormalities, multiple surgical procedures with anesthesia, and prolonged hospitalization with immobility [,]. Early and effective management of upper airway obstruction, craniosynostosis, hydrocephalus, and hearing loss appear to be a prerequisite for good cognitive development. is primarily determined by the severity of the skeletal and craniofacial malformations.",
+        "ID: GeneReviews, Content: The clinical diagnosis of Fryns syndrome can be established in a proband based on six proposed criteria (diaphragmatic defect, characteristic facial appearance, distal digital hypoplasia, pulmonary hypoplasia, at least one characteristic associated anomaly, and a family history consistent with autosomal recessive inheritance). The molecular diagnosis can be established in a proband with suggestive findings and biallelic pathogenic variants in identified by molecular genetic testing. For congenital diaphragmatic hernia, the neonate is immediately intubated to prevent inflation of herniated bowel, surgery, and/or supportive measures as for the general population. Standardized treatment with anti-seizure medications by an experienced neurologist."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 3-month-old infant is brought to her pediatrician because she coughs and seems to have difficulty breathing while feeding. In addition, she seems to have less energy compared to other babies and appears listless throughout the day. She was born by cesarean section to a G1P1 woman with no prior medical history and had a normal APGAR score at birth. Her parents say that she has never been observed to turn blue. Physical exam reveals a high-pitched holosystolic murmur that is best heard at the lower left sternal border. The most likely cause of this patient's symptoms is associated with which of the following abnormalities?\n</background>\n\nThe available answer options are:\n<option>\n\nA. 22q11 deletion \nB. Deletion of genes on chromosome 7 \nC. Lithium exposure in utero \nD. Maternal alcohol consumption\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-b7e274430de24548bf54223aea5b7b9f",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. 22q11 deletion: This is associated with DiGeorge syndrome, which can present with cardiac defects, including tetralogy of Fallot, which can cause a murmur and respiratory symptoms. However, the high-pitched holosystolic murmur is more characteristic of a ventricular septal defect (VSD), which is also seen in DiGeorge syndrome but is not the most common cause of the described symptoms.\\nB. Deletion of genes on chromosome 7: This is associated with Williams syndrome, which typically presents with supravalvular aortic stenosis, a different type of murmur, and not the high-pitched holosystolic murmur described.\\nC. Lithium exposure in utero: This can cause a variety of congenital heart defects, including VSD, but is less commonly associated with the specific symptoms described and the high-pitched holosystolic murmur.\\nD. Maternal alcohol consumption: This is associated with fetal alcohol syndrome, which can cause a variety of congenital heart defects, including VSD, but is less commonly associated with the specific symptoms described and the high-pitched holosystolic murmur.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the analysis, the most likely cause of the patient's symptoms is associated with a 22q11 deletion, which is associated with DiGeorge syndrome. This condition can present with a high-pitched holosystolic murmur, which is consistent with the physical exam findings, and can also cause respiratory symptoms and lethargy.\n\n<final_result>A</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

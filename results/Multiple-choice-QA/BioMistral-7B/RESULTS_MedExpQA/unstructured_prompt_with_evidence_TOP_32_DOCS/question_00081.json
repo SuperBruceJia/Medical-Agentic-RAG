@@ -1,0 +1,17 @@
+{
+    "background": "12-month-old boy, who in the health examinations practiced since birth presents right testicle in inguinal canal that is not possible to descend to the scrotum. Mark the CORRECT answer:",
+    "option": "\nA. The most likely diagnosis is retractile testis \nB. Wait until two years of age for spontaneous decrease of the synovial fluid \nC. Human chorionic gonadotropin is the treatment of first choice \nD. The indication for orchidopexy should not be deferred\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: wiki20220301en350, Content: Undescended testis is found in 4% of full-term infants but only 0.8% of males at the age of 1 year have true cryptorchidism. Although an undescended testis can be found anywhere along the pathway of descent from the retroperitoneum to the scrotum, the inguinal canal is the most common site for an undescended testis. Deviation of testis from the normal pathway of descent will result in ectopic testis that is commonly seen in pubopenile, femoral triangle and perineal regions. Besides infertility, undescended testes carry an increased risk of malignancy even for the normally located contralateral testis. The risk of malignancy is estimated to be as high as 10 times the normal individual with seminoma being the most common malignancy."
+    ],
+    "response": {
+        "content": " <final_result>D. The indication for orchidopexy should not be deferred</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

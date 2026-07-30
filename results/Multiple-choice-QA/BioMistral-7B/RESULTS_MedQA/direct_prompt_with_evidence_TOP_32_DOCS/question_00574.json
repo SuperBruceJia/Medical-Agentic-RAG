@@ -1,0 +1,17 @@
+{
+    "background": "An 11-year-old boy presents to your office with pitting edema and proteinuria exceeding 3.5g in 24 hours. You suspect that this patient has experienced a loss of polyanions in his glomerular basement membranes. Which of the following findings would confirm your diagnosis?",
+    "option": "\nA. WBC casts in the urine \nB. Selective albuminuria \nC. Negatively birefringent crystals in the urine \nD. Bence-Jones proteinuria\n",
+    "ground_truth": "B",
+    "prediction": "C",
+    "document": [
+        "ID: StatPearls, Content: This might occur if the intraluminal protein directly causes renal epithelial sodium reabsorption. The following points support this hypothesis: There is an exaggerated peripheral capillary permeability to albumin, as reported in the radioisotopic technique in studies of 60 patients with nephrotic syndrome. This would lead to increased interstitial oncotic pressure and fluid retention in the peripheral tissues. There are different types of glomerulonephritis causing nephrotic syndrome, and they all behave differently when it comes to histopathological features of the kidney biopsy. Minimal change disease is the most common pathology found in childhood (77% to 85%). Usually idiopathic. Light microscopy of renal biopsy samples shows no change; on electron microscopy, effacement of the foot processes can be seen. Immunofluorescent staining for immune complexes is negative. Focal segmental glomerulosclerosis accounts for 10% to 15% of cases."
+    ],
+    "response": {
+        "content": " <final_result>C. Negatively birefringent crystals in the urine</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

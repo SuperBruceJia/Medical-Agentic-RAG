@@ -1,0 +1,19 @@
+{
+    "background": "A 22-year-old man presents to the medical clinic after getting bit in the hand by a stray dog 2 days ago. The patient has no past medical history and takes no prescription medications. He does not drink alcohol or smoke cigarettes. The patient’s vitals are currently within normal limits. On examination, the physician notices 2 clean puncture wounds with localized cellulitis. Capillary refill is 2 seconds. Sensorimotor evaluation of the hand is without deficits. Which of the following is the most appropriate treatment choice for this patient?",
+    "option": "\nA. Amoxicillin \nB. Amoxicillin-clavulanate \nC. Clindamycin \nD. Doxycycline\n",
+    "ground_truth": "B",
+    "prediction": "clean wound care with sutures and antibiotics",
+    "document": [
+        "ID: StatPearls, Content: The patient should be discharged with a week of amoxicillin-clavulanate and given strict wound care precautions. All bites to the hands or feet, bites in immunocompromised individuals, bites that already show signs of infection, and bites with a puncture characteristic require treatment with amoxicillin-clavulanate. Second-line therapy for patients with penicillin allergies is doxycycline or trimethoprim-sulfamethoxazole (TMP-SMX) plus metronidazole or clindamycin. The appropriate consult service should see patients with extensive local infection; patients with evidence of disseminated infection should be treated with broad-spectrum intravenous antibiotics and admitted for further care. The prognosis for most animal bites is excellent. However, it is essential to know that, on average, about 30 to 50 people die from dog bites each year. Patients with animal bites must be seen within 48 to 72 hours after the initial treatment to ensure they are not developing an infection.",
+        "ID: StatPearls, Content: Broad-spectrum antimicrobial coverage should be started while awaiting objective culture data, and with consideration to preliminary gram stain results and epidemiologic clues. Empiric antibiotic selection should include coverage against Gram-positive, Gram-negative, and anaerobic organisms. Given the frequency of MRSA in hand-infections, vancomycin (1 g every 12 hours) is commonly selected for Gram-positive coverage. Piperacillin/tazobactam (3.375 g every 6 hours) is commonly added to cover Gram-negative rods and anaerobes, given the risk of polymicrobial infection. Cat bites are usually treated with amoxicillin-clavulanic acid. As culture data results, the antibiotic spectrum should be narrowed appropriately to cover the specific organisms that are identified and their respective susceptibilities. In cases where the skin barrier is penetrated, tetanus prophylaxis should be given dependent upon the patient’s immunization status.",
+        "ID: NEJMcpc2107357, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The most appropriate treatment choice for this patient is: <final_result>clean wound care with sutures and antibiotics</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

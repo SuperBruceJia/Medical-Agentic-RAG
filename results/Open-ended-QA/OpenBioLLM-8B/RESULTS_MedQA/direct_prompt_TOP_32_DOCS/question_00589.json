@@ -1,0 +1,19 @@
+{
+    "background": "A 36-year-old woman, gravida 2, para 2, comes to the emergency department because of sudden-onset, severe right flank pain. She was in her aerobics class when the pain started but denies any trauma to the region. She has a history of recurrent ovarian cysts. Menses occur regularly at 28-day intervals. Her temperature is 37.1°C (99.3°F). Abdominal examination shows tenderness in the right lower quadrant with guarding. Pelvic ultrasound shows a large simple cyst on the right ovary. Right ovarian artery flow is detectable on Doppler, but there is no flow detected in the right ovarian vein. Which of the following ligaments is most likely to have been involved?",
+    "option": "\nA. Broad ligament \nB. Ovarian ligament \nC. Cardinal ligament \nD. Infundibulopelvic ligament\n",
+    "ground_truth": "D",
+    "prediction": "Infundibulopelvic ligament",
+    "document": [
+        "ID: NEJMicm1907697, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211422, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Commonly, an associated tumor or cyst may be found, which predisposes the patient to ovarian torsion. Sonographic assessment of the adnexa allows visualization of the uterine and ovarian arteries, which can be highlighted with color Doppler and show decreased flow when ovarian torsion is present. However, Doppler color may still be present even in cases of ovarian torsion due to the dual arterial supply of the ovaries. Cul-de-sac (or the pouch of Douglas) may contain a small amount of free fluid in the space between the posterior wall of the uterus and the rectum. It is a frequent finding, present in up to 40% of women. However, in the right clinical setting, free fluid in the pelvis may represent blood due to a ruptured ectopic pregnancy (with its most common location being the ampulla of the fallopian tube), warranting an emergent obstetric surgical intervention. Pelvic Nerves."
+    ],
+    "response": {
+        "content": "The best answer is the <final_result>Infundibulopelvic ligament</final_result>. The infundibulopelvic ligament is the structure most likely to have been involved in this case. It is a peritoneal fold that extends from the pelvic surface of the liver to the ovary, attaching the ovary to the lateral pelvic wall. It is a remnant of the mesentery that attaches the ovary to the dorsal wall of the abdomen during fetal development. In this case, the patient has a large simple cyst on the right ovary and no flow in the right ovarian vein on Doppler. These findings suggest that the cyst has caused compression or involvement of the infundibulopelvic ligament, leading to the patient's symptoms.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

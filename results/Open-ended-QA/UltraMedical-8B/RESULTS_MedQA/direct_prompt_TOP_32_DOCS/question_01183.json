@@ -1,0 +1,19 @@
+{
+    "background": "A 65-year-old woman is brought to the emergency department by her husband after he found her with nausea, headache, and agitation 1 hour ago. When he left their lakeside cabin 6 hours before to go ice fishing and get more firewood, she did not have any symptoms. She has chronic migraines, hypertension, and type 2 diabetes mellitus. Her medications include lisinopril and metformin, but she ran out of her anti-hypertensive medications over the weekend. Her temperature is 37.1°C (98.8°F), pulse is 110/min, respirations are 21/min, and blood pressure is 154/92 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 98%. She is confused and oriented only to person and place. She recalls only one of three objects after 5 minutes. Her gait is unsteady. Physical examination shows no abnormalities. Which of the following is the most effective intervention for this patient's current condition?",
+    "option": "\nA. Intravenous nitroprusside \nB. Hyperbaric oxygen therapy \nC. 100% oxygen therapy \nD. Heliox therapy\n",
+    "ground_truth": "B",
+    "prediction": "Hyperbaric Oxygen Therapy (HBO2T) or administration of 100% oxygen via non-rebreather mask (NRB) for 100-150 minutes",
+    "document": [
+        "ID: NEJMcpc1616024, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802825, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Hyperbaric Oxygen Therapy (HBO2T) or administration of 100% oxygen via non-rebreather mask (NRB) for 100-150 minutes</final_result>\n\nExplanation:\nThe clinical presentation of the patient, including nausea, headache, agitation, confusion, and an unsteady gait, along with the setting of being found at a high altitude (implied by the lakeside cabin and the ice fishing), suggests that she may be suffering from acute mountain sickness (AMS) or possibly high-altitude cerebral edema (HACE), given the rapid onset of neurological symptoms. However, the fact that she has a history of chronic migraines, hypertension, and type 2 diabetes mellitus, and was found with a high blood pressure, makes other diagnoses such as a hypertensive emergency or a migraine with aura less likely.\n\nThe immediate administration of 100% oxygen via a non-rebreather mask (NRB) is a rapid and effective intervention for AMS and can be life-saving in the case of HACE. It increases the amount of oxygen in the blood and can help alleviate symptoms by reducing the hypoxic stress on the body. Hyperbaric oxygen therapy (HBO2T) involves breathing pure oxygen in a pressurized room or chamber and is a more definitive treatment for AMS and HACE, but it is less available and requires more time to administer than NRB oxygen.\n\nGiven the urgency of the situation and the need for a rapid intervention, the best immediate answer would be to administer 100% oxygen via NRB while preparing for possible evacuation to a lower altitude and further treatment, which could include HBO2T if available and if the patient's condition does not improve with NRB oxygen. It is also important to monitor the patient's blood pressure and provide appropriate medical care for her known chronic conditions.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

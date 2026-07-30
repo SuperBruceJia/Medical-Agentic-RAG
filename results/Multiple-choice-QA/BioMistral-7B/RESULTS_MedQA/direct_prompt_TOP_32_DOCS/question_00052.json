@@ -1,0 +1,17 @@
+{
+    "background": "A 65-year-old man comes to the physician because of a 1-week history of yellowish discoloration of his skin and generalized pruritus. Examination shows jaundice of the skin and scleral icterus. Urinalysis shows an elevated concentration of bilirubin and a low concentration of urobilinogen. Which of the following is the most likely underlying cause of these findings?",
+    "option": "\nA. Absent UDP-glucuronosyltransferase activity \nB. Increased hemoglobin breakdown \nC. Increased intestinal bilirubin reabsorption \nD. Defective hepatic bile excretion\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: Yellowish to greenish pigmentation of skin, sclera, and mucus membranes may occur in the presence of an adequate increase in bilirubin. Thus, the physical exam must focus primarily on identifying these discolorations and determining their underlying etiology. Cholecystic, hepatic, pancreatic, or other abdominal tumors may be located through an abdominal exam. Hepatic tenderness may represent hepatitis or other liver-related disorders. Murphy sign may indicate acute cholecystitis; whereas, in cholangitis, non-specific pain may be present. Ascites often represent decompensated liver cirrhosis or malignancy with peritoneal spread. Inexplicable darkening of skin, diabetes, or heart failure may be present in hemochromatosis. Stigmata of chronic liver disease include palmar erythema, spider nevi, gynecomastia, and caput medusae."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> The most likely underlying cause of these findings is defective hepatic bile excretion. The patient presents with jaundice of the skin and scleral icterus. The laboratory test results show an elevated concentration of bilirubin and a low concentration of urobilinogen in the urine, which is consistent with a defective hepatic bile excretion. The other options are less likely based on the information provided.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 45-year-old man presents to the physician because of a 1-day history of progressive pain and blurry vision in his right eye. He is struggling to open this eye because of the pain. His left eye is asymptomatic. He wears contact lenses. He has bronchial asthma treated with inhaled salbutamol. He works as a kindergarten teacher. The vital signs include: temperature 37.0°C (98.6°F), pulse 85/min, and blood pressure 135/75 mm Hg. The examination shows a visual acuity in the left eye of 20/25 and the ability to count fingers at 3 feet in the right eye. A photograph of the right eye is shown. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Angle-closure glaucoma \nB. Epidemic keratoconjunctivitis \nC. Herpes simplex keratitis \nD. Pseudomonas keratitis\n",
+    "ground_truth": "D",
+    "prediction": "Acute angle-closure glaucoma",
+    "document": [
+        "ID: NEJMcpc2211511, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201235, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1600611, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Acute angle-closure glaucoma</final_result>\n\nThe patient presents with acute onset of pain and blurry vision in one eye, difficulty opening the affected eye due to pain, and a history of contact lens use. The examination reveals a significant difference in visual acuity between the two eyes, with the affected eye having markedly reduced vision. The use of contact lenses is a known risk factor for angle-closure glaucoma, as they can cause the anterior chamber to become more shallow, increasing the risk of the angle closing.\n\nThe patient's vital signs show an elevated blood pressure, which is a secondary sign that can be associated with acute angle-closure glaucoma due to increased intraocular pressure. The patient's occupation as a kindergarten teacher suggests that he may be nearsighted (myopic), which is another risk factor for angle-closure glaucoma.\n\nThe most appropriate next step in management would be to perform an urgent eye examination, including tonometry to measure intraocular pressure, and a slit-lamp examination to assess the anterior chamber angle. Immediate treatment is required to lower intraocular pressure and prevent optic nerve damage.\n\nExplanation:\nAcute angle-closure glaucoma is a medical emergency characterized by a sudden increase in intraocular pressure due to blockage of the drainage angle of the eye. Symptoms include severe eye pain, blurred vision, halos around lights, and a red eye. The condition can lead to permanent vision loss if not treated promptly.\n\nRisk factors for acute angle-closure glaucoma include a shallow anterior chamber, which can be caused by hyperopia (farsightedness), but myopia (nearsightedness) with a thick lens can also be a risk factor. The use of contact lenses, especially those that are gas permeable, can also increase the risk by causing the lens to push against the iris, leading to a narrower angle.\n\nThe patient's presentation is consistent with this diagnosis, and immediate treatment is necessary to prevent permanent vision loss. Treatment typically involves medications to reduce intraocular pressure, such as topical beta-blockers, alpha agonists, or carbonic anhydrase inhibitors, and in some cases, laser therapy or surgery to open the angle.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

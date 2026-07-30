@@ -1,0 +1,24 @@
+{
+    "background": "A 6-year-old boy is brought to the physician by his mother because of a 6-month history of mild episodic abdominal pain. The episodes occur every 1–2 months and last for a few hours. The pain is located in the epigastrium, radiates to his back, and is occasionally associated with mild nausea. His mother is concerned that his condition might be hereditary because his older sister was diagnosed with congenital heart disease. He is otherwise healthy and has met all developmental milestones. He is at the 75th percentile for height and the 65th percentile for weight. Physical examination shows no abdominal distention, guarding, or rebound tenderness. Which of the following congenital conditions would best explain this patient's symptoms?",
+    "option": "\nA. Hypertrophic pyloric stenosis \nB. Biliary cyst \nC. Intestinal malrotation \nD. Pancreas divisum\n",
+    "ground_truth": "D",
+    "prediction": "Chronic pancreatitis or Pancreatic divisum",
+    "document": [
+        "ID: NEJMcpc1413305, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402499, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1408597, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1413305, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616393, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402499, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904049, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1413305, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Chronic pancreatitis or Pancreatic divisum</final_result>\n\nThe patient's symptoms of episodic abdominal pain, located in the epigastrium and radiating to the back, along with occasional nausea, are suggestive of a pancreatic disorder. The fact that the pain is mild and occurs every 1-2 months, lasting for a few hours, points towards a condition that causes intermittent pancreatic inflammation or dysfunction. \n\nChronic pancreatitis is a condition characterized by recurrent episodes of pancreatic inflammation, which can cause abdominal pain, nausea, and vomiting. However, it is relatively rare in children and often associated with other risk factors such as family history of pancreatitis, cystic fibrosis, or history of abdominal trauma.\n\nPancreatic divisum is a congenital anomaly where the pancreas fails to fuse properly during embryonic development, resulting in an abnormal pancreatic drainage system. This can lead to recurrent episodes of abdominal pain due to inadequate drainage of pancreatic secretions. It is a relatively common congenital anomaly and can be asymptomatic or present with symptoms similar to those experienced by the patient.\n\nGiven the patient's age, symptoms, and lack of other systemic symptoms or risk factors, pancreatic divisum is a plausible explanation for his condition. However, further diagnostic testing such as imaging studies (e.g., MRI or CT scan) and laboratory tests would be necessary to confirm the diagnosis. The patient's sister's history of congenital heart disease does not directly relate to the patient's symptoms, but it does suggest a possible familial predisposition to congenital anomalies.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

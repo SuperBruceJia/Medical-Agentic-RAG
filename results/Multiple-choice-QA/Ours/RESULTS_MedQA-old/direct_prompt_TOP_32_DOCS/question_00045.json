@@ -1,0 +1,24 @@
+{
+    "background": "A man is brought into the emergency department by the police department. The officer state that the man has been arrested multiple times for public alcohol intoxication, but recently became homeless. On exam, the man is behaving erratically. His vitals are all within normal limits. He appears confused and has a slurred speech. On gait exam, the patient is ataxic and cannot stand without support for more than a few seconds. Labs return with the following values: Na 140, K 4, Cl 106, BUN 8, Cr 2. His ABG has pH 7.3, PaCO2 13mm, PaO2 130mm, HCO3 7. His urinalysis is shown in Figure 1. Blood salicylate levels return as normal. While you await other diagnostic tests, which of the following should be administered next to treat this patient?",
+    "option": "\nA. Ethanol \nB. Naltrexone \nC. Naloxone \nD. Fomepizole\n",
+    "ground_truth": "D",
+    "prediction": "A",
+    "document": [
+        "ID: NEJMcpc1900591, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: His wife found him and called EMS. He had several witnessed tonic-clonic seizures and also vomited en route to the emergency department (ED). He was endotracheally intubated. Despite standard treatment with benzodiazepines and a propofol infusion, he continued to seize and was transitioned to a midazolam infusion. His seizures ceased. He also required dexmedetomidine for additional sedation and persistent tachycardia. Per the patient's wife, the patient was not taking any prescribed medications and did not have any recent injuries or infections. Laboratory studies demonstrated hypokalemia (2.5 mmol/L), hypocalcemia (7.7 mg/dL), hyperglycemia (285 mg/dL) and an anion gap metabolic acidosis, gap 20 mmol/L, pH 7.24, lactate 9.2 mmol/L, and bicarbonate 16.7 mmol/L.",
+        "ID: NEJMcpc1600838, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900591, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900591, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201240, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1509361, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>A. Ethanol</final_result>\n\nThe patient's presentation, including confusion, slurred speech, ataxia, and the metabolic acidosis with a significant anion gap (AG) as indicated by the ABG and electrolyte panel, suggests a toxic alcohol ingestion, such as methanol or ethylene glycol. The normal salicylate level rules out salicylate poisoning, which can also cause metabolic acidosis. Given the clinical context and the high suspicion for toxic alcohol ingestion, ethanol is the appropriate antidote to administer as it competes with the toxic alcohols for the enzyme alcohol dehydrogenase, thereby preventing their metabolism into more toxic metabolites. Fomepizole is another option for blocking alcohol dehydrogenase, but ethanol is more readily available in most emergency settings. Naltrexone and Naloxone are not indicated in this scenario as they are used for opioid antagonism and do not address the underlying metabolic acidosis or suspected toxic alcohol ingestion.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "background": "A 19-year-old female university student comes to the clinic accompanied by her parents, reporting feeling progressively more asthenic in the last two months, with loss of appetite and weight and with greater difficulty in concentrating on her studies. The anamnesis also highlights that she has lost interest in going out with friends, has ideas of death without self-harming ideation and pessimistic cognitions of the future. Her weight is 90% of that considered ideal for age and gender. She does not present weight phobia or body image distortion. The most appropriate diagnosis is:",
+    "option": "\nA. Anorexia nervosa \nB. Anxiety disorder \nC. Borderline personality disorder \nD. Dysthymia \nE. Major depressive disorder\n",
+    "ground_truth": "E",
+    "prediction": "Major depressive disorder",
+    "document": [
+        "ID: NEJMcpc1802833, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: Management of Eating Disorders, Content: Evidence of an endocrine disorder, amenorrhea in the female, and loss of sexual potency and interest in the male Patient manifests the characteristic psychopathology of a morbid fear of becoming fat.",
+        "ID: NEJMcpc2107350, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': \"<final_result>Major depressive disorder</final_result> The patient's symptoms of asthenia, loss of appetite and weight, difficulty concentrating, loss of interest in activities, ideas of death without self-harming ideation, and pessimistic cognitions of the future are indicative of major depressive disorder. The absence of weight phobia or body image distortion rules out anorexia nervosa.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

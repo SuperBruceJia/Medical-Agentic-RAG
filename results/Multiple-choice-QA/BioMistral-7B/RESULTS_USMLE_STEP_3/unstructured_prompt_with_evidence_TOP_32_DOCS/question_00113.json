@@ -1,0 +1,17 @@
+{
+    "background": "A 34-year-old woman, gravida 2, para 1, comes to the office at 26 weeks' gestation to establish prenatal care after obtaining health insurance coverage. She has gained 14 kg (31 lb) during this pregnancy. Her last pregnancy 4 years ago resulted in delivery of a 4564-g (10-lb 1-oz) male newborn. Today, the patient is 162 cm (5 ft 4 in) tall and weighs 99 kg (218 lb). Vital signs are normal. Physical examination discloses a fundal height of 30 cm. Fetal heart rate is 146/min. Prenatal laboratory studies and ultrasonography are ordered. This patient is most at risk for which of the following?",
+    "option": "\nA. Gestational diabetes \nB. Multiple gestation \nC. Placenta previa \nD. Polyhydramnios \nE. Preeclampsia\n",
+    "ground_truth": "A",
+    "prediction": "E",
+    "document": [
+        "ID: PMC8063267, Content: Four and a half years before this presentation, the patient became pregnant with her second child. Her prepregnancy BMI was 25.1. At 5 weeks of gestation, she had an elevated blood glucose level. Insulin therapy was started at 6 weeks of gestation, and episodes of hypoglycemia occurred during the pregnancy. Serial ultrasound examinations for fetal growth and monitoring were performed. At 28 weeks of gestation, the fetal abdominal circumference was in the 35th percentile for gestational age, and the amniotic fluid level was normal. Labor was induced at 38 weeks of gestation; the child weighed 2.6 kg at birth. Neonatal blood glucose levels were reported as stable after birth. Six weeks post partum, the patient\u2019s fasting blood glucose level was 133 mg per deciliter (7.4 mmol per liter), and the result of a 2-hour oral glucose tolerance test was 236 mg per deciliter (13.1 mmol per liter). The patient received a diagnosis of type 2 diabetes mellitus; lifestyle modification was recommended."
+    ],
+    "response": {
+        "content": " <final_result>E</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

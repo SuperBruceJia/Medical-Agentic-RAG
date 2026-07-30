@@ -1,0 +1,19 @@
+{
+    "background": "An otherwise healthy 26-year-old man comes to the physician for medication counseling after recently being diagnosed with schizophrenia. Risperidone therapy is initiated. This patient is at increased risk for which of the following adverse effects?",
+    "option": "\nA. Agranulocytosis \nB. Shortened QT interval \nC. Gynecomastia \nD. Weight loss\n",
+    "ground_truth": "C",
+    "prediction": "answer",
+    "document": [
+        "ID: pubmed23n0334, Content: Gynecomastia (breast enlargement) is a side effect of neuroleptic antipsychotic drugs, related to prolactin elevation caused by dopamine D2 receptor blockade (Richelson, 1996). The atypical antipsychotic risperidone is less likely to cause gynecomastia at low doses (Casey, 1996). It can cause a dose-dependent increase in serum prolactin concentration (Peuskens, 1995), by blocking dopamine D2 receptors (Richelson, 1996). I would like to describe a patient who did not have gynecomastia with risperidone at a dose of 3 mg/day, but had it when risperidone, at a dose of 0.5 mg/day, was combined with fluoxetine. A MEDLINE search failed to find any reports about such an interaction.",
+        "ID: pubmed23n0908, Content: Risperidone is an atypical antipsychotic agent that was originally approved by the United States Food and Drug Adminstration for the treatment of schizophrenia. There are many side effects that are frequently associated with the use of risperidone. These include weight gain, anxiety, extra-pyramidal side effects, and elevated prolactin levels. More infrequently, the use of risperidone has been linked to leukopenia. We will now present the case of a 66-year-old gentleman who developed leukopenia after the initiation of risperidone to control agitation due to delirium. We will review the previous cases of leukopenia associated with risperidone, and will review possible risk factors for the development of leukopenia, based on the reported cases.",
+        "ID: pubmed23n0322, Content: This preliminary study describes a case of a male patient who developed gynaecomastia and sexual difficulties whilst taking risperidone for chronic paranoid schizophrenia. Laboratory tests showed raised prolactin levels and depressed testosterone levels which were reversed on cessation of medication. A small study was subsequently conducted on male psychotic patients to compare the prolactogenic effects of risperidone (n=14) with traditional antipsychotic medication (n=15). The results showed a greater but non-significant prolactogenic effect of risperidone."
+    ],
+    "response": {
+        "content": "<final_result>answer</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

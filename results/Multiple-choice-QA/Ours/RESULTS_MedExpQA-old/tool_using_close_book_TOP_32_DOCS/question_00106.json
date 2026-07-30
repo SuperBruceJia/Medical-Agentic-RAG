@@ -1,0 +1,51 @@
+{
+    "background": "A 58-year-old male with a history of arterial hypertension of 6 years of evolution, who consults for poor control of blood pressure figures despite receiving treatment with an angiotensin-converting enzyme inhibitor, a diuretic and a calcium antagonist. On consultation she presented with blood pressure of 149/100 mmHg. Laboratory tests: creatinine 1.2 mg/dl, potassium 2.2 mEq/l and compensated metabolic alkalosis; the rest of the biochemical study, blood count, coagulation and urinary sediment were normal. Mark the correct statement:",
+    "option": "\nA. The origin of hypertension in this case is excessive aldosterone secretion caused by autonomic hyperfunction of the adrenal medulla \nB. In most cases the anatomical substrate is bilateral hyperplasia of the adrenal cortex \nC. CT scan is part of the diagnostic study in case of biochemical confirmation \nD. Spironolactone is contraindicated in the management of this pathology\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcpc1802825, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: pubmed23n0634, Content: A 39-year-old patient presented with normokalaemic therapy refractory arterial hypertension despite of four antihypertensive drugs for further diagnostics. Ultrasound displayed no evidence of renal artery stenosis. Furthermore, the kidneys were normal sized and morphologically without pathological findings. Renal function was normal. Free cortisol and catecholamine levels in a 24-hr-urine sample were within the normal range. Plasma renin activity was reduced and both the plasma aldosterone concentration and the aldosterone to renin ratio were elevated. A saline infusion test showed no suppression of the plasma aldosterone concentration, nor did an orthostatic testing show an increase. MRI revealed an adenoma of the right adrenal gland. The results were consistent with primary aldosteronism due to an aldosterone-producing adenoma of the adrenal gland. The patient underwent laparoscopic adrenalectomy. The histological findings confirmed an adenoma of the adrenal gland. Three months later, blood pressure was normal under a single treatment regimen with an AT(1) receptor blocker. Screening for endocrine causes of hypertension is recommended in young patients, therapy refractory hypertension, and in hypokalaemic hypertension. Normokalaemia does not exclude primary aldosteronism as the underlying cause of hypertension.",
+        "ID: NEJMcpc1802825, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: pubmed23n0089, Content: Treatment-resistant hypokalaemia (2.27 mmol/l) developed in a 43-year-old woman. Plasma renin activity was depressed (0.24 ng/ml.h), aldosterone and hydroxycorticosterone concentrations were elevated (123 ng/dl and 688 ng/dl, respectively). Mean blood pressure value (30 readings) was 133/88 mm Hg. An adrenal adenoma was diagnosed by ultrasound, computed tomography and subtraction angiography and then removed. Postoperatively the signs of hyperaldosteronism (Conn's syndrome) regressed and the average blood pressure was 112/76 mm Hg. Blood-gas analysis, which preoperatively had shown a minimal metabolic alkalosis, now revealed a mild metabolic acidosis. Preoperatively present bilateral renal calcifications in the region of the papillary tips were confirmed by computed tomography. An acid loading test revealed diminished renal acid secretion, making the diagnosis of distal renal-tubular acidosis. The latter, in combination with the primary hyperaldosteronism, may have been the cause of the low blood pressure, unusual in Conn's syndrome.",
+        "ID: Endotext, Content: The classic features of moderate-to-severe hypertension, hypokalemia, and metabolic alkalosis are highly suggestive of mineralocorticoid excess (usually primary aldosteronism). In the majority of cases, however, only subtle clues of hyperaldosteronism exist, such as the recent onset of refractory hypertension (defined as refractory to treatment with three classes of antihypertensives, including a diuretic). Hypertension is common among patients with PA. Hypertension results from inappropriately high aldosterone secretion because of plasma volume expansion and increased peripheral vascular resistance. Hypertension may be severe or refractory to standard antihypertensive therapies. However, some patients are normotensive or have minimal blood pressure elevations and, as a result, severe hypertension is not a for this diagnosis.",
+        "ID: NEJMcpc1802825, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: Endotext, Content: Distinguishing between APA, BAH, and less common forms of PA, such as GRA, is important. Unilateral adrenalectomy cures hypertension in 30-70% of patients with APA or UAH, and invariably reverses hypokalemia. In contrast, bilateral adrenalectomy in BAH cures hypertension in only <20% of patients. Hence, the treatment of choice is surgical in APA or UAH, and medical therapy is generally favored in BAH and GRA. Biochemical characteristics can assist with the diagnosis of the various causes of PA. Age (<50 years old), severe hypokalemia (<3.0 mmol/L), high plasma aldosterone concentrations (> 25 ng/dl), and high urinary aldosterone excretion (>30 ug/24hr) favors the diagnosis of APA versus BAH.",
+        "ID: NEJMicm2024730, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 58-year-old male with a history of arterial hypertension of 6 years of evolution, who consults for poor control of blood pressure figures despite receiving treatment with an angiotensin-converting enzyme inhibitor, a diuretic and a calcium antagonist. On consultation she presented with blood pressure of 149/100 mmHg. Laboratory tests: creatinine 1.2 mg/dl, potassium 2.2 mEq/l and compensated metabolic alkalosis; the rest of the biochemical study, blood count, coagulation and urinary sediment were normal. Mark the correct statement:\n</background>\n\nThe available answer options are:\n<option>\n\nA. The origin of hypertension in this case is excessive aldosterone secretion caused by autonomic hyperfunction of the adrenal medulla \nB. In most cases the anatomical substrate is bilateral hyperplasia of the adrenal cortex \nC. CT scan is part of the diagnostic study in case of biochemical confirmation \nD. Spironolactone is contraindicated in the management of this pathology\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-a2d09e654b4742f7a59d51f38beaaa21",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A: The patient's presentation with hypokalemia and metabolic alkalosis suggests primary aldosteronism, but excessive aldosterone secretion due to autonomic hyperfunction of the adrenal medulla is not typical. B: Bilateral adrenal hyperplasia is a common cause of primary aldosteronism, which fits the patient's presentation. C: A CT scan is indeed part of the diagnostic workup for primary aldosteronism after biochemical confirmation. D: Spironolactone is an aldosterone antagonist and is used in the management of primary aldosteronism, so it is not contraindicated.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "<final_result>B</final_result>\n\nThe patient's presentation with hypokalemia and metabolic alkalosis strongly suggests primary aldosteronism. Among the options, B is the most accurate as bilateral adrenal hyperplasia is a common cause of primary aldosteronism. While a CT scan (option C) is part of the diagnostic workup, it is not the primary statement to mark as correct. Option A is incorrect because excessive aldosterone secretion due to autonomic hyperfunction of the adrenal medulla is not typical. Option D is incorrect because spironolactone is used in the management of primary aldosteronism and is not contraindicated. Therefore, the best choice is B.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

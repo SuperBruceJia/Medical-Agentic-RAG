@@ -1,0 +1,17 @@
+{
+    "background": "A clinical trial is performed to assess the efficacy of aspirin in decreasing the risk for myocardial infarction. Twenty-two thousand male physicians with no history of coronary artery disease are randomly assigned to receive aspirin (325 mg/d) or a placebo. After following the subjects for 5 years, results show that the incidence of myocardial infarction is 1.2% in the aspirin group and 2.2% in the placebo group. The reduction in incidence is statistically significant. Which of the following is the most accurate interpretation of these results?",
+    "option": "\nA. Absolute risk reduction is 1% \nB. Absolute risk reduction is 10% \nC. Number needed to treat is 4 \nD. Number needed to treat is 25 \nE. Relative risk reduction is 25% \nF. Relative risk reduction is 75%\n",
+    "ground_truth": "A",
+    "prediction": "E",
+    "document": [
+        "ID: wiki20220301en052, Content: Real-life example ASCOT-LLA manufacturer-sponsored study addressed the benefit of atorvastatin 10 mg (a cholesterol-lowering drug) in patients with hypertension (high blood pressure) but no previous cardiovascular disease (primary prevention). The trial ran for 3.3 years, and during this period the relative risk of a \"primary event\" (heart attack) was reduced by 36% (relative risk reduction, RRR). The absolute risk reduction (ARR), however, was much smaller, because the study group did not have a very high rate of cardiovascular events over the study period: 2.67% in the control group, compared to 1.65% in the treatment group. Taking atorvastatin for 3.3 years, therefore, would lead to an ARR of only 1.02% (2.67% minus 1.65%). The number needed to treat to prevent one cardiovascular event would then be 98.04 for 3.3 years."
+    ],
+    "response": {
+        "content": " <final_result>E. Relative risk reduction is 75%</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

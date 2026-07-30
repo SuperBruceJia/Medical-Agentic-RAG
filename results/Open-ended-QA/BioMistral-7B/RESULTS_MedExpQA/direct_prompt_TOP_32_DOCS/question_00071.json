@@ -1,0 +1,17 @@
+{
+    "background": "While you are on call in the Emergency Department of your hospital, you have to attend a 64-year-old patient with acute respiratory failure. His clinical condition is critical, with low oxygen saturation and hemodynamic instability. An urgent chest X-ray was performed showing atelectasis of 2/3 of the right lung. Orotracheal intubation and assisted ventilation were performed, with Fi02 of 1.0. Subsequent arterial blood gas analysis showed pH 7.23, Pa02 60 mmHg and PaC02 30 mmHg. What was the cause of the hypoxemia?",
+    "option": "\nA. Short circuit \nB. Hypoventilation \nC. Low inspired 02 pressure \nD. Neuromuscular disease\n",
+    "ground_truth": "A",
+    "prediction": "The most probable cause of hypoxemia is acute respiratory distress syndrome (ARDS).",
+    "document": [
+        "ID: pubmed23n0253, Content: The following six points should be kept in mind for the management of respiratory emergencies in the emergency room. 1 Gram's stain of a sputum smear may reduce the use of broad-spectrum antibiotics. 2 Routine use of a portable pulse oxymeter substantially reduce the number of arterial blood gas tests. 3 In critical illnesses, such as tension pneumothorax, diagnosis should be made and treatment should be begun without a chest X-ray film. 4 Bag-valve-mask systems should be used with a reservoir bag or a gas pocket to increase the concentration of oxygen. 5 To help prevent hypoxemia during endotracheal intubation, pulse oxymetry may be useful. 6 Ambulance personnel should be taught the importance of pre-hospital administration of high concentrations of oxygen to patients with acute respiratory failure, especially severe asthmatic attacks."
+    ],
+    "response": {
+        "content": " <final_result>The most probable cause of hypoxemia is acute respiratory distress syndrome (ARDS).</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

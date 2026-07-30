@@ -1,0 +1,19 @@
+{
+    "background": "A 35-year-old man presents with a 7 month history of insomnia. The patient admitted to having trouble sleeping from a young age but became more aware of how much this is affecting his health after attending a sleep conference earlier this year. He is worried that his health has suffered because of this, and he is also concerned that he will not be able to pay his bills if he were to get sick. He has no past medical or psychiatric condition and is not known to use any recreational drugs. The patient arrived for his appointment an hour early because he was afraid he might miss it. The patient is afebrile and his vital signs are within normal limits. Physical examination reveals an irritable middle age man who is tense and somewhat inattentive during the interview. Which of the following is the most likely diagnosis in this patient?\n ",
+    "option": "\nA. Generalized anxiety disorder \nB. Adjustment disorder \nC. Social anxiety  \nD. Normal worry\n",
+    "ground_truth": "A",
+    "prediction": "Generalized Anxiety Disorder (GAD)",
+    "document": [
+        "ID: NEJMcpc1900140, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2004981, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107350, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Generalized Anxiety Disorder (GAD)</final_result>\n\nExplanation: The patient presents with a 7-month history of insomnia, which he has had since a young age but has become more problematic. His worry about health and financial issues, as well as his early arrival to the appointment due to fear of missing it, suggests a heightened state of anxiety. The absence of a past medical or psychiatric condition and non-use of recreational drugs help rule out other causes of his symptoms. His physical examination does not reveal any acute distress, which is consistent with a primary anxiety disorder rather than a secondary condition. The patient's presentation is most consistent with Generalized Anxiety Disorder (GAD), which is characterized by excessive anxiety and worry about various topics, events, or activities. Symptoms are present more days than not for at least six months and are difficult to control. The worry is often out of proportion to the actual likelihood or impact of the feared event. GAD is often associated with physical symptoms such as restlessness, being easily fatigued, difficulty concentrating, irritability, muscle tension, and sleep disturbance, all of which are present in this patient's history.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

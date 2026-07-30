@@ -1,0 +1,24 @@
+{
+    "background": "A 45-year-old African-American male presents to the family medicine physician to assess the status of his diabetes. After reviewing the laboratory tests, the physician decides to write the patient a prescription for miglitol and states that it must be taken with the first bite of the meal. Which of the following bonds will no longer be cleaved when the patient takes miglitol?",
+    "option": "\nA. Phosphodiester bonds \nB. Glycosidic bonds \nC. Cystine bonds \nD. Hydrogen bonds\n",
+    "ground_truth": "B",
+    "prediction": "\\nAlpha-1,6 bonds\\n",
+    "document": [
+        "ID: NEJMcpc2115848, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: pubmed23n0559, Content: Ms M, a 74-year-old woman with type 2 diabetes of 6 years' duration, has a glycated hemoglobin (HbA1C) value of 7.4% despite taking 3 oral antidiabetic medications, as well as coexistent hypertension and abdominal obesity. She has no known microvascular or macrovascular complications of diabetes and is otherwise healthy. She is reluctant to commence insulin treatment as she dislikes the idea of injections and wonders if there are any alternate options if she is to get her HbA(1C) value below 7%. The natural history of type 2 diabetes, reasons why many patients begin requiring insulin over time, rationale for tight glycemic control, and therapeutic options for Ms M are discussed.",
+        "ID: NEJMcpc2312729, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312729, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312729, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312729, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115848, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115858, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>\nAlpha-1,6 bonds\n</final_result>\n\nExplanation:\nMiglitol is an alpha-glucosidase inhibitor used in the management of type 2 diabetes mellitus. It works by inhibiting enzymes in the small intestine responsible for breaking down complex carbohydrates into monosaccharides, specifically alpha-glucosidase enzymes that cleave alpha-1,4 and alpha-1,6 glycosidic bonds. By inhibiting these enzymes, miglitol slows the digestion of carbohydrates, which in turn reduces the rate of glucose absorption and blunts postprandial (after-meal) blood glucose spikes.\n\nThe alpha-1,6 glycosidic bond is a type of bond found in the branching points of glycogen and in some disaccharides like isomaltose. Miglitol's action on alpha-glucosidase enzymes will prevent the cleavage of both alpha-1,4 and alpha-1,6 bonds, but since the question specifically asks for one type of bond that will no longer be cleaved, the alpha-1,6 bond is a correct answer. It is important to note that miglitol does not completely inhibit the enzymes, but rather delays and reduces the extent of carbohydrate digestion.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

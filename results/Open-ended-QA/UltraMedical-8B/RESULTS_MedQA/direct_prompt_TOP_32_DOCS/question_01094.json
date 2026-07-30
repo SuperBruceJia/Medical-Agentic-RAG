@@ -1,0 +1,19 @@
+{
+    "background": "A 25-year-old female with Hodgkin's lymphoma presents with a several day history of edema. Lab studies show:\n\nSerum Na+: 140 mmol/L\nSerum K+: 3.5 mmol/L\nSerum albumin: 1.9 g/dL\nTotal serum bilirubin: 1.0 mg/dL\nSerum creatinine: 1.2 mg/dL\n\nUrinalysis shows 4+ proteinuria and fatty casts. What is the most likely diagnosis?",
+    "option": "\nA. Focal segmental glomerulosclerosis \nB. Membranous nephropathy \nC. Minimal change disease \nD. Amyloidosis\n",
+    "ground_truth": "C",
+    "prediction": "Nephrotic syndrome",
+    "document": [
+        "ID: NEJMcpc1712228, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211356, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1916252, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Nephrotic syndrome</final_result>\n\nExplanation:\nThe patient's presentation of edema and the lab findings are suggestive of nephrotic syndrome. This is characterized by heavy proteinuria (4+ proteinuria in this case), hypoalbuminemia (serum albumin: 1.9 g/dL), and hyperlipidemia (not directly measured but suggested by the context of nephrotic syndrome). The presence of fatty casts in the urinalysis further supports this diagnosis. Nephrotic syndrome can be a result of various underlying conditions, including Hodgkin's lymphoma, which can cause secondary nephrotic syndrome due to the deposition of lymphoma cells in the kidney or due to the effects of treatment (such as chemotherapy or radiation therapy). The serum sodium and potassium levels are within normal limits, which may be due to the recent onset of the condition and the body's compensatory mechanisms. The serum bilirubin and creatinine levels are also within normal limits, indicating that there may not be significant renal dysfunction at this time, although the serum creatinine is at the upper limit of normal, which could be due to the reduced muscle mass associated with Hodgkin's lymphoma or early kidney involvement. Further evaluation and management would be necessary, including potentially a kidney biopsy to determine the exact cause of the nephrotic syndrome in the context of Hodgkin's lymphoma.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

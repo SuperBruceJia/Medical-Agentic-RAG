@@ -1,0 +1,17 @@
+{
+    "background": "A 32-year-old woman with hypothyroidism comes to the physician because of a 6-week history of cold intolerance, constipation, and severe fatigue. She also has had a 4.5-kg (10-lb) weight gain during this period. Her current medication is daily levothyroxine. She also started taking calcium carbonate supplements 2 months ago for osteopenia of the lumbar spine. At that time, serum concentrations of thyroid-stimulating hormone (TSH) and free thyroxine (FT4) were within the reference ranges. Today, physical examination shows coarse, dry skin. Serum studies show a TSH concentration of 16.6 \u03bcU/mL and FT4 concentration of 0.3 ng/dL. Which of the following pharmacokinetic changes of levothyroxine is the most likely cause of this patient\u2019s current condition?",
+    "option": "\nA. Decreased absorption \nB. Decreased distribution \nC. Decreased elimination \nD. Increased distribution \nE. Increased elimination \nF. Increased metabolism\n",
+    "ground_truth": "A",
+    "prediction": "Decreased levothyroxine absorption due to calcium carbonate supplements",
+    "document": [
+        "ID: PMC4308950, Content: A 54-year-old woman was incidentally noted to have hypercalcemia on routine testing. She feels well and reports no concerns. She underwent total thyroidectomy 15 years earlier for papillary thyroid cancer and is taking levothyroxine suppression therapy without evidence of recurrence. Serum calcium levels before her thyroidectomy were normal. She has well-controlled hypertension and hyperlipidemia. Her other medications include losartan, atorvastatin, and ezetimibe. She has no history of low trauma fractures (occurring from falls at standing height or less) or nephrolithiasis. She has no family history of hypercalcemia. Physical examination demonstrated no palpable thyroid tissue. Her laboratory values are reported in the Table. HOW DO YOU INTERPRET THESE TESTS RESULTS? The patient has familial hypocalciuric hypercalcemia. The patient has hypercalcemia from thyroid suppression therapy. The patient has hypercalcemia of malignancy. The patient has primary hyperparathyroidism."
+    ],
+    "response": {
+        "content": " <final_result>Decreased levothyroxine absorption due to calcium carbonate supplements</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

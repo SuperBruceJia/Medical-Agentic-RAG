@@ -1,0 +1,17 @@
+{
+    "background": "A 26-year-old man comes to the office because of a 1-week history of increased urinary frequency accompanied by excessive thirst. He says he has been urinating hourly. Physical examination shows no abnormalities. Serum chemistry studies are within the reference ranges. Urine osmolality is 50 mOsmol/kg H2O. After administration of ADH (vasopressin), his urine osmolality is within the reference range. The most likely cause of this patient's symptoms is dysfunction of which of the following structures?",
+    "option": "\nA. Anterior pituitary gland \nB. Bowman capsule \nC. Glomerulus \nD. Hypophysial portal system \nE. Loop of Henle \nF. Supraoptic nucleus\n",
+    "ground_truth": "F",
+    "prediction": "F",
+    "document": [
+        "ID: StatPearls, Content: Despite being dehydrated, the patient will not drink an adequate amount of water. When a patient presents with a disorder of the neurohypophysis, its manifestation is most commonly related to a disorder of the antidiuretic hormone. The antidiuretic hormone affects the distal collecting duct, and its regulatory function is to increase free water reabsorption and promote indirect sodium excretion. Any disturbances related to this hormone can create sodium electrolyte abnormalities. Brain magnetic resonance imaging, which is the gold standard for visualization of the anterior and posterior pituitary, should be ordered to find or rule out possible etiologies that can produce neurohypophysis dysfunction. Serum and urine sodium, serum and urine osmolality, hourly urine output, 24-hour urine volume, and specific gravity must be obtained. Central DI must be distinguished from nephrogenic DI."
+    ],
+    "response": {
+        "content": " <final_result>F</final_result>The most likely cause of this patient's symptoms is dysfunction of the supraoptic nucleus.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

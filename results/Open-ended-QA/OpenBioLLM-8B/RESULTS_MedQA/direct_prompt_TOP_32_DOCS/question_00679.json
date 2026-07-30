@@ -1,0 +1,19 @@
+{
+    "background": "A 31-year-old man comes to the emergency department because of acute onset neck pain and enlargement. Specifically, he reports that he has been experiencing pain and swelling of the anterior portion of his neck near the midline. Otherwise, he says that he has been getting tired easily and feels cold often. Physical exam reveals a painful diffusely enlarged thyroid gland with many small nodules. A biopsy is obtained showing diffuse cellular hyperplasia with areas of focal colloid hyperplasia. Given these findings, the patient is started on appropriate therapy, and the neck mass becomes smaller over time. Which of the following is most likely associated with the cause of this patient's symptoms?",
+    "option": "\nA. HLA-B8 risk factor \nB. Iodine deficiency \nC. Presence of embryological remnant \nD. Proliferation of fibroinflammatory cells\n",
+    "ground_truth": "B",
+    "prediction": "{'content': \"The most likely association with the cause of this patient's symptoms is Hashimoto thyroiditis.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc2312724, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: wiki20220301en090, Content: Patients will experience a hyperthyroid period as the cellular lining of colloid spaces fails, allowing abundant colloid into the circulation, with neck pain and fever. Patients typically then become hypothyroid as the pituitary reduces TSH production and the inappropriately released colloid is depleted before resolving to euthyroid. The symptoms are those of hyperthyroidism and hypothyroidism. In addition, patients may suffer from painful dysphagia. There are multi-nucleated giant cells on histology. Thyroid antibodies can be present in some cases. The clinical presentation during the hyperthyroid phase can mimic those of Diffuse Toxic Goiter or Graves' disease. In such cases, a radionuclide thyroid uptake and scan can be helpful, since subacute thyroiditis will result in decreased isotope uptake, while Graves' disease will generally result in increased uptake.",
+        "ID: StatPearls, Content: A thorough physical exam should include a full HEENT (head, eyes, ears, nose, and throat) exam to rule out any other causes of neck pain. On examination, the thyroid gland is slightly enlarged and always tender to palpate. The diagnosis is based on history, clinical context, physical findings, and laboratory testing. Standard tests in the emergency department are thyroid studies (including free thyroxine (T4), T3 and thyroid-stimulating hormone levels (TSH), erythrocyte sedimentation rate (ESR), and C-reactive protein along with other tests as needed based on patient presentation."
+    ],
+    "response": {
+        "content": "The most likely association with the cause of this patient's symptoms is Hashimoto thyroiditis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

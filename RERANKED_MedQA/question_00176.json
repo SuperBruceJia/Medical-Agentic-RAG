@@ -1,0 +1,1159 @@
+{
+    "question": "A novel type of PET radiotracer is being developed to evaluate patients with Parkinson’s disease. A clinical research study has enrolled 1,200 patients, half of whom have the disease. The scan is found to be positive in 590 of the 600 patients with known PD, and positive in 20 of the 600 patients without PD. What is the test’s overall specificity?",
+    "option": "\nA. 580 / (20 + 590) \nB. 580 / (10 + 580) \nC. 590 / (590 + 10) \nD. 580 / (580 + 20)",
+    "ground_truth": "D",
+    "document": [
+        {
+            "id": "PMC6252699_35",
+            "title": "PMC6252699",
+            "content": "Discussion Our study provides further evidence that 18F-AV-133 PET is a feasible adjunctive tool in the diagnosis of degenerative parkinsonism. The 3-year follow-up data validated the 50% binding reduction threshold and clinical diagnosis remained remarkably concordant with the results of the 18F-AV-133 PET scan (94% agreement rate) with an impressive sensitivity and specificity of 91% and 97%, respectively. This is highly comparable to the sensitivity (87%–98%) and specificity (80%–100%) reported in the widely used 123I-FP-CIT SPECT scans (DaTSCAN).20–23 When a follow-up diagnosis had been made, the diagnosis was in agreement with the prescan diagnosis in only 67% of cases, but was in agreement with the postscan diagnosis made with the aid of the 18F-AV-133 PET scan in 97%, highlighting the diagnostic challenges in early PD.",
+            "score": 0.73681640625
+        },
+        {
+            "id": "PMC8185633_48",
+            "title": "PMC8185633",
+            "content": "to putamen binding ratio; however, these have not proved to be useful in clinical practice, and DAT-SPECT should not be considered a tool on the differential diagnosis between neurodegenerative parkinsonisms.83 While dopaminergic radiotracer imaging using DAT-SPECT or metabolic imaging with FDG-PET have shown sensitivity for prodromal stages of Parkinson’s disease,58,84 there is reason to expect that sensitive and specific radiotracer probes enabling visualization and quantification of a-synuclein deposits in the brain or peripheral autonomic nervous system via PET or SPECT imaging might significantly enhance early or even pre-clinical diagnosis of Parkinson’s disease and other synucleinopathies. Several candidates are in preclinical development, but none has yet reached the stage of clinical diagnostic testing in Parkinson’s disease.85",
+            "score": 0.728515625
+        },
+        {
+            "id": "pubmed23n0315_12096",
+            "title": "[How can PET scan be used in Parkinson disease?].",
+            "content": "PET (positron emission tomography) has yielded manifest improvements in our knowledge of Parkinson's disease, in terms of pathological and pharmacological aspects. Since PET was introduced in study of Parkinson's disease 15 years ago, the technique has been steady refined, and more tracers are becoming available. The possibility of monitoring the dopamine system in longitudinal studies will no doubt become cornerstone in the evaluation of neuroprotective therapies.",
+            "score": 0.728515625
+        },
+        {
+            "id": "NCT01550484_4",
+            "title": "A Trial of 18F-AV-133 Positron Emission Tomography (PET) Imaging to Differentiate Subjects",
+            "content": "OUTCOMES_ASSESSOR. Enrollment info details: Count is 170. Type is ACTUAL. Arms interventions module details: Interventions includes Type is DRUG. Name is 18F-AV-133. Description is 222 MBq (6 mCi). Outcomes module details: Primary outcomes includes Measure is Sensitivity of visual read of AV-133 PET scan vs. standard of truth. Description is Sensitivity will be calculated as the percent of true positives which are correctly identified An expert, consensus diagnosis of PD performed by a panel of movement disorders specialists will be used as the standard of truth. Time frame is 18 months, Measure is Specificity of visual read of AV-133 PET scan vs. standard of truth. Description is Specificity will be calculated as the percent of true negatives which are correctly identified. An expert, consensus diagnosis of PD performed by a panel of movement disorders specialists will be used as the standard of truth. Time frame is 18 months. Secondary outcomes includes Measure is Inter-rater",
+            "score": 0.72119140625
+        },
+        {
+            "id": "NCT01550484_2",
+            "title": "A Trial of 18F-AV-133 Positron Emission Tomography (PET) Imaging to Differentiate Subjects",
+            "content": "dmc is False. Description module details: Brief summary is The purpose of this study is to determine whether 18F-AV-133 PET scans can be used to differentiate subjects with Parkinson's Disease from other movement disorders. Detailed description is The early detection and monitoring of neurodegenerative diseases including Parkinson's disease (PD), Alzheimer's disease (AD), Dementia with Lewy Bodies (DLB), and other dementias and movement disorders represent a very significant unmet medical need. Disease mechanisms are gradually becoming understood, and disease-modifying drugs are emerging that target the specific molecular pathology underlying each of these diseases. Tools for accurate and early differential diagnosis are thus necessary to determine the appropriate treatment for patients and to minimize inappropriate use of potentially harmful treatments. In addition, such diagnostic imaging tools are expected to permit monitoring of disease progression and will thus accelerate testing",
+            "score": 0.7197265625
+        },
+        {
+            "id": "pubmed23n0608_15674",
+            "title": "Challenges in molecular imaging of Parkinson's disease: a brief overview.",
+            "content": "Positron emission tomography (PET) is a sensitive and specific non-invasive molecular imaging technique providing quantitative images and data on biochemical pathways, molecular interactions, drug pharmacokinetics and pharmacodynamics. The PET measurement of regional biochemical functions requires a rational design of the radiolabelled probes employed. When choosing a drug to radiolabel there are many considerations, the most important being the potential of the drug to provide the information that is required in vivo. For example, when developing a radiolabelled probe for measuring the regional concentration of a neurotransmitter receptor the affinity and selectivity of the drug need to be considered. Other factors which influence a decision about which drug to radiolabel include the ability of the drug to reach its target, drug lipophilicity and metabolism, toxicity and the amenability to radiolabelling. PET has been applied in studies of Parkinson's disease (PD) and has provided important information on disease on-set and progression. This brief overview aims to outline the challenges and capabilities of PET and the more commonly used molecular probes in PD studies.",
+            "score": 0.71728515625
+        },
+        {
+            "id": "pubmed23n0362_2953",
+            "title": "The use of SPECT in the diagnosis of Parkinson's disease.",
+            "content": "This article looks briefly at the latest efforts to develop an objective diagnostic marker for Parkinson's disease on single-photon emission computed tomography (SPECT). Traditionally, the diagnosis of idiopathic Parkinson's disease has been based on clinical criteria. However, these predict the pathologic diagnosis in only 80% of patients suspected of having the disease. Since a correct diagnosis is essential for prognosis, effective treatment and research, the search has continued for objective markers. The latest developments in nuclear medicine have come the closest in making such a marker clinically available. These developments are based on SPECT and positron-emission tomographic imaging of the basal ganglia using specific radio-labelled dopaminergic-receptor tracers. SPECT radiotracers target either the pre- or postsynaptic component of the dopaminergic system in the basal ganglia. These techniques show great promise in the early diagnosis of PD as well as in measuring its progression.",
+            "score": 0.71240234375
+        },
+        {
+            "id": "pubmed23n0867_4882",
+            "title": "SPECT and PET in Atypical Parkinsonism.",
+            "content": "Parkinson disease (PD) is the prototypic movement disorder originally described by James Parkinson, and it accounts for about 80% of a group of related degenerative motor disorders collectively referred to as the parkinsonisms, Parkinson spectrum disorders, or Parkinson plus disorders, terms which are used interchangeably throughout this article. Much work with positron emission tomography (PET) and single-photon emission computed tomography (SPECT) in the movement disorders has focused on the dopamine system. There have been at least 3 different presynaptic dopaminergic targets that are used successfully to interrogate this system. Another approach may be is to assess the dynamics of dopamine release into the synapse by the use of reversible-bound PET tracers or SPECT tracers. Both dopaminergic and nondopaminergic imaging in the diagnosis of movement disorders are discussed in this article. ",
+            "score": 0.71044921875
+        },
+        {
+            "id": "pubmed23n0972_1847",
+            "title": "Diagnostic Utility of [11C]DTBZ Positron Emission Tomography In Clinically Uncertain Parkinsonism: Experience of a Single Tertiary Center.",
+            "content": "The use of single-photon emission computed tomography and positron emission tomography (PET) has proven to be helpful in differentiating Parkinson's disease (PD) from other movement disorders with a sensitivity of up to 95%. The objective of this study was to determine the accuracy of [11C]DTBZ PET imaging in patients with clinically uncertain parkinsonism from a tertiary referral center in Mexico City. Patients who underwent [11C]DTBZ PET brain scan due to clinically uncertain parkinsonism where divided into two groups: PD or non-PD. A scan was considered positive when visual assessment revealed a decrease in [11C]DTBZ uptake typical for PD; a scan was considered negative when visual assessment showed no decrease in [11C]DTBZ uptake or showed a decrease in tracer uptake in a non-PD pattern. Sensitivity, specificity, and positive and negative predictive values were calculated using a 2 × 2 table, with a 95% confidence interval. A total of 39 patients were included in the study. 14 PET studies were deemed positive and 25 PET studies were deemed negative; 12 true positives and 23 true negatives were found. This yielded a sensitivity of 92.9% (95% CI, 66.1-99.8), specificity of 92% (95% CI, 74-99), PPV of 86.7% (95% CI, 63.1-96.1), and NPV of 95.8% (95% CI, 79.1-98.4). The [11C]DTBZ PET has an excellent accuracy for differentiating idiopathic PD from other disorders.",
+            "score": 0.70751953125
+        },
+        {
+            "id": "NCT01550484_3",
+            "title": "A Trial of 18F-AV-133 Positron Emission Tomography (PET) Imaging to Differentiate Subjects",
+            "content": "to minimize inappropriate use of potentially harmful treatments. In addition, such diagnostic imaging tools are expected to permit monitoring of disease progression and will thus accelerate testing and development of disease-modifying drugs. Furthermore, the new imaging test may be useful as a prognostic tool by identifying humans suffering from neurodegenerative diseases before the clinical manifestations become evident. Conditions module details: Conditions includes Parkinson's Disease, Primary Parkinsonism, Lewy Body Parkinson's Disease. Design module details: Study type is INTERVENTIONAL. Phases includes PHASE2, PHASE3. Design info details: Allocation is NA. Intervention model is SINGLE_GROUP. Primary purpose is DIAGNOSTIC. Masking info details: Masking is SINGLE. Who masked includes OUTCOMES_ASSESSOR. Enrollment info details: Count is 170. Type is ACTUAL. Arms interventions module details: Interventions includes Type is DRUG. Name is 18F-AV-133. Description is 222 MBq (6 mCi).",
+            "score": 0.70654296875
+        },
+        {
+            "id": "PMC8185633_47",
+            "title": "PMC8185633",
+            "content": "A variety of radionuclide tracers are available to examine pre-synaptic and post-synaptic striatal dopaminergic function using PET or SPECT imaging.81 Among these, only DAT-SPECT has an established role in clinical routine due to its availability and moderate cost. Ligands of the presynaptic monoamine transporter (Ioflupane, Trodat) used in DAT-SPECT are sensitive to detect dysfunction or loss of striatal dopaminergic terminals and enable the identification of parkinsonian syndromes with nigral neurodegeneration like Parkinson’s disease and non-degenerative phenocopies, such as essential tremor, psychogenic, or vascular parkinsonism.82 Some studies have attempted to use DAT-SPECT to distinguish atypical parkinsonism from Parkinson’s disease by measuring the asymmetry index or the caudate to putamen binding ratio; however, these have not proved to be useful in clinical practice, and DAT-SPECT should not be considered a tool on the differential diagnosis between neurodegenerative",
+            "score": 0.705078125
+        },
+        {
+            "id": "PMC6252699_39",
+            "title": "PMC6252699",
+            "content": "There were three patients who had a change in diagnosis from PD to MSA during the follow-up period. This is consistent with the literature, which suggests that presynaptic dopaminergic imaging cannot differentiate PD from atypical parkinsonian syndromes.9 Evaluation of the postsynaptic dopaminergic systems with D2 receptor binding ligands or metabolic imaging with 18F-FDG-PET has been suggested to further differentiate idiopathic PD from atypical parkinsonism.34 35 There are advantages of 18F-AV-133 PET including improved spatial resolution and there is reduced tracer uptake and scan acquisition time in comparison to DaTSCAN, without the need for thyroid blockade or other patient preparation. In addition to its role in diagnosis, the 18F-AV-133 PET may prove to be a valuable tool for disease monitoring and in patient selection and evaluation of the therapeutic impact of interventions in clinical trials.",
+            "score": 0.70361328125
+        },
+        {
+            "id": "NCT01550484_5",
+            "title": "A Trial of 18F-AV-133 Positron Emission Tomography (PET) Imaging to Differentiate Subjects",
+            "content": "consensus diagnosis of PD performed by a panel of movement disorders specialists will be used as the standard of truth. Time frame is 18 months. Secondary outcomes includes Measure is Inter-rater reliability of the visual read. Description is Fleiss' kappa. Time frame is 18 months, Measure is Intra-rater reliability of the visual read. Description is Intra-class kappa. Time frame is 18 months, Measure is Probability of progressive motor skill impairment. Description is Compare rates of progressive impairment using PD rating scale in subjects with positive AV-133 PET scan vs. progressive impairment in subjects with negative AV-133 PET scan. Time frame is 18 months. Eligibility module details: Eligibility criteria is Inclusion Criteria: * Males or females ≥ 40 years of age; * Presenting (within the last 3 months) for an initial evaluation to a movement disorders specialist with signs or symptoms suggestive of a movement disorder; * The subject's signs or symptoms were previously",
+            "score": 0.70361328125
+        },
+        {
+            "id": "PMC6252699_27",
+            "title": "PMC6252699",
+            "content": "10.1136/bmjopen-2018-025533.supp1Supplementary file 1 Table 2 Correlation between 18F-AV-133 positron emission tomography (PET) scan result and diagnosis after 3 years 18F-AV-133 PET scan result Diagnosis at 3 year follow-up Parkinsonism with nigrostriatal degeneration Other diagnosis Inconclusive diagnosis Abnormal 41 1 0 Normal 4 33 2 Total 45 34 2 Figure 1 Receiver operator characteristics curve of 18F-AV-133 positron emission tomography for predicting nigrostriatal degeneration in patients with clinically uncertain parkinsonian syndrome. The red dot denotes the optimal binding reduction threshold of −50% as determined by the Youden criterion.",
+            "score": 0.70263671875
+        },
+        {
+            "id": "pubmed23n0977_2354",
+            "title": "Radiotracers for imaging of Parkinson's disease.",
+            "content": "Radiotracers along with single photon emission computed tomography (SPECT) and positron emission computed tomography (PET) instruments have led to significant advances in the knowledge of the neurobiology and pathophysiology of neurodegenerative diseases such as Parkinson's disease (PD), clinical diagnosis and patient care. Valuable information is available on both pathology and progression of the neurodegenerative disease through human brain imaging. Preliminary data from PET and SPECT studies in early PD suggests that dopamine agonists might have a slight neuroprotective effect. They also might slow down the rate of progression of the disease. This review gives an overview of the recent SPECT and PET imaging radiotracers of the dopaminergic system imaging used in order for differential diagnosis and for the determination of the progression rate of PD.",
+            "score": 0.70263671875
+        },
+        {
+            "id": "Molecular Imaging and Contrast Agent Database (MICAD)_2373",
+            "title": "Molecular Imaging and Contrast Agent Database (MICAD)",
+            "content": "significantly reduced ( < 0.01) in 19 patients with atypical Parkinsonian syndromes (2.44 ± 0.42) compared with 16 healthy control subjects (3.61 ± 0.43) and 16 patients with idiopathic Parkinsonian syndrome (3.21 ± 0.78). For the differential diagnosis of atypical idiopathic Parkinsonian syndromes, the [ F]DMFP binding in the caudate showed a specificity, sensitivity, and accuracy of 100%, 74%, and 86%, respectively, as well as positive and negative predictive values of 100% and 76%, respectively. [ F]DMFP PET is suitable for objective monitoring of striatal D receptor binding during dopamine release and drug occupancy in patients with dopaminergic disorders. Technetium-99m ( Tc)–labeled pentavalent dimercaptosuccinic acid ([ Tc]-(V)DMSA) has been used for renal scintigraphy (see below for references) as well as detection and postoperative evaluation of medullary carcinomas of the thyroid (MCT).[ Tc]-(V)DMSA has been shown to accumulate in breast tumors, head and neck cancers,",
+            "score": 0.70068359375
+        },
+        {
+            "id": "Positron Emission Tomography, Single Photon Emission Computed Tomography, Computed Tomograp_68",
+            "title": "Positron Emission Tomography, Single Photon Emission Computed Tomography, Computed Tomograp",
+            "content": "compared to accuracy of an examination based on American Academy of Neurology (AAN) guidelines and 2) treatment based on a standard AAN-recommended examination leads to better health outcomes than treatment based on PET results. This result was robust to a broad range of assumptions. Based on the assumption that new data may have been published since 2000 that may impact these original findings, CMS requested an update of the technology assessment. In order to identify literature that would clarify the role of FDG-PET for use in these patients, a revised review was conducted to address three separate areas in which PET might be useful: diagnosis, prognosis and response to therapy. Twenty-two studies were initially identified for abstract review. Based on a review of these studies, including references and input from experts, four studies were identified for full text review. One examined the use of PET in distinguishing Parkinsonian dementia from AD. Three other studies described the",
+            "score": 0.69921875
+        },
+        {
+            "id": "Diagnosis and Treatment of Parkinson's Disease_300",
+            "title": "Diagnosis and Treatment of Parkinson's Disease",
+            "content": "role in diagnosing PD. Seven studies of olfactory function: evidence to support ability to distinguish parkinsonism from healthy controls but not to distinguish PD from atypical parkinsonism. Three studies of PD test battery (includes tests of motor function, olfaction, and depression): preliminary evidence suggesting usefulness in diagnosing PD, but long-term confirmatory studies are needed. Eight studies of positron emission tomography (PET) scans: insufficient evidence to determine role in diagnosing PD. Thirteen studies of single photon emission computed tomography (SPECT) scans: insufficient evidence to support role in diagnosing PD. Two studies of other scans (nuclear magnetic resonance (NMR), ultrasound): insufficient evidence to support role in diagnosing PD. Thirty-two studies regarding patients with early PD (disease duration 5 years or less), 17 with advanced PD. While most studies reported Unified Parkinson Disease Rating Scale (UPDRS) scores or other common PD rating",
+            "score": 0.69921875
+        },
+        {
+            "id": "pubmed23n0284_19077",
+            "title": "The use of PET in Parkinson's disease.",
+            "content": "Activation studies with positron emission tomography (PET) have provided an understanding of the pathophysiology of akinesia and tremor in Parkinson's disease (PD). [18F]6-fluoro-L-dopa (FD)-PET and dopamine receptor imaging by PET can assist in the differential diagnosis of various forms of parkinsonism. FED-PET is capable of detecting subclinical dopaminergic deficits. This allows not only the early or preclinical detection of PD but also the investigation of subclinical lesions of the substantia nigra in PD-related disorders. Longitudinal studies of PD and MPTP induced parkinsonism have provided new insight into the pathogenesis of PD.",
+            "score": 0.69775390625
+        },
+        {
+            "id": "pubmed23n0768_665",
+            "title": "New perspectives in nuclear neurology for the evaluation of Parkinson's disease.",
+            "content": "The pathophysiology of Parkinson's disease (PD) has not yet been completely elucidated. However, during the past few years, significant progress has been made in understanding the intra- and extracellular mechanisms by which proteins such as alpha-synuclein and neuroinflammatory molecules may display impaired function and/or expression in PD. Recent developments in imaging techniques based on positron emission tomography (PET) and single photon emission computed tomography (SPECT) now allow the non-invasive tracking of such molecular targets of known relevance to PD in vivo. This article summarizes recent PET and SPECT studies of new radiopharmaceuticals and discusses their potential role and perspectives for use in the fields of new drug development and early diagnosis for PD, as well to aid in differential diagnosis and monitoring of the progression of PD.",
+            "score": 0.6962890625
+        },
+        {
+            "id": "PMC6252699_5",
+            "title": "PMC6252699",
+            "content": "Conclusion 18F-AV-133 PET is a useful tool in improving diagnostic accuracy in CUPS providing results and diagnostic changes that remain robust after 3 years follow-up. diagnostic accuracymolecular imagingparkinson-s diseasepetvmat2special-featureunlocked ==== Body Strengths and limitations of this study This is a 3-year follow-up study evaluating the current clinical diagnosis of patients with clinically uncertain parkinsonian syndromes (CUPS), who have previously had a 18F-AV-133 positron emission tomography (PET). The aim of the study is to evaluate the diagnostic accuracy and validate the optimal binding reduction threshold of 50% for abnormal scans. The final diagnosis was nominated by the treating specialist and patient after a period of clinical follow-up. The follow-up clinical diagnosis was compared with the diagnosis suggested by the 18F-AV-133 PET and the initial clinical diagnosis reached after the scan.",
+            "score": 0.69580078125
+        },
+        {
+            "id": "PMC6252699_12",
+            "title": "PMC6252699",
+            "content": "In a previous study, we investigated the management impact of 18F-AV-133 PET imaging in patients with clinically uncertain parkinsonian syndromes (CUPS).14 The results of the 18F-AV-133 PET altered diagnosis in 23% of participants (11 of 47) and changed management in more than half of the cases (53%; 25 of 47). Furthermore, diagnostic confidence in clinicians increased in 74% of the participants after the scan, regardless of whether the result was normal or abnormal. Total enrolment in the CUPS study subsequently reached 85 and the present study aims to further confirm the diagnostic accuracy of 18F-AV-133 PET by comparing the results of the initial scan with the clinical diagnosis at 3 years follow-up in the total cohort.",
+            "score": 0.69482421875
+        },
+        {
+            "id": "StatPearls_8224",
+            "title": "StatPearls",
+            "content": "are frequently faced with patients presenting with parkinsonian-like syndromes. These patients have symptoms similar to Parkinson disease (PD) patients; however, they may not have the disease. Management of the different parkinsonian syndromes are different as well. FDOPA PET scans will be positive in parkinsonian syndromes. Decreased radiotracer uptake will be seen in the basal ganglia in patients with PD, corticobasal degeneration, multiple system atrophy, and progressive supranuclear palsy. However, patients with non-parkinsonian syndromes such as essential tremors, myoclonus, or other dystonia will have preserved FDOPA uptake. FDG PET is no longer routinely used in assessing brain tumors and is on occasion used to evaluate brain tumor recurrence versus post-radiation necrosis changes when MRI results are equivocal. On the other hand, amino acid PET has taken a larger role in the clinical management of neurooncology patients. FDOPA can be used clinically in a variety of scenarios:",
+            "score": 0.69482421875
+        },
+        {
+            "id": "Positron Emission Tomography, Single Photon Emission Computed Tomography, Computed Tomograp_64",
+            "title": "Positron Emission Tomography, Single Photon Emission Computed Tomography, Computed Tomograp",
+            "content": "a broad range of assumptions. Based on the assumption that new data may have been published since 2000 that may impact these original findings, CMS requested an update of the technology assessment. In order to identify literature that would clarify the role of FDG-PET for use in these patients, a revised review was conducted to address three separate areas in which PET might be useful: diagnosis, prognosis and response to therapy. Twenty-two studies were initially identified for abstract review. Based on a review of these studies, including references and input from experts, four studies were identified for full text review. One examined the use of PET in distinguishing Parkinsonian dementia from AD. Three other studies described the ability of FDG-PET to predict progression to AD in patients with mild cognitive impairment. Of the four studies identified for full text review, one examined the use of PET in distinguishing Parkinsonian dementia from AD. The three other studies described",
+            "score": 0.69482421875
+        },
+        {
+            "id": "pubmed23n0791_7894",
+            "title": "[Functional neuroimaging in the diagnosis of patients with Parkinsonism: Update and recommendations for clinical use].",
+            "content": "Functional Neuroimaging has been traditionally used in research for patients with different Parkinsonian syndromes. However, the emergence of commercial radiotracers together with the availability of single photon emission computed tomography (SPECT) and, more recently, positron emission tomography (PET) have made them available for clinical practice. Particularly, the development of clinical evidence achieved by functional neuroimaging techniques over the past two decades have motivated a progressive inclusion of several biomarkers in the clinical diagnostic criteria for neurodegenerative diseases that occur with Parkinsonism. However, the wide range of radiotracers designed to assess the involvement of different pathways in the neurodegenerative process underlying Parkinsonian syndromes (dopaminergic nigrostriatal pathway integrity, basal ganglia and cortical neuronal activity, myocardial sympathetic innervation), and the different neuroimaging techniques currently available (scintigraphy, SPECT and PET), have generated some controversy concerning the best neuroimaging test that should be indicated for the differential diagnosis of Parkinsonism. In this article, a panel of nuclear medicine and neurology experts has evaluated the functional neuroimaging techniques emphazising practical considerations related to the diagnosis of patients with uncertain origin parkinsonism and the assessment Parkinson's disease progression.",
+            "score": 0.6923828125
+        },
+        {
+            "id": "PMC4091455_83",
+            "title": "PMC4091455",
+            "content": "Cortical and subcortical patterns of I-123 iodobenzamide SPECT in striatal D(2) receptor parkinsonisms . Clin Nucl Med 2010 ;35 :228 –33 20305408 37 Piperkova E Georgiev R Daskalov M The brain scintiscan with iodine-123-ioflupane to diagnose early Parkinson's disease; seven months follow up. First results in Bulgaria . Hell J Nucl Med 2006 ;9 :31 –5 16617391 38 Suarez-Pinera M Prat ML Mestre-Fusco A [Interobserver agreement in the visual and semi-quantitative analysis of the 123I-FP-CIT SPECT images in the diagnosis of Parkinsonian syndrome] . Rev Esp Med Nucl 2011 ;30 :229 –35 21524823 39 Sudmeyer M Antke C Zizek T Diagnostic accuracy of combined FP-CIT, IBZM, and MIBG scintigraphy in the differential diagnosis of degenerative parkinsonism: a multidimensional statistical approach . J Nucl Med 2011 ;52 :733 –40 21498527 40 Van LK Casteels C De CL",
+            "score": 0.69189453125
+        },
+        {
+            "id": "PMC6252699_25",
+            "title": "PMC6252699",
+            "content": "Of the 81 participants followed up, 79 (98%) had a specific clinical diagnosis and 2 cases had an inconclusive diagnosis, that is, remained CUPS. When a specific clinical diagnosis was available, the follow-up diagnosis was concordant with that suggested by the initial 18F-AV-133 PET scan in 74 cases (94%), with a positive predictive value of 98%, a negative predictive value of 89% and a sensitivity and specificity of 91% and 97%, respectively (table 2). The diagnostic agreement rate was slightly lower in the parkinsonism associated with nigrostriatal degeneration category compared with the ‘other’ category (91% vs 97%). The agreement rate of clinical diagnosis at follow-up was 67% when compared with the most likely prescan clinical diagnosis and was 97% when compared with the initial postscan diagnosis. The diagnostic accuracy of 18F-AV-133 PET in predicting parkinsonism with nigrostriatal degeneration was further evaluated with a ROC curve (figure 1). The calculated AUC was 0.94",
+            "score": 0.69189453125
+        },
+        {
+            "id": "Diagnosis and Treatment of Parkinson's Disease_161",
+            "title": "Diagnosis and Treatment of Parkinson's Disease",
+            "content": "studies, the studies of PET scans reported their results in inconsistent fashion. Six studies reported that [ F] fluorodopa uptake was lower in the caudate and putamen nuclei of PD patients than in healthy controls. One study reported that PET scans of patients with PD vs. atypical parkinsonism had different amounts of caudate F-Dopa uptake, blood flow, and glucose metabolism in the striatum, while another reported that it was difficult to distinguish PD from atypical parkinsonian syndromes using PET scans. Two studies evaluated presence of striatal dopamine D2 receptors in PD patients. One reported that there were increased D receptors in the putamen, but not the caudate, of patients with early PD. The other study reported that there were decreased D2 receptors outside the striatum in advanced, but not early, PD. Further research is needed to evaluate the appropriate role of PET scans in diagnosis of PD. Five studies presented results of imaging studies other than SPECT or PET scans.",
+            "score": 0.68701171875
+        },
+        {
+            "id": "pubmed23n0672_13243",
+            "title": "[Nuclear medicine imaging in patients with Parkinson's syndrome: an update].",
+            "content": "Nuclear medicine imaging using positron emission tomography (PET) or single photon emission computed tomography (SPECT) has enabled to study not only the metabolism and blood flow in specific brain areas but also the quantification of the function of distinct molecules. With respect to Parkinson's disease PET and later SPECT allowed the number of dopaminergic neurons to be assessed in vivo. These quantifications are relevant to establishing a clinical diagnosis, assessing the progression of the disease or the survival of transplanted dopaminergic neurons. In addition both techniques have markedly contributed to our understanding of the pathophysiology of this disorder. More recently, molecular imaging has been directed towards understanding the pathophysiology of non-motor symptoms in this disorder.",
+            "score": 0.6865234375
+        },
+        {
+            "id": "PMC10527432_12",
+            "title": "PMC10527432",
+            "content": "Brain imaging scans are excellent tools to assist in the diagnosis of PD and rule out other potential causes of motor disorders. When combined with a detailed history and physical examination, they enable physicians to make a diagnosis with high probability. α-Syn is a valuable imaging target for PD because α-Syn deposition in LBs and Lewy neurites (LNs) in the substantia nigra (SN) and elsewhere in the brain distinguishes PD from other atypical parkinsonisms, including progressive supranuclear palsy (PSP) and corticobasal degeneration (CBD), and is the defining feature for postmortem pathologic diagnosis.15 Although a variety of imaging techniques are available, including PET, single photon emission computed tomography (SPECT), and magnetic resonance imaging (MRI), they have not been useful as sensitive, specific, and reliable biomarkers for the presence and progression of PD. Thus, a small molecular PET radiotracer with high affinity and selectivity to fibrillar α-Syn could be",
+            "score": 0.68603515625
+        },
+        {
+            "id": "PMC6252699_23",
+            "title": "PMC6252699",
+            "content": "Scan results Abnormal 18F-AV-133 PET scan 42 (52%) 2 (50%) Baseline prescan diagnosis Neurodegenerative conditions 45 2 Parkinson’s disease 31 1 Multiple system atrophy 1 1 Progressive supranuclear palsy 1 Corticobasal syndrome 1 Alzheimer’s disease 1 Undefined 10 Non-degenerative conditions 36 2 Functional 13 2 Dystonia 10 0 Drug-induced parkinsonism 5 0 Essential tremor 3 0 Monosymptomatic resting tremor 3 0 Vascular parkinsonism 1 0 Rubral tremor 1 0 MMSE, Mini Mental State Examination; PET, positron emission tomography; UPDRS, Unified Parkinson’s Disease Rating Scale.",
+            "score": 0.681640625
+        },
+        {
+            "id": "NCT01550484_0",
+            "title": "A Trial of 18F-AV-133 Positron Emission Tomography (PET) Imaging to Differentiate Subjects",
+            "content": "Protocol section details: Identification module details: Nct id is NCT01550484. Org study id info details: Id is 18F-AV-133-B04. Organization details: Full name is Avid Radiopharmaceuticals. Class is INDUSTRY. Brief title is A Trial of 18F-AV-133 Positron Emission Tomography (PET) Imaging to Differentiate Subjects With Parkinson's Disease (PD) From Other Movement Disorders. Official title is An Open Label, Multicenter Study, Evaluating the Safety and Efficacy of 18F-AV-133 PET Imaging to Identify Subjects With Dopaminergic Degeneration Among Subjects Presenting to a Movement Disorders Specialty Clinic With an Uncertain Diagnosis. Status module details: Status verified date is 2017-02. Overall status is COMPLETED. Expanded access info details: Has expanded access is False. Start date struct details: Date is 2012-04. Primary completion date struct details: Date is 2016-03. Type is ACTUAL. Completion date struct details: Date is 2016-03. Type is ACTUAL. Study first submit date is",
+            "score": 0.68017578125
+        },
+        {
+            "id": "pubmed23n1137_19028",
+            "title": "Prospective F-18 FDOPA PET Imaging Study in Human PD.",
+            "content": "We present the findings of our final prospective study submitted to the U.S. Food and Drug Administration (FDA) for New Drug Application (NDA) approval for the use of 3,4-dihydroxy-6-[18F]fluoro-l-phenylalanine (F-18 FDOPA) positron emission tomography (PET) imaging for Parkinson's disease (PD). The primary aim was to determine the sensitivity, specificity, and predictive values of F-18 FDOPA PET in parkinsonian patients with respect to clinical standard-of-truth (SOT). Secondary outcomes included the inter-rater reliability, and correlation of quantitative measures for PET with dopaminergic status. In 68 parkinsonian subjects, F-18 FDOPA PET scan from 80 to 100 min was acquired following a CT scan. Scan images were presented to one expert in F-18 FDOPA image interpretation and two physicians with prior experience in I-123 FPCIT single-photon emission computed tomography image interpretation. Fifty-six subjects completed the study with a follow-up for SOT determination. Image readers were blind to the clinical/quantitative data; SOT clinician was blind to the image data. For 47 of the 56 patients, SOT was in agreement with the PET scan results. For nine patients, SOT suggested dopaminergic deficit, whereas the imaging showed normal uptake. The specificity and positive predictive values are 91% and 92%, respectively, suggesting high probability that those who test positive by the PET scan truly have dopaminergic degeneration. The sensitivity was 73%. Inter-rater agreement was 0.6-0.8 between the different readers. Our prospective study demonstrates high specificity and moderate sensitivity of F-18 FDOPA PET for PD. We received NDA approval in October 2019. The online version contains supplementary material available at 10.1007/s13139-022-00748-4.",
+            "score": 0.68017578125
+        },
+        {
+            "id": "PMC8985079_32",
+            "title": "PMC8985079",
+            "content": "PET imaging studies also allow for the assessment of parasympathetic innervation of internal organs. Reproducible estimates of cholinergic innervation were acquired with the PET radiotracer 5-11C-methoxydonepezil (11C-donepezil), a reversible acetylcholinesterase inhibitor57 that binds directly to a binding site on acetylcholinesterase. 11C-donepezil contrasts with classic substrate-like tracers such as N-11C-methyl-4-piperidinyl propionate, which is also a measure of enzyme hydrolysis rates. 11C-donepezil-PET studies showed peripheral autonomic changes in Parkinson’s disease. Patients with early-stage Parkinson’s disease—defined by shorter disease duration—showed a 22% reduction of signal in the colon and a 14% loss of signal in the small intestine and renal cortex.58 In patients with later-stage Parkinson’s disease—defined by longer disease duration—there was a 35% reduction in PET binding signal in the small intestine, and a 22% decrease in PET binding signal in the pancreas.59",
+            "score": 0.6796875
+        },
+        {
+            "id": "NCT04193527_26",
+            "title": "A Study to Evaluate the Diagnostic Efficacy of DaTSCAN™ Ioflupane (123I) Injection in Singl",
+            "content": "image set and a clinical diagnosis made by the Investigator. Only the participants with a clinical diagnosis of PS were included in the sensitivity analysis. Reporting status is POSTED. Param type is NUMBER. Dispersion type is 95% Confidence Interval. Unit of measure is ratio. Time frame is At Day 1. Groups includes Id is OG000. Title is DaTSCAN™ Ioflupane: Participants With Parkinsonian Syndrome (PS). Description is Participants with PS received a single dose of DaTSCAN™ ioflupane (123I) injection within the range of 111 to 185 MBq (3 to 5 mCi per participant at a maximum volume of 5 mL) intravenously on Day 1. Denoms includes Units is Participants. Counts includes Group id is OG000. Value is 75. Classes includes Title is Reader 1-Sensitivity. Categories includes Measurements includes Group id is OG000. Value is 0.851. Lower limit is 0.750. Upper limit is 0.923, Title is Reader 2-Sensitivity. Categories includes Measurements includes Group id is OG000. Value is 0.865. Lower limit is",
+            "score": 0.67919921875
+        },
+        {
+            "id": "Diagnosis and Treatment of Parkinson's Disease_90",
+            "title": "Diagnosis and Treatment of Parkinson's Disease",
+            "content": "positron emission tomography (PET) scans detect changes in presynaptic striatal dopamine function, which is an indirect measure of the striatal storage of dopamine. Single photon emission computed tomography (SPECT) scans use various cocaine analogues to provide a semi-quantitative measure of the concentration of the presynaptic dopamine transporter, which may be decreased in PD, and I-iodobenzamide (IBZM) to evaluate the postsynaptic receptor density, which may be normal or increased in PD. PET and SPECT scans are expensive and not always available. The appropriate role for these modalities in the diagnosis and management of PD patients is unclear. Structural imaging modalities, such as computerized tomography (CT) and magnetic resonance imaging (MRI) have a limited role in diagnosing PD. Increased iron concentration in the substantia nigra causes decreased signal intensity on T weighted images, but these changes are not sufficient to reliably distinguish PD patients from healthy",
+            "score": 0.6787109375
+        },
+        {
+            "id": "PMC4091455_84",
+            "title": "PMC4091455",
+            "content": "2011 ;52 :733 –40 21498527 40 Van LK Casteels C De CL Dual-tracer dopamine transporter and perfusion SPECT in differential diagnosis of parkinsonism using template-based discriminant analysis . J Nucl Med 2006 ;47 :384 –92 16513606 41 Van LK De CL Dom R Dopamine transporter SPECT using fast kinetic ligands: 123I-FP-beta-CIT versus 99mTc-TRODAT-1 . Eur J Nucl Med Mol Imaging 2004 ;31 :1119 –27 15064872 42 Vlaar AM de Nijs T Kessels AG Diagnostic value of 123I-ioflupane and 123I-iodobenzamide SPECT scans in 248 patients with parkinsonian syndromes . Eur Neurol 2008 ;59 :258 –66 18264015 43 Hauser RA Bajaj N Marek K Sensitivity, specificity, positive and negative predictive values and diagnostic accuracy of DaTscan™ (ioflupane I123 injection): predicting clinical diagnosis in early clinically uncertain parkinsonian syndrome . J Neurol Stroke 2014 ;1 :00003 44 Papathanasiou ND Boutsiadis A Dickson J",
+            "score": 0.677734375
+        },
+        {
+            "id": "pubmed23n0960_14528",
+            "title": "Clinical utility of (<sup>99m</sup> Tc)-TRODAT-1 scans to differentiate Parkinsonian syndromes: case studies and commentary.",
+            "content": "The differential diagnosis of Parkinsonian syndromes is challenging, especially in the elderly as they often have complex presentations. Nuclear imaging modalities can increase diagnostic accuracy. Single-photon emission tomography (SPECT) using the ligand (<sup99m</sup Tc)-TRODAT-1 is used overseas but is yet to be approved in Australia. Three pilot cases of clinically unclear Parkinsonian syndromes from the Royal North Shore Hospital Aged Care Department who underwent (<sup99m</sup Tc)-TRODAT-1 scans are described. From experience overseas, the (<sup99m</sup Tc)-TRODAT-1 scan has clinical utility in the differential diagnosis of Parkinsonian syndromes. (<sup99m</sup Tc)-TRODAT-1 has a lower cost and greater availability than other ligands. Our initial scan findings are largely consistent with the clinical picture, but low specific binding can affect scan interpretation. (<sup99m</sup Tc)-TRODAT-1 is a potential tool in the differential diagnosis of Parkinsonian syndromes. Further experience regarding its effect on patient outcomes and cost effectiveness is required before routine clinical use can be recommended.",
+            "score": 0.67529296875
+        },
+        {
+            "id": "PMC5736049_3",
+            "title": "PMC5736049",
+            "content": "Parkinson’s disease (PD) is the most common movement disorder in the elderly and is characterised clinically by bradykinesia, tremor and rigidity. Diagnosing Parkinson’s can be difficult especially in the early stages. High-resolution nigrosome MRI offers promising diagnostic accuracy of patients with established clinical symptoms; however, it is unclear whether this may help to establish the diagnosis in the early stages of PD, when there is diagnostic uncertainty. In this scenario, a single photon emission CT scan using a radioactive dopamine transporter ligand can help to establish the diagnosis, or clinical follow-up may eventually clarify the diagnosis. A non-invasive, cost-effective diagnostic test that could replace this would be desirable. We therefore aim to prospectively test whether nigrosome MRI is as useful as DaTSCAN to establish the correct diagnosis in people with minor or unclear symptoms suspicious for PD.",
+            "score": 0.6669921875
+        },
+        {
+            "id": "pubmed23n0665_8144",
+            "title": "Importance of 123I-metaiodobenzylguanidine scintigraphy/single photon emission computed tomography for diagnosis and differential diagnostics of Parkinson syndromes.",
+            "content": "The goal of Parkinson syndrome diagnostics is twofold: early diagnosis on the one hand, and accurate differentiation among idiopathic and atypical Parkinson syndromes on the other. (123)I-metaiodobenzylguanidine scintigraphy is the only method that can distinguish with a high degree of sensitivity and specificity between atypical Parkinson syndromes and Parkinson's disease or dementia with Lewy bodies. Additional advantages are the method's widespread availability and radioactive exposure dose comparable to that for single photon emission computed tomography imaging with much lower costs. Only a single radiotracer study is necessary. (123)I-metaiodobenzylguanidine scintigraphy is an indispensable tool for purposes of differentiating among the various Parkinson syndromes.",
+            "score": 0.6669921875
+        },
+        {
+            "id": "pubmed23n0617_7087",
+            "title": "Radionuclide scanning to diagnose Parkinson disease: is it cost-effective?",
+            "content": "A recent study has concluded that the use of (123)I-2 beta-carbomethoxy-3beta-(4-iodophenyl)-N-(3-fluoropropyl)nortropane single-photon emission computed tomography ((123)I-FP-CIT SPECT) is cost-effective or cost-saving in patients in whom the diagnosis of Parkinson disease versus essential tremor is uncertain. This conclusion is based on numerous assumptions, not all of which are likely to be universally applicable. The economic advantages associated with the use of (123)I-FP-CIT SPECT will vary depending on the prevalence of Parkinson disease in the group of patients with uncertain diagnosis, the cost of usual clinical evaluation including other diagnostic tests, and the consequences of either delaying or inappropriately instituting dopaminergic therapy. The cost-effectiveness of radionuclide scanning is likely to increase in the future if a therapy is developed with a convincing impact on disease progression, the early institution of which confers a better outcome.",
+            "score": 0.6669921875
+        },
+        {
+            "id": "PMC6252699_29",
+            "title": "PMC6252699",
+            "content": "Figure 2 18F-AV-133 vesicular monoamine transporter type 2 positron emission tomography (PET) in two discordant cases. Patient with ‘rubral tremor’ showing bilateral, asymmetrical reduction in tracer uptake at baseline (A) and follow-up 2 years later (B) with decline from −85% to –94% in the left posterior putamen. (C) Normal 18F-AV-133 PET scan in a patient diagnosed with Parkinson’s disease, unchanged in 2-year follow-up scan (D). Table 3 Scan results and diagnosis of patients with clinical diagnosis discordant to scan results or unknown",
+            "score": 0.66357421875
+        },
+        {
+            "id": "PMC4091455_79",
+            "title": "PMC4091455",
+            "content": "2003 ;24 :149 –50 14598060 21 Bairactaris C Demakopoulos N Tripsianis G Impact of dopamine transporter single photon emission computed tomography imaging using I-123 ioflupane on diagnoses of patients with parkinsonian syndromes . J Clin Neurosci 2009 ;16 :246 –52 19097795 22 Colloby SJ Firbank MJ Pakrasi S A comparison of 99mTc-exametazime and 123I-FP-CIT SPECT imaging in the differential diagnosis of Alzheimer's disease and dementia with Lewy bodies . Int Psychogeriatr 2008 ;20 :1124 –40 18752700 23 Doepp F Plotkin M Siegel L Brain parenchyma sonography and 123I-FP-CIT SPECT in Parkinson's disease and essential tremor . Mov Disord 2008 ;23 :405 –10 18067184 24 Eshuis SA Jager PL Maguire RP Direct comparison of FP-CIT SPECT and F-DOPA PET in patients with Parkinson's disease and healthy controls . Eur J Nucl Med Mol Imaging 2009 ;36 :454 –62 19037637 25 Garcia Vicente AM Vaamonde CJ Poblete Garcia VM",
+            "score": 0.66162109375
+        },
+        {
+            "id": "PMC11043762_30",
+            "title": "PMC11043762",
+            "content": "Figure 1 (A) A patient in their 50s with SWEDD with a UPDRS-III score of 4. The first DaTSCAN at entry showed normal tracer uptake (specific binding ratio (SBR): R, 5.72; L, 5.17; Avg: 5.45; asymmetry index (AI): 10.1% (normal range: <10.7%)). The pattern of uptake of DaTSCAN was almost normal by visual assessment. (B) The same patient in their 60s with a UPDRS-III score of 4 with a second positive DaTSCAN at a 51-month follow-up. A DaTSCAN image exhibited bilateral significant reduction of SBR (R: 4.23; L: 4.70; Avg: 4.49) and asymmetrical tracer uptake reduction dominantly in the right putamen by visual assessment, showing a ‘mixed type’ pattern (AI:11.4% (normal range: <10.8%)). DaTSCAN, 123iodine-labelled N-(3-fluoropropyl)−2β-carbomethoxy-3β-(4-iodophenyl) nortropane (123I-FP-CIT) single photon emission CT; SEWDD, scan without evidence of dopaminergic deficit; UPDRS, Unified Parkinson’s Disease Rating Scale.",
+            "score": 0.65966796875
+        },
+        {
+            "id": "pubmed23n1097_24295",
+            "title": "Correlation between <sup>99m</sup>Tc-TRODAT-1 SPECT and <sup>18</sup>F-FDOPA PET in patients with Parkinson's disease: a pilot study.",
+            "content": "To determine whether technetium-99m-labeled tropane derivative single-photon emission computed tomography (<sup99m</supTc-TRODAT-1 SPECT) provides results comparable to those of the less widely available, less accessible tool fluorine-18-labeled fluorodopa positron-emission tomography (<sup18</supF-FDOPA PET) in the setting of a movement disorders clinic. In this prospective pilot study, eight subjects with a clinical diagnosis of Parkinson's disease were randomly selected from among patients under treatment at a movement disorders clinic and submitted to <sup99m</supTc-TRODAT-1 SPECT and <sup18</supF-FDOPA PET. The results were read by two experienced observers, and a semiquantitative analysis was performed. The visual and semiquantitative analyses were concordant for all studies, showing that radiotracer uptake in the contralateral striatum on the most affected side was lower when <sup99m</supTc-TRODAT-1 SPECT was employed. The semiquantitative analysis demonstrated a significant correlation between <sup18</supF-FDOPA PET and <sup99m</supTc-TRODAT-1 SPECT (r = 0.73; <ip</i &lt; 0.01). It appears that <sup99m</supTc-TRODAT-1 SPECT is a valid option for the study of dopaminergic function in a clinical setting.",
+            "score": 0.65869140625
+        },
+        {
+            "id": "wiki20220301en262_12889",
+            "title": "Parkinson's disease",
+            "content": "The metabolic activity of dopamine transporters in the basal ganglia can be directly measured with positron emission tomography and single-photon emission computed tomography scans, with the DaTSCAN being a common proprietary version of this study. It has shown high agreement with clinical diagnoses of PD. Reduced dopamine-related activity in the basal ganglia can help exclude drug-induced Parkinsonism. This finding is not entirely specific, however, and can be seen with both PD and Parkinson-plus disorders. In the United States, DaTSCANs are only FDA approved to distinguish PD or Parkinsonian syndromes from essential tremor. Iodine-123-meta-iodobenzylguanidine myocardial scintigraphy can help find denervation of the muscles around the heart, which can support a PD diagnosis.",
+            "score": 0.65869140625
+        },
+        {
+            "id": "PMC3641465_4",
+            "title": "PMC3641465",
+            "content": "Design Prospective cohort study for diagnostic accuracy. Setting Neurology outpatient clinics of two teaching hospitals in the Netherlands. Patients 196 consecutive patients, who were referred to two neurology outpatient clinics for analysis of clinically unclear parkinsonism. Within 2 weeks of inclusion all patients also underwent a TCS and a 123I-ioflupane Single Photon Emission CT (FP-CIT SPECT) scan of the brain (n=176). Outcome measures After 2 years, patients were re-examined by two movement disorder specialist neurologists for a final clinical diagnosis, that served as a surrogate gold standard for our study.",
+            "score": 0.6572265625
+        },
+        {
+            "id": "wiki20220301en351_14550",
+            "title": "Brain positron emission tomography",
+            "content": "PET is also actively used for multiple sclerosis and other acquired demyelinating syndromes, but mainly for research into pathogenesis instead of diagnosis. They use specific radioligands for microglial activity. Currently is widely used the 18-kDa translocator protein (TSPO). Also combined PET-CT are sometimes performed. Tracer Types PET imaging with oxygen-15 indirectly measures blood flow to the brain. In this method, increased radioactivity signal indicates increased blood flow which is assumed to correlate with increased brain activity. Because of its 2-minute half-life, O-15 must be piped directly from a medical cyclotron for such uses, which is difficult. PET imaging with 18F-FDG takes advantage of the fact that the brain is normally a rapid user of glucose. Standard 18F-FDG PET of the brain measures regional glucose use and can be used in neuropathological diagnosis.",
+            "score": 0.65673828125
+        },
+        {
+            "id": "pubmed23n0049_18440",
+            "title": "[Positron emission tomography of C-11-labelled selegiline].",
+            "content": "The combination of C-11-labelled Selegiline with PET gives the possibility of a non-invasive method for the determination of the distribution, activity and turnover of MAO-B enzyme and all the enzyme-related changes in the brain as well as for the early detection of Parkinson's disease.",
+            "score": 0.65478515625
+        },
+        {
+            "id": "Molecular Imaging and Contrast Agent Database (MICAD)_6972",
+            "title": "Molecular Imaging and Contrast Agent Database (MICAD)",
+            "content": "imaging of A receptors in humans with Parkinson’s disease. However, these radiochemicals cannot be used in most clinics because most clinics do not have the cyclotron facilities that are required for preparation of the C-labeled compounds. In this regard, radionuclides such as I-labeled agents are easily available from a central pharmacy, do not have to be generated on-site, and can be used for noninvasive imaging with single-photon emission computed tomography (SPECT). Therefore, it was proposed that SPECT probes would be more useful for the imaging of A receptors in the clinic. On the basis of this proposal, a novel, I-labeled SPECT tracer, 7-(2-(4-(2-fluoro-4-[ I]iodophenyl)piperazin-1-yl)ethyl)-2-(furan-2-yl)-7H-pyrazolo[4,3- ][1,2,4]triazolo[1,5- ]pyrimidin-5-amine ([ I]MNI-420) was synthesized and evaluated for the imaging of A2A receptors in two species of non-human primates. The synthesis of [ I]MNI-420 has been described by Tavares et al.. The final radiolabeled product was",
+            "score": 0.6513671875
+        },
+        {
+            "id": "Positron Emission Tomography (PET) and Magnetic Resonance Imaging (MRI) for the Assessment_147",
+            "title": "Positron Emission Tomography (PET) and Magnetic Resonance Imaging (MRI) for the Assessment",
+            "content": "and the reference standard are described in . and provide an overview of the methodological quality of the 35 included studies. ,–,– Of the PET studies, quality items that scored poorly overall were representative patient spectrum, availability of relevant clinical information, handling/reporting of uninterpretable results and interpretation of the reference standard with blinding to index test results. Patient spectrum scored negatively either because the study included up to 20% participants who were not early stage or newly diagnosed (12 studies) ,– ,or because the patients were not recruited both prospectively and consecutively (two studies).,It was unclear if participants were recruited prospectively and consecutively in 12 cases. ,– The index test was interpreted blind to reference standard results in most studies. The index test was often interpreted blind to other clinical data in addition to the reference standard, possibly to ensure a robust evaluation of PET; however, as",
+            "score": 0.650390625
+        },
+        {
+            "id": "pubmed23n0501_10033",
+            "title": "[Radionuclide techniques in the diagnosis of parkinsonian syndromes].",
+            "content": "The differential diagnosis of most parkinsonian syndromes can be adequately established on the basis of clinical criteria alone. The characterization of the dopaminergic system using nuclear imaging techniques such as PET and SPECT, is gaining in importance, in particular for the diagnosis of clinically unclear cases. For the first time, these techniques permit the investigation of the presynaptic and postsynaptic dopaminergic system in vivo, and thus the establishment of the differential diagnosis of parkinsonian syndromes at an early stage. Furthermore, the severity and progression of the disease can be assessed and the effect of putative neuroprotective drugs can be documented.",
+            "score": 0.64990234375
+        },
+        {
+            "id": "StatPearls_8212",
+            "title": "StatPearls",
+            "content": "special thanks to Erin Hughes and Gerson Rubio for their editorial support. A brain PET (positron emission tomography) scan is a highly sensitive nuclear medicine imaging technique that maps the distribution of radiopharmaceuticals in physiological and pathological conditions. This activity describes the process of obtaining a brain PET scan and reviews the current clinical use of neuro PET assessments by the interprofessional team. Brain positron emission tomography (PET) scans provide functional assessments of different physiological and pathophysiological cerebral changes. PET scans allow us to clinically visualize glucose or amino acid metabolism, dopamine receptors, as well as amyloid and tau deposits in the brain. PET imaging in the context of neuroimaging is used to evaluate tumors, infection, inflammation, various neurodegenerative processes, and seizure disorders. The range of pathologies that can be evaluated for in PET neuroimaging has been gradually growing with new",
+            "score": 0.6494140625
+        },
+        {
+            "id": "PMC11293386_5",
+            "title": "PMC11293386",
+            "content": "Abstract Background It has been reported that patients with geriatric psychiatric disorders include many cases of the prodromal stages of neurodegenerative diseases. Abnormal 123I-2β-carbomethoxy-3β-(4-iodophenyl)-N-(3-fluoropropyl) nortropane dopamine transporter single-photon emission computed tomography (DAT-SPECT) reveals a nigrostriatal dopaminergic deficit and is considered useful to detect dementia with Lewy bodies and Parkinson’s disease as well as progressive supranuclear palsy and corticobasal degeneration. We aimed to determine the proportion of cases that are abnormal on DAT-SPECT in patients with geriatric psychiatric disorders and to identify their clinical profile. Methods The design is a cross-sectional study. Clinical findings of 61 inpatients aged 60 years or older who underwent DAT-SPECT and had been diagnosed with psychiatric disorders, but not neurodegenerative disease or dementia were analysed. Results",
+            "score": 0.6484375
+        },
+        {
+            "id": "NCT02539433_3",
+            "title": "Imaging of Neuroendocrine Tumors With PET and Fluoro-18-DOPA (F-DOPA)",
+            "content": "with clinical diagnosis of carcinoid (9) or NETs (9) and a few with pheochromocytoma/paraganglioma (3). Carbidopa was administered prior to the F-DOPA injection in 12 patients. Comparison was made with prior conventional imaging. The F-DOPA findings, read blindly to the findings of other modalities, were compared with results of subsequent surgery (2), endoscopy (1), or a long-term follow up of mean duration of 49 months (for 20 patients). Two subjects were lost to follow-up. Conditions module details: Conditions includes Neuroendocrine Tumors. Design module details: Study type is INTERVENTIONAL. Phases includes NA. Design info details: Allocation is NA. Intervention model is SINGLE_GROUP. Primary purpose is DIAGNOSTIC. Masking info details: Masking is SINGLE. Who masked includes INVESTIGATOR. Enrollment info details: Count is 22. Type is ACTUAL. Arms interventions module details: Arm groups includes Label is F-18-F-DOPA i.v. Type is EXPERIMENTAL. Description is F-18-F-DOPA i.v. one",
+            "score": 0.6474609375
+        },
+        {
+            "id": "wiki20220301en431_3153",
+            "title": "Radiofluorination",
+            "content": "One of the most popular uses of radiofluorination is its application in PET scans. Positron emission tomography (PET) is a widely used imaging technique in the field of nuclear medicine. With applications in research and in diagnosis, a PET scan can be used to image tumors, diagnose brain disease, and monitor brain or heart function [8,9,12]. These images are created with the aid of radiotracers that emit positrons which decay via an annihilation reaction to generate two 510 KeV photons that are then detected and used to reconstruct images using the same software utilized in X-Ray CT units. The gamma rays are then emitted nearly 180 degrees from each other and their detection allows the ability to pinpoint the source, thus creating an image. One of the most popular isotopes used as a positron emitting radiotracer is fluorine-18. This isotope is particularly advantageous due to its short half-life of approximately 109.8 min, its decay being 97% positron emission, its ease of",
+            "score": 0.6474609375
+        },
+        {
+            "id": "Molecular Imaging and Contrast Agent Database (MICAD)_6971",
+            "title": "Molecular Imaging and Contrast Agent Database (MICAD)",
+            "content": "are indications that abnormal A receptor activity is responsible for the development of neurodegenerative conditions in humans, such as Parkinson’s disease and Huntington’s disease. Several clinical trials are in progress to evaluate the efficacy of A receptor antagonists for the treatment of Parkinson’s disease. Several radiotracers have been developed and evaluated with PET for the noninvasive imaging of A receptors in rodents and monkeys, but none of these probes have been deemed suitable for the imaging of these receptors in the non-human primates. Only two C-labeled compounds, 5-amino-7-(3-(4-[ C]methoxy)phenylpropyl)-2-(2-furyl)pyrazolo[4,3- ]-1,2,4-triazolo[1,5- ]pyrimidine and 7-methyl-[ C]-(E)-8-(3,4,5-trimethoxystyryl)-1,3,7-trime​thylxanthine, are considered acceptable for the imaging of A receptors in humans with Parkinson’s disease. However, these radiochemicals cannot be used in most clinics because most clinics do not have the cyclotron facilities that are required for",
+            "score": 0.646484375
+        },
+        {
+            "id": "NCT03901092_3",
+            "title": "A Reader Study to Assess Accuracy and Reliability of Flortaucipir F 18 Positron Emission To",
+            "content": "PET scans were obtained in an open-label fashion. Enrollment info details: Count is 242. Type is ACTUAL. Arms interventions module details: Arm groups includes Label is Flortaucipir PET Scan. Type is EXPERIMENTAL. Description is Scans previously acquired from Study A16 (NCT02516046) and A05 (NCT02016560) will be read by independent, blinded readers. Intervention names includes Drug: flortaucipir F 18. Interventions includes Type is DRUG. Name is flortaucipir F 18. Description is No study drug will be administered. Arm group labels includes Flortaucipir PET Scan. Other names includes 18F-AV-1451, [F-18]T807, LY3191748. Outcomes module details: Primary outcomes includes Measure is Primary Objective 1 Analysis 1: Diagnostic Performance of Individual Readers (NFT Score). Description is Sensitivity and specificity of 5 independent readers' interpretations of ante-mortem 18F-AV-1451 PET imaging for detection of a pattern of 18F-AV-1451 neocortical uptake that corresponds to neurofibrillary",
+            "score": 0.646484375
+        },
+        {
+            "id": "Molecular Imaging and Therapy_9",
+            "title": "Molecular Imaging and Therapy",
+            "content": "100%. The importance of MIBG use in PD is to differentiate PD from other neurological disorders. Early anterior planar images of myocardial 123I-MIBG scintigraphy in control patient and patient with idiopathic Parkinson’s disease (IPD) . Regions of interest enclosing 123I-MIBG uptake were placed in the mediastinum and heart (labeled with M and H, respectively). Cardiac uptake is less in patients with IPD. Throughout its development, PET scanning has demonstrated its indispensability in research and clinical domains, highlighting its immense significance. Its remarkable capacity to identify and visualize pathological alterations in movement disorders has firmly established it as a fundamental instrument for diagnosis and assessment. Moreover, PET imaging has provided us with the tools necessary to evaluate groundbreaking treatments and has emerged as a powerful methodology for capturing dynamic changes occurring across the various stages of movement disorders. This extraordinary",
+            "score": 0.6455078125
+        },
+        {
+            "id": "pubmed23n0393_14447",
+            "title": "Beta-CIT-SPECT combined with UPDRS appears to distinguish different parkinsonian conditions.",
+            "content": "An earlier study in l-dopa responding patients with idiopathic Parkinson's disease documented that progressive nigro-striatal degeneration shown with single photon emission computed tomography (SPECT) and the cocain analog iodine-123-beta-CIT (beta-CIT) correlated linearly with increasing motor scores in the Unified Parkinson's Disease Rating Scale (UPDRS). Here we have extended the study to include 2 tremor patients with mild parkinsonism, 2 poor l-dopa responders with parkisonism and 2 non l-dopa responders with severe parkinsonism. SPECT scanning was performed 20 h after injection of beta-CIT and UPDRS was done at the time of beta-CIT injection. All patients in the present study showed less nigro-striatal degeneration in relation to UPDRS motor scores than the patients with idiopathic Parkinson's disease. The results suggest that the the combination of beta-CIT-SPECT and UPDRS motor scores has the potential to differentiate idiopathic Parkinson's disease from other parkinsonian conditions.",
+            "score": 0.6455078125
+        },
+        {
+            "id": "StatPearls_129392",
+            "title": "StatPearls",
+            "content": "12%. The 68-Gallium DOTA PET-CT helped detect NETs in symptomatic patients with no evidence of disease based on anatomical imaging and endoscopic evaluation, with or without biochemical evidence of disease. It significantly altered treatment in these patients who, on follow-up, had improvement in symptoms. Patients with a difficult diagnosis should be offered the 68-Gallium DOTA PET-CT. Other tracers include C-labelled metomidate (11C-metomidate) for detecting adrenocortical tumors. F-DOPA PET-CT ( F-DOPA PET-CT) is a more sensitive alternative to finding and localizing pheochromocytoma than an MIBG (meta-iodo benzyl guanidine) scan. Areas of high radiotracer uptake are associated with higher brain activity. It indirectly measures blood flow through the brain, correlated with areas of higher brain activity. Oxygen-15 is used for this. Alzheimer disease results in decreased brain metabolism of both glucose and oxygen.[18F] FDG PET of the brain is used to differentiate Alzheimer disease",
+            "score": 0.64501953125
+        },
+        {
+            "id": "pubmed23n0492_16503",
+            "title": "Dopamine transporter SPECT using fast kinetic ligands: 123I-FP-beta-CIT versus 99mTc-TRODAT-1.",
+            "content": "A comparative study was carried out on two promising presynaptic dopamine transporter single-photon emission tomography (SPECT) radioligands with a fast pharmacokinetic profile, 123I-FP-beta-CIT (FP) and 99mTc-TRODAT-1 (TR), in order to assess their differential diagnostic power in early parkinsonism and their sensitivity for detection of disease progression. This cross-sectional study was conducted on 96 patients with early-stage parkinsonism referred in a tertiary clinical setting. Mean disease duration was 2.0+/-1.3 years, and patients had a modified Hoehn and Yahr (H&amp;Y) stage of 1-2 (average 1.2). Forty-seven patients received TR, and 49 received FP. In both groups, ten patients with normal presynaptic function were included as a control population; all other patients were clinically diagnosed as having idiopathic Parkinson's disease. Groups were matched for gender, age, disease duration and modified H&amp;Y stage. Triple-head gamma camera SPECT was analysed using a semiquantitative index of transporter binding (BI). Discriminant analysis with cross-validation resulted in a maximal classification accuracy for FP of 93% (sensitivity 95% and specificity 86%) for the contralateral putamen BI. For TR, the corresponding values were 87% accuracy, 92% sensitivity and 70% specificity. For FP, disease duration was correlated with both the putamen BI (-8.8%/year, rho=-0.41, P=0.025) and the putamen/caudate ratio (-7.4%/year, rho=-0.51, P=0.004), but for TR no significant correlation was found (all P values &gt;0.5). In conclusion, both FP and TR show high sensitivity in a clinically relevant setting, but FP has superior accuracy for early differential diagnosis of idiopathic parkinsonism and non-degenerative extrapyramidal disorders, as well as better sensitivity for disease follow-up.",
+            "score": 0.64208984375
+        },
+        {
+            "id": "PMC4355261_17",
+            "title": "PMC4355261",
+            "content": "Brain Imaging 18F-fludeoxyglucose PET was performed on a 64-section PET/computed tomography imaging system (Biograph mCT; Siemens) using intravenous administration of 5 mCi (185 million Bq) of 18F-fludeoxyglucose after a 30-minute radiotracer uptake period when resting in a darkened room, followed by a 30-minute dynamic emission scan (six 5-minute frames). Images were reconstructed with computed tomographic attenuation correction. Volumetric MR imaging data were acquired on a 1.5-T imaging system (Avanto; Siemens) with a T1-weighted, magnetization-prepared, rapid-acquisition, gradient-echo pulse sequence (echo time, minimum full; flip angle, 8°; number of excitations, 1; field of view, 22 cm; imaging matrix, 192 × 192 pixels; and section thickness, 1.2 mm). All images were reviewed for quality and compliance in accord with the Alzheimer’s Disease Neuroimaging Initiative recommendations.15",
+            "score": 0.6396484375
+        },
+        {
+            "id": "NCT01662882_4",
+            "title": "A Phase II Trial of Florbetapir (18F) Positron Emission Tomography (PET) Imaging in Japan o",
+            "content": "clinical information classified florbetapir-Positron Emission Tomography (PET) images as either positive for amyloid or negative for amyloid. The majority read was the primary efficacy endpoint for the qualitative evaluation. Time frame is 50-60 min after injection, Measure is Mean Cortical to Cerebellum SUVR. Description is Standardized Uptake Value ratio (SUVR) is the ratio of tracer uptake in predefined cortical regions, relative to uptake in the whole cerebellum. Time frame is 50-60 min after injection. Eligibility module details: Eligibility criteria is Inclusion Criteria: Subjects who meet all of the following criteria are eligible to enroll in the arm of this trial reserved for subjects with AD: 1. Japanese males or females at least 50 years of age, with probable AD according to the NINCDS-ADRDA criteria (McKhann et al, 1984); 2. Subjects with mild/moderate dementia as evidenced by a MMSE score ranging from 10 to 24, boundaries included, at screening; 3. Subjects whose history",
+            "score": 0.63916015625
+        },
+        {
+            "id": "pubmed23n0506_2207",
+            "title": "2-deoxy-fluorglucose-positron emission tomography imaging of the brain: current clinical applications with emphasis on the dementias.",
+            "content": "A number of very significant advances in the field of positron emission tomography (PET) imaging are now beginning to have an impact on clinical PET brain imaging. Among the most significant advances are further improvements in PET scanner detectors and computers. Increasingly, more sophisticated methods of image analysis and quantitation are also beginning to emerge. In addition, there has been a very rapid introduction of newer PET radiotracers that will ultimately work their way into the clinical environment. Finally, there is an expanding interest in the potential of PET brain imaging in the evaluation of a wide variety of clinical neuropsychiatric conditions.",
+            "score": 0.63818359375
+        },
+        {
+            "id": "Positron Emission Tomography in Neurology and Cardiology A Review of Guidelines and Recommendations_16",
+            "title": "Positron Emission Tomography in Neurology and Cardiology A Review of Guidelines and Recommendations",
+            "content": "emission tomography (PET) imaging, since the introduction of the concept of emission and transmission tomography in 1950, has been a major part of nuclear medicine and has proved to be a valuable non-invasive tool in the diagnosis and management of various disorders in many fields, from clinical oncology to neurology, from musculo-skeletal imaging to cardiology. PET has been used with success for the evaluation of neurological disorders such as cognitive function in Alzheimer’s disease and diagnosis of brain tumours. PET also has shown its significant roles in the detection and prognosis of various cardiac disorders such as coronary artery disease (CAD), cardiac sarcoidosis, as well as in the assessment of myocardial perfusion and viability. This Rapid Response report aims to review the guidelines and recommendations associated with the use of PET in neurology and cardiology. The Rapid Response Service is an information service for those involved in planning and providing health care",
+            "score": 0.63623046875
+        },
+        {
+            "id": "pubmed23n0315_10868",
+            "title": "Positron emission tomography studies in movement disorders.",
+            "content": "Positron emission tomography (PET) scanning provides a sensitive means of detecting and characterizing regional changes in brain metabolism and receptor binding in movement disorders. PET allows the quantitative examination of regional cerebral blood flow, regional glucose and oxygen metabolism, and brain pharmacology. In this article, the particular use of PET to determine the effects of therapeutic stereotactic surgery, including transplantation, on brain function in Parkinson's disease and in tremor patients is highlighted.",
+            "score": 0.6357421875
+        },
+        {
+            "id": "wiki20220301en191_11861",
+            "title": "DaT scan",
+            "content": "DaT Scan (DaT scan or Dopamine Transporter Scan) commonly refers to a diagnostic method to investigate if there is a loss of dopaminergic neurons in striatum. The term may also refer to a brand name of Ioflupane (123I) which is used for the study. The scan principle is based on use of the radiopharmaceutical Ioflupane (123I) which binds to dopamine transporters (DaT). The signal from them is then detected by the use of single-photon emission computed tomography (SPECT) which uses special gamma-cameras to create a pictographic representation of the distribution of dopamine transporters in the brain. DaTSCAN is indicated in cases of tremor in patients, when we are not sure about its origin. Although this method can distinguish essential tremor from Parkinson's syndrome, it is unable to show us if the problem is Parkinson's disease, multiple system atrophy or progressive supranuclear palsy.",
+            "score": 0.63427734375
+        },
+        {
+            "id": "PMC11293386_42",
+            "title": "PMC11293386",
+            "content": "Of the 61 patients, 54 (88.5%) underwent 123I-MIBG scintigraphy (table 4). Of the 54 patients, 12 had abnormal 123I-MIBG scintigraphy, and all 12 who had abnormal 123I-MIBG scintigraphy also showed abnormal patterns on DAT-SPECT. There were no differences in scores of neuropsychological tests between the abnormal and normal 123I-MIBG scintigraphy groups. There were significantly more patients with late-onset psychiatric disorders in the abnormal 123I-MIBG scintigraphy group than in the normal group. There were significantly more patients with parkinsonism and RBD in the abnormal 123I-MIBG scintigraphy group compared with the normal group (table 4). There were no differences in other clinical findings such as psychiatric symptoms, autonomic symptoms and olfactory disturbance between the abnormal and normal 123I-MIBG scintigraphy groups (online supplemental table e-6). Abnormal 123I-MIBG scintigraphy was found in 12/37 (32.4%) of patients with late-onset psychiatric disorders, while",
+            "score": 0.6337890625
+        },
+        {
+            "id": "pubmed23n0747_6843",
+            "title": "Differential diagnosis of parkinsonian syndromes using F-18 fluorodeoxyglucose positron emission tomography.",
+            "content": "Positron emission tomography (PET) imaging with F-18 fluorodeoxyglucose (FDG) has been used to identify characteristic patterns of regional glucose metabolism in patients with idiopathic Parkinson's disease (IPD) and the atypical parkinsonian syndromes of progressive supranuclear palsy (PSP), multiple system atrophy (MSA), and corticobasal syndrome (CBS). We undertook this study to assess the utility of fluorodeoxyglucose-PET in the differential diagnosis of individual patients with clinical parkinsonism. \"Visual\" and \"computer-supported\" reading of the fluorodeoxyglucose-PET scans were used for image interpretation and compared with each other. One hundred thirty-six parkinsonian patients were referred from movement disorder clinics in specialty neurology centers for the fluorodeoxyglucose-PET study. Imaging-based diagnosis was obtained by visual assessment of individual scans by a PET physician blinded to the clinical diagnosis and also by computer-assisted interpretation using statistical parametric mapping (SPM) analysis. The results were compared with a 2-year follow-up clinical assessment made by a movement disorder specialist. Concordance of visual evaluation of fluorodeoxyglucose-PET with clinical diagnosis was achieved in 91.7% of patients scanned, 97.6% IPD, 80% MSA, 76.6% PSP, and 100% CBS. Blinded computer assessment using SPM was concordant with the clinical diagnosis in 91% of cases evaluated (90.4% IPD, 80% MSA, 93.3% PSP, and 100% CBS). Fluorodeoxyglucose-PET performed at the time of initial referral for parkinsonism is useful for the differential diagnosis of IPD, PSP, MSA, and CBS. Computer-assisted methods can be used for objective evaluation especially when expert readers are not available.",
+            "score": 0.6337890625
+        },
+        {
+            "id": "wiki20220301en001_59317",
+            "title": "Positron emission tomography",
+            "content": "Radionuclides are incorporated either into compounds normally used by the body such as glucose (or glucose analogues), water, or ammonia, or into molecules that bind to receptors or other sites of drug action. Such labelled compounds are known as radiotracers. PET technology can be used to trace the biologic pathway of any compound in living humans (and many other species as well), provided it can be radiolabeled with a PET isotope. Thus, the specific processes that can be probed with PET are virtually limitless, and radiotracers for new target molecules and processes are continuing to be synthesized; as of this writing there are already dozens in clinical use and hundreds applied in research. In 2020 by far the most commonly used radiotracer in clinical PET scanning is the carbohydrate derivative fludeoxyglucose (18F) (18F-FDG). This radiotracer is used in essentially all scans for oncology and most scans in neurology, and thus makes up the large majority of radiotracer (>95%) used",
+            "score": 0.63330078125
+        },
+        {
+            "id": "A History of Radionuclide Studies in the UK_225",
+            "title": "A History of Radionuclide Studies in the UK",
+            "content": "curve more rapidly and avoided many potentially serious errors: an arrangement which continues today. Although we had expected to be mainly involved in neuropsychiatric and Cardiological applications it became clear that cancer would form a huge amount of the workload of clinical PET and this has continued. It was always expected that a range of biological traces would be involved however the fundamental tracer Fluoro-deoxy Glucose (FDG) proved to be by far the most important and remains so today. Gradually with the clinical success from referrals many other centres invested in PET imaging devices, as long as it was possible to obtain the appropriate tracers without the necessity of establishing at cyclotron and a radiochemistry unit the costs could be kept down there are now medical cyclotrons and diagnostic PET units in the UK many of which are commercial subcontracted to NHS of which about half are mobile systems including two suppliers of PET tracers (FDG, F-Choline and 18F",
+            "score": 0.6328125
+        },
+        {
+            "id": "PMC6636818_18",
+            "title": "PMC6636818",
+            "content": "Each participant underwent flortaucipir PET (for the detection of tau), florbetapir PET (for the detection of amyloid-beta), and T1-weighted volumetric MRI of the head. Flortaucipir PET was performed on PET–computed tomography (CT) systems with an intravenous bolus of 370 MBq (10 mCi [±10%]) of flortaucipir and a CT scan to correct the PET scan for radiation attenuation and scatter. Dynamic emission PET data collected over a 20-minute period beginning 80 minutes after radiotracer administration were used for analysis in this study. Florbetapir PET was performed on the same systems with an intravenous injection of approximately 370 MBq (10 mCi) of florbetapir, a 50-minute radiotracer uptake period, a 10-minute dynamic emission scan, and a CT scan to correct the PET scan for radiation attenuation and scatter. As part of site qualification for participation in the study, a priori procedures were used to adjust scanner parameters to harmonize images across investigative sites. (Details",
+            "score": 0.6318359375
+        },
+        {
+            "id": "wiki20220301en001_59301",
+            "title": "Positron emission tomography",
+            "content": "A 2020 review of research on the use of PET for Hodgkin lymphoma found evidence that negative findings in interim PET scans are linked to higher overall survival and progression-free survival; however, the certainty of the available evidence was moderate for survival, and very low for progression-free survival. A few other isotopes and radiotracers are slowly being introduced into oncology for specific purposes. For example, 11C-labelled metomidate (11C-metomidate) has been used to detect tumors of adrenocortical origin. Also, FDOPA PET/CT (or F-18-DOPA PET/CT) has proven to be a more sensitive alternative to finding and also localizing pheochromocytoma than the MIBG scan. Neuroimaging",
+            "score": 0.6318359375
+        },
+        {
+            "id": "PMC11043762_53",
+            "title": "PMC11043762",
+            "content": "26 Marek K , Innis R , van Dyck C , et al . [123I]beta-CIT SPECT imaging assessment of the rate of Parkinson’s disease progression. Neurology 2001;57 :2089–94. 10.1212/wnl.57.11.2089 11739831 27 Tissingh G , Booij J , Bergmans P , et al . Iodine-123-N-omega-fluoropropyl-2beta-carbomethoxy-3beta-(4-iod ophenyl)tropane SPECT in healthy controls and early-stage, drug-naive Parkinson’s disease. J Nucl Med 1998;39 :1143–8.9669384 28 Kägi G , Bhatia KP , Tolosa E . The role of DAT-SPECT in movement disorders. J Neurol Neurosurg Psychiatry 2010;81 :5–12. 10.1136/jnnp.2008.157370 20019219 29 Benamer HT , Patterson J , Wyper DJ , et al . Correlation of Parkinson’s disease severity and duration with 123I-FP-CIT SPECT striatal uptake. Mov Disord 2000;15 :692–8. 10.1002/1531-8257(200007)15:4<692::aid-mds1014>3.0.co;2-v 10928580",
+            "score": 0.630859375
+        },
+        {
+            "id": "pubmed23n0386_16408",
+            "title": "Is altropane SPECT more sensitive to fluoroDOPA PET for detecting early Parkinson's disease?",
+            "content": "Positron emission tomography (PET) cameras are expensive and scarce, and the tests are non-reimbursable. A less costly and more available test such as a single photon emission computed tomography (SPECT) may be helpful in the diagnosis of early or atypical Parkinson's disease (PD) if its sensitivity is comparable to a PET scan. Altropane is an iodinated form of the N-allyl analog of WIN 35,428 which acts as a dopamine transport inhibitor. When radiolabeled with the gamma emitting isotope [123I], altropane serves as a SPECT ligand with high affinity and selectivity for the dopamine transporter. It is a good marker for dopamine neurons and is useful in detecting PD. We describe 2 patients with typical, early PD and their [123I]-altropane SPECT and [18F]-6-flouroDOPA PET scan results which were performed within a three-month interval. PET studies were performed using a PC-4096 scanner (Scanditronix AB, Sweden) with 15 axial slices and resolution of 6 mm FWHM. The SPECT acquisitions were performed on a MultiSPECT gamma camera (Siemens, Hoffman Estates, IL) equipped with fan-beam collimators with an intrinsic resolution of 4.6 FWHM (for Case 1) and a DSI Ceraspect camera with an annular crystal, with resolution of approximately 6.4 mm FWHM (for Case 2). Both patients, aged 54 and 38 years, had a one-year history of intermittent right hand tremor with right arm rigidity and hypokinesia and bradykinesia on fine finger movements. A significant and sustained improvement of their parkinsonian symptoms was noted using a dopamine agonist. SPECT and PET scans showed non-diagnostic fluoroDOPA PET scans with clear unilateral striatal reduction of tracer uptake contralateral to their parkinsonian side on altropane SPECT scans. Altropane SPECT may be an accessible and sensitive imaging modality for detecting early PD. Further and more controlled studies are needed to define its potential role in detecting presymptomatic, early and atypical PD cases.",
+            "score": 0.6298828125
+        },
+        {
+            "id": "wiki20220301en188_39617",
+            "title": "Abass Alavi",
+            "content": "PET Positron emission tomography (PET) is a medical imaging technique that produces a three-dimensional image of molecular processes in the body. The system detects pairs of gamma rays emitted as a result of the annihilation of positrons emitted from radionuclides (tracers), which are used to label biologically active molecules. One of the factors most responsible for the widespread adoption of positron imaging was the development of radiopharmaceuticals. In particular, the development of labeled 2-Fludeoxyglucose (18F) (2FDG) through the collaboration between scientists at the Brookhaven National Laboratory and investigators at the University of Pennsylvania, was a major factor in expanding the scope of PET imaging. The compound was first administered to two normal human volunteers by Alavi in August 1976 at the University of Pennsylvania.",
+            "score": 0.6298828125
+        },
+        {
+            "id": "PMC7871718_22",
+            "title": "PMC7871718",
+            "content": "Investigations A number of ancillary investigations have been proposed to differentiate DIP from neurodegenerative pathology. Single-photon emission CT using (123) I-ioflupane as a dopamine transporter ligand (DaT-Scan) is a reliable technique for distinguishing between DIP and PD29 but is not readily available in many countries including Australia. DaT uptake in the striatum is significantly decreased in patients with PD even in early stages of the disease, and drugs causing parkinsonism including antipsychotics have negligible affinity for DaT, so scans may demonstrate normal uptake even with significant DIP.5 Another potentially useful auxiliary investigation is measurement of cardiac sympathetic denervation, an early feature of PD, using metaiodobenzylguanidine scintigraphy,30 but it is not funded as a test for PD in all countries.",
+            "score": 0.62939453125
+        },
+        {
+            "id": "Positron Emission Tomography in Neurology and Cardiology A Review of Guidelines and Recommendations_2",
+            "title": "Positron Emission Tomography in Neurology and Cardiology A Review of Guidelines and Recommendations",
+            "content": "tomography in 1950, has been a major part of nuclear medicine and has proved to be a valuable non-invasive tool in the diagnosis and management of various disorders in many fields, from clinical oncology to neurology, from musculo-skeletal imaging to cardiology. , PET has been used with success for the evaluation of neurological disorders such as cognitive function in Alzheimer’s disease and diagnosis of brain tumours. – PET also has shown its significant roles in the detection and prognosis of various cardiac disorders such as coronary artery disease (CAD), cardiac sarcoidosis, as well as in the assessment of myocardial perfusion and viability. – This Rapid Response report aims to review the guidelines and recommendations associated with the use of PET in neurology and cardiology. Except where otherwise noted, this work is distributed under the terms of a Creative Commons Attribution-NonCommercial- NoDerivatives 4.0 International licence (CC BY-NC-ND), a copy of which is available at",
+            "score": 0.6279296875
+        },
+        {
+            "id": "PMC6252699_32",
+            "title": "PMC6252699",
+            "content": "One patient had a follow-up diagnosis of progressive atypical parkinsonian syndrome. The initial and repeat 18F-AV-133 PET scan 2 years later showed stable and symmetrical binding in the lower range but <50% reduced cut-off (posterior putamen binding of −39% and −34%, respectively).",
+            "score": 0.62744140625
+        },
+        {
+            "id": "wiki20220301en351_14546",
+            "title": "Brain positron emission tomography",
+            "content": "Process The positron emitting radioisotopes used are usually produced by a cyclotron, and chemicals are labeled with these radioactive atoms. The radioisotopes used in clinics are normally 18F (fluoride), 11C (carbon) and 15O (oxygen). The labeled compound, called a radiotracer or radioligand, is injected into the bloodstream and eventually makes its way to the brain through blood circulation. Detectors in the PET scanner detect the radioactivity as the compound charges in various regions of the brain. A computer uses the data gathered by the detectors to create multi-dimensional (normally 3-dimensional volumetric or 4-dimensional time-varying) images that show the distribution of the radiotracer in the brain following the time. Especially useful are a wide array of ligands used to map different aspects of neurotransmitter activity, with by far the most commonly used PET tracer being a labeled form of glucose, such as fluorodeoxyglucose (18F). Advantages and disadvantages",
+            "score": 0.626953125
+        },
+        {
+            "id": "NCT01550484_1",
+            "title": "A Trial of 18F-AV-133 Positron Emission Tomography (PET) Imaging to Differentiate Subjects",
+            "content": "struct details: Date is 2012-04. Primary completion date struct details: Date is 2016-03. Type is ACTUAL. Completion date struct details: Date is 2016-03. Type is ACTUAL. Study first submit date is 2012-03-06. Study first submit qc date is 2012-03-09. Study first post date struct details: Date is 2012-03-12. Type is ESTIMATED. Disp first submit date is 2017-02-08. Disp first submit qc date is 2017-02-08. Disp first post date struct details: Date is 2017-02-09. Type is ESTIMATED. Last update submit date is 2017-02-08. Last update post date struct details: Date is 2017-02-09. Type is ESTIMATED. Sponsor collaborators module details: Responsible party details: Type is SPONSOR. Lead sponsor details: Name is Avid Radiopharmaceuticals. Class is INDUSTRY. Oversight module details: Oversight has dmc is False. Description module details: Brief summary is The purpose of this study is to determine whether 18F-AV-133 PET scans can be used to differentiate subjects with Parkinson's Disease from",
+            "score": 0.62646484375
+        },
+        {
+            "id": "PMC11043762_47",
+            "title": "PMC11043762",
+            "content": "1 Brooks DJ . The early diagnosis of Parkinson’s disease. Ann Neurol 1998;44 :S10–8. 10.1002/ana.410440704 9749569 2 Nurmi E , Ruottinen HM , Bergman J , et al . Rate of progression in Parkinson’s disease: a 6-[18F]Fluoro-L-dopa PET study. Mov Disord 2001;16 :608–15. 10.1002/mds.1139 11481683 3 Balestrino R , Barone P , Filippi M , et al . Unexpected (123I)FP-CIT SPECT findings: SWIDD, SWEDD and all DAT. J Neurol 2022;269 :771. 10.1007/s00415-021-10923-w 34882251 4 Jennings DL , Seibyl JP , Oakes D , et al . (123I) beta-CIT and single-photon emission computed tomographic imaging vs clinical evaluation in parkinsonian syndrome: unmasking an early diagnosis. Arch Neurol 2004;61 :1224–9. 10.1001/archneur.61.8.1224 15313838 5 Postuma RB , Berg D , Stern M , et al . MDS clinical diagnostic criteria for Parkinson’s disease. Mov Disord 2015;30 :1591–601. 10.1002/mds.26424 26474316",
+            "score": 0.6240234375
+        },
+        {
+            "id": "StatPearls_6872",
+            "title": "StatPearls",
+            "content": "similar to norepinephrine and concentrates in secretory granules of catecholamine-producing neural crest cells. It has high sensitivity and specificity of up to 90%. Using the latest hybrid imaging SPECT-CT techniques is recommended. Bone scans are rarely used nowadays but may be helpful if MIBG or PET radiopharmaceuticals are not readily available. Novel PET radiopharmaceuticals such as Iodine 124 MIBG, 18F FDOPA, and 68Ga DOTATATE show higher sensitivities and specificities. The higher spatial resolution of PET imaging also allows for improved dosimetry when radionuclide therapies are contemplated. FDG PET is also used in MIBG negative cases and may offer some prognostic value. Considering the heterogeneity of the disease, combining two radiopharmaceuticals may potentially play an important role. A novel fluorinated MFBG PET imaging probe is shown to be almost twice more sensitive than Iodine123 MIBG on a lesional analysis basis. These are rare pediatric tumors. Pheochromocytomas",
+            "score": 0.6240234375
+        },
+        {
+            "id": "NCT01020838_4",
+            "title": "Phase III Study of Florbetaben (BAY94-9172) PET Imaging for Detection Exclusion of Cerebral",
+            "content": "sensitivity/specificity of the visual assessment were calculated based on the majority read assessment of regional tracer uptake. This result was derived from assessments by 3 independent readers for brain regions of a subject where a Standard of Truth (SOT) was available. The SOT for this analysis was a centralized histopathological determination of β-amyloid presence/absence based on both Bielschowsky silver and immunohistochemical staining. Based on the PET images, a brain region was classified as \"normal\" or \"abnormal\" depending on the presence or absence of regional tracer uptake in the respective region. \"Normal\" therefore meant absence of β-amyloid and \"abnormal\" presence of β-amyloid. Sensitivity was defined as the percentage of abnormal brain regions from all regions where an SOT was available and the SOT was \"β-amyloid present\". Specificity was defined as the percentage of normal brain regions from all regions where an SOT was available and was \"β-amyloid not present\". Time",
+            "score": 0.623046875
+        },
+        {
+            "id": "NCT00002981_17",
+            "title": "PET Scan in Treating Patients With Metastatic Prostate Cancer",
+            "content": "PET imaging begins approximately 45 minutes thereafter for approximately 60 minutes using standard imaging procedures. positron emission tomography fludeoxyglucose F 18 methionine C 11. Deaths num affected is 156. Deaths num at risk is 173. Serious num affected is 2. Serious num at risk is 173. Other num affected is 0. Other num at risk is 173. Serious events includes Term is Confusion. Organ system is Psychiatric disorders. Assessment type is SYSTEMATIC_ASSESSMENT. Stats includes Group id is EG000. Num affected is 1. Num at risk is 173, Term is Fatigue. Organ system is General disorders. Assessment type is SYSTEMATIC_ASSESSMENT. Stats includes Group id is EG000. Num affected is 1. Num at risk is 173, Term is Renal Failure. Organ system is Renal and urinary disorders. Assessment type is SYSTEMATIC_ASSESSMENT. Stats includes Group id is EG000. Num affected is 1. Num at risk is 173. More info module details: Certain agreement details: Pi sponsor employee is True. Point of contact",
+            "score": 0.62255859375
+        },
+        {
+            "id": "Use of Positron Emission Tomography and Other Neuroimaging Techniques in the Diagnosis and_22",
+            "title": "Use of Positron Emission Tomography and Other Neuroimaging Techniques in the Diagnosis and",
+            "content": "reason for the determination of evidence is explained and an opinion is formed about the possibility of developing better evidence and the potential benefits of obtaining better information. In order to evaluate diagnostic tests, the MCAC applies criteria similar to those used for other health interventions. Two basic questions are asked: (1) is the evidence adequate to determine whether the test provides more accurate diagnostic information? and (2) if the test improves accuracy, is the evidence adequate to determine how the improved accuracy affects health outcomes? In this context, the task is to focus on the issue of the medical benefit of PET scanning, in addition to a standard evaluation (including a clinical examination and structural neuroimaging), for individuals who may have AD in comparison with other evaluation strategies that are currently covered by Medicare. As noted in the introduction, the comparator intervention is the clinical evaluation of individuals with",
+            "score": 0.62060546875
+        },
+        {
+            "id": "NCT04193527_0",
+            "title": "A Study to Evaluate the Diagnostic Efficacy of DaTSCAN™ Ioflupane (123I) Injection in Singl",
+            "content": "Protocol section details: Identification module details: Nct id is NCT04193527. Org study id info details: Id is GE-001-024. Secondary id infos includes Id is CTR20191992. Type is REGISTRY. Domain is China Drug Evalutation. Organization details: Full name is GE Healthcare. Class is INDUSTRY. Brief title is A Study to Evaluate the Diagnostic Efficacy of DaTSCAN™ Ioflupane (123I) Injection in Single Photon Emission Computed Tomography (SPECT) for the Diagnosis of Parkinsonian Syndrome (PS) in Chinese Patients. Official title is A Multicentre, Phase 3, Clinical Study to Compare the Striatal Uptake of a Dopamine Transporter Radioligand, DaTSCAN™ Ioflupane (123I) Injection, After Intravenous Administration to Chinese Patients With a Diagnosis of Parkinson's Disease, Multiple System Atrophy, Progressive Supranuclear Palsy, or Essential Tremor and to Healthy Controls. Status module details: Status verified date is 2022-12. Overall status is COMPLETED. Expanded access info details: Has",
+            "score": 0.6201171875
+        },
+        {
+            "id": "pubmed23n0051_18840",
+            "title": "123I-iodobenzamide-SPECT predicts dopaminergic responsiveness in patients with de novo parkinsonism.",
+            "content": "We used 123I-iodobenzamide-single photon emission computed tomography (IBZM-SPECT) in a prospective study to investigate 38 patients with parkinsonism (Hoehn and Yahr stage I to III) not previously treated with dopamimetic drugs. Thirty-four patients only showed symptoms of Parkinson's disease, and four patients showed, in addition, subtle clinical signs of progressive supranuclear palsy or multisystem atrophy. IBZM is a dopamine D2 receptor antagonist detectable by SPECT. We compared IBZM-SPECT results with clinical response to subcutaneous injections of the D1/D2 dopamine receptor agonist apomorphine (38 patients) and long-term dopamimetic therapy (31 patients). IBZM-SPECT results predicted a positive or negative response to apomorphine in 30 of 34 patients (apomorphine response in four patients was equivocal) and response to dopamimetic therapy in 27 of 31 patients. Thus, imaging of dopamine D2 receptors using readily available IBZM-SPECT seems to distinguish between L-dopa-responsive (most likely Parkinson's disease of Lewy body type) and L-dopa-unresponsive parkinsonism in patients not previously treated with dopamimetic drugs.",
+            "score": 0.61962890625
+        },
+        {
+            "id": "Positron Emission Tomography (PET) and Magnetic Resonance Imaging (MRI) for the Assessment_252",
+            "title": "Positron Emission Tomography (PET) and Magnetic Resonance Imaging (MRI) for the Assessment",
+            "content": "to 1.9%. In the PET replacement strategy the numbers of both FP and FN cases are increased significantly, from 0.2% to 3.6% for FP cases and from around 1.0% to 7.2% for FN cases. Overall, the PET replacement strategy produces the largest number of FP/FN cases among all the diagnostic strategies tested. If MRI or PET is placed before sampling methods, the number of FN cases is reduced from around 1.0% to 0.1% if MRI is placed before sampling and to around 0.5% if PET is placed before sampling. The number of FP cases remains the same as for the MRI and PET replacement strategies. The baseline strategies produce the lowest number of FP cases. The strategies of adding MRI before 4-NS and SLNB produce the lowest number of FN cases. Overall, the baseline strategies produce the smallest number of combined FP and FN cases. The MRI and PET replacement strategies may be considered unacceptable on clinical grounds, as they both generate more FP and FN cases than current standard practice. The",
+            "score": 0.61669921875
+        },
+        {
+            "id": "pubmed23n0875_24045",
+            "title": "18F-DOPA PET/CT Physiological Distribution and Pitfalls: Experience in 215 Patients.",
+            "content": "F-DOPA PET/CT is potentially helpful in the management of patients with low-grade brain tumors, movement disorders, and somatic neuroendocrine tumors. We describe the whole-body physiological distribution of F-DOPA uptake. We examined 215 patients with F-DOPA PET/CT. Among these, 161 had brain scans and 54 had whole-body scans. Physiological distribution was negligible in the brain, with the exception of basal ganglia, whereas greatest activity was noted in the liver, pancreas, other exocrine glands, and the urinary system. Incidental tracer uptake sites were identified in 5.5% of patients. Some of these findings were due to inflammation, whereas in most cases, uptake was seen in benign tumors of the brain or in the endocrine or exocrine glands. F-DOPA uptake may be seen in inflammatory tissue or benign tumors. Correlations with history, physical examination, laboratory examination, CT, MRI, and histology are necessary for optimal diagnosis.",
+            "score": 0.6162109375
+        },
+        {
+            "id": "StatPearls_83545",
+            "title": "StatPearls",
+            "content": "in conjunction with positron-emitting tomography (PET) to localize the tissues with altered glucose metabolism. It does not have therapeutic use. Altered glucose metabolism has implications for malignancies, epilepsy, myocardial ischemia, inflammatory conditions, and Alzheimer disease. PET scan uses radiotracers injected into the patient before the scan to visualize the blood flow and metabolic and biochemical activities in diseased and healthy tissues. FDG is a glucose analog that tends to accumulate in the tissue with high glucose demand, like tumors and inflammatory cells. This activity describes the indications, mechanism of action in various conditions, administration, precautions in the particular patient population, and relevant information to maximize patient and staff safety while obtaining optimal images and analysis. Fludeoxyglucose F18 (FDG) is a positron-emitting radiotracer used with positron emission tomography (PET) to diagnose and monitor various conditions. Standard",
+            "score": 0.61474609375
+        },
+        {
+            "id": "wiki20220301en001_59315",
+            "title": "Positron emission tomography",
+            "content": "Bones Together with NaF-F18, PET for bone imaging has been in use for 60 years for measuring regional bone metabolism and blood flow using static and dynamic scans. Researchers have recently started using NaF-18 to study bone metastasis as well. Safety PET scanning is non-invasive, but it does involve exposure to ionizing radiation. 18F-FDG, which is now the standard radiotracer used for PET neuroimaging and cancer patient management, has an effective radiation dose of 14 mSv. The amount of radiation in 18F-FDG is similar to the effective dose of spending one year in the American city of Denver, Colorado (12.4 mSv/year). For comparison, radiation dosage for other medical procedures range from 0.02 mSv for a chest x-ray and 6.5–8 mSv for a CT scan of the chest. Average civil aircrews are exposed to 3 mSv/year, and the whole body occupational dose limit for nuclear energy workers in the USA is 50mSv/year. For scale, see Orders of magnitude (radiation).",
+            "score": 0.61376953125
+        },
+        {
+            "id": "NCT01550484_6",
+            "title": "A Trial of 18F-AV-133 Positron Emission Tomography (PET) Imaging to Differentiate Subjects",
+            "content": "(within the last 3 months) for an initial evaluation to a movement disorders specialist with signs or symptoms suggestive of a movement disorder; * The subject's signs or symptoms were previously evaluated by a physician who was not a movement disorders specialist during the previous six months; * Absence of an established clinical movement disorder diagnosis; * Symptoms mild in intensity, this includes Hoehn \\& Yahr ≤ 2 (Exceptions are allowed for subjects who meet criteria for Hoehn \\& Yahr stage 3 due to early onset of postural instability and/or gait impairment out of proportion to his/her other Parkinson signs and symptoms); * Montreal Cognitive Assessment (MoCA) score ≥ 22; * Can tolerate imaging visit procedures; and * Provide written informed consent prior to study entry. Exclusion Criteria: * Have been referred to the movement disorders clinic primarily for the purpose of disease management (no diagnostic uncertainty exists on the part of the non-specialist or referring",
+            "score": 0.61279296875
+        },
+        {
+            "id": "wiki20220301en351_14551",
+            "title": "Brain positron emission tomography",
+            "content": "Example: Brain pathologies such as Alzheimer's disease greatly decrease brain metabolism of both glucose and oxygen in tandem. Therefore 18F-FDG PET of the brain may also be used to successfully differentiate Alzheimer's disease from other dementing processes, and also to make early diagnoses of Alzheimer's disease. The advantage of 18F-FDG PET for these uses is its much wider availability. Some radioactive tracers used for Alzheimer's are florbetapir 18F, flutemetamol F18, PiB and florbetaben 18F, which are all used to detect amyloid-beta plaques (a potential biomarker for Alzheimer's) in the brain.",
+            "score": 0.61279296875
+        },
+        {
+            "id": "PMC5792067_42",
+            "title": "PMC5792067",
+            "content": "123I-metaiodobenzylguanidine scintigraphy, a marker of postganglionic cardiac sympathetic innervation, shows promise as a biomarker of dementia with Lewy bodies. A meta-analysis110 of 46 studies involving 2680 patients with neuropsychiatric and movement disorders showed that it reliably distinguished between patients with Lewy body dementias and patients with Alzheimer’s disease. A large Japanese multicentre study111 using consensus diagnosis of dementia with Lewy bodies showed good sensitivity and specificity, similar to dopamine transporter imaging. Patients with substantial cardiac disease or poorly controlled diabetes were excluded. Clinicians should be aware that the presence of cardiac disease and diabetes needs to be taken into consideration when 123I-metaiodobenzylguanidine scintigraphy is done to avoid false positives.",
+            "score": 0.611328125
+        },
+        {
+            "id": "Canadian Medical Imaging Inventory 2022–2023 PET-CT and PET-MRI_54",
+            "title": "Canadian Medical Imaging Inventory 2022–2023 PET-CT and PET-MRI",
+            "content": "images of regions of interest, such as brain, bone, and heart. The main advantage of PET (and its successor PET-CT) imaging is the ability to precisely quantify metabolic processes (e.g., the rate of glucose metabolism) and, depending on the pathology, to more accurately localize abnormalities. PET-radiolabelled sugar (i.e., F-FDG) is the most common PET tracer currently used in Canada, but other tracers are becoming available, especially for cardiac and neurologic imaging. Another advantage of PET-CT imaging is that the whole body can be imaged, which is useful for assessing tumour spread or recurrence. Medical specialties that commonly use PET imaging include oncology, neurology, psychiatry, cardiology, pediatrics, and infectious disease. PET-CT combines the modalities of PET and CT, creating three-dimensional images of the body part of interest, such as brain, bone, and lung. Both scans are performed in sequence during a single session, and the images are computationally aligned.",
+            "score": 0.611328125
+        },
+        {
+            "id": "pubmed23n0617_264",
+            "title": "Positron emission tomography for neurologists.",
+            "content": "This short review focuses on practical, present day, clinical application of FDG PET, a technology available to practicing neurologists for managing their patients. Indications in the disease states of dementia, neuro-oncology, epilepsy, parkinsonism, and other less common settings are reviewed. Many third-party payers currently make reimbursements based on these indications. By measuring an aspect of brain function, PET provides information that often is unobtainable from other sources, thus facilitating more rationale and cost-effective management, which can only benefit the patient, the referring physician, and the health care system as a whole.",
+            "score": 0.611328125
+        },
+        {
+            "id": "pubmed23n0406_7882",
+            "title": "Comparison of striatal dopamine D2 receptors in Parkinson's disease and progressive supranuclear palsy patients using [123I] iodobenzofuran single-photon emission computed tomography.",
+            "content": "To investigate the clinical applicability and validity of [123I] iodobenzofuran (IBF) single-photon emission computed tomography (SPECT), the authors analyzed the changes in striatal dopamine D2 receptor binding among 7 patients with Parkinson's disease (PD), 6 patients with progressive supranuclear palsy (PSP) (Hoehn and Yahr stage II to IV), and 8 normal controls. SPECT data were acquired every 1 minute for 60 minutes postinjection of 167 MBq [123I] IBF. The binding potential (BP) of the striatum was evaluated by 2 methods: region-of-interest (ROI) analysis by the nonlinear least squares method using blood sampling and time-series brain radioactivities in normal controls and a voxel-by-voxel method based on a region model that provided parametric images of BP without blood sampling. Statistical parametric mapping indicated that BP in the striatum of PSP patients was significantly lower than that of PD patients and normal controls (P &lt; .005, uncorrected), and there was no significant difference between PD patients and normal controls, even in patients with PD at an advanced stage. Data derived from the ROI method and a simplified reference region model showed good correlations in normal controls, indicating the validity of the latter model. The results predict that [123I] IBF SPECT, especially voxel-by-voxel BP parametric imaging, can discriminate among extrapyramidal diseases such as PD and PSP and may be applicable for clinical use.",
+            "score": 0.61083984375
+        },
+        {
+            "id": "wiki20220301en001_59299",
+            "title": "Positron emission tomography",
+            "content": "Oncology PET scanning with the tracer 18F-FDG is widely used in clinical oncology. FDG is a glucose analog that is taken up by glucose-using cells and phosphorylated by hexokinase (whose mitochondrial form is significantly elevated in rapidly growing malignant tumors). Metabolic trapping of the radioactive glucose molecule allows the PET scan to be utilized. The concentrations of imaged FDG tracer indicate tissue metabolic activity as it corresponds to the regional glucose uptake. 18F-FDG is used to explore the possibility of cancer spreading to other body sites (cancer metastasis). These 18F-FDG PET scans for detecting cancer metastasis are the most common in standard medical care (representing 90% of current scans). The same tracer may also be used for the diagnosis of types of dementia. Less often, other radioactive tracers, usually but not always labelled with fluorine-18, are used to image the tissue concentration of different kinds of molecules of interest inside the body.",
+            "score": 0.60986328125
+        },
+        {
+            "id": "NCT03901092_27",
+            "title": "A Reader Study to Assess Accuracy and Reliability of Flortaucipir F 18 Positron Emission To",
+            "content": "number of images for which reader had the same interpretation divided by the total number of images evaluated, multiplied by 100%. Population description is Analysis included all subjects who had a valid flortaucipir PET scan in the autopsy and non-autopsy groups (n=241). Reporting status is POSTED. Param type is NUMBER. Unit of measure is percentage agreement of cases. Time frame is baseline scan. Groups includes Id is OG000. Title is All Cases. Description is All autopsy and non-autopsy cases. Denoms includes Units is Participants. Counts includes Group id is OG000. Value is 241. Classes includes Title is Reader 1 v Reader 2. Categories includes Measurements includes Group id is OG000. Value is 95.0, Title is Reader 1 v Reader 3. Categories includes Measurements includes Group id is OG000. Value is 93.4, Title is Reader 1 v Reader 4. Categories includes Measurements includes Group id is OG000. Value is 94.6, Title is Reader 1 v Reader 5. Categories includes Measurements includes",
+            "score": 0.609375
+        },
+        {
+            "id": "A History of Radionuclide Studies in the UK_328",
+            "title": "A History of Radionuclide Studies in the UK",
+            "content": "Manchester. Following the demonstration of dopamine receptors in the brain by Henry Wagner in 1983 Imaging Dopamine Receptors in the Human Brain by Positron Tomography using 3-N-[ C]methylspiperone. Steve Garnett et al. who had left Guys Hospital for McMaster Canada had imaged F18 fluoro-dopa with their home built brain PET scanner to show the distribution of dopamine in the basal ganglia published in Nature in 1983 and John Crawley in the UK demonstrated dopamine receptors in human brain with Br-p-bromospiperone the benefit of Br-77 being its 57 h half life. In 1985 Peter Ell and his colleagues at the Middlesex Hospital published the world first cerebral blood flow image using the Amersham produced Tc99m labeled HM-PAO. In the early 1980s, studies with the UK’s first commercial PET scanner at the MRC’s Cyclotron Unit at Hammersmith demonstrated the Warburg effect of anaerobic glycolysis of human tumors by showing that gliomas preferred to metabolize glucose ( FDG) to oxygen ( O). It",
+            "score": 0.6064453125
+        },
+        {
+            "id": "PMC10527432_135",
+            "title": "PMC10527432",
+            "content": "20. Ishiwata K , Kimura Y , Oda K , Ishii K , Sakata M , Kawasaki K , Nariai T , Suzuki Y , Ishibashi K , Mishina M , (2010). Development of PET radiopharmaceuticals and their clinical applications at the Positron Medical Center. Geriatr. Gerontol. Int 10 , S180–S196. 10.1111/j.1447-0594.2010.00594.x.20590833 21. de la Fuente-Fernández R . (2012). Role of DaTSCAN and clinical diagnosis in Parkinson disease. Neurology 78 , 696–701. 10.1212/WNL.0b013e318248e520.22323748 22. Perlmutter JS , and Eidelberg D (2012). To scan or not to scan: DaT is the question. Neurology 78 , 688–689. 10.1212/WNL.0b013e3182494c72.22323757 23. Winogrodzka A , Wagenaar RC , Booij J , and Wolters EC (2005). Rigidity and bradykinesia reduce interlimb coordination in Parkinsonian gait [J]. Arch Phys Med Rehabil 86 , 183–189.15706541",
+            "score": 0.60498046875
+        },
+        {
+            "id": "pubmed23n0717_2673",
+            "title": "Positron emission tomography imaging in neurological disorders.",
+            "content": "Positron emission tomography (PET) is a powerful tool for in vivo imaging investigations of human brain function. It provides non-invasive quantification of brain metabolism, receptor binding of various neurotransmitter systems, and alterations in regional blood flow. The use of PET in a clinical setting is still limited due to the high costs of cyclotrons and radiochemical laboratories. However, once these limitations can be bypassed, PET could aid clinical practice by providing a useful imaging technique for the diagnosis, the planning of treatment, and the prediction outcome in various neurological diseases.This review aims to explain the PET imaging technique and its applications in neurological disorders such as Parkinson’s disease, Huntington’s disease, multiple sclerosis, and dementias.",
+            "score": 0.60498046875
+        },
+        {
+            "id": "wiki20220301en351_14549",
+            "title": "Brain positron emission tomography",
+            "content": "PET scanning is also used for diagnosis of brain disease, most notably because brain tumors, strokes, and neurondegenerative diseases (such as Alzheimer's disease and Parkinson's disease) all cause great changes in brain metabolism, which in turn causes detectable changes in PET scans. PET is probably most useful in early cases of certain dementias (with classic examples being Alzheimer's disease and Pick's disease) where the early damage is too diffuse and makes too little difference in brain volume and gross structure to change CT and standard MRI images enough to be able to reliably differentiate it from the \"normal\" range of cortical atrophy which occurs with aging (in many but not all) persons, and which does not cause clinical dementia.",
+            "score": 0.60400390625
+        },
+        {
+            "id": "pubmed23n0493_10817",
+            "title": "Applications of positron emission tomography (PET) in neurology.",
+            "content": "Positron emission tomography (PET) is a powerful imaging technique which enables in vivo examination of brain functions. It allows non-invasive quantification of cerebral blood flow, metabolism, and receptor binding. In the past PET has been employed mainly in the research setting due to the relatively high costs and complexity of the support infrastructure, such as cyclotrons, PET scanners, and radiochemistry laboratories. In recent years, because of advancements in technology and proliferation of PET scanners, PET is being increasingly used in clinical neurology to improve our understanding of disease pathogenesis, to aid with diagnosis, and to monitor disease progression and response to treatment. This article aims to provide an overview of the principles of PET and its applications to clinical neurology.",
+            "score": 0.603515625
+        },
+        {
+            "id": "wiki20220301en001_59298",
+            "title": "Positron emission tomography",
+            "content": "PET imaging is best performed using a dedicated PET scanner. It is also possible to acquire PET images using a conventional dual-head gamma camera fitted with a coincidence detector. The quality of gamma-camera PET imaging is lower, and the scans take longer to acquire. However, this method allows a low-cost on-site solution to institutions with low PET scanning demand. An alternative would be to refer these patients to another center or relying on a visit by a mobile scanner. Alternative methods of medical imaging include single-photon emission computed tomography (SPECT), x-ray computed tomography (CT), magnetic resonance imaging (MRI) and functional magnetic resonance imaging (fMRI), and ultrasound. SPECT is an imaging technique similar to PET that uses radioligands to detect molecules in the body. SPECT is less expensive and provides inferior image quality than PET. Oncology",
+            "score": 0.603515625
+        },
+        {
+            "id": "wiki20220301en313_26832",
+            "title": "Avid Radiopharmaceuticals",
+            "content": "In a study published in January 2011 in the Journal of the American Medical Association, Avid reported on the results of further studies conducted based on 152 test subjects who had agreed to receive the company's PET scans and to have their brains analyzed after death for definitive determination of the presence of amyloid plaques. Of the patients included in the study, 29 who died had autopsies performed on their brains and in all but one the brain autopsy results matched the diagnosis based on the PET scan taken before death. Avid's technique is being used to test the efficacy of Alzheimer's disease treatments being developed by other pharmaceutical firms as a means of determining the ability of the drugs to reduce the buildup of amyloid protein in the brains of living subjects.",
+            "score": 0.60205078125
+        },
+        {
+            "id": "Positron Emission Tomography (PET) and Magnetic Resonance Imaging (MRI) for the Assessment_260",
+            "title": "Positron Emission Tomography (PET) and Magnetic Resonance Imaging (MRI) for the Assessment",
+            "content": "of MRI and PET needs to be improved to be close to 100% which, by definition, is the specificity of 4-NS and SLNB. For the MRI or PET replacement strategies, in order to have similar levels of FP and FN cases to the sampling methods, both. the sensitivity and specificity have to be improved to the levels of 4-NS and SLNB. The most promising technique is the USPIO-enhanced MRI, which has a mean sensitivity of 98% and specificity of 96%. These figures are, however, based on a limited number of small studies. Further studies are needed to confirm the robustness of these figures. In general, based on the estimates of sensitivity and specificity of MRI and PET in this assessment, the analysis predicts that it is cost-effective to replace 4-NS or SLNB with MRI or PET which will accrue more QALYs and cost less at the population level. Within the two replacement strategies, it is more cost-effective to replace sampling with MRI than PET. The sensitivity and specificity of MRI have a",
+            "score": 0.6005859375
+        },
+        {
+            "id": "wiki20220301en313_26833",
+            "title": "Avid Radiopharmaceuticals",
+            "content": "On January 20, 2011, an FDA advisory committee unanimously recommended that Avid's PET scan technique be approved for use. The advisory committee included a qualification requiring the firm to develop clear guidelines establishing when the tests had spotted enough of the amyloid plaque in order to make a diagnosis of Alzheimer's, a task that Avid CEO Skovronsky stated could be resolved in several months. Other Radiopharmaceuticals Avid is sponsoring clinical trials of [18F]AV-133 (or [18F]Fluoropropyl-(+)-DTBZ) to identify subjects with dopaminergic degeneration. See also Nuclear medicine List of PET radiotracers References External links Company website Alzheimer's disease research Pharmaceutical companies established in 2005 Biotechnology companies established in 2005 Companies based in Philadelphia Radiocontrast agents",
+            "score": 0.599609375
+        },
+        {
+            "id": "pubmed23n1062_14936",
+            "title": "Differential diagnosis of parkinsonism: a head-to-head comparison of FDG PET and MIBG scintigraphy.",
+            "content": "[<sup18</supF]fluorodeoxyglucose (FDG) PET and [<sup123</supI]metaiodobenzylguanidine (MIBG) scintigraphy may contribute to the differential diagnosis of neurodegenerative parkinsonism. To identify the superior method, we retrospectively evaluated 54 patients with suspected neurodegenerative parkinsonism, who were referred for FDG PET and MIBG scintigraphy. Two investigators visually assessed FDG PET scans using an ordinal 6-step score for disease-specific patterns of Lewy body diseases (LBD) or atypical parkinsonism (APS) and assigned the latter to the subgroups multiple system atrophy (MSA), progressive supranuclear palsy (PSP), or corticobasal syndrome. Regions-of-interest analysis on anterior planar MIBG images served to calculate the heart-to-mediastinum ratio. Movement disorder specialists blinded to imaging results established clinical follow-up diagnosis by means of guideline-derived case vignettes. Clinical follow-up (1.7 ± 2.3 years) revealed the following diagnoses: n = 19 LBD (n = 17 Parkinson's disease [PD], n = 1 PD dementia, and n = 1 dementia with Lewy bodies), n = 31 APS (n = 28 MSA, n = 3 PSP), n = 3 non-neurodegenerative parkinsonism; n = 1 patient could not be diagnosed and was excluded. Receiver operating characteristic analyses for discriminating LBD vs. non-LBD revealed a larger area under the curve for FDG PET than for MIBG scintigraphy at statistical trend level for consensus rating (0.82 vs. 0.69, p = 0.06; significant for investigator #1: 0.83 vs. 0.69, p = 0.04). The analysis of PD vs. MSA showed a similar difference (0.82 vs. 0.69, p = 0.11; rater #1: 0.83 vs. 0.69, p = 0.07). Albeit the notable differences in diagnostic performance did not attain statistical significance, the authors consider this finding clinically relevant and suggest that FDG PET, which also allows for subgrouping of APS, should be preferred.",
+            "score": 0.59912109375
+        },
+        {
+            "id": "wiki20220301en489_7955",
+            "title": "PET radiotracer",
+            "content": "PET radiotracer is a type of radioligand that is used for the diagnostic purposes via positron emission tomography imaging technique. Mechanism PET is a functional imaging technique that produces a three-dimensional image of functional processes in the body. The system detects pairs of gamma rays emitted indirectly by a positron-emitting radionuclide (tracer), which is introduced into the body on a biologically active molecule.",
+            "score": 0.5986328125
+        },
+        {
+            "id": "The Canadian Medical Imaging Inventory 2019–2020_13",
+            "title": "The Canadian Medical Imaging Inventory 2019–2020",
+            "content": "injection of a sugar or other metabolic tracer labelled with a positron-emitting radioisotope, sensitive radiation detector cameras, and powerful computers to detect and visualize areas of increased metabolism, such as tumours. It creates three-dimensional images of regions of interest, such as brain, bone, and heart. The main advantage of PET (and its successor PET-CT) imaging is the ability to precisely quantify metabolic processes (e.g., the rate of glucose metabolism) and, depending on the pathology, to more accurately localize abnormalities. PET-radiolabelled sugar (i.e., F-FDG) is the most common PET tracer currently used in Canada, but other tracers are becoming available, especially for cardiac and neurological imaging. Another advantage of PET-CT imaging is that the whole body can be imaged, which is useful for assessing tumour spread or recurrence. Medical specialties that commonly use PET imaging include oncology, neurology, psychiatry, cardiology, pediatrics, and",
+            "score": 0.5966796875
+        },
+        {
+            "id": "wiki20220301en079_39466",
+            "title": "Neuroimaging",
+            "content": "Positron Emission Tomography (PET) In PET scans, imaging does not rely on intrinsic biological processes, but relies on a foreign substance injected into the bloodstream traveling to the brain. Patients are injected with radioisotopes that are metabolized in the brain and emit positrons to produce a visualization of brain activity. The amount of radiation a patient is exposed to in a PET scan is relatively small, comparable to the amount of environmental radiation an individual is exposed to across a year. PET radioisotopes have limited exposure time in the body as they commonly have very short half-lives (~2 hours) and decay rapidly. Currently, fMRI is a preferred method of imaging brain activity compared to PET, since it does not involve radiation, has a higher temporal resolution than PET, and is more readily available in most medical settings.",
+            "score": 0.5966796875
+        },
+        {
+            "id": "NCT03901092_39",
+            "title": "A Reader Study to Assess Accuracy and Reliability of Flortaucipir F 18 Positron Emission To",
+            "content": "when assigning categorical ratings to a number of items or classifying items. The primary hypothesis to be tested was that the lower bound of two-sided 95% confidence interval of Fleiss' Kappa will be greater than or equal to 0.6. Non inferiority type is OTHER. Param type is Fleiss' kappa. Param value is 0.84. Ci pct value is 95. Ci num sides is TWO_SIDED. Ci lower limit is 0.80. Ci upper limit is 0.88, Type is SECONDARY. Title is Secondary Objective 3: Inter-reader Reliability of Flortaucipir PET Scan Interpretation in the Population of Intended Use. Description is Reader agreement measured by Fleiss' Kappa across scans from non-autopsy cases from Study A05. Scan results binarized as positive for AD pattern versus negative for AD pattern. Results are displayed as percentage of agreement for individual reader pairs, computed as follows: number of images for which reader had the same interpretation divided by the total number of images evaluated, multiplied by 100%. Population",
+            "score": 0.595703125
+        },
+        {
+            "id": "Positron Emission Tomography (PET) and Magnetic Resonance Imaging (MRI) for the Assessment_298",
+            "title": "Positron Emission Tomography (PET) and Magnetic Resonance Imaging (MRI) for the Assessment",
+            "content": "compared with studies with a mixed population. There were nine studies evaluating MRI ( = 307 patients), many reporting more than one set of results according to different criteria for positivity. Based on the highest reported sensitivity and specificity per study, the mean sensitivity was 90% (95% CI 78% to 96%; range 65%–100%) and mean specificity 90% (95% CI 75% to 96%; range 54%–100%). Across five studies evaluating ultrasmall super-paramagnetic iron oxide (USPIO)-enhanced MRI ( = 93), the mean sensitivity was 98% (95% CI 61% to 100%) and mean specificity 96% (95% CI 72% to 100%). Across the three studies of gadolinium-enhanced MRI ( = 187), the mean sensitivity was 88% (95% CI 78% to 94%) and mean specificity 73% (95% CI 63% to 81%). In the single study of in vivo proton magnetic resonance spectroscopy ( = 27), the sensitivity was 65% (95% CI 38% to 86%) and specificity 100% (95% CI 69% to 100%). Therefore, USPIO-enhanced MRI showed a trend towards higher sensitivity and",
+            "score": 0.5927734375
+        },
+        {
+            "id": "Positron Emission Tomography (PET) and Magnetic Resonance Imaging (MRI) for the Assessment_167",
+            "title": "Positron Emission Tomography (PET) and Magnetic Resonance Imaging (MRI) for the Assessment",
+            "content": "were pregnant or had diabetes mellitus. In five ,– of nine MRI studies, no withdrawals were reported (however, studies that were not prospective and consecutive may have included only patients with complete data for both tests). The remaining four studies reported that between 3% and 18% of patients withdrew. ,Reasons for withdrawal included no ALND, inadequate MRI data, and claustrophobia or poor health. No serious adverse effects were reported in any of the MRI studies. Mild-to-moderate adverse effects included mild rash following USPIO administration (recovered without treatment or following antihistamine treatment) and inability to complete the MRI scan due to claustrophobia or back pain as a result of holding the same position for some time. In addition, many of the studies excluded patients with contraindications to MRI, such as strong allergic disposition, allergy to contrast agents or liver dysfunction. Across all 26 studies ( = 2591 patients),– evaluating PET or PET/CT for",
+            "score": 0.591796875
+        },
+        {
+            "id": "NEJMcpc1909624_9",
+            "title": "Case 32-2019: A 70-Year-Old Woman with Rapidly Progressive Ataxia",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.591796875
+        },
+        {
+            "id": "wiki20220301en262_12890",
+            "title": "Parkinson's disease",
+            "content": "Iodine-123-meta-iodobenzylguanidine myocardial scintigraphy can help find denervation of the muscles around the heart, which can support a PD diagnosis. Differential diagnosis Secondary parkinsonism – The multiple causes of parkinsonism can be differentiated between with careful history, physical examination, and appropriate imaging. This topic is further discussed in the causes section here. Parkinson-plus syndrome – Multiple diseases can be considered part of the Parkinson's plus group, including corticobasal syndrome, multiple system atrophy, progressive supranuclear palsy, and dementia with lewy bodies. Differential diagnosis can be narrowed down with careful history and physical (especially focused on onset of specific symptoms), progression of the disease, and response to treatment. Some key features between them:",
+            "score": 0.58984375
+        },
+        {
+            "id": "A History of Radionuclide Studies in the UK_295",
+            "title": "A History of Radionuclide Studies in the UK",
+            "content": "The addition of ECG-gated SPECT brought a new, graphic dimension which I think helped to sustain interest and helped to make SPECT a standard technique in most nuclear medicine services. In other clinical areas, cerebral perfusion and nigrostriatal SPECT extended clinical interest into the area of neuropsychiatry. For clinical nuclear medicine, developments in the 2000s decade included the introduction of systems giving more integration of nuclear medicine in diagnostic imaging. One important area was the integration of tomographic image data ( PET or SPECT) with structural imaging – initially CT and later also MRI, initially by computer techniques for co-registration of the images of structure and function, and later by integration of both functional and anatomical tomographic scanners: PET-CT, SPECT-CT and PET-MR. Another area of integration was PACS (picture archiving computer systems) which used common image data formats, or automated conversion between formats, and enabled",
+            "score": 0.58837890625
+        },
+        {
+            "id": "Molecular Imaging and Contrast Agent Database (MICAD)_7021",
+            "title": "Molecular Imaging and Contrast Agent Database (MICAD)",
+            "content": "liver (0.008), upper large intestine (0.007), trabecular bone (0.005), parotid glands (0.007), and heart wall (0.003). The residence times were 0.113 h for the muscle, 0.068 h for the cortical bone, 0.041 h for the liver, 0.025 h for the urinary bladder content, 0.018 h for the brain, 0.015 h for the red bone marrow, 0.014 h for the kidneys, 0.008 h for the upper large intestine, 0.007 h for the trabecular bone, and 0.006 h for the lung. With a 2-h voiding interval, the effective dose was 4.2 µSv/MBq. The investigators concluded that C-MP4B caused less radiation burden than previously studied C-labeled PET tracers. No intolerably high absorbed doses were observed in critical organs. With 740 MBq (20 mCi) of injected radioactivity, the radiation burden was equivalent to 3.11 mSv. This would allow multiple PET examinations per year to be performed on the same subject. Kuhl et al. investigated and compared the C-MP4B PET scan data of the brains between healthy control subjects and",
+            "score": 0.583984375
+        },
+        {
+            "id": "wiki20220301en313_26827",
+            "title": "Avid Radiopharmaceuticals",
+            "content": "Avid built on research done by William Klunk and Chester Mathis who had developed a substance called Pittsburgh compound B as a means of detecting amyloid plaque, after analyzing 400 prospective compounds and developing 300 variations of the substance that they had discovered might work. In 2002, a study performed in Sweden on Alzheimer's patients was able to detect the plaque in PET brain scans. Later studies on a control group member without the disease did not find plaque, confirming the reliability of the compound in diagnosis. While the tool worked, Pittsburgh compound B relies on the use of carbon-11, a radioactive isotope with a half-life of 20 minutes that requires the immediate use of the material prepared in a cyclotron.",
+            "score": 0.58251953125
+        },
+        {
+            "id": "PMC3922535_20",
+            "title": "PMC3922535",
+            "content": "Parkinsonism is a minor diagnostic criterion of FXTAS4 and has been subsequently documented in 67% of 22 individuals with FXTAS.2 Single photon emission computerized tomography (SPECT) studies of the nigrostriatal system, specifically the dopamine transporter density (DAT), have shown deficits with significantly reduced uptake of [123I] FP-CIT in the putamen bilaterally in patients with FXTAS.52–54 These findings demonstrate not only cerebellar problems, but also basal ganglia dysfunction in FXTAS, though dopaminergic dysfunction is not always present in those with FXTAS.55",
+            "score": 0.58203125
+        },
+        {
+            "id": "NCT00129181_11",
+            "title": "Study of the Effects of Dopaminergic Medications on Dopamine Transporter Density in Subject",
+            "content": "A, Wallace E, Baldwin RM, Zea-Ponce Y, Zoghbi S, Wang S, et al. Single photon emission computed tomographic imaging demonstrates loss of striatal dopamine transporters in Parkinson disease. Proc Natl Acad Sci U S A. 1993 Dec 15;90(24):11965-9. doi: 10.1073/pnas.90.24.11965, Pmid is 10348466. Type is BACKGROUND. Citation is Innis RB, Marek KL, Sheff K, Zoghbi S, Castronuovo J, Feigin A, Seibyl JP. Effect of treatment with L-dopa/carbidopa or L-selegiline on striatal dopamine transporter SPECT imaging with [123I]beta-CIT. Mov Disord. 1999 May;14(3):436-42. doi: 10.1002/1531-8257(199905)14:33.0.co;2-j, Pmid is 9117410. Type is BACKGROUND. Citation is Little KY, Gorebig J, Carroll FI, Mapili J, Meador-Woodruff JH. Lack of dopamine receptor agonists effect on striatal dopamine transporter binding sites. Brain Res. 1996 Dec 2;742(1-2):313-6. doi: 10.1016/s0006-8993(96)01033-5, Pmid is 11739831. Type is BACKGROUND. Citation is Marek K, Innis R, van Dyck C, Fussell B, Early M, Eberly S, Oakes",
+            "score": 0.5810546875
+        },
+        {
+            "id": "wiki20220301en116_26058",
+            "title": "Michel Ter-Pogossian",
+            "content": "Positron emission tomography (PET) Ter-Pogossian was a pioneer in the use of cyclotron-produced radioactive tracers. He is best known for his work on the positron emission tomography (PET). His research began in the 1950s with a series of experiments that made PET a \"practical diagnostic tool\" by the 1970s. His early work led to the installation of a small biomedical cyclotron in the basement at the Washington University Medical Center in 1963. He persuaded several government agencies to support the research. It was the first cyclotron in the US located in a medical center. The cyclotron produced short-lived, positron-emitting radionuclides intended to be used to develop techniques for measuring regional cerebral blood flow, oxygen metabolism, blood volume, and glucose metabolism. The first PET unit was created in 1974 by the group led by Ter-Pogossian. A decade later, PET units of that design were \"used in many medical centers throughout the world.\"",
+            "score": 0.58056640625
+        },
+        {
+            "id": "NEJMcpc2115858_26",
+            "title": "Case 23-2022: A 49-Year-Old Man with Hypoglycemia",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.57958984375
+        },
+        {
+            "id": "wiki20220301en001_59337",
+            "title": "Positron emission tomography",
+            "content": "Combination of PET with CT or MRI PET scans are increasingly read alongside CT or magnetic resonance imaging (MRI) scans, with the combination (called \"co-registration\") giving both anatomic and metabolic information (i.e., what the structure is, and what it is doing biochemically). Because PET imaging is most useful in combination with anatomical imaging, such as CT, modern PET scanners are now available with integrated high-end multi-detector-row CT scanners (so-called \"PET-CT\"). Because the two scans can be performed in immediate sequence during the same session, with the patient not changing position between the two types of scans, the two sets of images are more precisely registered, so that areas of abnormality on the PET imaging can be more perfectly correlated with anatomy on the CT images. This is very useful in showing detailed views of moving organs or structures with higher anatomical variation, which is more common outside the brain.",
+            "score": 0.5791015625
+        },
+        {
+            "id": "Positron Emission Tomography (PET) and Magnetic Resonance Imaging (MRI) for the Assessment_140",
+            "title": "Positron Emission Tomography (PET) and Magnetic Resonance Imaging (MRI) for the Assessment",
+            "content": "follows. The ‘description of selection criteria’ item was omitted as this was thought to be covered by the ‘representative patient spectrum’ item, where studies with insufficient description of the selection criteria scored ‘unclear’. The ‘partial verification bias’ item was omitted because, in almost all studies included in this review, all patients received a reference standard. The ‘incorporation bias’ item was also omitted because, in this review, the reference standard was always independent of the index test (it was noted by Whiting that the above two items are not relevant in every review). Sensitivity and specificity are presented for each study. Meta-analysis was undertaken to calculate a mean sensitivity and specificity across studies. Sensitivity and specificity are linked, so that changing the threshold at which a test is considered positive will tend to increase the sensitivity but decrease the specificity, or vice versa. Therefore, sensitivity and specificity were",
+            "score": 0.5751953125
+        },
+        {
+            "id": "PMC11293386_58",
+            "title": "PMC11293386",
+            "content": "that the participants were taking while undergoing testing may have affected the outcomes of both the DAT-SPECT and the 123I-MIBG scintigraphy test results. Since this is a cross-sectional study, no definitive conclusions can be drawn on the question of the extent to which the study population includes cases in the prodromal phase of neurodegenerative disease. Future longitudinal studies are needed to better clarify this question.",
+            "score": 0.57470703125
+        },
+        {
+            "id": "wiki20220301en401_34251",
+            "title": "List of PET radiotracers",
+            "content": "This is a list of positron emission tomography (PET) radiotracers. These are chemical compounds in which one or more atoms have been replaced by a short-lived, positron emitting radioisotope. Cardiology [15O] water [13N] ammonia [82Rb] Rubidium-82 chloride [11C] Acetate (Also used in oncology) Neurology [11C] 25B-NBOMe (Cimbi-36) [18F] Altanserin [11C] Carfentanil [11C] DASB [11C] DTBZ or [18F]Fluoropropyl-DTBZ [11C] [11C] ME@HAPTHI [18F] Fallypride [18F] Florbetaben [18F] Flubatine [18F] Fluspidine [18F] Florbetapir [18F] or [11C] Flumazenil [18F] Flutemetamol [18F] Fluorodopa [18F] Desmethoxyfallypride [18F] Mefway [18F] MPPF [18F] Nifene [11C] Pittsburgh compound B [11C] Raclopride [18F] Setoperone [18F] or [11C] N-Methylspiperone [11C] Verapamil NIMH maintains a list of CNS radiotracers that may be useful for additional information. Neuroepigenetics [11C] Martinostat",
+            "score": 0.57275390625
+        },
+        {
+            "id": "NEJMcps1913599_22",
+            "title": "The Game Is Afoot 2",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.5712890625
+        },
+        {
+            "id": "wiki20220301en001_59307",
+            "title": "Positron emission tomography",
+            "content": "is a novel radiopharmaceutical used in PET imaging to determine the activity of the acetylcholinergic neurotransmitter system by acting as a substrate for acetylcholinesterase. Post-mortem examination of AD patients have shown decreased levels of acetylcholinesterase. [11C]PMP is used to map the acetylcholinesterase activity in the brain, which could allow for pre-mortem diagnoses of AD and help to monitor AD treatments. Avid Radiopharmaceuticals has developed and commercialized a compound called florbetapir that uses the longer-lasting radionuclide fluorine-18 to detect amyloid plaques using PET scans.",
+            "score": 0.5712890625
+        },
+        {
+            "id": "PMC7041965_16",
+            "title": "PMC7041965",
+            "content": "Florbetapir-PET Imaging Acquisition and Interpretation Participants were imaged at 23 sites using clinical PET and PET/computed tomographic scanners. Each participant underwent a 10-minute PET scan, which began 50 minutes after receiving an intravenous bolus of 370 MBq (10 mCi) florbetapir F 18. Images were acquired with a 128 × 128 matrix (zoom × 2) and were reconstructed using iterative or row action maximization likelihood algorithms.",
+            "score": 0.568359375
+        },
+        {
+            "id": "NEJMcps1516629_16",
+            "title": "A Bare-Bones Approach",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.5673828125
+        },
+        {
+            "id": "StatPearls_6873",
+            "title": "StatPearls",
+            "content": "role. A novel fluorinated MFBG PET imaging probe is shown to be almost twice more sensitive than Iodine123 MIBG on a lesional analysis basis. These are rare pediatric tumors. Pheochromocytomas usually arise from the adrenals and paragangliomas from extra-adrenal locations. Pheocromoyctomas frequently will secrete catecholamines, and paragangliomas are quite variable. About two-thirds are sporadic, but several germline mutations have been described, such as ,or ,or genes. MIBG scans have traditionally been used to evaluate pheochromocytoma and paragangliomas. The overall limited accuracy has been partially overcome by the use of novel hybrid SPECT-CT techniques. However, newer techniques using PET radiopharmaceuticals are more sensitive and should preferably be used when available. FDG PET scans seem to be superior in patients with SDH mutations, and FDOPA scans are superior in non-SDH mutations. FDA or FDG PET would be preferable for staging paragangliomas with RET mutations.",
+            "score": 0.56689453125
+        },
+        {
+            "id": "wiki20220301en025_30703",
+            "title": "TRIUMF",
+            "content": "Nuclear medicine laboratories The core of the TRIUMF nuclear medicine program is Positron Emission Tomography or PET imaging, a technique whereby tiny amounts of radioactive nuclei known as radioisotopes are combined with certain bio-molecules and injected into the body. The biomolecules can be \"traced\" by imaging the decay products (two photons produced by the decay of the radioactive nucleus via the emission of a positron) outside the body. PET allows the concentration of positron-labeled compounds to be determined quantitatively in space and time within the living body. PET is more sensitive than any other human imaging method, such as MRI or CT, especially for the detection of cancer.",
+            "score": 0.564453125
+        },
+        {
+            "id": "NCT01550484_7",
+            "title": "A Trial of 18F-AV-133 Positron Emission Tomography (PET) Imaging to Differentiate Subjects",
+            "content": "Criteria: * Have been referred to the movement disorders clinic primarily for the purpose of disease management (no diagnostic uncertainty exists on the part of the non-specialist or referring physician); * Have a previous movement disorder diagnosis given by a movement disorders specialist prior to the time of enrollment; * Have received a total of more than 90 days treatment with dopaminergic medications, including direct dopamine agonists or precursors (levodopa) or have received a total of more than 180 days treatment with MAO-B inhibitors, amantadine, anticholinergics or primidone or beta-blockers prescribed for treatment of tremor or signs of parkinsonism; * Have had a sustained and clinically meaningful response to anti-parkinsonian medications; * Are currently taking or have taken MAO-B inhibitors in the past 4 weeks; * Have a known CNS structural lesion such as stroke or tumor that likely accounts for their symptoms; * Have clinically meaningful cognitive impairment or",
+            "score": 0.5634765625
+        },
+        {
+            "id": "NEJMcpc2107348_27",
+            "title": "Case 18-2022: A 29-Year-Old Woman with Recurrent Fractures",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.55712890625
+        },
+        {
+            "id": "NEJMcps1913599_15",
+            "title": "The Game Is Afoot 2",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.5556640625
+        },
+        {
+            "id": "NEJMcpc2402488_28",
+            "title": "Case 23-2024: A 78-Year-Old Woman with Rapidly Progressive Dementia",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.5546875
+        },
+        {
+            "id": "wiki20220301en351_14554",
+            "title": "Brain positron emission tomography",
+            "content": "propionate) is a novel radiopharmaceutical used in PET imaging to determine the activity of the acetylcholinergic neurotransmitter system by acting as a substrate for acetylcholinesterase. Post-mortem examination of AD patients have shown decreased levels of acetylcholinesterase. [11C]PMP is used to map the acetylcholinesterase activity in the brain, which could allow for pre-mortem diagnoses of AD and help to monitor AD treatments. Avid Radiopharmaceuticals has developed and commercialized a compound called florbetapir that uses the longer-lasting radionuclide fluorine-18 to detect amyloid plaques using PET scans.",
+            "score": 0.5537109375
+        },
+        {
+            "id": "wiki20220301en313_26826",
+            "title": "Avid Radiopharmaceuticals",
+            "content": "Eli Lilly and Company announced on November 8, 2010, that they would acquire Avid for $800 million, with $300 million paid out up front and the balance paid later on. Detection of Alzheimer's disease Since the disease was first described by Alois Alzheimer in 1906, the only certain way to determine if a person indeed had the disease was to perform an autopsy on the patient's brain to find distinctive spots on the brain that show the buildup of amyloid plaque. Doctors must diagnose the disease in patients with memory loss and dementia based on symptoms, and as many as 20% of patients diagnosed with the disease are found after examination of the brain following death to not have had the condition. Other diagnostic tools, such as analysis of cerebrospinal fluid, magnetic resonance imaging scans looking for brain shrinkage and PET scans looking at how glucose was used in the brain, had all been unreliable.",
+            "score": 0.55322265625
+        },
+        {
+            "id": "NCT01662882_8",
+            "title": "A Phase II Trial of Florbetapir (18F) Positron Emission Tomography (PET) Imaging in Japan o",
+            "content": "normal volunteers: 1. Japanese males or females at least 50 years of age; 2. Subjects with an MMSE score \\>= 29, and are cognitively normal based on history and psychometric test battery at screening; 3. Subjects who live with or have a reliable person who can verify their cognitive status; and 4. Subjects who signed an IRB/IEC approved informed consent prior to any study procedures. Exclusion Criteria: Subjects with any of the following are ineligible to enroll in this trial: 1. A documented diagnosis of MCI for greater than 1 year (for subjects considered for the MCI group); 2. Neurodegenerative disorders other than AD, including, but not limited to Parkinson's disease, Pick's disease, frontotemporal dementia, Huntington's chorea, Down's syndrome, Creutzfeldt-Jacob disease, normal pressure hydrocephalus, and progressive supranuclear palsy; 3. Have had or currently have a diagnosis of other dementing / neurodegenerative disease (e.g. Parkinson's disease, dementia with Lewy bodies,",
+            "score": 0.55224609375
+        },
+        {
+            "id": "NEJMcpc2115854_11",
+            "title": "Case 20-2022: A 25-Year-Old Man with Vision Changes",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.54931640625
+        },
+        {
+            "id": "pubmed23n0410_3568",
+            "title": "99mTc-TRODAT-1 SPECT in healthy and 6-OHDA lesioned parkinsonian monkeys: comparison with 18F-FDOPA PET.",
+            "content": "Parkinson's disease (PD) is a degeneration of the nigrostriatal dopaminergic pathway, leading to a selective loss of dopamine in the striatum. 99mTc-TRODAT-1 is a recently developed radiotracer that selectively binds to the dopamine transporters, which are significant because loss of these transporters corresponds with a loss of dopaminergic neurons. The present investigation compared 99mTc-TRODAT-1 single photon emission computed tomography (SPECT) with 18F-FDOPA positron emission tomography (PET) in the evaluation of PD using a primate model. Three monkeys, including one 6-hydroxydopamine lesioned PD model and two controls, were examined by both 99mTc-TRODAT-1 SPECT and 18F-FDOPA PET. For the PD monkey, expression of parkinsonian behaviour and 18F-FDOPA PET were used to evaluate the severity of the lesion. 99Tc-TRODAT-1 was prepared from a lyophilized kit. After intravenous injection of the radiotracer, SPECT was acquired over 4 h using a dual-head camera equipped with ultra-high resolution fan-beam collimators. Both uptake measurement and visual assessment were performed. Data were compared with motor behaviour and PET imaging. The striatal uptake in both healthy and PD monkeys increased continuously during the study, although the gradient of increase was less prominent in the diseased monkey. The increased uptake in the controls appeared to become blunt around 4 h after injection. A profound decrease of 99Tc-TRODAT-1 uptake was found in the striatum of the PD monkey compared with the controls (0.91 vs 2.16). In the PD monkey, the decrease of striatal uptake contralateral to the more affected side of the body was more prominent compared to the ipsilateral side (0.77 vs 1.06). In addition, greater loss occurred in the contralateral side of the putamen (0.54 vs 1.04). Changes of uptake ratios in the striatum and its subnuclei of the PD monkey were significantly correlated with those measured from PET. The loss of striatal uptake appeared greater in SPECT than the corresponding PET with both visual and uptake analyses. In conclusion, our data in a limited series of cases indicate that 99Tc-TRODAT-1 with a conventional nuclear medicine camera system may provide a suitable tool in evaluating parkinsonism in a primate model.",
+            "score": 0.54931640625
+        },
+        {
+            "id": "pubmed23n0381_23273",
+            "title": "Evaluation of early-stage Parkinson's disease with 99mTc-TRODAT-1 imaging.",
+            "content": "Parkinson's disease is a progressive neurodegenerative disorder characterized by a selective loss of dopamine in the striatum. Problems remain in the accurate diagnosis of Parkinson's disease. A 99mTc-labeled tropane derivative that binds to dopamine transporter with high selectivity is [2-[[2-[[[3-(4-chlorophenyl)-8-methyl-8-azabicyclo[3,2,1]oct-2-yl]methyl](2-mercaptoethyl)amino]ethyl]amino]ethanethiolato(3-)-N2,N2',S2,S2']oxo-[1R-(exo-exo)] (TRODAT-1). The purpose of this study was to investigate the potential usefulness of 99mTc-TRODAT-1 imaging in the evaluation of patients with early-stage Parkinson's disease. Thirty-four patients with early-stage idiopathic Parkinson's disease were recruited. For all patients, the Parkinson's disease was stage 2 or less as assessed by the Hoehn and Yahr scale. Seventeen age-matched healthy volunteers (8 men, 9 women) served as controls. 99mTc-TRODAT-1 was prepared from a lyophilized kit. Brain SPECT imaging was performed between 165 and 195 min after injection, using a double-head camera equipped with fanbeam collimators. Specific uptake in the striatum and its subregions, including the putamen and caudate nucleus, was calculated and compared with that of the other sides and of healthy volunteers. A continuous reduction in specific striatal uptake of 99mTc-TRODAT-1 with increasing disease severity was found in Parkinson's disease patients (control vs. stage I vs. stage II, 1.98 vs. 1.62 vs. 1.22, respectively, P &lt; 0.01). The changes were magnified by measurement of specific putaminal uptake (control vs. stage I vs. stage II, 1.81 vs. 1.27 vs. 0.94, respectively, P &lt; 0.01). The mean values of specific putaminal uptake contralateral to the more affected limbs were significantly decreased compared with the ipsilateral sides in both stage I and stage II groups (1.02 vs. 1.49 for stage I and 0.73 vs. 1.14 for stage II, P &lt; 0.01). Moreover, a significant loss of putaminal uptake ipsilateral to the symptoms was found in the stage I group compared with the healthy volunteers (1.49 vs. 1.81, P &lt; 0.01). The difference became greater when the posterior putaminal uptakes were compared. No remarkable adverse reactions were found in either healthy volunteers or Parkinson's disease patients during or after imaging. For clinical practice, 99mTc-TRODAT-1 may serve as a useful imaging agent for the early detection of Parkinson's disease.",
+            "score": 0.54833984375
+        },
+        {
+            "id": "NEJMcps1516629_10",
+            "title": "A Bare-Bones Approach",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.54638671875
+        },
+        {
+            "id": "Molecular Imaging and Contrast Agent Database (MICAD)_4061",
+            "title": "Molecular Imaging and Contrast Agent Database (MICAD)",
+            "content": "disease, Parkinson’s disease, Huntington’s disease, and glial cell tumors. High densities of I R have been observed in the arcuate nucleus, interpeduncular nucleus, pineal gland, and ventricles in human brain. The I R gene has not been identified. Tesson et al. showed that I R is localized to the mitochondrial outer membrane of the human and rabbit liver. Anastassiadou et al. showed that -(3-fluoro-4-tolyl)-4,5-dihydro-1 -imidazole (FTIMD) has a high and selective affinity for I R. Kawamura et al. evaluated [ C]FTIMD as a positron emission tomography (PET) agent for the noninvasive study of I R in the brain and peripheral organs. [ C]FTIMD was synthesized remotely a reaction of [ C]methyl iodine (produced from [ C]CO ) with the tributylstannyl precursor in the presence of tris(dibenzylideneacetone)dipalladium(0) and tri( -tolyl)phosphine in dimethylformamide for 5 min at 130°C. [ C]FTIMD was purified with high-performance liquid chromatography, with a radiochemical yield of 5.4 ± 2.0%",
+            "score": 0.544921875
+        },
+        {
+            "id": "NCT02858167_5",
+            "title": "Creation of a Normal Database for FluoroDeoxyGlucose-Positron Emission Tomography (FDG-PET)",
+            "content": "in remission or low disabling chronic tumor * No parenteral chemotherapy for at least 1 month * No glucocorticoid treatment * No general health modification (asthenia, anorexia, weight reduction) Exclusion Criteria: * Patient having a known neurodegenerative disorder, a general disease or physical problems that can interfere with cognitive function * Patient with cerebral pathology history (epilepsy, vascular event, cerebral vascular malformation, tumor, severe cranial trauma, meningitis or infectious or inflammatory encephalitis, hydrocephalus, mental retardation.) * Patient not having at least 4 years of education * Patient having an anxiolytic or anti-depressive treatment * Patient refusing to participate to the study * Patient incapable to give informed consent (guardianship). Healthy volunteers is False. Sex is ALL. Minimum age is 21 Years. Maximum age is 80 Years. Std ages includes ADULT, OLDER_ADULT. Contacts locations module details: Overall officials includes Name is",
+            "score": 0.5439453125
+        },
+        {
+            "id": "wiki20220301en313_26825",
+            "title": "Avid Radiopharmaceuticals",
+            "content": "Avid Radiopharmaceuticals is an American company, founded by Dr. Daniel Skovronsky, and based at the University City Science Center research campus in Philadelphia, Pennsylvania. The company has developed a radioactive tracer called florbetapir (18F). Florbetapir can be used to detect beta amyloid plaques in patients with memory problems using positron emission tomography (PET) scans, making the company the first to bring to market an FDA-approved method that can directly detect this hallmark pathology of Alzheimer's disease. Eli Lilly and Company announced on November 8, 2010, that they would acquire Avid for $800 million, with $300 million paid out up front and the balance paid later on.",
+            "score": 0.54052734375
+        },
+        {
+            "id": "NEJMcpc2402486_9",
+            "title": "Case 30-2024: A 45-Year-Old Woman with Kidney Lesions and Lytic Bone Disease",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.5400390625
+        },
+        {
+            "id": "NEJMcpc2027094_40",
+            "title": "Case 9-2021: A 16-Year-Old Boy with Headache, Abdominal Pain, and Hypertension",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.53955078125
+        },
+        {
+            "id": "NEJMcpc2300908_30",
+            "title": "Case 33-2023: An 86-Year-Old Man with Shortness of Breath",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.53857421875
+        },
+        {
+            "id": "NEJMcpc2027094_25",
+            "title": "Case 9-2021: A 16-Year-Old Boy with Headache, Abdominal Pain, and Hypertension",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.53662109375
+        },
+        {
+            "id": "PMC8205464_4",
+            "title": "PMC8205464",
+            "content": "Methods Case–control study of brain PET-MRI with the TSPO radioligand [11C]PK11195. Results Forty-six percent of symptomatic patients had volumes of abnormal radiotracer binding greater than the 95th percentile in controls. [11C]PK11195 binding was generally greater in gray matter and significantly decreased in white matter. This was most striking in patients with nuclear TYMP or mitochondrial m.3243A>G MT-TL1 mutations, in keeping with differences in mitochondrial density seen postmortem. Some regional binding patterns corresponded to clinical presentation and underlying mutation, even in the absence of structural changes on MRI. This was most obvious for the cerebellum, where patients with ataxia had decreased binding in the cerebellar cortex, but not necessarily volume loss. Overall, there was a positive correlation between aberrant [11C]PK11195 binding and clinical severity. Conclusion",
+            "score": 0.53515625
+        },
+        {
+            "id": "NEJMcps1516629_21",
+            "title": "A Bare-Bones Approach",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.53515625
+        },
+        {
+            "id": "NEJMcpc2004979_9",
+            "title": "Case 37-2020: A 35-Year-Old Man with Lymphadenopathy and Petechiae",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.53515625
+        },
+        {
+            "id": "NEJMcps1913599_21",
+            "title": "The Game Is Afoot 2",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.53271484375
+        },
+        {
+            "id": "NEJMcpc2027094_38",
+            "title": "Case 9-2021: A 16-Year-Old Boy with Headache, Abdominal Pain, and Hypertension",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.5322265625
+        },
+        {
+            "id": "NCT01550484_14",
+            "title": "A Trial of 18F-AV-133 Positron Emission Tomography (PET) Imaging to Differentiate Subjects",
+            "content": "Id is D009422. Term is Nervous System Diseases, Id is D000080874. Term is Synucleinopathies, Id is D019636. Term is Neurodegenerative Diseases. Browse leaves includes Id is M13213. Name is Parkinson Disease. As found is Parkinson's Disease. Relevance is HIGH, Id is M12029. Name is Movement Disorders. As found is Movement Disorders. Relevance is HIGH, Id is M22494. Name is Parkinsonian Disorders. As found is Parkinsonism. Relevance is HIGH, Id is M25603. Name is Ganglion Cysts. Relevance is LOW, Id is M16358. Name is Synovial Cyst. Relevance is LOW, Id is M4774. Name is Basal Ganglia Diseases. Relevance is LOW, Id is M5204. Name is Brain Diseases. Relevance is LOW, Id is M5742. Name is Central Nervous System Diseases. Relevance is LOW, Id is M2217. Name is Synucleinopathies. Relevance is LOW, Id is M21558. Name is Neurodegenerative Diseases. Relevance is LOW. Browse branches includes Abbrev is BC10. Name is Nervous System Diseases, Abbrev is All. Name is All Conditions, Abbrev is BC04.",
+            "score": 0.5322265625
+        },
+        {
+            "id": "NEJMcpc2402486_4",
+            "title": "Case 30-2024: A 45-Year-Old Woman with Kidney Lesions and Lytic Bone Disease",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.53076171875
+        },
+        {
+            "id": "NEJMcpc1916252_15",
+            "title": "Case 11-2020: A 37-Year-Old Man with Facial Droop, Dysarthria, and Kidney Failure",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.53076171875
+        },
+        {
+            "id": "wiki20220301en525_24236",
+            "title": "Robert Y. Moore",
+            "content": "Using brain imaging to visualize Parkinson's disease symptoms Parkinson's disease is the current focus of Moore's research; he is considered an expert in the field. In 2003, Moore analyzed positron emission tomography (PET) scans of the brains of 16 healthy patients and 41 patients afflicted with Parkinson's disease. The brain imaging focused primarily on two areas of the brain: the locus coeruleus, which is a nucleus in the pons responsible for responses to stress and panic, and the raphe, which is a small cluster of nuclei in the brainstem responsible for releasing serotonin. More generally, these two areas of the brain are thought to play a role in controlling wakefulness and attention. Through these brain images, Moore observed evidence suggesting a degeneration of nerve cells in these two areas. This was the first time that nerve degeneration, a hallmark of Parkinson's disease, was observed in living patients. Appointments and honors",
+            "score": 0.53076171875
+        },
+        {
+            "id": "wiki20220301en000_298087",
+            "title": "Medicine",
+            "content": "Nuclear medicine is concerned with studying human organ systems by administering radiolabelled substances (radiopharmaceuticals) to the body, which can then be imaged outside the body by a gamma camera or a PET scanner. Each radiopharmaceutical consists of two parts: a tracer that is specific for the function under study (e.g., neurotransmitter pathway, metabolic pathway, blood flow, or other), and a radionuclide (usually either a gamma-emitter or a positron emitter). There is a degree of overlap between nuclear medicine and radiology, as evidenced by the emergence of combined devices such as the PET/CT scanner.",
+            "score": 0.52783203125
+        },
+        {
+            "id": "NEJMcpc1916251_23",
+            "title": "Case 41-2020: A 62-Year-Old Man with Memory Loss and Odd Behavior",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.52685546875
+        },
+        {
+            "id": "NEJMcpc2211370_28",
+            "title": "Case 8-2023: A 71-Year-Old Woman with Refractory Hemolytic Anemia",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.52490234375
+        },
+        {
+            "id": "NEJMcps1913599_16",
+            "title": "The Game Is Afoot 2",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.5224609375
+        },
+        {
+            "id": "NEJMcpc2402486_13",
+            "title": "Case 30-2024: A 45-Year-Old Woman with Kidney Lesions and Lytic Bone Disease",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.51904296875
+        },
+        {
+            "id": "NEJMcps1516629_11",
+            "title": "A Bare-Bones Approach",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.5166015625
+        },
+        {
+            "id": "NCT01550484_13",
+            "title": "A Trial of 18F-AV-133 Positron Emission Tomography (PET) Imaging to Differentiate Subjects",
+            "content": "States. Geo point details: Lat is 32.78306. Lon is -96.80667, Facility is Research Site. City is Houston. State is Texas. Zip is 77030. Country is United States. Geo point details: Lat is 29.76328. Lon is -95.36327, Facility is Research Site. City is Sydney. State is New South Wales. Zip is 2109. Country is Australia. Geo point details: Lat is -33.86785. Lon is 151.20732. Derived section details: Misc info module details: Version holder is 2025-03-28. Condition browse module details: Meshes includes Id is D010300. Term is Parkinson Disease, Id is D009069. Term is Movement Disorders, Id is D020734. Term is Parkinsonian Disorders. Ancestors includes Id is D001480. Term is Basal Ganglia Diseases, Id is D001927. Term is Brain Diseases, Id is D002493. Term is Central Nervous System Diseases, Id is D009422. Term is Nervous System Diseases, Id is D000080874. Term is Synucleinopathies, Id is D019636. Term is Neurodegenerative Diseases. Browse leaves includes Id is M13213. Name is Parkinson",
+            "score": 0.51416015625
+        },
+        {
+            "id": "NEJMcpc2115858_25",
+            "title": "Case 23-2022: A 49-Year-Old Man with Hypoglycemia",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.50927734375
+        },
+        {
+            "id": "NEJMcps1516629_17",
+            "title": "A Bare-Bones Approach",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.501953125
+        },
+        {
+            "id": "NCT01550484_10",
+            "title": "A Trial of 18F-AV-133 Positron Emission Tomography (PET) Imaging to Differentiate Subjects",
+            "content": "medications, or have participated in a trial with investigational medications within the last 30 days. Healthy volunteers is False. Sex is ALL. Minimum age is 40 Years. Std ages includes ADULT, OLDER_ADULT. Contacts locations module details: Overall officials includes Name is Chief Medical Officer. Affiliation is Avid Radiopharmaceuticals. Role is STUDY_DIRECTOR. Locations includes Facility is Research Site. City is Scottsdale. State is Arizona. Zip is 85259. Country is United States. Geo point details: Lat is 33.50921. Lon is -111.89903, Facility is Research Site. City is Sun City. State is Arizona. Zip is 85351. Country is United States. Geo point details: Lat is 33.59754. Lon is -112.27182, Facility is Research Site. City is New Haven. State is Connecticut. Zip is 06510. Country is United States. Geo point details: Lat is 41.30815. Lon is -72.92816, Facility is Research Site. City is Kansas City. State is Kansas. Zip is 66160. Country is United States. Geo point details: Lat is",
+            "score": 0.5009765625
+        },
+        {
+            "id": "wiki20220301en001_276352",
+            "title": "Dementia",
+            "content": "The value of PiB-PET imaging using Pittsburgh Compound B (PiB) as a radiotracer has been established in predictive diagnosis, particularly Alzheimer's disease. Prevention Risk factors",
+            "score": 0.4990234375
+        },
+        {
+            "id": "NEJMcps2117782_27",
+            "title": "Looking Back",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.496337890625
+        },
+        {
+            "id": "NCT01550484_15",
+            "title": "A Trial of 18F-AV-133 Positron Emission Tomography (PET) Imaging to Differentiate Subjects",
+            "content": "Id is M21558. Name is Neurodegenerative Diseases. Relevance is LOW. Browse branches includes Abbrev is BC10. Name is Nervous System Diseases, Abbrev is All. Name is All Conditions, Abbrev is BC04. Name is Neoplasms, Abbrev is BC17. Name is Skin and Connective Tissue Diseases, Abbrev is BC18. Name is Nutritional and Metabolic Diseases. Intervention browse module details: Browse leaves includes Id is M7473. Name is Dopamine. Relevance is LOW, Id is M20595. Name is Dopamine Agonists. Relevance is LOW. Browse branches includes Abbrev is CaAg. Name is Cardiotonic Agents, Abbrev is All. Name is All Drugs and Chemicals. Has results is False.",
+            "score": 0.489501953125
+        },
+        {
+            "id": "NCT03042416_9",
+            "title": "18F-DOPA PET Imaging an Evaluation of Biodistribution and Safety",
+            "content": "is M9997. Name is Hyperinsulinism. As found is Hyperinsulinism. Relevance is HIGH, Id is M12391. Name is Neuroblastoma. As found is Neuroblastoma. Relevance is HIGH, Id is M25408. Name is Congenital Hyperinsulinism. As found is Congenital Hyperinsulinism. Relevance is HIGH, Id is M25705. Name is Nesidioblastosis. As found is Congenital Hyperinsulinism. Relevance is HIGH, Id is M22494. Name is Parkinsonian Disorders. Relevance is LOW, Id is M25603. Name is Ganglion Cysts. Relevance is LOW, Id is M16358. Name is Synovial Cyst. Relevance is LOW, Id is M4774. Name is Basal Ganglia Diseases. Relevance is LOW, Id is M5204. Name is Brain Diseases. Relevance is LOW, Id is M5742. Name is Central Nervous System Diseases. Relevance is LOW, Id is M12029. Name is Movement Disorders. Relevance is LOW, Id is M2217. Name is Synucleinopathies. Relevance is LOW, Id is M21558. Name is Neurodegenerative Diseases. Relevance is LOW, Id is M20388. Name is Neuroectodermal Tumors, Primitive. Relevance is LOW,",
+            "score": 0.487060546875
+        },
+        {
+            "id": "StatPearls_120395",
+            "title": "StatPearls",
+            "content": "for their editorial support. The nuclear renal scan, also known as renal scintigraphy, is an imaging method that uses radiopharmaceuticals/radiotracers to evaluate renal anatomy, physiology, and pathology. The various injected radiotracers are extracted from the blood by the kidneys and emit radiation, particularly gamma radiation, that is detected by gamma cameras. These studies are easy to perform and typically do not require sedation. The kidneys are located bilaterally at the upper lumbar vertebra with the left kidney typically slightly superior in location than the right kidney. Renal parenchyma consists of the peripheral renal cortex and the more central renal medulla. The outer cortex contains the glomeruli, peritubular capillaries, renal tubules, and cortical portions of the collecting ducts that form urine. The renal medulla contains the medullary portion of the collecting ducts which completes urine concentration begun at the glomeruli. Urine drains into the renal calyces.",
+            "score": 0.48388671875
+        },
+        {
+            "id": "NEJMcpc2100282_21",
+            "title": "Case 25-2021: A 48-Year-Old Man with Fatigue and Leg Swelling",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.4794921875
+        },
+        {
+            "id": "NEJMcps2304844_11",
+            "title": "A Bumpy Road to Diagnosis",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.477294921875
+        },
+        {
+            "id": "NEJMcpc2402486_30",
+            "title": "Case 30-2024: A 45-Year-Old Woman with Kidney Lesions and Lytic Bone Disease",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.4716796875
+        },
+        {
+            "id": "wiki20220301en001_59316",
+            "title": "Positron emission tomography",
+            "content": "For PET-CT scanning, the radiation exposure may be substantial—around 23–26 mSv (for a 70 kg person—dose is likely to be higher for higher body weights). Operation Radionuclides and radiotracers",
+            "score": 0.470458984375
+        },
+        {
+            "id": "NCT00820937_8",
+            "title": "Diagnostic of Lewy Body Dementia by Combining Scintigraphy (SPECT) Using a Specific Transpo",
+            "content": "Id is M5204. Name is Brain Diseases. Relevance is LOW, Id is M5742. Name is Central Nervous System Diseases. Relevance is LOW, Id is M21836. Name is Neurocognitive Disorders. Relevance is LOW, Id is M4815. Name is Mental Disorders. Relevance is LOW, Id is M14473. Name is Psychotic Disorders. Relevance is LOW, Id is M21558. Name is Neurodegenerative Diseases. Relevance is LOW, Id is M22494. Name is Parkinsonian Disorders. Relevance is LOW, Id is M25603. Name is Ganglion Cysts. Relevance is LOW, Id is M16358. Name is Synovial Cyst. Relevance is LOW, Id is M4774. Name is Basal Ganglia Diseases. Relevance is LOW, Id is M12029. Name is Movement Disorders. Relevance is LOW, Id is M2217. Name is Synucleinopathies. Relevance is LOW, Id is T2192. Name is Familial Alzheimer Disease. Relevance is LOW. Browse branches includes Abbrev is BC10. Name is Nervous System Diseases, Abbrev is BXM. Name is Behaviors and Mental Disorders, Abbrev is All. Name is All Conditions, Abbrev is BC23. Name is",
+            "score": 0.4697265625
+        },
+        {
+            "id": "NCT01122329_8",
+            "title": "A Positron Emission Tomography (PET) Study Evaluating Brain Metabolism of a Medical Food in",
+            "content": "Affiliation is Mary S. Easton Center for Alzheimer's Disease Research at UCLA. Role is STUDY_CHAIR. Locations includes Facility is 200 Medical Plaza, UCLA Medical Center. City is Los Angeles. State is California. Zip is 90095. Country is United States. Geo point details: Lat is 34.05223. Lon is -118.24368, Facility is Center for Neurotherapeutics at UCLA. City is Los Angeles. State is California. Zip is 90095. Country is United States. Geo point details: Lat is 34.05223. Lon is -118.24368. Derived section details: Misc info module details: Version holder is 2025-03-28. Condition browse module details: Meshes includes Id is D000544. Term is Alzheimer Disease. Ancestors includes Id is D003704. Term is Dementia, Id is D001927. Term is Brain Diseases, Id is D002493. Term is Central Nervous System Diseases, Id is D009422. Term is Nervous System Diseases, Id is D024801. Term is Tauopathies, Id is D019636. Term is Neurodegenerative Diseases, Id is D019965. Term is Neurocognitive Disorders,",
+            "score": 0.466552734375
+        },
+        {
+            "id": "NEJMcps1913599_14",
+            "title": "The Game Is Afoot 2",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.459228515625
+        },
+        {
+            "id": "NEJMcpc2402486_8",
+            "title": "Case 30-2024: A 45-Year-Old Woman with Kidney Lesions and Lytic Bone Disease",
+            "content": "Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+            "score": 0.458740234375
+        },
+        {
+            "id": "NCT01122329_9",
+            "title": "A Positron Emission Tomography (PET) Study Evaluating Brain Metabolism of a Medical Food in",
+            "content": "Diseases, Id is D009422. Term is Nervous System Diseases, Id is D024801. Term is Tauopathies, Id is D019636. Term is Neurodegenerative Diseases, Id is D019965. Term is Neurocognitive Disorders, Id is D001523. Term is Mental Disorders. Browse leaves includes Id is M6904. Name is Dementia. Relevance is LOW, Id is M3885. Name is Alzheimer Disease. As found is Alzheimer's Disease. Relevance is HIGH, Id is M5204. Name is Brain Diseases. Relevance is LOW, Id is M5742. Name is Central Nervous System Diseases. Relevance is LOW, Id is M23002. Name is Tauopathies. Relevance is LOW, Id is M21558. Name is Neurodegenerative Diseases. Relevance is LOW, Id is M21836. Name is Neurocognitive Disorders. Relevance is LOW, Id is M4815. Name is Mental Disorders. Relevance is LOW, Id is M14473. Name is Psychotic Disorders. Relevance is LOW, Id is T2192. Name is Familial Alzheimer Disease. As found is Alzheimer's Disease. Relevance is HIGH. Browse branches includes Abbrev is BC10. Name is Nervous System",
+            "score": 0.455810546875
+        },
+        {
+            "id": "wiki20220301en001_59295",
+            "title": "Positron emission tomography",
+            "content": "PET scanners can incorporate a CT scanner and are known as PET-CT scanners. PET scan images can be reconstructed using a CT scan performed using one scanner during the same session. One of the disadvantages of a PET scanner is its high initial cost and ongoing operating costs. Uses",
+            "score": 0.44970703125
+        },
+        {
+            "id": "NCT01550484_12",
+            "title": "A Trial of 18F-AV-133 Positron Emission Tomography (PET) Imaging to Differentiate Subjects",
+            "content": "United States. Geo point details: Lat is 38.62727. Lon is -90.19789, Facility is Research Site. City is Las Vegas. State is Nevada. Zip is 89106. Country is United States. Geo point details: Lat is 36.17497. Lon is -115.13722, Facility is Research Site. City is Cleveland. State is Ohio. Zip is 44195. Country is United States. Geo point details: Lat is 41.4995. Lon is -81.69541, Facility is Research Site. City is Philadelphia. State is Pennsylvania. Zip is 19107. Country is United States. Geo point details: Lat is 39.95233. Lon is -75.16379, Facility is Research Site. City is Providence. State is Rhode Island. Zip is 02906. Country is United States. Geo point details: Lat is 41.82399. Lon is -71.41283, Facility is Research Site. City is Dallas. State is Texas. Zip is 75390. Country is United States. Geo point details: Lat is 32.78306. Lon is -96.80667, Facility is Research Site. City is Houston. State is Texas. Zip is 77030. Country is United States. Geo point details: Lat is 29.76328.",
+            "score": 0.375244140625
+        },
+        {
+            "id": "NCT01122329_7",
+            "title": "A Positron Emission Tomography (PET) Study Evaluating Brain Metabolism of a Medical Food in",
+            "content": "includes Name is Joshua Grill, PhD. Affiliation is Mary S. Easton Center for Alzheimer's Disease Research at UCLA. Role is PRINCIPAL_INVESTIGATOR, Name is John Ringman, MD. Affiliation is Mary S. Easton Center for Alzheimer's Disease Research at UCLA. Role is STUDY_CHAIR, Name is Maryam Beigi, MD. Affiliation is Mary S. Easton Center for Alzheimer's Disease Research at UCLA. Role is STUDY_CHAIR, Name is Ellen Woo, PhD. Affiliation is Mary S. Easton Center for Alzheimer's Disease Research at UCLA. Role is STUDY_CHAIR, Name is Dan Silverman, MD, PhD. Affiliation is UCLA Department of Molecular and Medical Pharmacology. Role is STUDY_CHAIR, Name is Cathy Lee, PhD. Affiliation is Mary S. Easton Center for Alzheimer's Disease Research at UCLA. Role is STUDY_CHAIR, Name is Jeffrey Cummings, MD. Affiliation is Mary S. Easton Center for Alzheimer's Disease Research at UCLA. Role is STUDY_CHAIR. Locations includes Facility is 200 Medical Plaza, UCLA Medical Center. City is Los Angeles. State",
+            "score": 0.373046875
+        },
+        {
+            "id": "NCT01122329_10",
+            "title": "A Positron Emission Tomography (PET) Study Evaluating Brain Metabolism of a Medical Food in",
+            "content": "Disorders. Relevance is LOW, Id is T2192. Name is Familial Alzheimer Disease. As found is Alzheimer's Disease. Relevance is HIGH. Browse branches includes Abbrev is BC10. Name is Nervous System Diseases, Abbrev is BXM. Name is Behaviors and Mental Disorders, Abbrev is All. Name is All Conditions, Abbrev is Rare. Name is Rare Diseases. Has results is False.",
+            "score": 0.365234375
+        },
+        {
+            "id": "NCT01550484_11",
+            "title": "A Trial of 18F-AV-133 Positron Emission Tomography (PET) Imaging to Differentiate Subjects",
+            "content": "United States. Geo point details: Lat is 41.30815. Lon is -72.92816, Facility is Research Site. City is Kansas City. State is Kansas. Zip is 66160. Country is United States. Geo point details: Lat is 39.11417. Lon is -94.62746, Facility is Research Site. City is Shreveport. State is Louisiana. Zip is 71103. Country is United States. Geo point details: Lat is 32.52515. Lon is -93.75018, Facility is Research Site. City is Baltimore. State is Maryland. Zip is 21287. Country is United States. Geo point details: Lat is 39.29038. Lon is -76.61219, Facility is Research Site. City is Boston. State is Massachusetts. Zip is 02114. Country is United States. Geo point details: Lat is 42.35843. Lon is -71.05977, Facility is Research Site. City is St. Louis. State is Missouri. Zip is 63110. Country is United States. Geo point details: Lat is 38.62727. Lon is -90.19789, Facility is Research Site. City is Las Vegas. State is Nevada. Zip is 89106. Country is United States. Geo point details: Lat is",
+            "score": 0.35888671875
+        }
+    ]
+}

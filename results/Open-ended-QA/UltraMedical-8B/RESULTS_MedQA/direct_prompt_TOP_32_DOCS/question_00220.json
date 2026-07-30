@@ -1,0 +1,19 @@
+{
+    "background": "A 48-year-old man seeks evaluation at a clinic with a complaint of breathlessness for the past couple of weeks. He says that he finds it difficult to walk a few blocks and has to rest. He also complains of a cough for the past 3 months, which is dry and hacking in nature. The medical history is relevant for an idiopathic arrhythmia for which he takes amiodarone daily. He is a non-smoker and does not drink alcohol. He denies any use of illicit drugs. The vital signs are as follows: heart rate 98/min, respiratory rate 16/min, temperature 37.6°C (99.68°F), and blood pressure 132/70 mm Hg. The physical examination is significant for inspiratory crackles over the lung bases. An echocardiogram shows a normal ejection fraction. A chest radiograph is performed and shown below. Which of the following findings will most likely be noted on spirometry?",
+    "option": "\nA. Decreased FEV1 and normal FVC \nB. Decreased FEV1 and FVC with decreased FEV1/FVC ratio \nC. Decreased FEV1 and FVC with normal FEV1/FVC ratio \nD. Increased FEV1 and FVC\n",
+    "ground_truth": "C",
+    "prediction": " Restrictive pattern ",
+    "document": [
+        "ID: PMC3815613, Content: Mr. V. had difficulty in talking because of his shortness of breath when evaluated in the Emergency, Department He was feeling fine the night before but awoke feeling very short of breath. Physical examination revealed vital signs of: T 98.4 F; P 114; BP 169/80; and R 30. He was observed to be experiencing moderate respiratory distress. Apart from his lungs, which showed poor air movement with bilateral expiratory wheezes, his physical examination was unremarkable. Mr V had a tachycardic regular rhythm with a normal S1 and S2, no murmurs on his heart examinaton. He scored 9/15 on the Geriatric Depression Scale and 29/30 on the Mini-Mental State Examination. His hemoglobin was 11.4 g/dL, hematocrit 33.6%, MCV 81.8, and WBC 23,300. Serum electrolytes, creatinine and BUN were normal. Chest radiography showed large lung fields, but no infiltrates or effusions. The pH was 7.19, pCO2 66.1 mm Hg, pO2 55.8 mm Hg, O2 saturation 80.3%.",
+        "ID: NEJMcpc2100283, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1810386, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Restrictive pattern </final_result>\n\nExplanation:\nThe patient's history of taking amiodarone for idiopathic arrhythmia is significant because amiodarone is known to cause pulmonary toxicity, which can manifest as interstitial pneumonitis or pulmonary fibrosis. The symptoms of breathlessness and the physical examination finding of inspiratory crackles over the lung bases, along with the chest radiograph showing changes consistent with interstitial lung disease or fibrosis, support this diagnosis.\n\nIn restrictive lung disease, the lung volumes are reduced, which means that both the inspiratory reserve volume (IRV) and the expiratory reserve volume (ERV) are decreased. However, the ratio of forced expiratory volume in 1 second (FEV1) to forced vital capacity (FVC) is typically normal or increased because both FEV1 and FVC are reduced proportionally. This is in contrast to obstructive lung diseases, where FEV1/FVC ratio is decreased due to a disproportionate reduction in FEV1.\n\nOn spirometry, a restrictive pattern is characterized by a normal or increased FEV1/FVC ratio with reduced total lung capacity (TLC) and often a reduced FVC. The patient's use of amiodarone and the clinical and radiographic findings make a restrictive pattern on spirometry the most likely finding.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

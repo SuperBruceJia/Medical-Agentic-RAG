@@ -1,0 +1,17 @@
+{
+    "background": "Investigators conduct a study that evaluates the effect of finasteride on the incidence of prostate cancer in 500 patients. The investigators recruit an additional 1000 patients for the study. Which of the following effects will this have on the research study?",
+    "option": "\nA. Greater chance of a Type I error \nB. Greater chance of a Type II error \nC. Less chance of a Type I error \nD. Less chance of a Type II error \nE. Impossible to predict\n",
+    "ground_truth": "D",
+    "prediction": "E",
+    "document": [
+        "ID: PMC7780730, Content: In cancer prevention trials, the clinical trial for finasteride, which was prescribed to patients with high-risk prostate cancer, used a surrogate end point, presence of prostate cancer shown by biopsy after 7 years of follow-up, in place of the true end point, elimination of symptomatic disease or reduction in mortality rate. Using this surrogate end point decreased the sample size needed to detect prevention effects by 50000 compared with using the true end point. Although this is a substantial decrease in sample size, researchers discovered that finasteride reduced the incidence of positive biopsy results because of the treatment\u2019s effect on prostate-specific antigen levels, which altered the pattern of biopsy sampling and affected the rate of false-positive results."
+    ],
+    "response": {
+        "content": " <final_result>E.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

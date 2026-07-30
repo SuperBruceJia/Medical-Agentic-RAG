@@ -1,0 +1,17 @@
+{
+    "background": "A 64-year-old male with a past medical history of two myocardial infarctions presents to the emergency room with shortness of breath. He notes that he stopped taking his furosemide two weeks prior, because he ran out of pills. On exam, his oxygen saturation is 78%, his lungs have crackles throughout, and jugular venous pulsation is located at the earlobe. EKG and troponin levels are normal. Which of the following is consistent with this man's pulmonary physiology?",
+    "option": "\nA. Decreased Aa gradient, decreased surface area for diffusion, normal diffusion distance \nB. Decreased Aa gradient, increased surface area for diffusion, decreased diffusion distance \nC. Increased Aa gradient, normal surface area for diffusion, increased diffusion distance \nD. Increased Aa gradient, decreased surface area for diffusion, increased diffusion distance\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: NEJMcpc1810386, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>D. Increased Aa gradient, decreased surface area for diffusion, increased diffusion distance</final_result>The patient has acute pulmonary edema, which is consistent with decreased surface area for diffusion and increased diffusion distance. The increased Aa gradient is due to the increased pulmonary blood volume and decreased surface area for diffusion is due to the decreased compliance of the lungs. The increased diffusion distance is due to the increased interstitial edema.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 27-year-old man presents to the emergency room complaining of left shoulder pain for several weeks. He says that the pain often worsens when he tries to sleep on his left side. Although he tried several pain medications, none of the pain medications helped. He is an amateur tennis player who practices on weekends. He denies any trauma during his practice sessions. On examination of the shoulder joint, severe tenderness was present localized to the greater tuberosity of the left shoulder joint along with biceps tendon tenderness over the bicipital groove. The range of motion was limited to the left side. An X-ray of the joint showed narrowing of the acromiohumeral space with sclerosis and spurring of the acromion. Routine blood test results are normal except for the rheumatoid factor, which is positive. What is the most likely diagnosis?",
+    "option": "\nA. Trauma \nB. Rheumatoid arthritis \nC. Osteoarthritis \nD. Rotator cuff injury\n",
+    "ground_truth": "D",
+    "prediction": "Rotator cuff tendinopathy",
+    "document": [
+        "ID: StatPearls, Content: It worsens with overhead activities, and patients often describe a painful arc during flexion and abduction at 60 degrees to 120 degrees and report pain at night due to lying on the same side. The presentation can be acute or chronic in onset. Young patients usually have an acute presentation because of a recent traumatic event or significant overexertion (e.g., lifting a heavy box). The function is often significantly impaired. Older patients or patients with repetitive overhead activities present chronically, and the loss of strength and function occurs gradually. The range of motion is normal, with positive provocative tests like Hawkins (pain on passive forced internal rotation of the shoulder). The drop arm test is confirmatory. If weakness is present on shoulder abduction, a rotator cuff tear should be suspected (MRI is the best test for diagnosis of rotator cuff tear)."
+    ],
+    "response": {
+        "content": " <final_result>Rotator cuff tendinopathy</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

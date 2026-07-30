@@ -1,0 +1,17 @@
+{
+    "background": "A 59-year-old man presents to his primary care provider with fatigue, a progressively worsening cough with flecks of blood, shortness of breath, and dark urine. He reports feeling ill for the past 3 weeks. Past medical history is significant for hypertension and hyperlipidemia. He takes chlorthalidone and atorvastatin. Family history is noncontributory. He has smoked 20\u201330 cigarettes daily for the past 26 years. Anti-glomerular basement membrane serologies are positive. Which of the following is a specific feature for this patient\u2019s condition?",
+    "option": "\nA. Granulomatous inflammation and necrotizing vasculitis \nB. Positive cryoglobulins \nC. Linear IgG staining on immunofluorescence \nD. Longitudinal splitting and thickening of the glomerular basement membrane\n",
+    "ground_truth": "C",
+    "prediction": "The patient may be suffering from Goodpasture's syndrome (GS).",
+    "document": [
+        "ID: StatPearls, Content: It presents with the characteristic crescents in the Bowman space on the H&E stain. Crescents are an extra capillary proliferation of macrophages, fibroblasts, and epithelial cells, as well as fibrin deposition due to a rupture of the glomerular membrane, indicating a severe injury to the glomerular capillary wall. The differential diagnosis is possible through histologic immunofluorescence patterns on renal biopsy. Immunofluorescence patterns help identify the etiology. Linear pattern: caused by anti-basement membrane antibodies, as is characteristic of Goodpasture syndrome. Granular pattern: caused by immune complex deposition. This pattern can occur in post-streptococcal glomerulonephritis or diffuse proliferative glomerulonephritis. Negative immunofluorescence: in some diseases, such as Wegener granulomatosis, microscopic polyangiitis, and Churg-Strauss syndrome, the tissue is negative to immunofluorescence."
+    ],
+    "response": {
+        "content": " <final_result>The patient may be suffering from Goodpasture's syndrome (GS).</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

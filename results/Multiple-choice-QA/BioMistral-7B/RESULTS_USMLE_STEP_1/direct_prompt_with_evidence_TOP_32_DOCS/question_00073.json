@@ -1,0 +1,17 @@
+{
+    "background": "A 45-year-old man comes to the office for a follow-up examination 1 month after routine urinalysis showed an increased protein concentration. He has a 15-year history of type 2 diabetes mellitus and a 10-year history of hypertension. Current medications include hydrochlorothiazide, insulin, and metformin. His blood pressure is 150/80 mm Hg. Physical examination shows no other abnormalities. Daily lisinopril therapy is started. Which of the following sets of changes in glomerular hemodynamics is most likely to occur in this patient as a result of this pharmacotherapy?",
+    "option": "\nA. increased renal blood flow, increased ultrafiltration pressure, decreased glomerular filtration rate \nB. increased renal blood flow, decreased ultrafiltration pressure, increased glomerular filtration rate \nC. increased renal blood flow, decreased ultrafiltration pressure, decreased glomerular filtration rate \nD. decreased renal blood flow, increased ultrafiltration pressure, decreased glomerular filtration rate \nE. decreased renal blood flow, decreased ultrafiltration pressure, increased glomerular filtration rate \nF. decreased renal blood flow, decreased ultrafiltration pressure, decreased glomerular filtration rate\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: pubmed23n0523, Content: Diabetic nephropathy, or diabetic kidney disease, affects 20 to 30 percent of patients with diabetes. It is a common cause of kidney failure. Diabetic nephropathy presents in its earliest stage with low levels of albumin (microalbuminuria) in the urine. The most practical method of screening for microalbuminuria is to assess the albumin-to-creatinine ratio with a spot urine test. Results of two of three tests for microalbuminuria should be more than 30 mg per day or 20 mcg per minute in a three- to six-month period to diagnose a patient with diabetic nephropathy. Slowing the progression of diabetic nephropathy can be achieved by optimizing blood pressure (130/80 mm Hg or less) and glycemic control, and by prescribing an angiotensin-converting enzyme inhibitor or angiotensin receptor blocker. Patients with diabetes and isolated microalbuminuria or hypertension benefit from angiotensin-converting enzyme inhibitors or angiotensin receptor blockers. In the event that these medications cannot be prescribed, a nondihydropyridine calcium channel blocker may be considered. Serum creatinine and potassium levels should be monitored carefully for patients receiving angiotensin-converting enzyme inhibitors or angiotensin receptor blockers. These medications should be stopped if hyperkalemia is pronounced."
+    ],
+    "response": {
+        "content": " <final_result>D. decreased renal blood flow, decreased ultrafiltration pressure, decreased glomerular filtration rate</final_result>Increased proteinuria is associated with diabetic nephropathy, which is the leading cause of end-stage renal disease in developed countries. The early stages of diabetic nephropathy are characterized by microalbuminuria, which is defined as a urinary albumin excretion rate between 30 and 300 mg per day. The patient has type 2 diabetes and hypertension, which",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

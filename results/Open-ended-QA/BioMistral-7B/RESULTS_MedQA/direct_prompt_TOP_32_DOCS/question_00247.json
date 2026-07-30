@@ -1,0 +1,17 @@
+{
+    "background": "A 42-year-old man with AIDS comes to the physician for intermittent fever, nonproductive cough, malaise, decreased appetite, abdominal pain, and a 3.6-kg (8-lb) weight loss over the past month. He has not seen a doctor since he became uninsured 2 years ago. His temperature is 38.3°C (100.9°F). Abdominal examination shows mild, diffuse tenderness throughout the lower quadrants. The liver is palpated 2–3 cm below the right costal margin, and the spleen is palpated 1–2 cm below the left costal margin. His CD4+ T-lymphocyte count is 49/mm3 (N ≥ 500 mm3). Blood cultures grow acid-fast organisms. A PPD skin test shows 4 mm of induration. Which of the following is the most appropriate pharmacotherapy for this patient's condition?",
+    "option": "\nA. Voriconazole \nB. Amphotericin B and itraconazole \nC. Erythromycin \nD. Azithromycin and ethambutol\n",
+    "ground_truth": "D",
+    "prediction": "The most appropriate pharmacotherapy for this patient's condition is antituberculosis therapy, including isoniazid, rifampin, pyrazinamide, and ethambutol for 2 months followed by isoniazid and rifampin for an additional 4 months. The patient should also be started on highly active antiretroviral therapy (HAART).",
+    "document": [
+        "ID: NEJMcpc1616396, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>The most appropriate pharmacotherapy for this patient's condition is antituberculosis therapy, including isoniazid, rifampin, pyrazinamide, and ethambutol for 2 months followed by isoniazid and rifampin for an additional 4 months. The patient should also be started on highly active antiretroviral therapy (HAART).</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

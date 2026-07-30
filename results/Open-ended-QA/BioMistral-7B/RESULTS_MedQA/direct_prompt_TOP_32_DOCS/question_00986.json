@@ -1,0 +1,17 @@
+{
+    "background": "A 60-year-old man comes to the physician because of a 2-month history of cough productive of yellow sputum with occasional streaks of blood. He has a history of pulmonary tuberculosis. He is afebrile. Pulmonary examination shows inspiratory crackles at the left infraclavicular area. An x-ray of his chest shows a radiopaque mass in the left upper lung lobe that shifts upon repositioning. A sputum sample does not grow acid-fast bacteria despite multiple cultures. Which of the following is the most likely cause of this patient's condition?",
+    "option": "\nA. Asbestos inhalation \nB. Neoplastic transformation \nC. Opportunistic colonization \nD. Abscess formation\n",
+    "ground_truth": "C",
+    "prediction": "Pulmonary metastasis from lung cancer is the most likely cause of this patient's condition",
+    "document": [
+        "ID: PMC2730556, Content: A Symptoms included cough for more than 7 days, chest pain, wheezing, pyrexia for more than 7 days, night sweats, malaise and weight loss B Physical signs included chest crackles, decrease in chest sounds, ralles, erythematous nodular skin abscessess, prolonged chest sounds and wheezing C Abnormal chest radiography findings consistent with a diagnosis of active tuberculosis included lung consolidation, cavitation, mediastinal enlargement, linear fibrotic opacities, para-cardiac infiltration, para-hilar infiltration, hilar enlargement, fibronodular infiltration, blunting of the phrenic sinus, and pleural effusion D Abnormal chest CT scan findings consistent with a diagnosis of active tuberculosis included lung consolidation, mediastinal lymphadenopathy, cavitation, calcified nodules, miliary nodules, characteristic lung infiltration and pleural effusion. Patient 284 did not have a CT scan."
+    ],
+    "response": {
+        "content": " <final_result>Pulmonary metastasis from lung cancer is the most likely cause of this patient's condition</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

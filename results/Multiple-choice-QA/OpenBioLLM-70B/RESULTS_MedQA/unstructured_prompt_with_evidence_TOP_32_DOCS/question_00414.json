@@ -1,0 +1,17 @@
+{
+    "background": "A 46-year-old woman comes to the physician because of a 3-day history of diarrhea, moderate abdominal pain, and weakness. Her symptoms began on the return flight from a 2-week yoga retreat in India, where she stayed at a resort. She was mildly nauseous as she boarded the flight, and diarrhea followed immediately after eating the in-flight meal. Since then, she has had up to five watery stools daily. She has a 1-year history of gastroesophageal reflux disease and is allergic to shellfish. Her only medication is ranitidine. She appears lethargic. Her temperature is 37°C (98.6°F), pulse is 70/min, and blood pressure is 115/72 mm Hg. Abdominal examination shows diffuse tenderness with no guarding or rebound. Bowel sounds are hyperactive. Which of the following is the most likely pathogen?",
+    "option": "\nA. Giardia intestinalis \nB. Shigella species \nC. Staphylococcus aureus \nD. Enterotoxigenic Escherichia coli\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: NEJMcpc2107344, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900594, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211367, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1609308, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1810391, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913476, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913473, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115850, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': \"<final_result>D. Enterotoxigenic Escherichia coli</final_result> The patient's symptoms, including diarrhea, abdominal pain, and weakness, along with the recent travel history to India, are suggestive of an infectious etiology. Among the given options, Enterotoxigenic Escherichia coli (ETEC) is the most likely pathogen. ETEC is a common cause of traveler's diarrhea and can be associated with consumption of contaminated food or water. The patient's symptoms began after eating the in-flight meal, which could have been contaminated. The absence of bloody diarrhea and the presence of diffuse tenderness without guarding or rebound make ETEC more likely than Shigella species or Staphylococcus aureus. Giardia intestinalis typically presents with watery diarrhea that may be intermittent and is often associated with camping or drinking untreated water, which does not align with this patient's history. Therefore, the most likely pathogen in this case is Enterotoxigenic Escherichia coli.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

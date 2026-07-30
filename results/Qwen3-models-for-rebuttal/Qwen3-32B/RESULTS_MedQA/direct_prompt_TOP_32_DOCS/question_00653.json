@@ -1,0 +1,25 @@
+{
+    "background": "A 45-year-old woman is brought to the emergency department by her husband due to upper abdominal pain, nausea, and vomiting for the past couple of hours. She had similar episodes in the past, which were often precipitated by food but resolved spontaneously. Her temperature is 38.3°C (101.0°F), heart rate is 96/min, blood pressure is 118/76 mm Hg, and respiratory rate is 16/min. Physical examination reveals tenderness over the right upper quadrant that is severe enough to make her stop breathing when deeply palpated in the area. Lab results show:\nLeukocyte count 18,000/mm3 with 79% neutrophils\nAspartate aminotransferase 67 IU/L\nAlanine aminotransferase 71 IU/L\nSerum amylase 46 U/L\nSerum Lipase 55 U/L\nSerum calcium 8.9 mg/dL\nUltrasonography of the abdomen is shown below. During the ultrasound exam, the patient complains of tenderness when the probe presses down on her right upper quadrant. Which of the following is the most likely cause of her pain?",
+    "option": "\nA. Acute calculous cholecystitis \nB. Acute acalculous cholecystitis \nC. Acute pancreatitis \nD. Ascending cholangitis\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: NEJMcps1701742, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1609308, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027087, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900592, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100278, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1610099, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616393, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802829, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "\n\n<final_result>A</final_result>  \nThe patient's presentation of right upper quadrant pain with Murphy's sign, fever, leukocytosis, and normal amylase/lipase supports **acute calculous cholecystitis (A)**. The history of food-related episodes and absence of jaundice (ruling out cholangitis) further align with gallstone-related inflammation. Normal pancreatic enzymes exclude pancreatitis, and the acute infection signs (fever, neutrophilia) distinguish it from biliary colic.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning_content": "\nOkay, let's tackle this question. The patient is a 45-year-old woman with upper abdominal pain, nausea, and vomiting. She has a history of similar episodes related to food. Her temperature is elevated (38.3°C), heart rate is increased (96), and WBC is 18,000 with 79% neutrophils. The liver enzymes (AST and ALT) are mildly elevated, but amylase and lipase are within normal limits. The ultrasound is mentioned but not visible, but during the exam, she had tenderness in the right upper quadrant.\n\nFirst, the differential for right upper quadrant pain includes cholecystitis, cholangitis, and maybe pancreatitis. Let's look at the lab results. Amylase and lipase are normal, which makes acute pancreatitis less likely. Acute pancreatitis typically has elevated amylase and lipase. So option C can be ruled out.\n\nNow between the cholecystitis options. Calculous (A) and acalculous (B). The patient has a history of episodes precipitated by food, which is typical of gallstones causing biliary colic. The presence of fever and leukocytosis suggests an acute infection. The Murphy's sign is positive here, as she stops breathing during deep palpation in the right upper quadrant, which is a classic sign of acute cholecystitis. \n\nAcute calculous cholecystitis is the most common form, usually due to gallstones. Acalculous would be without stones, but since the patient's history is related to food (which often relates to gallstones), A is more likely. Ascending cholangitis (D) usually presents with Charcot's triad: fever, jaundice, and right upper quadrant pain. The patient doesn't mention jaundice, so D is less likely. \n\nSo the answer is A. Acute calculous cholecystitis.\n"
+    }
+}

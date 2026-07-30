@@ -1,0 +1,19 @@
+{
+    "background": "Two hours after undergoing open cholecystectomy for complicated cholecystitis, a 48-year-old woman develops dizziness, lethargy, abdominal pain, and nausea. She has systemic lupus erythematosus and hypertension. Prior to hospitalization, her medications included nifedipine and prednisolone. Her pulse is 112/min and blood pressure is 90/64 mm Hg. Examination shows central obesity. The abdomen is soft and non-tender, and the laparoscopic incisions have no discharge. Her serum cortisol and serum ACTH are decreased. Which of the following additional findings is most likely in this patient?",
+    "option": "\nA. Normal anion gap metabolic acidosis \nB. Hyperkalemia \nC. Hyperglycemia \nD. Hyponatremia\n",
+    "ground_truth": "D",
+    "prediction": "Hyponatremia",
+    "document": [
+        "ID: NEJMcpc1900598, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616020, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1613467, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Hyponatremia</final_result>Explanation: The patient's presentation of dizziness, lethargy, abdominal pain, and nausea, along with her medical history of systemic lupus erythematosus and hypertension, suggests an adrenal insufficiency. The decreased serum cortisol and ACTH levels further support this diagnosis. In the context of adrenal insufficiency, hypoglycemia is a common complication due to the lack of cortisol, which is responsible for gluconeogenesis. However, in this case, the most likely additional finding would be hyponatremia rather than hypoglycemia.  Adrenal insufficiency can lead to decreased aldosterone production, which plays a role in sodium reabsorption in the kidneys. This can result in inadequate sodium levels in the blood, leading to hyponatremia. The patient's central obesity and history of hypertension may also contribute to fluid retention and further exacerbate the hyponatremia.  Therefore, the most likely additional finding in this patient is hyponatremia, which should be promptly recognized and managed to prevent potentially serious complications such as cerebral edema.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

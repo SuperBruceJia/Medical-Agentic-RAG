@@ -1,0 +1,19 @@
+{
+    "background": "A 72-year-old woman presents to the emergency department with altered mental status. 90 minutes ago, the patient was found by a neighbor unarousable on the couch with multiple empty bottles of medication on the floor next to her. Social history is significant for alcohol abuse. Physical examination reveals an awake female with a fluctuating level of consciousness, not oriented to time or place. No focal neurologic deficits. Which of the following additional findings would most likely be present in this patient?",
+    "option": "\nA. Hallucinations \nB. Irreversibility \nC. Multi-infarct dementia \nD. Normal vital signs\n",
+    "ground_truth": "A",
+    "prediction": "Thiamine deficiency and Wernicke's encephalopathy",
+    "document": [
+        "ID: NEJMcpc1509361, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201240, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC6905615, Content: A 67-year-old woman was admitted to the emergency department for a minor head laceration that occurred after a fall resulting from alcohol intoxication. She was alert, oriented, looked well and had a pulse of 120 beats per minute. Her blood alcohol level was 210 mg/dL (45.6 mmol/L). She said for the past 5 years she drank 8 beers per day and has previously been admitted to residential addiction treatment programs but has never seen an addiction medicine physician. For some, but not all, of her prior attempts at alcohol cessation, she became mildly tremulous. She did not have a history of blackouts, withdrawal seizures, delirium tremens or other substance use, including benzodiazepines. Eight hours after her last drink, she looked well, was no longer intoxicated, and her heart rate was unchanged at 120 beats per minute. She was otherwise stable and asked about outpatient addiction treatment."
+    ],
+    "response": {
+        "content": "<final_result>Thiamine deficiency and Wernicke's encephalopathy</final_result>\n\nExplanation:\nThe patient's presentation of altered mental status with a history of alcohol abuse suggests the possibility of a toxic ingestion or withdrawal, as well as a chronic condition such as thiamine (vitamin B1) deficiency leading to Wernicke's encephalopathy. The presence of multiple empty bottles of medication on the floor may indicate an intentional overdose, but given the social history of alcohol abuse, thiamine deficiency is a critical consideration.\n\nWernicke's encephalopathy is characterized by the classic triad of confusion, ataxia, and ophthalmoplegia, but all three do not need to be present for diagnosis. Given that the patient is unarousable and later found to be awake with a fluctuating level of consciousness, it is possible that she was in a state of pre-rapid eye movement (REM) sleep, which is common in thiamine deficiency and Wernicke's encephalopathy.\n\nOther findings that could be present in this patient include:\n\n- Nystagmus\n- Horizontal gaze palsy\n- Ophthalmoplegia\n- Ataxia or gait disturbance\n- Memory impairment or confabulation\n\nIt is crucial to assess and manage potential thiamine deficiency promptly to prevent further neurological damage and to address any other acute medical issues resulting from the overdose or underlying chronic conditions.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

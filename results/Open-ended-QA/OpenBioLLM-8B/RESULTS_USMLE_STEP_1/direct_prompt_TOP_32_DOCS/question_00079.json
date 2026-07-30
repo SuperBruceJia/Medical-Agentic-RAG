@@ -1,0 +1,19 @@
+{
+    "background": "A 3-year-old boy is brought to the office because of a 2-day history of bulging of his left eye. He says his eye hurts. He has no history of major medical illness or recent trauma to the area, and he receives no medications. Vital signs are within normal limits. Physical examination shows exophthalmos of the left eye. MRI of the brain shows a 2-cm mass involving the ocular muscles of the left eye. A biopsy specimen of the mass shows malignant cells, some of which have striations. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Neuroblastoma \nB. Pheochromocytoma \nC. Retinoblastoma \nD. Rhabdomyosarcoma \nE. Thyroid cancer\n",
+    "ground_truth": "D",
+    "prediction": "{'content': 'The most likely diagnosis for the 3-year-old boy with exophthalmos of the left eye and a brain MRI showing a 2-cm mass involving the ocular muscles, with biopsy specimens showing malignant cells with striations, is rhabdomyosarcoma.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: StatPearls, Content: It is important to ask about family history of ocular malignancies. The most common presenting features are the following: Leucocoria: (whitish pupillary reflex): It is the most common presenting feature and accounts for 60% of cases. Strabismus: It is the second common presenting feature, and it is therefore important to perform fundus examination in all patients of childhood squint. Painful red eye: Painful red along with secondary glaucoma and associated buphthalmos can be present. Inflammation: Orbital inflammation resembling pre-septal or orbital cellulitis can also be a presenting feature. Metastatic disease: Metastatic disease involving lymph nodes, liver, lungs, brain, and bones is rare before ocular involvement. Intraretinal tumor: Intraretinal retinoblastoma is homogenous, dome-shaped whitish lesion along with calcification.",
+        "ID: NEJMicm2118356, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: Diseases of the Brain, Head and Neck, Spine 2020–2023, Content: Patients present with sudden painful proptosis, ophthalmoplegia (III, IV, VI), vision loss (II), uveitis and retinal detachment. An ill-defined enhancing pseudo-mass involving any area of the orbit is best detected on post-contrast FS T1-WI. A very fast response to corticosteroid treatment is necessary to confirm the diagnosis. Graves’ disease is an autoimmune disease affecting the thyroid and Graves’ ophtalmopathy is found in more than 25% of the patients. Extraocular muscle hypertrophy and adipogenesis cause increased ocular pressure and proptosis, possible diplopia (extraocular muscle involvement) and vision loss (II). Esthesioneuroblastoma or olfactory neuroblastoma is a rare tumor arising from the olfactory neurosensory receptor cells in the olfactory epithelium of the high nasal vault. Nasal obstruction, rhinorrhea, epistaxis, anosmia, headaches are common."
+    ],
+    "response": {
+        "content": "The most likely diagnosis for the 3-year-old boy with exophthalmos of the left eye and a brain MRI showing a 2-cm mass involving the ocular muscles, with biopsy specimens showing malignant cells with striations, is rhabdomyosarcoma.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

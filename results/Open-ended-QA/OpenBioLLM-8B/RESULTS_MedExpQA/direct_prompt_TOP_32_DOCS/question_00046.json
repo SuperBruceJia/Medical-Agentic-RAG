@@ -1,0 +1,19 @@
+{
+    "background": "A 70-year-old woman with a history of anorexia, weight loss, discomfort in the muscles and proximal joints and pain in the temporomandibular region who comes to the emergency department for unilateral loss of vision (hand movement), sudden and painless onset (afferent pupillary defect).what test would you request first for diagnostic purposes?",
+    "option": "\nA. Lumbar puncture \nB. C Reactive Protein \nC. Magnetic resonance angiography \nD. Carotid ultrasound\n",
+    "ground_truth": "B",
+    "prediction": "{'content': 'The test that would be requested first for diagnostic purposes is the CT scan.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc2002416, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC6040475, Content: Alongside his headaches, the patient developed bilateral jaw pain with claudication. He independently sought advice from his dentist and returned with a diagnosis of bruxism. Three days after the CT scan (3 months after initial presentation to healthcare), the patient visited ophthalmology for a routine glaucoma follow-up appointment. The ophthalmologist elicited episodes of diplopia, amaurosis fugax and significant weight loss in the preceding months. There was no history of scalp tenderness, fever or proximal muscle pain and stiffness. Examination revealed bilateral tender, nodular and weakly pulsatile temporal arteries. There was no relative afferent pupillary defect or anterior ischaemic optic neuropathy. In light of the ongoing headaches, jaw claudication, diplopia, amaurosis fugax and weight loss, a diagnosis of GCA was suspected. The patient was referred the same day to the rheumatology department for prompt review.",
+        "ID: NEJMcpc2211375, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The test that would be requested first for diagnostic purposes is the CT scan.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

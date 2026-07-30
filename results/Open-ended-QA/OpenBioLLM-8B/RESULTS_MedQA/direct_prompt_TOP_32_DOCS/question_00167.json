@@ -1,0 +1,19 @@
+{
+    "background": "A 43-year-old woman is brought to the emergency department by her brother for severe chest pain. The patient recently lost her husband in a car accident and is still extremely shocked by the event. On physical examination, her blood pressure is 105/67 mm Hg, the heart rate is 96/min and regular, breathing rate is 23/min, and the pulse oximetry is 96%. An S3 heart sound and rales in the lower right and left lung lobes are heard. A 12-lead ECG shows no significant findings. Echocardiography shows an enlarged left ventricle and left atrium. The patient is stabilized and informed about the diagnosis and possible treatment options. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Atrial fibrillation \nB. Constrictive pericarditis \nC. Takotsubo cardiomyopathy \nD. Restrictive cardiomyopathy\n",
+    "ground_truth": "C",
+    "prediction": "{'content': 'The most likely diagnosis for the patient described is acute myocarditis.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc2004975, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: wiki20220301en324, Content: Physical examination The general appearance of patients may vary according to the experienced symptoms; the patient may be comfortable, or restless and in severe distress with an increased respiratory rate. A cool and pale skin is common and points to vasoconstriction. Some patients have low-grade fever (38–39 °C). Blood pressure may be elevated or decreased, and the pulse can become irregular. If heart failure ensues, elevated jugular venous pressure and hepatojugular reflux, or swelling of the legs due to peripheral edema may be found on inspection. Rarely, a cardiac bulge with a pace different from the pulse rhythm can be felt on precordial examination. Various abnormalities can be found on auscultation, such as a third and fourth heart sound, systolic murmurs, paradoxical splitting of the second heart sound, a pericardial friction rub and rales over the lung.",
+        "ID: NEJMcpc1810386, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The most likely diagnosis for the patient described is acute myocarditis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

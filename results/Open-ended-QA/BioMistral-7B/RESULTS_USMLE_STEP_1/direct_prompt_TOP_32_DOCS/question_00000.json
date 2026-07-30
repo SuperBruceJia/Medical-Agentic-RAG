@@ -1,0 +1,17 @@
+{
+    "background": "Serum LDL-cholesterol concentrations are maeasured in blood samples collected from 25 healthy volunteers. The data follow a normal distribution. The mean and standard deviation for this group are 130 mg/dL and 25 mg/dL, respectively. The standard error of the mean is 5.0. With a 95% confidence level, the true mean for the population from which this sample was drawn falls within which of the following ranges (in mg/dL)?",
+    "option": "\nA. 105-155 \nB. 120-140 \nC. 125-135 \nD. 128-132 \nE. 129-131\n",
+    "ground_truth": "B",
+    "prediction": "95.0 to 165.0",
+    "document": [
+        "ID: wiki20220301en011, Content: When the sample size is large (n\u226530) This method is often acceptably accurate if the standard deviation, as compared to the mean, is not very large. A more accurate method is to perform the calculations on logarithmized values, as described in separate section later. The following example of this (not logarithmized) method is based on values of fasting plasma glucose taken from a reference group of 12 subjects: As can be given from, for example, a table of selected values of Student's t-distribution, the 97.5% percentile with (12-1) degrees of freedom corresponds to Subsequently, the lower and upper limits of the standard reference range are calculated as: Thus, the standard reference range for this example is estimated to be 4.4 to 6.3 mmol/L."
+    ],
+    "response": {
+        "content": " <final_result>95.0 to 165.0</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

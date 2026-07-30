@@ -1,0 +1,17 @@
+{
+    "background": "A 41-year-old man is brought to the emergency department after a suicide attempt. His wife found him on the bathroom floor with an empty bottle of medication next to him. He has a history of major depressive disorder. His only medication is nortriptyline. His pulse is 127/min and blood pressure is 90/61 mm Hg. Examination shows dilated pupils and dry skin. The abdomen is distended and there is dullness on percussion in the suprapubic region. An ECG shows tachycardia and a QRS complex width of 130 ms. In addition to intravenous fluid resuscitation, which of the following is the most appropriate pharmacotherapy?",
+    "option": "\nA. Naloxone \nB. Cyproheptadine \nC. Ammonium chloride \nD. Sodium bicarbonate\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: Patients with diphenhydramine toxicity present with an extension of adverse effects and generally include CNS depression and anticholinergic symptoms. Patients that present with mild to moderate poisoning exhibit more anticholinergic symptoms, which include dry mucous membranes, disorientation, tachycardia, mydriasis, urinary retention, hyperthermia, and decreased bowel sounds. Patients with more severe toxicity may also have severe delirium, seizures, psychosis, hypotension, dystonic reactions, hallucinations, and cardiac arrhythmias (i.e., QT prolongation and QRS prolongation). In rare cases, there are reports of rhabdomyolysis and renal failure in patients with prolonged agitation, coma, or seizures. An assessment utilizing the ABCDE (airway, breathing, circulation, disability, exposure) approach should be performed upon initial presentation to assess the severity of intoxication/overdose quickly."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> Sodium bicarbonate is the most appropriate pharmacotherapy for this patient. </final_result> ",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

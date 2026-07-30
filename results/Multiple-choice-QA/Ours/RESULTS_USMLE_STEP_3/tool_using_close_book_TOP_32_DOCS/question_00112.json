@@ -1,0 +1,51 @@
+{
+    "background": "A 20-year-old woman comes to the office because of a 2-day history of nasal congestion, runny nose, and nonproductive cough that has made it difficult for her to sleep. She has not had fever. Her brother with whom she resides also has similar symptoms. The patient's medical history is significant for mild persistent asthma for which she takes inhaled fluticasone- salmeterol twice daily and albuterol as needed. She has been using her albuterol more frequently during the past 2 days without much effect. During this time, her peak expiratory flow rates have been 70% to 80% of her baseline. Vital signs today are temperature 37.2°C (99.0°F), pulse 70/min, respirations 20/min, and blood pressure 110/70 mm Hg. Physical examination discloses inflamed nasal mucosa with clear discharge. The posterior oral pharynx is erythematous. Auscultation of the lungs discloses rare expiratory wheezes. Which of the following is the most appropriate pharmacotherapy for this patient's cough?",
+    "option": "\nA. Codeine \nB. Diphenhydramine \nC. Guaifenesin \nD. Ipratropium bromide \nE. Prednisone\n",
+    "ground_truth": "E",
+    "prediction": "D",
+    "document": [
+        "ID: pubmed23n0740, Content: A 20-year-old woman, with intolerance to non-steroid anti-inflammatory drugs (NSAIDs) who was diagnosed of asthma 2 years earlier. Both her mother and brother were asthmatic. Non-smoker. Anosmia and rhinosinusitis symptoms. Several hospitalizations for asthmatic attacks, the last one, one month before in the ICU that did not require mechanical ventilation. Skin tests negative to aeroallergens. Better personal PEF: 450 l/min. Previous treatment: salmeterol/fluticasone 50/500 1 inh/12h. and formoterol p.r.n. She came to the emergency room by ambulance due to evolution of fever, expectoration and headache after having gone to her physician, who had prescribed metamizole and azithromycin. She returned at one hour due to difficult breathing and Sat O(2) 89%. The physical examination showed abdominal breathing, 40 rpm and Sat O(2) 92% with nebulizer at 6 bpm, PEF: 180 l/min, tachycardia at 150 bpm, generalized wheezing. Hemodynamically stable. Blood gases with O(2) to 6 bpm: 7.28 pH, 45 pCO(2), 66pO(2), 21.1 HCO(3), Chest X-ray: no consolidations.",
+        "ID: NEJMcps1607526, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1607526, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1607526, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027088, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312734, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1909628, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1703513, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 20-year-old woman comes to the office because of a 2-day history of nasal congestion, runny nose, and nonproductive cough that has made it difficult for her to sleep. She has not had fever. Her brother with whom she resides also has similar symptoms. The patient's medical history is significant for mild persistent asthma for which she takes inhaled fluticasone- salmeterol twice daily and albuterol as needed. She has been using her albuterol more frequently during the past 2 days without much effect. During this time, her peak expiratory flow rates have been 70% to 80% of her baseline. Vital signs today are temperature 37.2°C (99.0°F), pulse 70/min, respirations 20/min, and blood pressure 110/70 mm Hg. Physical examination discloses inflamed nasal mucosa with clear discharge. The posterior oral pharynx is erythematous. Auscultation of the lungs discloses rare expiratory wheezes. Which of the following is the most appropriate pharmacotherapy for this patient's cough?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Codeine \nB. Diphenhydramine \nC. Guaifenesin \nD. Ipratropium bromide \nE. Prednisone\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-7bc2f948f96b44ceb347961594783975",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Codeine: This is a centrally acting antitussive, but it can cause significant side effects such as drowsiness and respiratory depression, which would not be ideal in a patient with asthma. Additionally, it is not typically used for the treatment of cough associated with the common cold.\\nB. Diphenhydramine: This is an antihistamine that can help with allergic symptoms and reduce cough by blocking histamine receptors. However, it is not the first-line treatment for a cough associated with a viral upper respiratory infection, and it can cause significant drowsiness, which might interfere with the patient's ability to sleep.\\nC. Guaifenesin: This is an expectorant that helps to thin mucus, making it easier to cough up. It is not indicated for a nonproductive cough, and the patient does not have a productive cough.\\nD. Ipratropium bromide: This is an anticholinergic that can help reduce secretions and is particularly useful in patients with asthma and a cough associated with increased secretions. It can be used in addition to her current asthma medications and is less likely to cause significant side effects.\\nE. Prednisone: This is a corticosteroid that can help reduce inflammation. While it might be beneficial for her asthma, it is not the first-line treatment for a viral upper respiratory infection and a nonproductive cough.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the patient's symptoms and medical history, the most appropriate pharmacotherapy for her cough is:\n\n<final_result>D. Ipratropium bromide</final_result>\n\nIpratropium bromide is an anticholinergic that can help reduce secretions and is particularly useful in patients with asthma and a cough associated with increased secretions. It can be used in addition to her current asthma medications and is less likely to cause significant side effects.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

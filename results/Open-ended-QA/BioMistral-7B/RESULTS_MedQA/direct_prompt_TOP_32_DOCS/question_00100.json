@@ -1,0 +1,17 @@
+{
+    "background": "A 2-day-old male newborn is brought to the physician because of yellowing of the skin and sclerae for 16 hours. He had previously been well. He was born at 38 weeks' gestation via uncomplicated vaginal delivery and weighed 3.1 kg (6 lb 13 oz). The mother has no medical insurance and did not receive prenatal care. The newborn's 4-year-old brother has sickle cell disease. Examination shows jaundice. The abdomen is mildly distended. The liver is palpated 1 cm below the right costal margin and the spleen tip is palpated just below the left costal margin. Laboratory studies show:\nHemoglobin 11 g/dL\nReticulocytes 9%\nLeukocytes 9,100/mm3\nPlatelets 244,000/mm3\nMaternal blood group 0, Rh-negative\nAnti-Rh antibody titer positive\nFetal blood group B, Rh-negative\nSerum\nBilirubin, total 11.3 mg/dL\nDirect 0.3 mg/dL\nWhich of the following is the most likely cause of this patient's condition?\"",
+    "option": "\nA. RBC sickling \nB. Anti-D antibodies \nC. Biliary duct malformation \nD. Anti-B antibodies\n",
+    "ground_truth": "D",
+    "prediction": "Gestational alloimmune disease (GAD)",
+    "document": [
+        "ID: PMC10928738, Content: The baby\u2019s blood group is O and Rrhesus Ppositive. Blood culture done twice at birth and on day 7 of life, both were negative. There was a raised Lactate Dehrogenase (LDH) of 1995 U/L, Eelevated total serum bilirubin 408 mmol/L (23.7 mg/dL), conjugated bilirubin of 88 mmol/L (4.4 mg/dL) and Eelevated reticulocyte count of 8.2%. Alanine Transferase (ALT) was 39 U/L and Aspartate Tranferase (AST) 106 U/L. Direct Coomb\u2019s test was positive. Prolonged bleeding time of 9 min, with normal PT of 2.0, PTT of 23.7 and INR of 1.7. Lumbar puncture was postponed due to thrombocytopaenia and history of prolonged bleeding after venipunctures. To exclude Nneonatal Aauto-Iimmune Tthrombocytopaenia (NAIT), platelet crossmatch studies were done using mother\u2019s and father\u2019s blood and found to be compatible. HSV serology revealed HSV 1/2 IgM positive on day 9 of life."
+    ],
+    "response": {
+        "content": " <final_result>Gestational alloimmune disease (GAD)</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 31-year-old man with a history of schizophrenia is brought to the emergency department by police after being found agitated and attempting to steal from a grocery store. His past medical history is only notable for a recent office note from his primary care doctor for treatment of seasonal allergies. His temperature is 101°F (38.3°C), blood pressure is 173/97 mmHg, pulse is 105/min, respirations are 16/min, and oxygen saturation is 98% on room air. Physical exam is notable for a man who is very irritable and restless. He is not cooperative with exam or history and becomes combative requiring intramuscular medications and security restraining him. After this event, the rest of his exam is notable for 7 mm pupils which are equal and reactive to light, spontaneous movement of all limbs, normal sensation, and warm and sweaty skin. The patient is answering questions and states he wants to kill himself. Which of the following substances was most likely used by this patient?",
+    "option": "\nA. Alcohol \nB. Cocaine \nC. Diphenhydramine \nD. Haloperidol\n",
+    "ground_truth": "B",
+    "prediction": "NMDA receptor antagonist (likely phencyclidine or PCP)",
+    "document": [
+        "ID: NEJMcpc1900591, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201237, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201240, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>NMDA receptor antagonist (likely phencyclidine or PCP)</final_result>\n\nExplanation: The patient's presentation includes hyperthermia (temperature of 101°F), hypertension (blood pressure of 173/97 mmHg), tachycardia (pulse of 105/min), agitation, combativeness, hallucinations, and suicidal ideation. The physical exam findings of 7 mm pupils that are equal and reactive to light, spontaneous movement of all limbs, normal sensation, and warm, sweaty skin, in conjunction with the clinical history of schizophrenia, suggest the use of a central nervous system (CNS) stimulant or hallucinogen. The combination of symptoms, particularly the agitation, hallucinations, and combativeness, along with the lack of miosis (pinpoint pupils) that would be expected with opioid overdose, makes an NMDA receptor antagonist like phencyclidine (PCP) a likely substance. PCP can cause violent behavior, hallucinations, and dissociative states, and is sometimes referred to as \"angel dust.\" It can also lead to hyperthermia, hypertension, and tachycardia. The patient's recent office note for treatment of seasonal allergies might be a red herring, as it does not provide a direct clue to the substance used, but it could indicate a recent visit to a healthcare provider, which might coincide with the patient's last known use of the substance in question.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,51 @@
+{
+    "background": "A 22-year-old man is brought to the emergency department by police after he was found undressing himself outside in 110°F weather. The patient refuses to answer any questions as he suspects that his care team is spying on him. The patient recently started college and has presented to the emergency department once before for polysubstance intoxication. The patient attempts to assault a nurse, is restrained, and given diphenhydramine and haloperidol. When the patient is able to be examined, he is somnolent and non-responsive. His temperature is 104°F (40°C), blood pressure is 147/98 mmHg, pulse is 120/min, respirations are 17/min, and oxygen saturation is 98% on room air. He does not comply with any commands, and it is not possible to freely manipulate his extremities due to rigidity. His mucous membranes are dry. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Catatonic schizophrenia \nB. Heat stroke \nC. Neuroleptic malignant syndrome \nD. Oversedation\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: NEJMcpc1710563, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201240, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211356, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: His wife found him and called EMS. He had several witnessed tonic-clonic seizures and also vomited en route to the emergency department (ED). He was endotracheally intubated. Despite standard treatment with benzodiazepines and a propofol infusion, he continued to seize and was transitioned to a midazolam infusion. His seizures ceased. He also required dexmedetomidine for additional sedation and persistent tachycardia. Per the patient's wife, the patient was not taking any prescribed medications and did not have any recent injuries or infections. Laboratory studies demonstrated hypokalemia (2.5 mmol/L), hypocalcemia (7.7 mg/dL), hyperglycemia (285 mg/dL) and an anion gap metabolic acidosis, gap 20 mmol/L, pH 7.24, lactate 9.2 mmol/L, and bicarbonate 16.7 mmol/L.",
+        "ID: NEJMcpc1913474, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201237, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1600838, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1509361, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 22-year-old man is brought to the emergency department by police after he was found undressing himself outside in 110°F weather. The patient refuses to answer any questions as he suspects that his care team is spying on him. The patient recently started college and has presented to the emergency department once before for polysubstance intoxication. The patient attempts to assault a nurse, is restrained, and given diphenhydramine and haloperidol. When the patient is able to be examined, he is somnolent and non-responsive. His temperature is 104°F (40°C), blood pressure is 147/98 mmHg, pulse is 120/min, respirations are 17/min, and oxygen saturation is 98% on room air. He does not comply with any commands, and it is not possible to freely manipulate his extremities due to rigidity. His mucous membranes are dry. Which of the following is the most likely diagnosis?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Catatonic schizophrenia \nB. Heat stroke \nC. Neuroleptic malignant syndrome \nD. Oversedation\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-16c79708297243fca2e0abdfca1ee3d5",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Catatonic schizophrenia: This condition can present with catatonia, which may include rigidity and refusal to follow commands. However, the acute onset and the presence of hyperthermia (104\\u00b0F) are not typical for catatonic schizophrenia. B. Heat stroke: This can cause hyperthermia, altered mental status, and dry mucous membranes. However, the patient's behavior (undressing in extreme heat) and the presence of rigidity are less consistent with heat stroke. C. Neuroleptic malignant syndrome (NMS): This is a severe reaction to antipsychotic medications, characterized by fever, rigidity, altered mental status, and autonomic dysfunction. The patient has been given haloperidol, which is a known trigger for NMS. D. Oversedation: This can cause somnolence and decreased responsiveness, but it does not typically present with rigidity or hyperthermia.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the comparison of the patient's symptoms and the characteristics of each condition:\n\n- **Catatonic Schizophrenia**: While catatonia can present with rigidity and refusal to follow commands, the acute onset and the presence of hyperthermia (104°F) are not typical for catatonic schizophrenia.\n- **Heat Stroke**: This can cause hyperthermia, altered mental status, and dry mucous membranes. However, the patient's behavior (undressing in extreme heat) and the presence of rigidity are less consistent with heat stroke.\n- **Neuroleptic Malignant Syndrome (NMS)**: This is a severe reaction to antipsychotic medications, characterized by fever, rigidity, altered mental status, and autonomic dysfunction. The patient has been given haloperidol, which is a known trigger for NMS.\n- **Oversedation**: This can cause somnolence and decreased responsiveness, but it does not typically present with rigidity or hyperthermia.\n\nGiven the patient's history of recent haloperidol administration, the presence of fever, rigidity, and altered mental status, the most likely diagnosis is **Neuroleptic Malignant Syndrome**.\n\n<final_result>C. Neuroleptic malignant syndrome</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

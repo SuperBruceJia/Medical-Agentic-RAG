@@ -1,0 +1,17 @@
+{
+    "background": "A 34-year-old man with acute lymphocytic leukemia presents for follow-up in the oncology clinic after his second cycle of chemotherapy. In addition to intermittent nausea, he has mild weakness, tingling, and numbness in his left hand. With his affected hand, he is able to grip, but occasionally drops small objects. His oncologist tells him that one of his chemotherapy agents likely caused his neuropathy given its strong association with neurotoxicity. He was recently treated with cyclophosphamide, vincristine, doxorubicin, dexamethasone, and dasatinib. The culprit medication works by which of the following mechanisms of action?",
+    "option": "\nA. Covalently X-links DNA \nB. Blocks microtubule formation \nC. Intercalates between DNA \nD. Modifies DNA transcription and protein synthesis\n",
+    "ground_truth": "B",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: Today consolidation therapy is widely used and includes therapy with a variety of chemotherapeutic drugs with good results. Maintenance therapy utilizes oral 6-mercaptopurine or methotrexate delivered once weekly or once monthly. Successful treatment of children with acute lymphocytic leukemia involves the administration of a multidrug regimen that is divided into several phases (i.e., induction, consolidation, and maintenance) and includes therapy directed to the central nervous system (CNS). CNS prophylaxis is done via an intrathecal approach. Patients often require 8 to 16 intrathecal treatments. If the patient has Ph-chromosome positive ALL, the current treatment includes the use of tyrosine kinase inhibitors like imatinib, nilotinib, dasatinib, or ponatinib. Several trials have shown a good response to these agents."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result>Doxorubicin works by intercalating between DNA, which is not mentioned in any of the options. The available evidence does not support any of the options given, with the exception of Doxorubicin. The other available options are C, A, and B. However, the information provided in the evidence is not sufficient to make a definitive diagnosis. More information would be needed to confirm the diagnosis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

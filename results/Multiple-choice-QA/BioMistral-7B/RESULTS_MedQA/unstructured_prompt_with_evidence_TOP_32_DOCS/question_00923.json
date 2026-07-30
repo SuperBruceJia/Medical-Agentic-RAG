@@ -1,0 +1,17 @@
+{
+    "background": "A 53-year-old man presents to clinic with a six month history of shoulder pain that is especially bothersome at night. Over the weekend he \"strained his shoulder\" during a pick-up basketball game and reports an acute exacerbation of his pain symptoms. On exam, he complains of pain to palpation just below the acromion. You suspect he has torn his supraspinatus. If correct, which of these functional maneuvers would you expect to be deficient on physical exam?",
+    "option": "\nA. Initiation of adduction \nB. External rotation \nC. Initiation of abduction \nD. Internal rotation\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: StatPearls, Content: It worsens with overhead activities, and patients often describe a painful arc during flexion and abduction at 60 degrees to 120 degrees and report pain at night due to lying on the same side. The presentation can be acute or chronic in onset. Young patients usually have an acute presentation because of a recent traumatic event or significant overexertion (e.g., lifting a heavy box). The function is often significantly impaired. Older patients or patients with repetitive overhead activities present chronically, and the loss of strength and function occurs gradually. The range of motion is normal, with positive provocative tests like Hawkins (pain on passive forced internal rotation of the shoulder). The drop arm test is confirmatory. If weakness is present on shoulder abduction, a rotator cuff tear should be suspected (MRI is the best test for diagnosis of rotator cuff tear)."
+    ],
+    "response": {
+        "content": " <final_result>B. External rotation</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

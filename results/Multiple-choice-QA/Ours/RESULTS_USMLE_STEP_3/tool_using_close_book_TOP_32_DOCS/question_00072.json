@@ -1,0 +1,51 @@
+{
+    "background": "A 32-year-old woman, gravida 4, para 4, comes to the office 1 week after an uncomplicated vaginal delivery of a 3020-g (6-lb 11-oz) term female newborn. She has been breast-feeding her daughter since birth. The patient says that she cries frequently for no reason, is irritable, and is worried about her infant's long-term health. The patient reports having no appetite. She says that her husband and mother say that she is depressed and think she is anorexic. She has not had auditory hallucinations, confusion, or disorientation. She denies suicidal or homicidal ideation. She has a history of postpartum psychosis following the birth of her first child; she had no similar symptoms after the births of her second and third children. Which of the following factors in this patient's history most strongly indicates a poor prognosis?",
+    "option": "\nA. Anorexia \nB. Depressed mood \nC. History of psychosis \nD. Multiparity\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: NEJMcpc2312735, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312735, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312735, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312735, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312735, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312735, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Other factors like advanced maternal age and low birth weight of the baby (less than one hundred fifty grams ) are also considered possible contributing factors while maternal diabetes and high birth weight of the baby (more than four thousand five hundred grams) appear to be protective against puerperal psychosis in first-time mothers during the first ninety days. Negative pregnancy and birthing outcomes like congenital malformations, preterm birth (less than thirty-two weeks), and fetal/infant death also increase the risk of psychoses and major depressive disorders in not just first-time mothers but in all mothers. When a patient presents with symptoms of psychosis and recent history (days to few weeks) of giving birth a careful and thorough history and neuropsychiatric evaluation is required to expedite correct diagnosis, treatment, and recovery. It is essential to rule out a previous personal or family history of psychiatric illness.",
+        "ID: NEJMcpc2312735, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 32-year-old woman, gravida 4, para 4, comes to the office 1 week after an uncomplicated vaginal delivery of a 3020-g (6-lb 11-oz) term female newborn. She has been breast-feeding her daughter since birth. The patient says that she cries frequently for no reason, is irritable, and is worried about her infant's long-term health. The patient reports having no appetite. She says that her husband and mother say that she is depressed and think she is anorexic. She has not had auditory hallucinations, confusion, or disorientation. She denies suicidal or homicidal ideation. She has a history of postpartum psychosis following the birth of her first child; she had no similar symptoms after the births of her second and third children. Which of the following factors in this patient's history most strongly indicates a poor prognosis?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Anorexia \nB. Depressed mood \nC. History of psychosis \nD. Multiparity\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-75ad73ec949449f9abf2cf106900f339",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Anorexia: The patient reports a lack of appetite, but this is a common symptom in postpartum depression and does not necessarily indicate a poor prognosis. B. Depressed mood: The patient is experiencing frequent crying and irritability, which are symptoms of postpartum depression. However, these symptoms alone do not indicate a poor prognosis. C. History of psychosis: The patient has a history of postpartum psychosis following the birth of her first child, which is a significant risk factor for recurrence and indicates a poor prognosis. D. Multiparity: The patient is gravida 4, para 4, but multiparity itself is not a strong indicator of a poor prognosis in this context.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "<final_result>C</final_result>\n\nThe patient's history of postpartum psychosis following the birth of her first child is the most significant factor indicating a poor prognosis. This history suggests a higher risk of recurrence, which is a critical consideration in managing her current symptoms and planning for her care.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

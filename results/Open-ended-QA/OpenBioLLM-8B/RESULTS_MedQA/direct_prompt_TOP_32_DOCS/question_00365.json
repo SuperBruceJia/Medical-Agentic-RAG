@@ -1,0 +1,19 @@
+{
+    "background": "A 26-year-old man presents to his physician with a history of diarrhea and vomiting for the past 24 hours. On physical examination, his temperature is 36.9ºC (98.4ºF), pulse rate is 110/min, blood pressure is 102/74 mm Hg, and respiratory rate is 16/min. A resident working under the physician plots a Darrow-Yannet diagram for the patient. The diagram is shown in the picture where the green dotted line represents the new fluid status. Which of the following is most likely to show increased secretion in this patient?",
+    "option": "\nA. B-type natriuretic peptide \nB. Bradykinin \nC. Renin \nD. Vasoactive intestinal peptide\n",
+    "ground_truth": "C",
+    "prediction": "{'content': 'The correct answer is A) NaCl. In a patient with dehydration due to diarrhea and vomiting, there is a loss of water and electrolytes, particularly sodium (Na+) and chloride (Cl-). The body tries to compensate for this loss by increasing the secretion of sodium and chloride to maintain fluid balance.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: StatPearls, Content: If severe, the loss of fluid and electrolytes can result in cardiac arrhythmias, myopathy, tetany, and hypovolemic shock. Diagnosis of VIPoma is made in patients with secretory diarrhea usually greater than 3.0 liters per day with a serum VIP level around 250 to 500 pg/ml (reference range is less than 190 pg/ml). Secretory diarrhea has a low fecal osmotic gap of less than 50 mOsm/kg. It is important to repeat levels of VIP to confirm diagnosis since levels may not be elevated between episodes of watery diarrhea. It is also imperative to determine VIP levels when the patient is symptomatic, as the VIPoma may only secrete VIP intermittently. Hence, a normal level may be a false negative. Among children suspected of having VIPoma, catecholamine levels should also need to be measured. Levels of pancreatic polypeptide are elevated in tumors originating from the pancreas. Electrolyte abnormalities include hypokalemia, hypochlorhydria, hypomagnesemia, hyperglycemia, and hypercalcemia.",
+        "ID: PMC6157587, Content: Her review of systems was positive for decreased appetite, subjective fever with frequent rigours and sweats. She denied measuring her temperature at home. Social history was significant for intravenous cocaine and subcutaneous morphine abuse. Family history was positive for premature coronary artery disease in her brother and pancreatic cancer in her son. On physical examination, her vital signs were as follows: blood pressure 175/103 mm Hg, heart rate 113 beats per minute, temperature 36.7°C, respiratory rate 22 per minute and oxygen saturation 98% on room air. Her oral mucosa was dry. There was reproducible chest tenderness in the left lower side. Heart sounds S1 and S2 were heard without any murmurs, rubs or gallops. Lungs were clear to auscultation with good air entry bilaterally. Her abdomen appeared normal on gross inspection. Normal bowel sounds were heard in all four quadrants.",
+        "ID: NEJMcpc2402499, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The correct answer is A) NaCl. In a patient with dehydration due to diarrhea and vomiting, there is a loss of water and electrolytes, particularly sodium (Na+) and chloride (Cl-). The body tries to compensate for this loss by increasing the secretion of sodium and chloride to maintain fluid balance.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

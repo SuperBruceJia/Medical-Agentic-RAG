@@ -1,0 +1,17 @@
+{
+    "background": "A 63-year-old man presents to the ambulatory medical clinic with symptoms of dysphagia and \u2018heartburn\u2019, which he states have become more troublesome over the past year. His past medical history is significant for hypertension and GERD. He takes lisinopril for hypertension and has failed multiple different therapies for his GERD. On physical exam, he is somewhat tender to palpation over his upper abdomen. Barium swallow demonstrates a subdiaphragmatic gastroesophageal junction, with herniation of the gastric fundus into the left hemithorax. Given the following options, what is the most appropriate next step in the management of this patient\u2019s underlying condition?",
+    "option": "\nA. Lifestyle modification \nB. Combined antacid therapy \nC. Continue on Omeprazole \nD. Surgical gastropexy\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: Other complications: Peptic ulceration, gastric cardia cancer, dysphagia, upper gastrointestinal bleeding, anemia due to chronic blood loss, laryngitis, cough, sinusitis, bronchial asthma, idiopathic pulmonary fibrosis, and dental erosions. Lifestyle modifications are an essential part of treatment for patients with GERD. Patients are advised to make the following changes in their lifestyle. The diagnosis of GERD is typically based on symptoms, objective testing with endoscopy, ambulatory reflux monitoring, and response to PPI therapy. However, upper endoscopy is not required in patients presenting with typical symptoms of GERD. In addition, patients presenting with chest pain require further evaluation to exclude cardiac causes of chest pain. The majority of patients with GERD may present to the primary care clinician. The public and patients require education about common symptoms of GERD and preventive measures."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> Surgical gastropexy is the most appropriate next step in the management of this patient's underlying condition. <explanation>The patient's symptoms of dysphagia and \u2018heartburn\u2019 are indicative of GERD. The patient has failed multiple different therapies for his GERD. The patient has a subdiaphragmatic gastroesophageal junction, with herniation of the gastric fundus into the left hemithorax. These findings are suggestive of hiatal hernia. The most",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

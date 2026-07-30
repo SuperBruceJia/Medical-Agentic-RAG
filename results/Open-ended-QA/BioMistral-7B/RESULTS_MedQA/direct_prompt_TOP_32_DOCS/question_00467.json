@@ -1,0 +1,17 @@
+{
+    "background": "A 40-year-old man comes to the physician because of shortness of breath, double vision, and fatigue for the past 4 weeks. He has no history of serious medical illness and takes no medications. Physical examination shows drooping of the eyelids bilaterally. He is unable to hold his arms up for longer than 3 minutes. A CT scan of the chest shows an anterior mediastinal mass with smooth contours. A photomicrograph of a specimen from the mass is shown. Which of the following immunologic processes normally occurs in the region indicated by the arrow?",
+    "option": "\nA. B-cell maturation \nB. V(D)J recombination \nC. Thymocyte formation \nD. Negative selection\n",
+    "ground_truth": "D",
+    "prediction": "Lymphoid hyperplasia",
+    "document": [
+        "ID: StatPearls, Content: Secondary lymphomas of the mediastinum, which originate elsewhere in the body and metastasize to the mediastinum, are more common than primary mediastinal lymphomas. Primary mediastinal lymphoma is a tumor of large B cells with concurrent sclerosis, likely of thymic B cell origin. Primary mediastinal lymphoma is an entity separate from diffuse large B-cell lymphoma. Microscopic analysis may resemble this lymphoma or nodular sclerosing Hodgkin disease, found in young adults and virtually confined to the anterior mediastinum. Treatment initially involves complex chemotherapy with radiation reserved for consolidation."
+    ],
+    "response": {
+        "content": " <final_result>Lymphoid hyperplasia</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

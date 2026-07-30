@@ -1,0 +1,17 @@
+{
+    "background": "A 42-year-old man presents to a neurologist for evaluation of severe headache. He started experiencing episodic headaches and palpitations 3 months ago; however, he thought that these symptoms were simply related to the stress of moving and starting a new job. He has continued to experience these intermittent headaches and has also noticed that he sweats profusely during these episodes. On presentation his temperature is 99.1\u00b0F (37.3\u00b0C), blood pressure is 163/112 mmHg, pulse is 112/min, and respirations are 15/min. Physical exam reveals pallor and perspiration but is otherwise unremarkable. The most likely cause of this patient's symptoms is produced by cells located in which region of the histology slide shown in figure A?",
+    "option": "\nA. A \nB. B \nC. C \nD. E\n",
+    "ground_truth": "D",
+    "prediction": "The most likely cause of this patient's symptoms is produced by cells located in the cerebral cortex of the histology slide shown in Figure A.",
+    "document": [
+        "ID: StatPearls, Content: Recurrence of episodes usually occurs in the first 3 months; however, it has an excellent prognosis. Recurrent episodes of headache for 6 months, with each episode lasting for a week, and in the current episode, the patient is symptomatic for 3 days. These symptoms are associated with paresthesias and CSF lymphocytosis with normal protein and sugar and a family history of migraines. Magnetic resonance imaging (MRI) of the brain with contrast with MR angiography and venography are normal. Work-up for relevant causes of infection and vasculitis are negative. Symptoms resolved on oral antimigraine prophylaxis, and the patients were in remission for the last 8 months. Intense frontal headache that suddenly begins on the tenth day of infection, along with clinical signs and symptoms of dysarthria and right hemiparesis with subsequent aphasia and generalized hypotonia. Altered consciousness, which is infrequent in adults."
+    ],
+    "response": {
+        "content": " <final_result>The most likely cause of this patient's symptoms is produced by cells located in the cerebral cortex of the histology slide shown in Figure A.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 30-year-old primigravid woman at 22 weeks' gestation is brought to the emergency department by her husband for lethargy, nausea, and vomiting for 4 days. This morning she became drowsy. She returned from a business trip to Sudan 3 weeks ago. She denies eating any seafood while traveling. Medications include iron supplements and a multivitamin. Her immunizations are up-to-date and she has never received blood products. Her temperature is 38.9°C (102°F), pulse is 92/min, and blood pressure is 122/76 mm Hg. She is oriented to person and place. Examination shows jaundice and mild asterixis. Pelvic examination shows a uterus consistent in size with a 22-week gestation. Laboratory studies show:\nHemoglobin 11.2 g/dL\nProthrombin time 18 sec (INR=2.0)\nSerum\nTotal bilirubin 4.4 mg/dL\nAlkaline phosphatase 398 U/L\nAST 4,702 U/L\nALT 3,551 U/L\nLactate dehydrogenase 3,412 U/L\nAnti-nuclear antibody negative\nAnti-smooth muscle antibody negative\nAnti-CMV antibody negative\nAnti-EBV nuclear antigen antibody negative\nAn ELISA for HIV is negative. Which of the following is most likely to confirm the diagnosis?\"",
+    "option": "\nA. HBsAg \nB. Anti-HAV IgG \nC. Anti-HCV IgG \nD. Anti-HEV IgM\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: NEJMcpc2211363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> This patient has an elevated temperature, jaundice, and mild asterixis. She has a history of traveling to Sudan. She has elevated liver enzymes, including alkaline phosphatase, aspartate aminotransferase (AST), alanine aminotransferase (ALT), and lactate dehydrogenase (LDH). The most likely diagnosis is acute hepatitis E.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

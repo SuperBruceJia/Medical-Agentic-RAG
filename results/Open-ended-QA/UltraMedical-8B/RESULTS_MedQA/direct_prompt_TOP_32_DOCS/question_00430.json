@@ -1,0 +1,19 @@
+{
+    "background": "A 63-year-old man is admitted to the intensive care unit for hemodynamic instability. Several days prior, he had been swimming in the Gulf coast when he stepped on a sharp rock and cut his right foot. Three days ago, the patient presented to the emergency room after noticing painful redness spreading along his skin up from his right foot and was subsequently admitted for antibiotic treatment. Currently, his temperature is 101.8°F (38.8°C), blood pressure is 84/46 mmHg with a mean arterial pressure of 59 mmHg, pulse is 104/min, and respirations are 14/min. His telemetry shows sinus tachycardia. His blood cultures are pending, but Gram stain demonstrated gram-negative bacilli. Which of the following best describes the form of shock and the skin exam?",
+    "option": "\nA. Distributive shock with warm skin \nB. Hypovolemic shock with warm skin \nC. Neurogenic shock with cold skin \nD. Obstructive shock with cold skin\n",
+    "ground_truth": "A",
+    "prediction": "Septic shock with diffuse erythema and potential bullae formation",
+    "document": [
+        "ID: NEJMcpc2027093, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027093, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC6827789, Content: We report a 43-year-old man who presented to his general practitioner (GP) after 12 hours of fevers, rigors, severe abdominal cramps, nausea, vomiting and diarrhoea. His main complaint was intense epigastric pain radiating through to his back. The GP noted he was centrally cyanosed, tachypnoeic, febrile (39.5°C) and intermittently drowsy, so urgent transfer to hospital by ambulance was arranged. He was promptly attended in the emergency department, where worsening tachypnoea, abdominal pain, and profound central and peripheral cyanosis were noted. His skin was generally mottled and dusky, and there was evolving purple discolouration of his fingers, toes, nose, ears and lips. His extremities were cold to touch. He was distressed and mildly confused. Focused neurological, respiratory and abdominal examinations were otherwise unremarkable. Face mask oxygen was administered, intravenous access was secured, and 3000 mL intravenous crystalloid was given within the first 2 hours."
+    ],
+    "response": {
+        "content": "<final_result>Septic shock with diffuse erythema and potential bullae formation</final_result>\n\nThe patient's presentation of a cut on the foot followed by painful redness spreading along the skin and subsequent hemodynamic instability with hypotension (blood pressure of 84/46 mmHg with a mean arterial pressure of 59 mmHg) and tachycardia (pulse of 104/min) is suggestive of septic shock. The presence of gram-negative bacilli in the blood cultures further supports this diagnosis. Septic shock can lead to diffuse erythema and may also cause bullae formation due to severe inflammation and fluid accumulation under the skin.\n\nThe skin exam in septic shock may show diffuse erythema, which can progress to mottling, and eventually to purplish discoloration due to the loss of vascular tone and microvascular thrombi. Bullae may form due to the severe inflammatory response and fluid accumulation. The patient's hypotension and tachycardia are compensatory mechanisms in response to the septic shock state, attempting to maintain perfusion to vital organs despite the systemic infection and inflammation.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

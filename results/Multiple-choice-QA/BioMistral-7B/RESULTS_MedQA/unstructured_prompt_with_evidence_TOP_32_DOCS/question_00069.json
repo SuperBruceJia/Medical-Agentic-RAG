@@ -1,0 +1,17 @@
+{
+    "background": "A 65-year-old man with a history of hypertension, obesity, and alcoholic cirrhosis is seen in clinic for follow-up. He feels well and currently drinks 5 glasses of wine each night. Medications include atenolol and lisinopril. On physical exam, temperature is 98.1 deg F (36.7 deg C), blood pressure is 151/82 mmHg, pulse is 71/min, and respirations are 14/min. He has spider angiomata on his chest; no asterixis, jaundice, ascites, or peripheral edema is noted. Screening ultrasound reveals a new liver nodule, and follow up CT demonstrates a 2 cm right hepatic lobe lesion with enhancement in the arterial phase. No hypodense attenuation is seen on the venous or delayed phase. What is the next step in management?",
+    "option": "\nA. Proceed with liver biopsy \nB. Refer for surgical resection \nC. Refer for radiofrequency ablation \nD. Observe and get follow-up imaging in 3 months\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: PMC4424929, Content: A 57-year-old white man presents for evaluation of an asymptomatic elevation in bilirubin detected on a chemistry panel during an annual physical examination. Thirty years ago, he had abnormal liver function tests attributed to use of an unknown medication that resolved when the drug was discontinued. He reports no jaundice, pruritus, or family history of liver disease and takes no medications. He drinks 1 alcoholic beverage daily (\u2248100 g/week). On physical examination, blood pressure was 108/63 mm Hg, pulse rate was 61 beats per minute, and body mass index (calculated as weight in kilograms divided by height in meters squared) was 23.4. His liver was 7.0 cm by percussion and nontender, sclera were anicteric, there was no stigmata of chronic liver disease, and splenomegaly was absent. The examination was otherwise unremarkable. His laboratory values are reported in the Table."
+    ],
+    "response": {
+        "content": " <final_result>A. Proceed with liver biopsy</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

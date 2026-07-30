@@ -1,0 +1,51 @@
+{
+    "background": "A 25-year-old primigravida is admitted to the hospital at 36 weeks gestation after a generalized tonic-clonic seizure. She is conscious, but lethargic and complains of a headache that started 2 hours prior to the seizure. She denies alcohol intake or drug use. She has no history of convulsive disorders and the antepartum course has been unremarkable. She was compliant with the recommended prenatal care and her last prenatal visit was 2 weeks ago. She has gained 2 kg (4.4 lb) since her last visit. The blood pressure was 160/90 mm Hg, the heart rate was 79/min, the respiratory rate was 14/min, and the temperature was 37.0℃ (98.6℉). The physical examination shows leg and perineal edema. The neurologic examination is significant for symmetric upper and lower extremity hyperreflexia and ankle clonus. Which of the following laboratory findings would be most common in this patient?",
+    "option": "\nA. Elevated transaminases \nB. Leukocytosis \nC. Hyponatremia \nD. Proteinuria\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: PMC11191011, Content: The patient is a gravida 1 para 0 female in her mid 20s at 16 weeks 5 days dated by 6 week ultrasound who presented to an outside emergency department with a 3 day history of progressive generalised abdominal worse in the epigastric region which ‘felt like someone punched me’ which radiated to her back, arms and shoulders. She has no significant risk factors for pre-eclampsia other than nulliparity. At the outside facility, the patient had multiple systolic blood pressures greater than 160 mm Hg and had a witnessed 30 s seizure which resolved with an intravenous (IV) injection of 2 mg of lorazepam and 4 g magnesium sulfate loading dose. She received a CT scan of her head which was negative for signs of mass effect or gross haemorrhage or ischaemia. She then received two doses of IV labetalol and was initiated on a magnesium sulfate infusion for seizure prophylaxis pending transfer to our institution.",
+        "ID: NEJMcpc2107344, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1516451, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Eclamptic seizures are a life-threatening emergency and can occur antepartum (53%), intrapartum (19%), or postpartum (28%). It may be preceded by central nervous system symptoms such as headache (80%) and visual changes (45%). However, seizures can occur without other severe features of preeclampsia and with a normal BP; 15% of women with eclampsia have a diastolic BP less than 90 mm Hg. Eclamptic seizures are usually generalized tonic-clonic 60- to 90-second seizures. Postictal confusion, agitation, or combativeness may follow. The diagnosis of pre-eclampsia is made during routine screening at prenatal appointments as the condition is generally asymptomatic until severe features are present. Hypertension is defined as SBP>140 or DBP>90 on two separate readings.",
+        "ID: PMC8359498, Content: A 27-year-old gravida 3 para 0 at 34 weeks and 4 days of gestation presented at the emergency obstetrical department with a sudden onset headache and visual disturbances. She described a pulsating pain starting with an occipital headache, which spread to the forehead. The visual disturbances were described as repetitive flashes of light. Her medical history reported two miscarriages, laparoscopic ovarian cyst removal and a laparoscopic appendectomy. Besides insulin-dependent gestational diabetes, the pregnancy was unremarkable. First-trimester screening for thyroid abnormalities was normal. At the time of counselling, the gestational diabetes was treated with a dose of 22IE long-acting insulin (Lantus) and the patient showed a fasting blood sugar level of 6.2 mmol/L and a postprandial level of 14.6 mmol/L. On examination, the patient had an elevated blood pressure, but the rest of her neurological examination was normal. Cardiotocography indicated fetal well-being.",
+        "ID: StatPearls, Content: These patients should be delivered at 34 weeks and should receive treatment with magnesium sulfate for seizure prophylaxis. If blood pressure is greater than 160/110 mm Hg, antihypertensives should be used to decrease the risk of stroke. Approximately 10% of patients with preeclampsia with severe features will go on to develop HELLP syndrome—these patients present with hemolysis, elevated liver enzymes, and low platelets. Hypertension and proteinuria do not need to be present in these patients. These patients diagnosed after 34 0/7 weeks should be delivered once stabilized. If diagnosed before 34 weeks, these women should be delivered 24 to 48 hours after betamethasone administration. They should also be administered magnesium sulfate until 24 hours postpartum.",
+        "ID: StatPearls, Content: Preeclampsia is a multiorgan disease process characterized by new-onset elevated blood pressure and proteinuria or one of its severe features after 20 weeks' gestation. Eclampsia is preeclampsia complicated by generalized tonic-clonic convulsions. The progression of preeclampsia to eclampsia is sudden and without prediction. The onset of eclamptic convulsions can be antepartum (38% to 53%), intrapartum (18% to 36%), or postpartum (11% to 44%). Onset is by definition after 20 weeks and although delivery usually resolves the condition, symptoms can present as late as 4-6 weeks postpartum. Patients who meet the criteria for preeclampsia are at an increased risk of cerebral edema, stroke, pulmonary edema, disseminated intravascular coagulation, liver failure, and renal failure.",
+        "ID: NEJMcps2215388, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 25-year-old primigravida is admitted to the hospital at 36 weeks gestation after a generalized tonic-clonic seizure. She is conscious, but lethargic and complains of a headache that started 2 hours prior to the seizure. She denies alcohol intake or drug use. She has no history of convulsive disorders and the antepartum course has been unremarkable. She was compliant with the recommended prenatal care and her last prenatal visit was 2 weeks ago. She has gained 2 kg (4.4 lb) since her last visit. The blood pressure was 160/90 mm Hg, the heart rate was 79/min, the respiratory rate was 14/min, and the temperature was 37.0℃ (98.6℉). The physical examination shows leg and perineal edema. The neurologic examination is significant for symmetric upper and lower extremity hyperreflexia and ankle clonus. Which of the following laboratory findings would be most common in this patient?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Elevated transaminases \nB. Leukocytosis \nC. Hyponatremia \nD. Proteinuria\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-8e40750552dd47e5a272361c8bb2f164",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Elevated transaminases: This can be seen in severe preeclampsia or HELLP syndrome, but is not the most common finding. B. Leukocytosis: This can occur in various conditions, including infection, but is not specific to the clinical picture described. C. Hyponatremia: This is less common in preeclampsia and more often associated with other conditions such as SIADH. D. Proteinuria: This is a hallmark of preeclampsia and is the most common finding in this clinical scenario.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "The most common laboratory finding in this patient, given the clinical presentation of a 25-year-old primigravida with a generalized tonic-clonic seizure, hypertension, edema, and hyperreflexia, is:\n\n<final_result>D. Proteinuria</final_result>\n\nProteinuria is a hallmark of preeclampsia and is the most common finding in this clinical scenario. The patient's symptoms and signs are highly suggestive of preeclampsia, and proteinuria would be the most relevant and expected laboratory finding.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 33-year-old woman at 17-weeks gestation comes to the physician for evaluation of a painless mass in the right breast for the last 3 weeks that has not increased in size. Physical examination shows dense breasts and a 2.5-cm rubbery, mobile mass that is nontender in the upper outer quadrant of the right breast. A biopsy of the mass shows rounded contour with overgrowth of fibrous and glandular tissue. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Fibroadenoma \nB. Normal pregnancy-related changes \nC. Fat necrosis \nD. Phyllodes tumor\n",
+    "ground_truth": "A",
+    "prediction": " Fibroadenoma ",
+    "document": [
+        "ID: pubmed23n1085, Content: To present unusual case of rapidly growing breast fibroadenoma during pregnancy. Breast fibroadenomas are hormone-dependent tumors which can grow rapidly during pregnancy. We present a case of giant fibroadenoma, first detected before pregnancy, which grew rapidly under the influence of pregnancy hormones and was excised in the third trimester. Fibroadenomas are benign breast lesions in young women. They are hormone-dependent tumors, which can grow rapidly especially during pregnancy and/ or lactation and imitate malignancy. In each case of a newly created breast lesion, it is necessary to proceed responsibly to the clinical examination, which is a base for further decision concerning the necessity of taking a bio­psy for histological verification.",
+        "ID: NEJMcpc1609109, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC7970286, Content: A 31-year-old patient was admitted at the Institut Curie hospital centre in Paris, France after self-palpating nodules in her right breast. She had no personal or family history of malignancy or significant medical problems. She had stopped breast feeding her 16-month-old child 3 months prior to hospital admission. The patient was 159 cm tall and weighed 57 kg, with an E cup bra size. Clinical breast examination revealed a main mass of 50 mm in the lower inner quadrant of the right breast and a second mass located 25 mm lower in the submammary fold. Mammography was classified as American College of Radiology (ACR) category 2 on the left breast and ACR category 5 on the right breast. In the right breast, the mammography showed the presence of four irregular masses: a single bilobed mass in the lower inner quadrant and three masses at the union of the lower quadrants. There was no evidence of calcifications."
+    ],
+    "response": {
+        "content": "<final_result> Fibroadenoma </final_result>\n\nExplanation:\nThe clinical presentation of a painless, rubbery, and mobile breast mass in a young woman is highly suggestive of a fibroadenoma. The biopsy results showing rounded contour with overgrowth of fibrous and glandular tissue further supports this diagnosis. Fibroadenomas are the most common benign breast tumors in women of reproductive age and are typically well-circumscribed, mobile, and rubbery in consistency. They are often found in the upper outer quadrant of the breast, which is consistent with the location described in the patient's physical examination. The fact that the mass has not increased in size over the last 3 weeks also fits with the typical behavior of fibroadenomas, which are usually slow-growing.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

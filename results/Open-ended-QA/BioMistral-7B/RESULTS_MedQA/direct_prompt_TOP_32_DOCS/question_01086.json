@@ -1,0 +1,17 @@
+{
+    "background": "A 3-day-old boy is admitted to the neonatal intensive care unit for seizures. He was born to a 33-year-old woman at 31 weeks gestation via cesarean section. His birth weight was 1400 grams. Vital signs are significant for systemic hypotension, bradycardia, and hypoventilation. On physical exam, the patient has an altered level of consciousness with decreased spontaneous and elicited movements. The patient is hypotonic on motor testing, has bulging anterior fontanelle, and appears cyanotic. Which of the following is the best next step in management?",
+    "option": "\nA. Complete blood count \nB. Cranial ultrasonography \nC. Head CT \nD. MRI of the head\n",
+    "ground_truth": "B",
+    "prediction": "Perform a complete blood count, electrolytes, blood gas, and blood culture",
+    "document": [
+        "ID: StatPearls, Content: Seizures are common in Sarnat stage II. Sarnat stage III, the most severe, is characterized by a profoundly decreased level of consciousness, flaccid tone, decreased deep tendon reflexes, and very abnormal electroencephalogram (EEG) results. Clinical seizures are less common in Sarnat stage III due to the profound injury in the brain preventing the propagation of clinical seizures. Sarnat staging may not be as accurate in extremely preterm neonates whose neurological systems are less well-developed. In addition, preterm infants may present differently, with fewer patients showing clinical signs of seizures but more patients with white matter injury and intraventricular hemorrhage. An arterial blood gas screen is useful in distinguishing respiratory and metabolic acidosis and determining the degree of hypoxemia."
+    ],
+    "response": {
+        "content": " <final_result>Perform a complete blood count, electrolytes, blood gas, and blood culture</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "background": "A man is brought into the emergency department by the police department. The officer state that the man has been arrested multiple times for public alcohol intoxication, but recently became homeless. On exam, the man is behaving erratically. His vitals are all within normal limits. He appears confused and has a slurred speech. On gait exam, the patient is ataxic and cannot stand without support for more than a few seconds. Labs return with the following values: Na 140, K 4, Cl 106, BUN 8, Cr 2. His ABG has pH 7.3, PaCO2 13mm, PaO2 130mm, HCO3 7. His urinalysis is shown in Figure 1. Blood salicylate levels return as normal. While you await other diagnostic tests, which of the following should be administered next to treat this patient?",
+    "option": "\nA. Ethanol \nB. Naltrexone \nC. Naloxone \nD. Fomepizole\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: NEJMcpc1900591, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: His wife found him and called EMS. He had several witnessed tonic-clonic seizures and also vomited en route to the emergency department (ED). He was endotracheally intubated. Despite standard treatment with benzodiazepines and a propofol infusion, he continued to seize and was transitioned to a midazolam infusion. His seizures ceased. He also required dexmedetomidine for additional sedation and persistent tachycardia. Per the patient's wife, the patient was not taking any prescribed medications and did not have any recent injuries or infections. Laboratory studies demonstrated hypokalemia (2.5 mmol/L), hypocalcemia (7.7 mg/dL), hyperglycemia (285 mg/dL) and an anion gap metabolic acidosis, gap 20 mmol/L, pH 7.24, lactate 9.2 mmol/L, and bicarbonate 16.7 mmol/L.",
+        "ID: NEJMcpc1600838, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900591, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900591, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201240, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1509361, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The patient's presentation includes confusion, slurred speech, ataxia, and an altered mental status, which are consistent with alcohol intoxication or withdrawal, especially given his history of chronic alcohol use and recent homelessness. The ABG results show a significant metabolic acidosis (pH 7.3, PaCO2 13 mm Hg, HCO3 7 mmol/L), which could be due to several causes, including alcohol withdrawal, ketoacidosis, or ingestion of a toxic substance.\n\nGiven the patient's history and the presence of metabolic acidosis, it is important to consider the possibility of methanol or ethylene glycol poisoning, which can present with similar symptoms and metabolic derangements. However, the urinalysis and blood salicylate levels are normal, which reduces the likelihood of salicylate toxicity.\n\nAmong the options provided:\n- **Ethanol** can be used as an antidote for methanol or ethylene glycol poisoning, but it is not typically the first-line treatment in the absence of confirmed exposure.\n- **Naltrexone** is used to reduce alcohol cravings and prevent relapse but is not indicated for acute intoxication or withdrawal.\n- **Naloxone** is used to reverse opioid overdose and would not be effective in this case.\n- **Fomepizole** is a specific antidote for methanol and ethylene glycol poisoning and is preferred over ethanol due to its ease of use and fewer side effects.\n\nGiven the patient's presentation and the need to rule out methanol or ethylene glycol poisoning, the most appropriate next step is to administer **Fomepizole** while awaiting further diagnostic tests.\n\n<final_result>D. Fomepizole</final_result>\n\nThis approach ensures that if the patient has ingested methanol or ethylene glycol, the antidote is administered promptly, which can prevent severe complications such as visual impairment, renal failure, and death.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

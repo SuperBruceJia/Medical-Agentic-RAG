@@ -1,0 +1,19 @@
+{
+    "background": "A 58-year-old male is hospitalized after sustaining multiple fractures in a severe automobile accident. Soon after hospitalization, he develops respiratory distress with crackles present bilaterally on physical examination. The patient does not respond to mechanical ventilation and 100% oxygen and quickly dies due to respiratory insufficiency. Autopsy reveals heavy, red lungs and histology is shown in Image A. Which of the following is most likely to have been present in this patient shortly before death:",
+    "option": "\nA. Diaphragmatic hypertrophy \nB. Interstitial edema \nC. Large pulmonary embolus \nD. Left apical bronchoalveolar carcinoma\n",
+    "ground_truth": "B",
+    "prediction": "Hydrochloric acid aspiration syndrome (HAAAS) or aspiration pneumonitis",
+    "document": [
+        "ID: NEJMcpc2107355, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2004974, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300970, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Hydrochloric acid aspiration syndrome (HAAAS) or aspiration pneumonitis</final_result>\n\nThe patient's presentation with respiratory distress following a severe trauma, the lack of response to mechanical ventilation and 100% oxygen, and the autopsy findings of heavy, red lungs suggest the development of acute respiratory distress syndrome (ARDS) secondary to aspiration. Aspiration of gastric contents, which are rich in hydrochloric acid, can lead to chemical injury to the lung parenchyma, resulting in the described histological findings. This condition is known as hydrochloric acid aspiration syndrome (HAAAS) or aspiration pneumonitis. The red color of the lungs is indicative of pulmonary edema and hemorrhage, which are consistent with this diagnosis. The rapid progression to respiratory failure and death despite aggressive ventilatory support further supports the severity of the injury to the lungs.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

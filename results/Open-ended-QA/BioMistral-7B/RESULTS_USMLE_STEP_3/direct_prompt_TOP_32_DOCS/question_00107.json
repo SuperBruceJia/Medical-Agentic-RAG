@@ -1,0 +1,17 @@
+{
+    "background": "A 3-week-old male infant is brought to the office by his mother because of a 2-day history of white lesions in the mouth. The infant was born at term via uncomplicated spontaneous vaginal delivery; he has been breast-feeding well and is urinating and having bowel movements normally. At birth, he weighed 3289 g (7 lb 4 oz; 30th percentile). Today, he weighs 3629 kg (8 lb; 25th percentile). He appears adequately hydrated. Vital signs are normal. Physical examination discloses white patches on the tongue and buccal mucosa that do not come off when gently scraped with a tongue blade. Which of the following is the most appropriate pharmacotherapy?",
+    "option": "\nA. Acyclovir \nB. Fluconazole \nC. Nystatin \nD. Valacyclovir \nE. No pharmacotherapy is necessary\n",
+    "ground_truth": "C",
+    "prediction": "Amoxicillin",
+    "document": [
+        "ID: StatPearls, Content: A second course is usually required since 1 in 5 cases recur after antibiotic therapy. Pyloric stenosis has been seen in infants less than six weeks old treated with erythromycin. For infants born to mothers with chlamydia exposure, there is no prophylaxis recommended, but it is important to educate the family to monitor for infection, including pneumonia. Administer topical vidarabine or trifluridine five times a day for ten days and evaluate and treat for systemic herpes; an ophthalmology consult is indicated. Systemic treatment with acyclovir is also indicated for SEM (skin, eye, and mucosa) and central nervous system infection. Ophthalmologic evaluation is recommended as retinopathy, cataracts, and chorioretinitis can develop. Most clear spontaneously without treatment. If the problem does not resolve and symptoms persist (usually after 6 to 7 months), the infant should be evaluated by an ophthalmologist. Neonatal conjunctivitis is not an uncommon problem seen after delivery."
+    ],
+    "response": {
+        "content": " <final_result>Amoxicillin</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

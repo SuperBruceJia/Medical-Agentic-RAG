@@ -1,0 +1,19 @@
+{
+    "background": "A 46-year-old man with bipolar disorder is brought to the emergency department after an over-ingestion of lithium carbonate. Examination reveals severe tremor, ataxia, dysarthria, myoclonus and fasciculations. Lithemia is 4.1 mEq/L (toxicity > 1.6 mEq/L). Which of the following therapeutic options would be most indicated?",
+    "option": "\nA. Aminophylline associated with a cathartic \nB. Activated charcoal \nC. Hemodialysis \nD. Forced diuresis\n",
+    "ground_truth": "C",
+    "prediction": " The most indicated therapeutic option would be hemodialysis. ",
+    "document": [
+        "ID: pubmed23n0562, Content: A 64-year-old woman with bipolar disorder had received treatment with lithium for 33 years when she was admitted to the Department of Neurology with clinical signs and symptoms of an apoplectic insult. Her serum lithium level was 2.42 mmol/l. She was treated conservatively with electrolyte solutions and diuretics. Hemodialysis was judged unnecessary, and the patient recovered after 11 days. Patients given long-term lithium treatment should be instructed about risk factors, and their serum lithium and serum creatinine levels should be monitored regularly in order to prevent intoxication.",
+        "ID: wiki20220301en487, Content: Gastric lavage and whole bowel irrigation may be useful if done early. Activated charcoal is not effective. For severe toxicity hemodialysis is recommended. The risk of death is generally low. Acute toxicity generally has better outcomes than chronic toxicity. In the United States about 5,000 cases are reported to poison control centers a year. Lithium toxicity was first described in 1898. Signs and symptoms Symptoms of lithium toxicity can be mild, moderate, or severe. Mild symptoms include nausea, feeling tired, and tremor occur at a level of 1.5 to 2.5 mEq/L. Moderate symptoms include confusion, an increased heart rate, and low muscle tone occur at a level of 2.5 to 3.5 mEq/L. Severe symptoms include coma, seizures, low blood pressure and increased body temperature which occur at a lithium concentration greater than 3.5 mEq/L. When lithium overdoses produce neurological deficits or cardiac toxicity, the symptoms are considered serious and can be fatal.",
+        "ID: wiki20220301en487, Content: Diagnosis The diagnosis is generally based on symptoms and supported by a lithium level blood level. Blood levels are most useful six to twelve hours after the last dose. The normal serum lithium level in those on treatment is between 0.6-1.2 mEq/L. Some blood tubes contain lithium heparin which may result in falsely positive results. When lithium toxicity is suspected tests may include: fingerstick glucose serum lithium concentration basic metabolic panel to assess renal function serum acetaminophen and salicylate concentrations to rule out other sources of acute ingestion urine pregnancy tests to ensure management does not cause abortion Imaging tests are not helpful. Treatment If the person's lithium toxicity is mild or moderate, lithium dosage is reduced or stopped entirely. If the toxicity is severe, lithium may need to be removed from the body. The removal of lithium is done in a hospital emergency department."
+    ],
+    "response": {
+        "content": "<final_result> The most indicated therapeutic option would be hemodialysis. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

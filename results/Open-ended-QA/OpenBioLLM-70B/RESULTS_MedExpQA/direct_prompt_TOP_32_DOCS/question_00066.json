@@ -1,0 +1,12 @@
+{
+    "background": "Gustavo comes to the emergency room with skin lesions and general malaise of several days of evolution. He has psoriasiform lesions on the trunk with involvement of palms and soles. He also presents asymmetric non-suppurative joint inflammation and bilateral ocular redness as well as erosions on the glans penis. In the subsequent anamnesis Gustavo recognizes a risky sexual contact 20 days before. What is his diagnosis?",
+    "option": "\nA. HIV infection \nB. Secondary syphilis \nC. Reiter's syndrome \nD. Erythema multiforme\n",
+    "ground_truth": "C",
+    "prediction": "Reactive arthritis",
+    "document": [
+        "ID: NEJMcpc2211421, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1600611, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: pubmed23n0992, Content: Erythematous scaly papules on the palms and soles are a common manifestation of secondary syphilis. We report a case of 19-year-old male who presented with erythematous, scaly, psoriasiform lesions over the palms and glans penis. The papules over the palms showed tenderness on blunt vertical pressure. There was a history of sexual contact and ulcer over the glans around 2 months back, which resolved on its own. Venereal Disease Research Laboratory test was positive in 1:32 dilution. <iTreponema pallidum</i hemagglutination test was also positive. This case highlights the atypical presentation of secondary syphilis."
+    ],
+    "response": "{'content': \"<final_result>Reactive arthritis</final_result> The patient's symptoms, including psoriasiform lesions, asymmetric joint inflammation, ocular redness, and erosions on the glans penis, along with a history of risky sexual contact, are indicative of reactive arthritis. This condition is a type of inflammatory arthritis that typically occurs as a reaction to an infection in another part of the body, often the genitals, urinary, or gastrointestinal tract. The combination of dermatological, joint, and ocular symptoms, known as Reiter's syndrome, is characteristic of reactive arthritis.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

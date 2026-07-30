@@ -1,0 +1,24 @@
+{
+    "background": "A 3-week-old boy is brought to the physician by his mother because of a 5-day history of yellow eyes and skin and white stools. Pregnancy and delivery were uncomplicated. The patient's temperature is 37.1°C (98.8°F), pulse is 160/min, respirations are 40/min, and blood pressure is 85/50 mm Hg. Examination shows diffuse jaundice. Cardiopulmonary examination shows no abnormalities. The abdomen is nontender. The liver edge is palpated 4 cm below the right costal margin. The spleen tip is palpated 3 cm below the left costal margin. Laboratory studies show: Leukocyte count: 10,000/mm³ Serum Bilirubin, total: 16 mg/dL Direct: 12 mg/dL AST: 800 U/L ALT: 500 U/L Amylase: 100 U/L Which of the following is the most appropriate next step in diagnosis?",
+    "option": "\nA. Air-contrast enema \nB. Ultrasonography of the abdomen \nC. Upper gastrointestinal series \nD. Colonoscopy \nE. Esophagogastroduodenoscopy\n",
+    "ground_truth": "B",
+    "prediction": "\\nAbdominal ultrasonography\\n",
+    "document": [
+        "ID: NEJMcpc1616393, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201243, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904048, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027087, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1512458, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616020, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027094, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402499, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>\nAbdominal ultrasonography\n</final_result>\n\nThe patient presents with signs and symptoms suggestive of neonatal cholestasis, which is characterized by jaundice, acholic (white) stools, and elevated direct bilirubin. The palpable liver and the laboratory findings of elevated liver enzymes (AST and ALT) and direct bilirubin further support this diagnosis. Neonatal cholestasis can be caused by a variety of conditions, including biliary atresia, which is the most common cause and requires prompt diagnosis and treatment to prevent irreversible liver damage.\n\nAbdominal ultrasonography is the most appropriate next step in the diagnosis as it is a non-invasive imaging modality that can provide valuable information about the biliary tree and liver parenchyma. It can help identify or rule out biliary atresia by assessing the presence and size of the extrahepatic bile ducts, as well as other structural abnormalities of the liver and gallbladder. If biliary atresia is suspected, a cholestatic liver biopsy would be indicated to confirm the diagnosis, and surgical intervention (Kasai procedure) may be necessary. However, ultrasonography is typically the first imaging study performed to guide further diagnostic steps.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

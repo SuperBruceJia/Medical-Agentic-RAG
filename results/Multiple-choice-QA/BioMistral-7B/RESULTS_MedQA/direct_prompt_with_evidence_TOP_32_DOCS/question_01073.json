@@ -1,0 +1,17 @@
+{
+    "background": "A 35-year-old Caucasian female presents to the hospital alarmed by her recent truncal weight gain, facial hair growth, and thinning skin. During the physical exam, the physician finds that the patient is hypertensive. Serum analysis reveals hyperglycemia. The physician suspects a pituitary adenoma. Which dexamethasone test result would help confirm the physician's suspicions?",
+    "option": "\nA. Low-dose, increased ACTH; high-dose, decreased ACTH \nB. Low-dose, decrease in ACTH; high-dose, no change in ACTH \nC. Low-dose, no change in ACTH; high-dose, no change in ACTH \nD. Low-dose, no change in ACTH; high-dose, decreased ACTH\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: Although uncommon, large pituitary tumors (macroadenomas) also can present with mass effects on surrounding structures. These cases may present with decreased peripheral vision or headaches. On presentation, more than half of the patients with Cushing disease have a microadenoma with a diameter of less than 5 mm. Of these, only 10% are large enough to cause a mass effect on the cerebral tissue to affect the structure of the sellar region. Therefore, most cases of ACTH-secreting pituitary adenomas are found after suspicion of excess cortisol and androgen production. Biochemical diagnostic tests to confirm hypercortisolism include salivary and blood serum cortisol testing, 24-hour urinary-free cortisol testing, and low-dose overnight dexamethasone suppression testing. The late-night or midnight salivary cortisol test recently has been gaining support due to its ease of administration."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> The correct answer is D. Low-dose, no change in ACTH; high-dose, decreased ACTH. This dexamethasone test result would help confirm the physician's suspicions.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

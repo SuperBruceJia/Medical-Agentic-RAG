@@ -1,0 +1,17 @@
+{
+    "background": "A 38-year-old woman of veterinary profession, in charge of monitoring wild animals and assisting in the delivery of domestic livestock. She starts with a high fever with chills, headache, myalgia and non-productive cough that she interprets as a flu-like process. She presented with chest pain. Chest X-ray showed bilateral pulmonary infiltrates in lower fields. A serologic test was performed with elevated titers of antibodies against phase II antigens. Which of the following statements is TRUE?",
+    "option": "\nA. This entity is transmitted by ticks \nB. Both doxycycline and hydroxychloroquine are effective in treating acute forms of this disease \nC. In the acute form, the patient also generally has elevated antibodies to phase I antigens \nD. Mortality in acute forms is almost nonexistent\n",
+    "ground_truth": "D",
+    "prediction": "B",
+    "document": [
+        "ID: PMC11557447, Content: According to Hamburg et al, delay in treatment increases the risk for ICU admission and the need for mechanical ventilation. It also causes longer hospital stays and illness duration.18 Although this patient was immediately started on the appropriate therapy in the ED. She did not present herself for treatment until 12 days after exposure. This delay may have led to the worsening course of her disease. It is recommended to have a lower threshold for treatment of doxycycline given patient did not present with typical rash and symptoms. However, this highlights the need for an increased awareness of the general population about tick bites and early symptom recognition, especially in areas where this infection is endemic. In addition, increased awareness on the use of 0.5% permethrin on clothes, the use of insect repellents (DEET, picaridin) before hiking, protective clothing and removal of ticks are also beneficial to prevent such occurrences."
+    ],
+    "response": {
+        "content": " <final_result>B. Both doxycycline and hydroxychloroquine are effective in treating acute forms of this disease</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

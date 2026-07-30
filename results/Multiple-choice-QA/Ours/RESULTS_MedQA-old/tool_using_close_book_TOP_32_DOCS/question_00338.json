@@ -1,0 +1,51 @@
+{
+    "background": "A 25-year-old man with a past medical history of constipation and fibromyalgia presents to the emergency department with generalized malaise and severe diarrhea. The patient states that he has not felt well for the past 24 hours and his symptoms are no longer tolerable. He denies taking any medications or illicit drugs and states he is generally healthy. His temperature is 99.3°F (37.4°C), blood pressure is 122/88 mmHg, pulse is 107/min, respirations are 19/min, and oxygen saturation is 99% on room air. Physical exam demonstrates an ill appearing young man. Physical exam is notable for rhinorrhea, lacrimation, and piloerection. The patient’s pupils are dilated and reactive to light. During placement of an ultrasound guided IV, multiple scars are noted in the antecubital fossa, and it is noted that it is very difficult to place an IV in this patient. During the exam, he begins actively vomiting. Which of the following could be an appropriate treatment for this patient’s symptoms?",
+    "option": "\nA. Clonidine \nB. Diazepam taper \nC. Haloperidol and diphenhydramine \nD. Oseltamivir\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: NEJMcpc1600838, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC6301448, Content: A man aged 29 years with a past medical history of cerebral palsy, seizures and chronic constipation that presented in late winter with 3 days of fevers, nausea, vomiting and anorexia. On physical examination, he had a temperature of 38.8°C, heart rate of 167 beats per minute, blood pressure of 75/62 mm Hg, respiratory rate of 30 breaths per minute and an oxygen saturation of 90% on 3 L/min of supplemental oxygen. The remainder of his exam was significant for bibasilar crackles. Labs were significant for lactic acid of 8.6 mmol/L (normal range 0.3–1.5 mmol/L), creatinine of 8.48 mg/dL (normal range 0.38–1.02 mg/dL) and total CK of 3043 U/L (normal range 0–200 U/L). Urinalysis revealed haemoglobinuria but only 3 red blood cells per high power field (normal range 0–5). Myoglobin in the urine was not assessed. CT of the chest showed patchy airspace opacities in bilateral upper lung fields.",
+        "ID: PMC4369023, Content: Her home medications included escitalopram, nadolol, spironolactone, furosemide and lantus insulin. No recent changes to her medication regimen were reported. She had no known medication allergies. There was no history of recent travel; she owned no pets. A history of tick bite(s) could not be reliably elicited. On initial evaluation, her vital signs were: temperature of 103°F, heart rate of 89 bpm, blood pressure of 108/51 mm Hg, respiratory rate of 16 cycles per minute and oxygen saturation of 92% on room air. Within 10 h of admission, she became obtunded and subsequently developed hypotension necessitating intensive medical care. On examination, she had prominent scleral icterus. Pupils were equally round and reactive to light bilaterally. Oral examination revealed fair dentition with no oral lesions, and dry buccal mucosa. Cardiovascular examination revealed regular heart rate and rhythm with no murmurs, rubs or gallops. Lungs were clear on auscultation.",
+        "ID: NEJMcpc1503829, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1813698, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC5939933, Content: On examination in the emergency department, the patient was alert and appeared to be anxious. He had persistent involuntary burping, with evidence of drooling on his shirt. The temperature was 36.1°C, the blood pressure 127/64 mm Hg, the pulse 67 beats per minute, the respiratory rate 18 breaths per minute, the weight 54.1 kg (60th percentile for his age), and the height 160 cm (32nd percentile for his age). The oral mucosal membranes were dry. Sexual development was classified as Tanner stage 4 (with stages ranging from 1 to 5 and higher stages indicating more advanced pubertal development). Results of examinations of cranial nerves II through XII were normal. The patient spoke clearly, and his gait, strength, sensation, and deep-tendon reflexes in the arms and legs were normal. The remainder of the examination was also normal.",
+        "ID: PMC6157587, Content: Her review of systems was positive for decreased appetite, subjective fever with frequent rigours and sweats. She denied measuring her temperature at home. Social history was significant for intravenous cocaine and subcutaneous morphine abuse. Family history was positive for premature coronary artery disease in her brother and pancreatic cancer in her son. On physical examination, her vital signs were as follows: blood pressure 175/103 mm Hg, heart rate 113 beats per minute, temperature 36.7°C, respiratory rate 22 per minute and oxygen saturation 98% on room air. Her oral mucosa was dry. There was reproducible chest tenderness in the left lower side. Heart sounds S1 and S2 were heard without any murmurs, rubs or gallops. Lungs were clear to auscultation with good air entry bilaterally. Her abdomen appeared normal on gross inspection. Normal bowel sounds were heard in all four quadrants.",
+        "ID: NEJMcpc2107354, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 25-year-old man with a past medical history of constipation and fibromyalgia presents to the emergency department with generalized malaise and severe diarrhea. The patient states that he has not felt well for the past 24 hours and his symptoms are no longer tolerable. He denies taking any medications or illicit drugs and states he is generally healthy. His temperature is 99.3°F (37.4°C), blood pressure is 122/88 mmHg, pulse is 107/min, respirations are 19/min, and oxygen saturation is 99% on room air. Physical exam demonstrates an ill appearing young man. Physical exam is notable for rhinorrhea, lacrimation, and piloerection. The patient’s pupils are dilated and reactive to light. During placement of an ultrasound guided IV, multiple scars are noted in the antecubital fossa, and it is noted that it is very difficult to place an IV in this patient. During the exam, he begins actively vomiting. Which of the following could be an appropriate treatment for this patient’s symptoms?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Clonidine \nB. Diazepam taper \nC. Haloperidol and diphenhydramine \nD. Oseltamivir\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-9c3886edc86a49f4bd6ea5a3323836a6",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Clonidine - Used for hypertension, ADHD, and opioid withdrawal. The patient's symptoms and signs, such as piloerection, dilated pupils, and difficulty placing an IV, suggest a possible history of IV drug use and may indicate opioid withdrawal. Clonidine can be used to manage symptoms of opioid withdrawal.\\nB. Diazepam taper - Used for alcohol withdrawal and anxiety. While the patient may be anxious, there is no clear indication of alcohol withdrawal, making this a less likely choice.\\nC. Haloperidol and diphenhydramine - Used for delirium and agitation. The patient does not appear to be delirious or agitated, making this option less relevant.\\nD. Oseltamivir - Used for influenza. The patient has rhinorrhea and lacrimation, which could suggest a viral infection, but the severe diarrhea and other symptoms are more indicative of a different condition, such as opioid withdrawal.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the patient's symptoms and signs, which suggest opioid withdrawal, the most appropriate treatment option is:\n\n<final_result>A. Clonidine</final_result>\n\nClonidine is commonly used to manage symptoms of opioid withdrawal, including autonomic hyperactivity (e.g., piloerection, dilated pupils) and gastrointestinal symptoms (e.g., diarrhea). The other options do not align as closely with the patient's presentation.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

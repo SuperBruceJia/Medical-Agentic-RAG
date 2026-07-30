@@ -1,0 +1,19 @@
+{
+    "background": "A 65-year-old male presents to the emergency department from his home complaining of dyspnea. He is alert and oriented. The following arterial blood gas readings are drawn: pH: 7.33 (Normal: 7.35-7.45), pCO2: 70 mmHg (Normal: 35-45 mmHg), HCO3 33 (Normal: 21-26 mEq/L) Which of the following is most likely to have produced this patient’s condition?",
+    "option": "\nA. Panic attack \nB. Mechanical ventilation \nC. Pulmonary embolus \nD. Chronic obstructive bronchitis\n",
+    "ground_truth": "D",
+    "prediction": "{'content': \"The best answer is Metoprolol. The patient's arterial blood gas (ABG) results show respiratory acidosis with a low pH and elevated pCO2, indicating that the primary disturbance is in the respiratory system. The HCO3 is within normal limits, suggesting that there is no metabolic acidosis or alkalosis. Metoprolol is a beta-blocker that can cause bronchospasm and worsen respiratory distress, which could explain the patient's dyspnea and respiratory acidosis. Other options such as Digoxin, Amiodarone, and Furosemide are less likely to cause respiratory acidosis as a primary effect.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NCT02531542, Content: : systolic arterial pressure \\<90mmHg; or reduction \\>40mmHg or \\>30% of usual arterial pressure; or Mean Arterial Pressure \\<65mmHG. * Acute respiratory distress ie : Respiratory rate \\>30cpm, use of accessory respiratory muscles, SpO2 \\<90% when O2 therapy is required, impaired consciousness, * Presence of acute coronary syndrome on the ECG * Other obvious etiological diagnosis (pneumothorax, clinical and radiological manifestations of pneumonia) * Cardiological or respiratory medicine therapies initiated before the READ approach could be put in place (at patient's home, pre-hospital and/or in the emergency department) i.e.",
+        "ID: NEJMcpc2100283, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC7802700, Content: He was febrile at 41°C, tachycardic at 115 beats per minute, normotensive at 119/76 mm Hg and mentally alert. He had an intermittently raised respiratory rate varying between 12 and 22 breaths per minute and a peripheral oxygen saturation of 100% on room air. Systemic examination, including auscultation of the heart and lungs, was unremarkable. A routine ECG showed sinus tachycardia with moderately flattened T-waves (figure 1). His chest X-ray was unremarkable. Figure 1 ECG on admission showing sinus tachycardia with moderately flattened T-waves. Due to the combination of fever and mild respiratory distress, we performed an arterial blood gas. This showed a picture of respiratory alkalosis (on room air: pH 7.55; partial pressure of carbon dioxide 3.9 kPa; partial pressure of oxygen 8.4 kPa; bicarbonate 23 mmol/L)."
+    ],
+    "response": {
+        "content": "The best answer is Metoprolol. The patient's arterial blood gas (ABG) results show respiratory acidosis with a low pH and elevated pCO2, indicating that the primary disturbance is in the respiratory system. The HCO3 is within normal limits, suggesting that there is no metabolic acidosis or alkalosis. Metoprolol is a beta-blocker that can cause bronchospasm and worsen respiratory distress, which could explain the patient's dyspnea and respiratory acidosis. Other options such as Digoxin, Amiodarone, and Furosemide are less likely to cause respiratory acidosis as a primary effect.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

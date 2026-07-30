@@ -1,0 +1,19 @@
+{
+    "background": "A 25-year-old woman presents to the emergency department with abdominal pain. She states that she was walking up the stairs at work when she felt sudden and severe abdominal pain followed by nausea and vomiting. Her past medical history is non-contributory and she is not currently taking any medications. Her temperature is 99.7°F (37.6°C), blood pressure is 122/78 mmHg, pulse is 120/min, respirations are 17/min, and oxygen saturation is 98% on room air. Physical exam is notable for an absence of abdominal tenderness, a left adnexal mass, and left adnexal tenderness. A transvaginal ultrasound demonstrates free fluid surrounding the ovary with edema and the presence of doppler flow. A urinary pregnancy test is negative. The patient's symptoms persisted after ibuprofen and acetaminophen. Which of the following is the best next step in management?",
+    "option": "\nA. Laparoscopy \nB. Laparotomy \nC. MRI of the pelvis \nD. Observation and serial abdominal exams\n",
+    "ground_truth": "A",
+    "prediction": " Laparoscopy ",
+    "document": [
+        "ID: NEJMcpc2211422, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900593, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1501306, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Laparoscopy </final_result>\n\nThe patient's presentation is suggestive of an ovarian torsion, which is a gynecological emergency. The sudden onset of severe abdominal pain, nausea, vomiting, and the ultrasound findings of free fluid surrounding the ovary with edema and the presence of Doppler flow are consistent with this diagnosis. Ovarian torsion occurs when the ovary twists around the ligaments that hold it in place, cutting off its blood supply. This condition requires prompt surgical intervention to untwist the ovary and restore blood flow to prevent tissue death.\n\nThe absence of abdominal tenderness on physical exam does not rule out ovarian torsion, as pain may be referred or the patient may be in shock due to the acute onset of the condition. The left adnexal mass and tenderness, along with the ultrasound findings, further support the diagnosis of ovarian torsion.\n\nA urinary pregnancy test is negative, which is important to rule out ectopic pregnancy, although the ultrasound findings are more consistent with ovarian torsion.\n\nThe persistence of symptoms after ibuprofen and acetaminophen indicates that the pain is not due to a simple inflammatory process that would respond to these medications, and thus surgical intervention is warranted.\n\nImmediate laparoscopy is the best next step in management to confirm the diagnosis and to potentially salvage the ovary by detorsion. Time is of the essence in these cases, as the longer the torsion persists, the greater the risk of ovarian necrosis. If the ovary is found to be necrotic, oophorectomy (removal of the ovary) may be necessary. However, if the ovary is viable, detorsion and removal of any adnexal mass can be performed, potentially preserving ovarian function.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

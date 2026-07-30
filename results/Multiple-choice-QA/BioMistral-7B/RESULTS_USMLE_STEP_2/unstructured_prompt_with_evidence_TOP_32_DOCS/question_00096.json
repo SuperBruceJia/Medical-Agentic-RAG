@@ -1,0 +1,17 @@
+{
+    "background": "A 27-year-old man comes to the physician because of a 1-month history of progressive fatigue and episodes of moderate abdominal pain. He has a 4-year history of recurrent nosebleeds that have increased in frequency despite undergoing cauterization of the nasal mucosa 6 months ago. He takes no medications. His sister has anemia associated with recurrent nosebleeds and heavy menstrual periods; she also had postpartum hemorrhage that required transfusion. The patient's vital signs are within normal limits. Examination shows pallor; no other abnormalities are noted. Laboratory studies show: Hemoglobin: 7.1 g/dL Erythrocyte count: 2.1 million/mm\u00b3 Leukocyte count: 13,500/mm\u00b3 Platelet count: 250,000/mm\u00b3 Prothrombin time: 12 sec (INR=1) Partial thromboplastin time: 45 sec Which of the following is the most likely diagnosis?",
+    "option": "\nA. Bernard-Soulier syndrome \nB. Glanzmann thrombasthenia \nC. Hemophilia A \nD. Hereditary hemorrhagic telangiectasia \nE. von Willebrand disease\n",
+    "ground_truth": "E",
+    "prediction": "E",
+    "document": [
+        "ID: StatPearls, Content: Patients with low platelet count usually present with mucocutaneous bleeding. However, joint bleed or severe bleeding should prompt a workup toward severe coagulopathies like DIC. Physical exam should also evaluate for hepatomegaly or splenomegaly (cirrhosis, lymphoproliferative disorders, etc), skeletal deformities (like absent radius, humeral abnormality, and sometimes phocomelia seen in thrombocytopenia absent radii syndrome) and skin exam (like petechiae or purpura seen commonly with ITP, or, eczema seen in Wiskott-Aldrich Syndrome). Pre-eclampsia: Patients present with severe hypertension after 20 weeks of gestation (defined as systolic pressure more than 160mmHg and diastolic pressure more than 110 mmHg on two separate occasions, at least 4 hours apart) or with severe persistent right upper quadrant epigastric pain which is unresponsive to medications."
+    ],
+    "response": {
+        "content": " <final_result>E. von Willebrand disease</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

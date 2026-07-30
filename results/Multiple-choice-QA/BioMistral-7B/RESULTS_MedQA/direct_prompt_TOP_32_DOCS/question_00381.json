@@ -1,0 +1,17 @@
+{
+    "background": "A 23-year-old woman is seen by her primary care physician for fatigue. She says that she has always felt a little short of breath compared to her friends; however, she did not think that it was abnormal until she started trying a new exercise regimen. On physical exam, she is found to have mild conjunctival pallor and a peripheral blood smear is obtained showing echinocytes but no intracellular accumulations. Upon further questioning, she recalls that several relatives have had similar issues with fatigue and pallor in the past. Which of the following is true about the rate limiting enzyme of the biochemical pathway that is affected by this patient's most likely condition?",
+    "option": "\nA. It is stimulated by ATP \nB. It is stimulated by citrate \nC. It is inhibited by protein kinase A activity \nD. It is inhibited by AMP\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: StatPearls, Content: The male from Belgium developed symptoms of acute porphyria along with myeloproliferative disorder (polycythemia vera) at 63 years of age. His motor neuropathy gradually progressed to cause the loss of strength in both his arms. Many times, the symptoms are exacerbated by drugs, which can induce CYP enzymes. CYP enzymes lead to the induction of ALA synthase 1 (ALAS1) in the liver. Induction of ALAS1 causes exacerbation or precipitation of symptoms. The classic triad of abdominal pain, peripheral neuropathy, and neuropsychiatric symptoms should always prompt consideration of all the acute porphyrias into the differential. Initial screening should include a spot urine sample, obtained preferably during an acute porphyria attack, to measure urinary porphobilinogen (PBG) and total porphyrins. The total urine porphyrin level will be elevated. Urinary porphobilinogen is not significantly increased in ALA dehydratase porphyria (ADP)."
+    ],
+    "response": {
+        "content": " <final_result>C. It is inhibited by AMP</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

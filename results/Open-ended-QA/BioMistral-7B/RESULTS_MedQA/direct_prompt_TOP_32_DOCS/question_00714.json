@@ -1,0 +1,17 @@
+{
+    "background": "A 28-year-old male presents to the emergency department with chest pain. He reports that one hour ago he was climbing the stairs in his home when he suddenly developed excruciating chest pain. He describes the pain as ripping and radiating to the back. The patient\u2019s past medical history is significant for a heart murmur that is being followed by his outpatient cardiologist. He takes no medications. The patient works as a carpenter and reports being monogamous with his wife. He denies any history of intravenous drug use or recent travel. In the emergency department, the patient\u2019s temperature is 99.4\u00b0F (37.4\u00b0C), blood pressure is 94/56 mmHg, pulse is 121/min, and respirations are 14/min. On physical exam, the patient appears to be in moderate distress and is clutching his chest. He is tall and has joint hypermobility. His breath sounds are equal and full bilaterally and has weak distal pulses.\n\nWhich of the following is most likely to be found in this patient?",
+    "option": "\nA. Holosystolic, high-pitched blowing murmur at the lower left sternal border \nB. Late systolic crescendo murmur at the apex with mid-systolic click \nC. Mid-diastolic murmur at the left lower sternal border \nD. Systolic ejection murmur at the right second intercostal space\n",
+    "ground_truth": "B",
+    "prediction": "Mitral valve prolapse is the most likely diagnosis in this patient",
+    "document": [
+        "ID: pubmed23n0111, Content: Chest pain in a young person is often caused by chest wall tenderness, associated with mitral valve prolapse, or attributed to psychologic factors. Ischemic cardiac pain may be overlooked because of its rare occurrence in this age group. A 35-year-old woman complained of substernal chest pressure precipitated by exertion and relieved by rest. The symptom had been noted for 15 years. Worsening of the symptom during dancing prompted her to seek medical advice. She had no other illnesses, was taking no medications, was a nonsmoker, and had no family history of coronary disease. Physical examination disclosed a grade 1 (on the basis of 1 to 6) systolic ejection murmur, an ejection click, and a grade 2 diastolic murmur. An exercise test produced symptoms at 4 minutes. Coronary arteriography showed the absence of a left coronary ostium and filling of the entire coronary system from the right ostial injection through collateral vessels from the right coronary artery. Surgical repair was recommended. Operative intervention showed a dysplastic bicuspid aortic valve with a membrane that covered the left coronary ostium. Excision of the membrane reestablished antegrade blood flow to the left coronary system. A follow-up exercise test revealed normal findings. Because chest pain in a young person is rarely ischemic in origin, benign or noncardiac causes are usually considered; however, if the history suggests ischemic pain, the possible presence of unusual cardiovascular abnormalities should not be disregarded."
+    ],
+    "response": {
+        "content": " <final_result>Mitral valve prolapse is the most likely diagnosis in this patient</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

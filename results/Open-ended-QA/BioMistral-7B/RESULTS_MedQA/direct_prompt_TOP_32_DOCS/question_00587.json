@@ -1,0 +1,17 @@
+{
+    "background": "A 33-year-old G2P1 woman presents to the office because of poor diabetic control. She is currently at 18 weeks gestation and admits to having poor control of her type 1 diabetes before becoming pregnant. Her family history is non-contributory. The physical examination shows a pregnant woman with a fundal height of 20 cm (7.9 in). An abdominal ultrasound is ordered. Which of the following is the most likely congenital abnormality shown on the ultrasound?",
+    "option": "\nA. Amelia \nB. Sacral agenesis \nC. Spina bifida \nD. Ventricular septal defect\n",
+    "ground_truth": "D",
+    "prediction": "The most likely congenital abnormality shown on the ultrasound is ventriculomegaly.",
+    "document": [
+        "ID: StatPearls, Content: Poorly controlled gestational diabetes can also manifest with fetal malformations and complications. It is important to note that there may be other confounders resulting in congenital anomalies, including advanced maternal age, a specific race, or ethnic group, as previously mentioned, and body mass index of more than 25 are high-risk cases for the development of gestational diabetes. Physical examination of the child at birth is important to assess for birth defects. These infants are also at risk for hypoglycemia and complicated delivery course. Common birth defects identified include neural tube defects, craniofacial defects such as cleft palate, hydrocephaly, microcephaly, micrognathia, anencephaly. Ear and ocular abnormalities include microphthalmia and lens opacity, among other findings."
+    ],
+    "response": {
+        "content": " <final_result>The most likely congenital abnormality shown on the ultrasound is ventriculomegaly.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

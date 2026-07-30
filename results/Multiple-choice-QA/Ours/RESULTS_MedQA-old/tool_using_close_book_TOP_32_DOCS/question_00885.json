@@ -1,0 +1,51 @@
+{
+    "background": "A patient presents to the emergency department with severe pain in her head. She states that the pain started 1 hour ago after rugby practice. Typically, she takes a special medication for bad headaches, but this time she took 2 doses and noticed no improvement in her symptoms. The patient's current medications that she can recall include sumatriptan and naproxen. She has been admitted to the hospital several times recently for panic attacks and suicide attempts. Her temperature is 99.2°F (37.3°C), blood pressure is 129/65 mmHg, pulse is 90/min, respirations are 15/min, and oxygen saturation is 98% on room air. The patient is given dihydroergotamine, IV fluids, and is started on 100% oxygen. Two hours later, the patient demonstrates slurring of her speech. On physical exam there is drooping of the left side of her mouth, and her left upper extremity demonstrates 2/5 strength. A head CT is ordered. Which of the following is the most likely cause of this patient's current presentation?",
+    "option": "\nA. Hemorrhagic stroke \nB. Ischemic stroke secondary to a thrombus \nC. Medication reaction \nD. Psychogenic symptoms\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402484, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904042, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402484, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC8336127, Content: A 43-year-old woman with no significant medical, surgical or smoking history presented to the emergency department with 1-hour right-sided upper extremity weakness, slurred speech and difficulty with word finding. She reported having a headache for the past 3 days and tested positive for COVID-19 3 weeks prior. The patient was isolated in a quarantine room in the emergency department and proper COVID-19 precautions were taken by examiners, such as wearing N-95 respirator masks, goggles and gowns. On examination in the emergency room, her vitals were as follows: heart rate 65 beats/min, blood pressure (BP) 120/73 mm Hg, respiration rate 20 breaths/min and oxygen saturation 100%. Initial head CT showed no haemorrhage or stroke; however, a succeeding MRI brain following admission confirmed acute infarcts. Tissue plasminogen activator (t-PA) was administered within 30 min of arrival as she presented within 4-hour window of symptom onset.",
+        "ID: NEJMcpc2100271, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA patient presents to the emergency department with severe pain in her head. She states that the pain started 1 hour ago after rugby practice. Typically, she takes a special medication for bad headaches, but this time she took 2 doses and noticed no improvement in her symptoms. The patient's current medications that she can recall include sumatriptan and naproxen. She has been admitted to the hospital several times recently for panic attacks and suicide attempts. Her temperature is 99.2°F (37.3°C), blood pressure is 129/65 mmHg, pulse is 90/min, respirations are 15/min, and oxygen saturation is 98% on room air. The patient is given dihydroergotamine, IV fluids, and is started on 100% oxygen. Two hours later, the patient demonstrates slurring of her speech. On physical exam there is drooping of the left side of her mouth, and her left upper extremity demonstrates 2/5 strength. A head CT is ordered. Which of the following is the most likely cause of this patient's current presentation?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Hemorrhagic stroke \nB. Ischemic stroke secondary to a thrombus \nC. Medication reaction \nD. Psychogenic symptoms\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-d98eed4037334be8a0694986d1382eec",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Hemorrhagic stroke: The patient's presentation includes sudden onset of severe headache, which can be a sign of hemorrhagic stroke. However, the patient's history of taking sumatriptan (a migraine medication) and the lack of improvement despite medication suggests that this might not be a typical migraine. The development of neurological deficits such as slurred speech and facial drooping, along with weakness in the left upper extremity, are concerning for a stroke, but the type of stroke needs to be determined. A head CT would help differentiate between hemorrhagic and ischemic stroke.\\n\\nB. Ischemic stroke secondary to a thrombus: The patient's sudden onset of severe headache, followed by neurological deficits (slurred speech, facial drooping, and weakness) is highly suggestive of an ischemic stroke. The patient's history of taking sumatriptan and naproxen, and the lack of response to these medications, further supports this. The administration of dihydroergotamine and 100% oxygen might be aimed at treating the headache, but the new neurological symptoms are more indicative of an ischemic stroke. A head CT would confirm this diagnosis.\\n\\nC. Medication reaction: The patient's history of taking sumatriptan and naproxen, and the lack of improvement despite these medications, could suggest a medication reaction. However, the development of neurological deficits (slurred speech, facial drooping, and weakness) is not typical of a medication reaction. While medication reactions can cause headache, they rarely present with focal neurological deficits.\\n\\nD. Psychogenic symptoms: The patient's history of panic attacks and suicide attempts might suggest a psychological component to her symptoms. However, the sudden onset of severe headache and the development of focal neurological deficits (slurred speech, facial drooping, and weakness) are more indicative of an organic neurological condition rather than a psychogenic disorder. Psychogenic symptoms typically do not present with such specific and localized neurological findings.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the patient's presentation and the development of focal neurological deficits, the most likely cause is an **ischemic stroke secondary to a thrombus**. The sudden onset of severe headache, followed by slurred speech, facial drooping, and weakness in the left upper extremity, are highly suggestive of an ischemic stroke. The lack of response to her usual headache medications and the administration of dihydroergotamine and 100% oxygen further support this diagnosis. A head CT is ordered to confirm the diagnosis.\n\n<final_result>B. Ischemic stroke secondary to a thrombus</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

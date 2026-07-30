@@ -1,0 +1,12 @@
+{
+    "background": "A 60-year-old man presents to the office for shortness of breath. The shortness of breath started a year ago and is exacerbated by physical activity. He has been working in the glass manufacturing industry for 20 years. His vital signs include: heart rate 72/min, respiratory rate 30/min, and blood pressure 130/80 mm Hg. On physical exam, there are diminished respiratory sounds on both sides. On the chest radiograph, interstitial fibrosis with reticulonodular infiltrate is found on both sides, and there is also an eggshell calcification of multiple adenopathies. What is the most likely diagnosis?",
+    "option": "\nA. Berylliosis \nB. Silicosis \nC. Asbestosis \nD. Talcosis\n",
+    "ground_truth": "B",
+    "prediction": "Silicosis",
+    "document": [
+        "ID: NEJMicm1809675, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMicm2312247, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: The severity of the disease depends on the duration and intensity of exposure and whether the patient has direct occupational contact with asbestos. A history of smoking and dyspnea on exertion are important, and nonproductive cough is quite common. Further, a history of loss of appetite, weight, and hemoptysis indicates the suspicion of lung tumors. Gradual onset of localized pain or breathlessness radiating to the shoulder may be evident in pleural involvement. Physical examination reveals clubbing in 32% to 42%, asbestos warts, and reduced chest expansion due to restrictive lung disease (38%). Bibasilar rales are best auscultated at lower lateral and basal areas. In advanced disease, the patient may show signs of cor pulmonale, such as pedal edema, jugular venous distension, right ventricular heave, hepatojugular reflux, and cyanosis. These signs are mainly due to right-sided heart failure from pulmonary vascular remodeling."
+    ],
+    "response": "{'content': '<final_result>Silicosis</final_result>', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

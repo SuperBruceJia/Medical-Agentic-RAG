@@ -1,0 +1,17 @@
+{
+    "background": "A 50-year-old man presents to the office with complaints of fever and chills for 4 weeks. He adds that he is fatigued all the time and has generalized weakness. He has drenching night sweats and has had 2 episodes of non-bilious vomiting over the past few days. He traveled to the Netherlands for 4 days a month ago. His symptoms started a few days after he returned home. Laboratory testing revealed the following:\nHemoglobin 11.2 g/dL\nHematocrit 29%\nLeukocyte count 2,950/mm3\nNeutrophils  59%\nBands  3%\nEosinophils 1%\nBasophils  0%\nLymphocytes 31%\nMonocytes  4%\nPlatelet count  60,000/mm3\nUnconjugated bilirubin 12 mg/dL\nAlanine aminotransferase 200 IU/L\nAspartate aminotransferase 355 IU/L\nThe peripheral blood smear showed basophilic ring- and pear-shaped structures inside many red cells and extracellular basophilic rings on Wright-Giemsa staining. Further evaluation revealed parasitemia and a few schistocytes, poikilocytes, and merozoites in tetrad formation. The findings are most consistent with which diagnosis?",
+    "option": "\nA. Malaria \nB. Babesiosis \nC. Tuberculosis \nD. Lyme disease\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: PMC3939406, Content: His admission laboratories revealed a leucocyte count of 6.7 (\u00d71000/\u03bcL), haemoglobin 11 g/dL, haematocrit 31.6%, platelet count 155 (\u00d71000/\u03bcL). His white cell count differential showed 86% neutrophils and 9% lymphocytes. Liver function tests (LFTs) were aspartate aminotransferase (AST) 124 U/L, alanine transaminase (ALT) 100 U/L, alkaline phosphatase 271 U/L, direct bilirubin 1.86 mg/dL, total bilirubin 2.54 mg/dL, International Normalised Ratio 0.98 and albumin 2.6 g/dL. A repeat right upper quadrant ultrasound was again unrevealing with no biliary dilation. His posteroanterior and lateral chest X-rays were clear."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 50-year-old man with congestive heart failure (CHF) was started on an experimental analog of atrial natriuretic peptide. Which of the following would he expect to experience?",
+    "option": "\nA. Increased water reabsorption by the renal collecting ducts \nB. Vasoconstriction, increased blood pressure, aldosterone release \nC. Increased glomerular filtration rate, restricted aldosterone release, vascular smooth muscle dilation \nD. Increased plasma calcium and decreased renal reabsorption of phosphate\n",
+    "ground_truth": "C",
+    "prediction": "{'content': 'The patient would expect to experience increased urine output.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: pubmed23n0064, Content: Congestive heart failure (CHF) is characterized by activation of (i) vasopressor and antinatriuretic influences (ii) and by counter-activation of vasodilator natriuretic systems. The former comprise the sympathoadrenal, renin-angiotensin-aldosterone and arginine vasopressin systems, and possibly endothelin and withdrawal of endothelium dependent relaxing factor respectively. The latter include the prostaglandins (PGE-2, PGI-2), dopamine and atrial natriuretic factor. The response of the kidney to chronic heart failure, i.e. vasoconstriction and antinatriuresis, resembles the renal reaction to volume depletion. The adverse renal effects of ACE inhibitors in some patients with advanced congestive heart failure may be explained by lowering of renal perfusion pressure and dependence of glomerular filtration rate on angiotensin II.",
+        "ID: pubmed23n0098, Content: Atrial natriuretic peptide (ANP) is a recently discovered hormone, originating from atrial myocardium. The peptide (or family of peptides) induces potent diuretic/natriuretic, vasorelaxing and aldosterone inhibitory effects. We have investigated plasma concentrations of immunoreactive ANP in 10 patients with congestive heart failure (CHF). Mean plasma ANP concentrations were more than three times higher in CHF patients than in a matched control group. High plasma ANP concentrations in pathophysiological conditions with a high preload combined with salt and water retention is consistent with a physiological role of this hormone to correct hypervolemia by causing natriuresis and diuresis. It is concluded that ANP homeostasis is altered in patients with CHF and that this hormone may be of importance in the pathophysiology of CHF.",
+        "ID: StatPearls, Content: The loss of myocytes decreases EF (cardiac contractility), which leads to incomplete LV emptying. Increased LV volume and pressure cause pulmonary congestion. Renal hypoperfusion causes the release of antidiuretic hormone (ADH), further potentiating sodium and water retention. Increased central venous and intraabdominal pressure causes reduced renal blood flow, further decreasing GFR. Decompensated CHF is characterized by peripheral vasoconstriction and increased preload delivery to the overburdened heart. The natriuretic peptides BNP and ANP are secreted but are ineffective in counteracting the excess sodium and water retention. Neprilysin is an enzyme that breaks down several hormones, including BNP, ANP, and bradykinin; it targets several novel therapeutics."
+    ],
+    "response": {
+        "content": "The patient would expect to experience increased urine output.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

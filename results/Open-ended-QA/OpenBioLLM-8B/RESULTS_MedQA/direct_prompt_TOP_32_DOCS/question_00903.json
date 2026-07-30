@@ -1,0 +1,19 @@
+{
+    "background": "A 54-year-old man comes to the clinic for management of his gastroesophageal reflux disease (GERD). He is currently on cimetidine for his condition and reports that his GERD initially improved. However, following his recent move to Michigan, he is experiencing more frequent episodes of chest pain (4-5 times a week). The pain is described as burning in quality and is concentrated around his epigastric region following food ingestion. It does not radiate anywhere and is alleviated when he takes antacids. A physical examination demonstrates a healthy male with unremarkable findings. He is subsequently prescribed a new medication for control of his symptoms. What is the most likely mechanism of action of this new medication?",
+    "option": "\nA. Irreversible inactivation of cyclooxygenase enzyme \nB. Irreversible inhibition of H+/K+-ATPase at parietal cells \nC. Reversible inhibition of H+/K+-ATPase at parietal cells \nD. Reversible inhibition of histamine H2 receptors\n",
+    "ground_truth": "B",
+    "prediction": "{'content': 'The most likely mechanism of action of the new medication is that it decreases gastric acid secretion.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: Therapeutics Letter, Content: Elimination of agents that increase acid, such as coffee; cause ulceration, such as NSAIDS; delay gastric emptying, such as narcotics or fatty foods; or decrease lower esophageal sphincter pressure, such as cigarettes, alcohol and many drugs. Weight loss and elevation of the head of the bed on 15 cm blocks can be helpful. Anticholinergic drugs, antispasmodic drugs, many anti-histamine and antiemetic drugs, tricyclic anti-depressants, phenothiazine neuroleptics, nitrates and calcium channel blockers. If possible these should be reduced in dose or discontinued. Most patients with heartburn do not seek medical attention, and the vast majority of those who do, respond to intermittent courses of antacid therapy.",
+        "ID: Therapeutics Letter, Content: For patients who do not respond to an H2-blocker a prokinetic drug can be tried. The prokinetic agents metoclopramide and cisapride are of similar effectiveness to H -blockers. A prokinetic drug plus an H -blocker improves the response but the combination is not as effective as omeprozole. Because of their cost and/or safety profile prokinetic agents are seldom indicated for maintenance therapy. H -blockers are only effective in about 30% of patients with severe erosive esophagitis, demonstrated by endoscopy. Omeprazole 20 to 40 mg per day for eight weeks provides the potent acid suppression necessary to achieve a healing rate of over 80% of these difficult patients. Omeprazole is not licensed for use in children; dosage and safety have not been established.",
+        "ID: Therapeutics Letter, Content: In the less common patient with persistent daily symptoms we recommended a 6\u20138 week trial of cimetidine, 400 mg BID. In the refractory patient, where severe erosive esophagitis is demonstrated on endoscopy, omeprazole, a proton pump inhibitor, has proven to be the most effective treatment. Some of these patients require long-term omeprazole therapy. Long term omeprazole therapy is not recommended for patients with no demonstrable pathology because of the potential risks of long term acid suppression associated with this potent drug (e.g. NSAIDs provide symptomatic benefit, are commonly associated with GI complaints and have a 1% incidence of serious gastrointestinal complications."
+    ],
+    "response": {
+        "content": "The most likely mechanism of action of the new medication is that it decreases gastric acid secretion.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

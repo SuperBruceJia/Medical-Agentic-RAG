@@ -1,0 +1,17 @@
+{
+    "background": "A 68-year-old man presents with a 6-month history of worsening fatigue and weight loss. He is especially concerned about a recent episode in which he noticed a blurring of his vision and headache; he also notes that his \u201cmemory is not as good as it used to be,\u201d which his wife confirms. Physical exam is notable only for pallor and general weakness. Laboratory studies reveal anemia as well as an elevated erythrocyte sedimentation rate. Serum protein electrophoresis (SPEP) reveals a sharp, narrow spike of monoclonal IgM; serum IgM concentration is 6.3 g/dL. What is the most likely diagnosis in this case?",
+    "option": "\nA. IgM monoclonal gammopathy of undetermined significance (MGUS) \nB. Multiple myeloma \nC. Waldenstrom\u2019s macroglobulinemia \nD. Non-Hodgkin\u2019s lymphoma\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: StatPearls, Content: Several monoclonal gammopathies are associated with the overproduction of IgM. This condition can be referred to as macroglobulinemia, as the letter designation of IgM derived from its original description as macroglobulin, due to its much larger size than IgG. Waldenstr\u00f6m macroglobulinemia (WM) is a rare example of such a disorder that most commonly presents in the seventh decade of life. In addition to elevated serum IgM, WM results in the infiltration of the bone marrow by lymphoplasmacytic lymphoma, a low-grade and slow-growing form of non-Hodgkin's lymphoma. Patients with WM are most commonly present with a pale appearance, oronasal bleeding, organomegaly, and other systemic complaints such as weakness and fatigue. The absence of involvement of the bone or kidneys is useful in distinguishing WM from multiple myeloma."
+    ],
+    "response": {
+        "content": " <final_result>B. Multiple myeloma</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

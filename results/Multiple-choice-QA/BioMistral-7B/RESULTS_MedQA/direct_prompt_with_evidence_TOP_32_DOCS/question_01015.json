@@ -1,0 +1,17 @@
+{
+    "background": "A 2-year-old girl is brought in to the office by her parents. They state that their daughter has recently been more irritable than usual, and she occasionally becomes pale and blue. Her parents note that she was diagnosed with a heart murmur, but it was never treated. Physical examination reveals a small child in distress. She is laying on the examination table with her knees drawn to her chest. Cardiac auscultation reveals a harsh, systolic ejection murmur that is best heard at the upper left sternal border. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Tetralogy of Fallot \nB. Transposition of great vessels \nC. Pulmonary hypoplasia \nD. Atrial septal defect\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: wiki20220301en011, Content: Harsh holosystolic (pansystolic) murmur at the left lower sternal border Classic for a ventricular septal defect. It is in these children that the delayed-onset cyanotic heart disease occurs known as Eisenmenger syndrome, which is a reversal of the left-to-right heart shunt as the right ventricle hypertrophies, causing a right-to-left shunt and resulting cyanosis. Widely split fixed S2 and systolic ejection murmur at the left upper sternal border Classically due to a patent foramen ovale or atrial septal defect, which is lack of closure of the foramen ovale. This produces a left-to-right shunt initially, thus does not produce cyanosis, but causes pulmonary hypertension. Longstanding uncorrected atrial septal defects can also result in Eisenmenger's syndrome with resultant cyanosis."
+    ],
+    "response": {
+        "content": " <final_result>A. Tetralogy of Fallot</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

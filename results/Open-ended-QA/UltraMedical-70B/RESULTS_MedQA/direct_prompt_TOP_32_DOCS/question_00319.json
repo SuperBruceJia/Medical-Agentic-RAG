@@ -1,0 +1,24 @@
+{
+    "background": "A 22-year-old man presents to a psychiatrist complaining of mood fluctuations. He is accompanied by his mother who reports that the patient recently experienced a 5-day episode of minimal sleep and unusual levels of energy. The patient admits to spending $2,000 of his parent’s money, without asking, on a down payment for a motorcycle. The episode resolved after 5 days, at which point the patient felt guilty and upset. The patient’s medical history is notable for multiple month-long episodes in the past 2 years of feeling sad, sleeping more than usual, being uninterested in his hobbies, and feeling constantly tired and guilty. The patient has a history of severe meningoencephalitis at the age of 17 requiring four days in the intensive care unit. During that episode, he reported seeing monkeys in his hospital room. On exam, he is a well-appearing, cooperative male in no acute distress. He is alert and oriented with a normal affect. He states that he feels sad and guilty about what happens. He denies suicidal ideation. Which of the following is the most likely diagnosis in this patient?",
+    "option": "\nA. Bipolar II disorder \nB. Cyclothymic disorder \nC. Persistent depressive disorder \nD. Schizoaffective disorder\n",
+    "ground_truth": "A",
+    "prediction": "\\nBipolar I disorder\\n",
+    "document": [
+        "ID: NEJMcpc2027090, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1712229, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201237, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027090, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1609309, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115857, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1712229, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115857, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>\nBipolar I disorder\n</final_result>\n\nThe patient's history of mood fluctuations, including a recent episode of minimal sleep and high energy levels during which he engaged in impulsive behavior (spending a large amount of money without permission), followed by a period of feeling sad, guilty, and tired, is suggestive of a manic episode followed by a depressive episode. The history of multiple month-long episodes of feeling sad, increased sleep, loss of interest in hobbies, and fatigue is indicative of depressive episodes. The presence of both manic and depressive episodes is characteristic of Bipolar I disorder. The patient's past episode of severe meningoencephalitis and hallucinations (seeing monkeys in his hospital room) may be unrelated to his current mood disorder, as the mood symptoms have been present for a significant period after his recovery from the acute illness. The absence of acute distress and suicidal ideation during the exam does not preclude the diagnosis, as the manic episode has resolved, and he is currently in a depressive phase.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

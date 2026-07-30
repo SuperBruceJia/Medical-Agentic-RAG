@@ -1,0 +1,17 @@
+{
+    "background": "A 2-year-old girl with recurrent urinary tract infections is brought to the physician for a follow-up examination. Renal ultrasound shows bilateral dilation of the renal pelvis. A voiding cystourethrography shows retrograde flow of contrast into the ureters during micturition. Histologic examination of a kidney biopsy specimen is most likely to show which of the following findings?",
+    "option": "\nA. Glomerular crescents with macrophages \nB. Matrix expansion with mesangial proliferation \nC. Cortical thinning with tubular atrophy \nD. Thickened glomerular capillary loops\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: Diseases of the Abdomen and Pelvis 2018-2021, Content: The excretory phase, obtained between 3 and 5 min after the administration of contrast, should be performed in suspected urinary obstruction. CT also can evaluate for additional features of renal inflammation and its complications, including inflammation of the perinephric fat, thickening of Gerota\u2019s fascia, and abscess formation. CT is indicated when complications of renal infection are suspected. Predisposing conditions, including urinary calculi, neurogenic bladder, immune system compromise, diabetes, IV drug abuse, or chronic debilitating disease, increase the risk of complications that require intervention. Most urinary tract infections are caused by gram-negative bacilli, but the incidence of fungal and tuberculous infections is rising."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> The patient is most likely suffering from congenital nephrotic syndrome.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

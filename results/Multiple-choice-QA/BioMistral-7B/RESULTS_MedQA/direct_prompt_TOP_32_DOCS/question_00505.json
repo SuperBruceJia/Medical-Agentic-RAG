@@ -1,0 +1,17 @@
+{
+    "background": "A 42-year-old man is admitted to the intensive care unit with decreased consciousness and convulsions. His wife reports that 30 min following the onset of her husband\u2019s condition, which started approximately 6 hours ago, he treated his garden bed with pesticides against mice. He developed nausea, vomiting, and abdominal cramps. The patient noted facial muscle twitching and developed a tonic-clonic seizure that lasted 3 minutes, 4 hours following the onset of his condition. His past medical history is insignificant for any seizure disorders, and he does not take any medications. His blood pressure is 95/60 mm Hg, heart rate is 104/min, respiratory rate is 10/min, and the temperature is 37.0\u00b0C (98.6\u00b0F). On physical examination, the patient\u2019s consciousness is decreased with a Glasgow Coma Scale score of 13. He is pale and sweaty. His lung sounds are normal, cardiac sounds are decreased, and no murmurs are present. Abdominal palpation reveals epigastric tenderness. Neurological examination shows rapid downbeating nystagmus, facial muscle twitching, and symmetrically decreased sensation to all the sensory modalities on both the upper and lower extremities. Further discussion reveals that the patient was using sodium fluoroacetate as a pesticide, which is known to form fluorocitrate in the cells of aerobic organisms. Which of the following substances will accumulate in the patient\u2019s cells?",
+    "option": "\nA. Fumarate \nB. Citrate \nC. Malate \nD. Succinate\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: pubmed23n0380, Content: Nitrofen has been banned in Taiwan since January 1, 1983 due to its tetrogenicity. A 78-y-o female consumed about 500 ml of herbicide, labeled as nitrofen, in a suicide attempt. Consciousness disturbance occurred immediately. After 9 h, bloody-tarry stool was noted. Hematemesis occurred 19 h later. Hepatotoxicity and nephrotoxicity also developed. Twitching of head and both upper extremities lasting 20-30 sec and up to 5 min developed on day 3. Sometimes an upward gaze with the face turned to the right or a convulsion of the right upper extremity was observed. EEG showed alpha coma, generalized slow spike-and-wave complexes, and isolated generalized sharp waves mainly in the left occipital area. On day 7, endotracheal intubation was performed due to apnea; she expired on day 9. The pesticide was found to contain butachlor and chlornitrofen. The Agricultural Committee prohibited the marketing of chlornitrofen due to its generation of tumors in animals. The combination of butachlor and chlornitrofen can result in consciousness disturbance, leucocytosis, gastrointestinal hemorrhage, rhabdomyolysis, hypocalcemia, hypoalbuminemia, elevated amylase, nephrotoxicity, hepatotoxicity, seizures and death. The cytotoxicity of butachlor may be related to the patient's death. Active components of pesticides should be checked if the clinical course of a poisoned patient is unusual to allow appropriate interventions."
+    ],
+    "response": {
+        "content": " <final_result>B. Citrate</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "background": "A 53-year-old female patient comes to the physician’s office for her annual check-up visit. She has no complaints and her past medical history is notable for diabetes and hypertension. During this visit, the patient undergoes screening procedures per guidelines including a mammogram. On the screening mammogram a spiculated, irregular mass is found on the left breast. Further diagnostic mammography and biopsy reveal ductal adenocarcinoma of the breast in the upper outer quadrant of the left breast. Which of the following is the most important factor in determining this patient’s prognosis?",
+    "option": "\nA. Tumor grade \nB. Tumor stage \nC. Age \nD. Location of the tumor on the breast\n",
+    "ground_truth": "B",
+    "prediction": "\\nThe stage of the tumor at the time of diagnosis\\n",
+    "document": [
+        "ID: StatPearls, Content: These patients are treated according to their high-risk, pre-cancer, or cancerous lesions. Age is the most important factor in the incidence of fibroadenoma. Therefore, when obtaining a medical history, age is the most important factor which should be considered. A family history of breast cancer is also significant. Female patients who have first-degree relatives with breast cancer should be monitored and observed more carefully for malignant features than patients without this family history. Fibroadenoma most commonly occurs in the upper outer quadrant of the breast. On physical examination, it has the following features: After a thorough history and physical examination, the following imaging modalities are used to diagnose fibroadenomas. A mammogram uses X-rays to evaluate the suspicious masses in women above 35 years of age.",
+        "ID: NEJMcpc1609109, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1609109, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: Cancer, Content: And the programs should be established in such a way that they can be evaluated to determine their effectiveness. Diagnosis is a critical and often overlooked aspect of breast cancer management. Two key components of diagnosis are confirmation of a cancer diagnosis based on clinical evaluation and tissue sampling, and testing with the imaging and tumor markers needed for treatment planning.",
+        "ID: NEJMcpc1609109, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913470, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2002422, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: Diagnosis and Management of Specific Breast Abnormalities, Content: The degree of suspicion the radiologist reads in the mammographic lesion will highly influence further evaluation of the patient. Recommendations may range from immediate biopsy to conservative management and repeat mammogram at a specified time. One cannot rely solely on the mammogram results, however, as up to 10 to 15 percent of patients with breast cancer will have no visible abnormality on mammogram. Other imaging modalities, such as digital mammography and magnetic resonance imaging (MRI), have increased the sensitivity of breast imaging. Their role in evaluating breast abnormalities is currently an area of intense interest for researchers. In summary, our objective was to integrate risk factors with symptoms and/or mammographic findings to inform management decisions."
+    ],
+    "response": {
+        "content": "<final_result>\nThe stage of the tumor at the time of diagnosis\n</final_result>\n\nThe prognosis of breast cancer is most significantly influenced by the stage of the tumor at the time of diagnosis. This includes the size of the tumor, the involvement of lymph nodes, and the presence of metastasis. The stage is determined by the TNM classification system, which stands for Tumor size, Node involvement, and Metastasis. Early-stage cancers have a better prognosis than advanced-stage cancers. Other factors such as the type of breast cancer, hormone receptor status, HER2 status, and patient's overall health also play a role in prognosis, but the stage of the tumor is the most critical factor.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

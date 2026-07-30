@@ -1,0 +1,17 @@
+{
+    "background": "A 4-year-old boy develops fever 3 weeks after being admitted to the hospital for induction chemotherapy for treatment of acute lymphoblastic leukemia. Chemotherapy medications are L-asparaginase, dexamethasone, doxorubicin, and vincristine. His temperature is 38.2\u00b0C (100.8\u00b0F), pulse is 122/min, and respirations are 24/min. Physical examination shows pallor, alopecia, and ulcerations over the gums. A central venous catheter with entry site in the right upper chest is present but has no surrounding erythema. A blood culture grows gram-negative rods after 36 hours. Which of the following underlying mechanisms is the most likely cause of this patient's susceptibility to infection?",
+    "option": "\nA. Deficiency of terminal complement \nB. Hypogammaglobulinemia \nC. Impaired T-lymphocyte function \nD. Inhibition of tumor necrosis factor \u03b1 function \nE. Neutropenia\n",
+    "ground_truth": "E",
+    "prediction": "The most likely cause of this patient's susceptibility to infection is neutropenia due to chemotherapy treatment. ",
+    "document": [
+        "ID: StatPearls, Content: Antifungal should be considered if fever persists 5 days after the initiation of empiric antibiotics with appropriate testing. Because cure rates for APL are high, bone marrow transplantation is not the first option. It is only offered to patients who relapse or are resistant to therapy. Arsenic trioxide can cause prolonged QT and hepatotoxicity. Chemotherapy containing regimens cause cytopenias, increased risk of infections, mucositis. is a known complication of retinoic acid derivatives. It is characterized by headaches, papilledema, increased intracranial pressure and improvement with a lumbar puncture. Steroids, acetazolamide, and analgesics can be used in patients with persistent symptoms. The prognosis of APL is very poor without treatment (median survival~1 month). However, with modern treatment, survival has improved greatly and most patients achieve complete remission and remain so."
+    ],
+    "response": {
+        "content": " <final_result>The most likely cause of this patient's susceptibility to infection is neutropenia due to chemotherapy treatment. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

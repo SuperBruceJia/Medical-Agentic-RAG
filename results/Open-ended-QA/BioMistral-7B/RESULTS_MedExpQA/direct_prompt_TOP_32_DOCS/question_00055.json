@@ -1,0 +1,17 @@
+{
+    "background": "A 34-year-old woman is admitted for polyuria and polydipsia. In the first 24 hours of admission a diuresis of 8.2 liters is found and a blood test shows a glycemia of 96 mg/dL, natremia of 148 mEq/L and plasma osmolality of 309 mOsm/kg with urinary osmolality of 89 mOsmlkg. What diagnostic test should be performed next?",
+    "option": "\nA. Hypertonic saline infusion test for serial determination of antidiuretic hormone \nB. Dehydration test (Miller test) \nC. Administration of desmopressin with serial monitoring of urine osmolality \nD. Determination of antidiuretic hormone in plasma\n",
+    "ground_truth": "C",
+    "prediction": "The next diagnostic test that should be performed is urinary electrolytes, in order to confirm the diagnosis of diabetes insipidus and to differentiate it from the syndrome of inappropriate antidiuretic hormone secretion (SIADH).",
+    "document": [
+        "ID: StatPearls, Content: If the serum sodium level is <135 meq, it is diagnostic of PP. If the serum sodium levels are >147, it is diagnostic of diabetes insipidus. If the serum sodium is between 135 and 147, the next step would be the water deprivation test. The traditional test that has been utilized by providers for a long time is the indirect water deprivation test that indirectly measures the activity of AVP. This test is started once hypotonic polyuria is confirmed, and serum sodium is between 135 and 147. Polyuria in primary polydipsia decreases with water deprivation (typically >8hrs), and urine osmolality increases (>800 mOsm/kg typically), this is diagnostic of PP. In diabetes insipidus, polyuria does not get better with water deprivation. If the urine osmolality remains <300 mOsm/kg after water deprivation, it is diagnostic of DI. The administration of desmopressin differentiates between central and nephrogenic insipidus."
+    ],
+    "response": {
+        "content": " <final_result>The next diagnostic test that should be performed is urinary electrolytes, in order to confirm the diagnosis of diabetes insipidus and to differentiate it from the syndrome of inappropriate antidiuretic hormone secretion (SIADH).</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

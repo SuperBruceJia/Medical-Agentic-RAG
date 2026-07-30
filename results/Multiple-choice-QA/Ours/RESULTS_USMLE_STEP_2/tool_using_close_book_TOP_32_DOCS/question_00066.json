@@ -1,0 +1,51 @@
+{
+    "background": "A 52-year-old woman comes to the physician for a follow-up examination. She received the diagnosis of hypertension 3 weeks ago, and lisinopril therapy was begun at that time. She has had a constant, nonproductive, hacking cough for 2 weeks but has not had any other problems. She has no history of serious illness and takes no other medications. She does not smoke. She drinks one to two glasses of wine daily. She does aerobic exercise for 30 minutes four to five times weekly. Her blood pressure has decreased from 164/92 mm Hg 3 weeks ago to 140/84 mm Hg today. Lungs are clear to auscultation. Which of the following is the most appropriate next step in management of this patient's cough?",
+    "option": "\nA. Pulmonary function tests \nB. CT scan of the chest \nC. Course of prednisone \nD. Discontinuation of lisinopril \nE. Use of a cough suppressant \nF. No change in management is indicated at this time\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: At that time, she was diagnosed with acute bronchitis and treated with bronchodilators, empiric antibiotics, and a short course oral steroid taper. This management did not improve her symptoms, and she has gradually worsened over six months. She reports a 20-pound (9 kg) intentional weight loss over the past year. She denies camping, spelunking, or hunting activities. She denies any sick contacts. A brief review of systems is negative for fever, night sweats, palpitations, chest pain, nausea, vomiting, diarrhea, constipation, abdominal pain, neural sensation changes, muscular changes, and increased bruising or bleeding. She admits a cough, shortness of breath, and shortness of breath on exertion. Her tobacco use is 33 pack-years; however, she quit smoking shortly prior to the onset of symptoms, six months ago. She denies alcohol and illicit drug use.",
+        "ID: NEJMcpc2312734, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900595, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1909628, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: pubmed23n1083, Content: An 84-year-old physician was seen in the pulmonary clinic with 10 days of progressive exertional dyspnea, night sweats, and dry cough. For the past 5 months, he had been taking ibuprofen for lumbar radiculopathy from spinal stenosis. Ten days earlier, ibuprofen was switched to naproxen 250 mg twice daily because of its longer half-life. He denied fever, weight loss, rash, dysphagia, proximal muscle weakness, wheeze, sinus congestion, and peripheral numbness/tingling. Medical history included paroxysmal atrial fibrillation, hypertension, Hashimoto's thyroiditis, and OSA. Long-term medications included aspirin, flecainide, atorvastatin, amlodipine, levothyroxine, and candesartan. He was a lifelong nonsmoker. There was no history of recent travel.",
+        "ID: NEJMcpc2027088, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900419, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100283, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 52-year-old woman comes to the physician for a follow-up examination. She received the diagnosis of hypertension 3 weeks ago, and lisinopril therapy was begun at that time. She has had a constant, nonproductive, hacking cough for 2 weeks but has not had any other problems. She has no history of serious illness and takes no other medications. She does not smoke. She drinks one to two glasses of wine daily. She does aerobic exercise for 30 minutes four to five times weekly. Her blood pressure has decreased from 164/92 mm Hg 3 weeks ago to 140/84 mm Hg today. Lungs are clear to auscultation. Which of the following is the most appropriate next step in management of this patient's cough?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Pulmonary function tests \nB. CT scan of the chest \nC. Course of prednisone \nD. Discontinuation of lisinopril \nE. Use of a cough suppressant \nF. No change in management is indicated at this time\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-dfa771760d0e4088a94f0b04041982e6",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Pulmonary function tests: The patient has a nonproductive cough, and there are no signs of respiratory disease. This option is less likely to be relevant.\\nB. CT scan of the chest: There is no indication of underlying lung disease or other pathology that would necessitate imaging.\\nC. Course of prednisone: There is no evidence of an inflammatory or allergic condition that would warrant corticosteroid therapy.\\nD. Discontinuation of lisinopril: Lisinopril is known to cause a persistent, dry cough in some patients, and the timing of the cough's onset correlates with the start of the medication.\\nE. Use of a cough suppressant: While this could provide symptomatic relief, it does not address the underlying cause of the cough, which is likely related to the lisinopril.\\nF. No change in management is indicated at this time: Given the likely association between the cough and the lisinopril, this option is not appropriate.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "The most appropriate next step in the management of this patient's cough is to discontinue lisinopril. The patient's nonproductive, hacking cough began after starting lisinopril, and this is a known side effect of the medication. Discontinuing the drug is the most direct way to address the likely cause of the cough.\n\n<final_result>D. Discontinuation of lisinopril</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

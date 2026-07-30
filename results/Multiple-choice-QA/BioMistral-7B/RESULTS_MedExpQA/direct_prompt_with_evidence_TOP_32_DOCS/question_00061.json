@@ -1,0 +1,17 @@
+{
+    "background": "68-year-old woman, with a history of 2 major depressive episodes in her lifetime, who consults for symptoms of sadness, depressed mood, anhedonia, asthenia and anorexia compatible with a new depressive episode. She was prescribed 10 mg of escitalopram and was evaluated 2 weeks later. In this review the patient reports feeling very well, she wakes up early very hyperactive and with 'a lot of desire to do things', she says she has a lot of energy and is more talkative than usual. She does not report being irritable and is able to sleep for 6 hours continuously. Given this situation, what would you think the patient has?",
+    "option": "\nA. Bipolar disorder type I \nB. Drug-induced hypomania \nC. Normal response to escitalopram \nD. Frontal dementia\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: PMC4766583, Content: This patient did not have a recent loss or trauma to account for her symptoms. It was possible that she was in the depressive phase of an emerging pediatric bipolar disorder, since she had some risk factors, including an early onset of depression, atypical depression with hypersomnia, and an extensive family history of mood disorders. However, the absence of adverse effects (e.g., agitation) associated with her use of escitalopram argues against a current diagnosis of bipolar illness.12-15 The patient had several risk factors for major depressive disorder, including a family history of depression,16 the presence of another nonaffective psychiatric disorder predating the depression (anxiety), female sex (after puberty), and multiple major life stressors (including a physical illness, family conflict, and poor performance in school)."
+    ],
+    "response": {
+        "content": " <final_result>B. Drug-induced hypomania</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

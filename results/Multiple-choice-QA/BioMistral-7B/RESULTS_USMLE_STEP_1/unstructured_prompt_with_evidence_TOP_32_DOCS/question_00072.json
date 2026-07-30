@@ -1,0 +1,17 @@
+{
+    "background": "A 19-year-old man who is in the US Army is brought to the emergency department 45 minutes after he sustained a knife wound to the right side of his chest during an altercation. He has no history of major medical illness and takes no medications. His temperature is 36.9\u00b0C (98.4\u00b0F), pulse is 110/min, respirations are 24/min, and blood pressure is 114/76 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 94%. On physical examination, the trachea appears to be shifted to the left. Pulmonary examination of the right chest is most likely to show which of the following findings?",
+    "option": "\nA. Decreased Fremitus, dull Percussion, decreased breath sounds \nB. Decreased Fremitus, hyperresonant Percussion, decreased breath sounds \nC. Decreased Fremitus, hyperresonant Percussion, dull breath sounds \nD. Increased Fremitus, dull Percussion, bronchial breath sounds \nE. Increased Fremitus, dull Percussion, decreased breath sounds\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: PMC4007002, Content: On examination, the patient\u2019s temperature was 39.5\u00b0C; pulse, 110 beats per minute; blood pressure, 130/70 mm Hg; respiratory rate, 22 breaths per minute; and arterial oxygen saturation, 94% while he was breathing ambient air. He appeared emaciated. There was no palpable lymphadenopathy. Examination of his chest revealed dullness on percussion, bronchial breath sounds, and coarse crackles over the right upper lobe. The cardiovascular and abdominal evaluations were unremarkable. Neurologically, he was oriented only to person. He had muscle wasting in the legs, with 4/5 strength proximally and 3/5 strength distally. The patellar reflexes were brisk, and the plantar responses were flexor. There was no sensory deficit. On his back, there was a large, fluctuant area of induration and erythema extending from the midcervical to the lower thoracic region, corresponding to the incision made during his previous surgery."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result> Decreased Fremitus, hyperresonant Percussion, decreased breath sounds",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

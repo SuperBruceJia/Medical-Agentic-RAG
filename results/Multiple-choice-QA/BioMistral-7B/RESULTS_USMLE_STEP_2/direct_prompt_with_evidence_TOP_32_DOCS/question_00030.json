@@ -1,0 +1,17 @@
+{
+    "background": "A 37-year-old man comes to the physician for a routine health maintenance examination. He has no history of serious illness and takes no medications. He does not smoke cigarettes, and he exercises four times weekly. His mother died of colon cancer at the age of 76 years. He is 183 cm (6 ft 0 in) tall and weighs 100 kg (220 lb); BMI is 30 kg/m\u00b2. Pulse is 68/min and blood pressure is 138/74 mm Hg. The remainder of the examination shows no abnormalities. Which of the following is the most appropriate next step?",
+    "option": "\nA. Test of the stool for occult blood \nB. Complete blood count \nC. Measurement of serum thyroid-stimulating hormone concentration \nD. Serum lipid studies \nE. No further evaluation is necessary\n",
+    "ground_truth": "D",
+    "prediction": "E",
+    "document": [
+        "ID: Therapeutics Letter, Content: He has been healthy, except for an occasional upper respiratory tract infection. He has no history of heart disease or stroke. Family history reveals that his mother died of a stroke age 79, and father died of colon cancer age 75. He is a non-smoker, drinks 2 ounces of scotch daily and does no regular exercise. He is 5\u20328\u2033 (173 cm) tall and weighs 200 lb (91 kg). His general physical examination is normal, except for resting BP, which averaged 150/98 mmHg on repeated measurements in the sitting position. On review of his chart you discover that BP was 138/88 mmHg 1 year ago. You recommend an exercise program and a reduced calorie, no added salt diet. Laboratory investigations: CBC, creatinine, electrolytes, FBS, urinalysis, and EKG are normal. Over the next 6 months you repeat the BP measurements during three office visits. He is reducing calories and exercising, his weight has decreased by 5 lbs and his average seated BP is 146/94."
+    ],
+    "response": {
+        "content": " <final_result>E</final_result> The most appropriate next step is option E. No further evaluation is necessary. The patient has no risk factors for cardiovascular disease, such as hypertension, diabetes, smoking, or a family history of cardiovascular disease. Therefore, the patient does not require a complete blood count, serum thyroid-stimulating hormone concentration, or serum lipid studies. The patient's mother died of stroke at age 79, and his father died of colon cancer at age 75. Therefore, the patient does not require testing for occult blood",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

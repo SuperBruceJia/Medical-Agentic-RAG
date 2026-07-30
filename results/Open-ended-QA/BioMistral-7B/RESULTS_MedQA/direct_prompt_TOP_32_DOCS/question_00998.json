@@ -1,0 +1,17 @@
+{
+    "background": "A 72-year-old woman with a 40 pack-year history of smoking presents to your office with jaundice. After a thorough workup, you determine that the patient has pancreatic cancer. Which of the following is the most appropriate initial statement to inform the patient of her condition?",
+    "option": "\nA. \"Have you ever heard of pancreatic cancer?\" \nB. \"I have bad news I need to share with you. Please sit down so we can discuss.\" \nC. \"Have you designated a healthcare proxy?\" \nD. \"Your test results are consistent with a pancreatic adenocarcinoma.\"\n",
+    "ground_truth": "B",
+    "prediction": "You have pancreatic cancer.",
+    "document": [
+        "ID: PMC6358142, Content: Our study also shows that only people presenting with jaundice and decreased appetite as an initial symptom receive a diagnosis more promptly than do those presenting with other symptoms. Primary care professionals could consider concurrent rather than sequential investigation, with CT and gastroscopy, of older people who present with indigestion that is atypical or associated with systemic symptoms.35 Primary care professionals could also have an increased awareness of the risk of pancreatic cancer in people diagnosed with diabetes, particularly those with normal weight without the typical features predisposing to insulin resistance. All health-care professionals should remain alert to possible pancreatic cancer in people with back pain, and beware of misattributing potential symptoms of pancreatic cancer in those with self-reported anxiety and depression, or both."
+    ],
+    "response": {
+        "content": " <final_result>You have pancreatic cancer.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 25-year-old female is brought to the emergency department by her family. They found her somnolent next to her computer and scattered pill bottles over two hours ago. The family cannot recall the types of pill bottles that they found and did not bring them to the ED. The patient's past medical history is notable for anxiety, obesity, hypertension, and polycystic ovarian syndrome. She is currently not on any medications other than an exercise program with which she is non-compliant. A physical exam is performed and is within normal limits. The patient begins communicating with the physician and states that she did take acetaminophen but it was only a few pills. Her temperature is 99.5°F (37.5°C), pulse is 82/min, blood pressure is 125/85 mmHg, respirations are 11/min, and oxygen saturation is 97% on room air. Which of the following is the next best step in management?",
+    "option": "\nA. N-acetylcysteine \nB. Charcoal \nC. IV fluids \nD. Syrup of ipecac\n",
+    "ground_truth": "A",
+    "prediction": "Start N-acetylcysteine (NAC) therapy immediately and admit the patient for observation and further management.",
+    "document": [
+        "ID: LiverTox, Content: She was brought to the emergency room by her daughter who found her mother to be confused and not her usual highly functioning self. She had a history of mitral regurgitation and was taking warfarin chronically. She had no history of liver disease, alcohol use or risk factors for viral hepatitis. Medications being taken included Tylenol, Tylenol Sinus, Vicodin and tramadol, but the amounts being taken were not clear. The patient and her daughter denied that she was suicidal. On admission, serum acetaminophen levels were 133 mcg/dL. On examination, she was confused and had asterixis. Vital signs included pulse of 136/min, respirations 18/min, BP 127/64 and temperature 36.5 C. She had no signs of chronic liver disease. Serum bilirubin was 4.8 mg/dL, ALT 5,945 U/L, AST 12,476 U/L, and alkaline phosphatase was normal (Table). Tests for hepatitis A and B were negative as were autoantibodies.",
+        "ID: NEJMcpc1816407, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027084, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Start N-acetylcysteine (NAC) therapy immediately and admit the patient for observation and further management.</final_result>\n\nThe patient's history of taking acetaminophen, even though she reports only taking a few pills, is concerning given the potential for an acetaminophen overdose, especially considering the context of her somnolence and the presence of multiple pill bottles. Acetaminophen overdose is a common cause of drug-induced liver injury and can lead to acute liver failure. The patient's history of anxiety, obesity, hypertension, and polycystic ovarian syndrome may contribute to her non-compliance with medications and increase the risk of accidental overdose.\n\nN-acetylcysteine is the antidote for acetaminophen toxicity and is most effective when administered within 8 hours of ingestion, but it can still provide benefits if given later. The patient should be admitted for observation to monitor liver function tests and for potential complications from the overdose. Additionally, the patient's history of non-compliance with her exercise program and medications warrants a discussion about her medication adherence and the potential need for a medication review and adjustment to prevent future incidents.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

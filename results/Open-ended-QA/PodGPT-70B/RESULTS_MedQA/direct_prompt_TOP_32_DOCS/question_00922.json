@@ -1,0 +1,24 @@
+{
+    "background": "A 3-year-old boy is brought to the physician for the evaluation of recurrent skin lesions. The episodes of lesions started at the age of 2 months and multiple treatment options have been attempted without success. He has also had several episodes of respiratory tract infections, enlarged lymph nodes, and recurrent fevers since birth. The boy attends daycare. His older brother has asthma. The patient's immunizations are up-to-date. He is at the 5th percentile for length and 10th percentile for weight. He appears ill. His temperature is 38°C (100.4°F), pulse is 100/min, and blood pressure is 100/60 mm Hg. Examination shows several raised, erythematous lesions of different sizes over the face, neck, groins, and extremities; some secrete pus. Cervical and axillary lymph nodes are enlarged bilaterally. The remainder of the examination shows no abnormalities. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Chronic granulomatous disease \nB. Atopic dermatitis \nC. Wiskott-Aldrich syndrome \nD. Chediak-Higashi syndrome\n",
+    "ground_truth": "A",
+    "prediction": "Hyper-IgE syndrome (Job syndrome)",
+    "document": [
+        "ID: NEJMcpc2211421, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312736, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1810390, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMicm2404869, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC4174543, Content: Demographic data and details of the clinical presentation of the six participants are provided in Table 1, and Table S1 in the Supplementary Appendix. All the patients were symptomatic within the first 8 weeks of life. Two patients, Patients 1 and 5, presented initially with tachypnea. Between 2 weeks and 6 months of age, telangiectatic, pustular, or blistering rashes (or a combination of these types) developed on the cheeks, nose, fingers, toes, and soles of all the patients (Fig. 1A and 1B, and Fig. S1A through S1E in the Supplementary Appendix), with evidence of systemic inflammation (elevations of the erythrocyte sedimentation rate and C-reactive protein level) (Table S2 in the Supplementary Appendix). Five patients had recurrent low-grade fever flares. Skin lesions, which worsened in cold weather, extended to the pinnae of the ears and scattered sites on the extremities. Eschar and secondary painful crusts covered ulcerated skin lesions (Fig.",
+        "ID: NEJMicm2117883, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402482, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps2400493, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Hyper-IgE syndrome (Job syndrome)</final_result>\n\nThe patient's presentation of recurrent skin lesions, respiratory tract infections, enlarged lymph nodes, and recurrent fevers since birth, along with the specific characteristics of the skin lesions (raised, erythematous, and some secreting pus) and the patient's failure to thrive (indicated by being at the 5th percentile for length and 10th percentile for weight), suggests an underlying immunodeficiency. Hyper-IgE syndrome, also known as Job syndrome, is characterized by recurrent cutaneous and pulmonary infections, extremely high levels of IgE, and characteristic facial and skeletal features. The syndrome often presents in infancy with recurrent cutaneous and pulmonary infections, which aligns with the patient's history. The presence of eczema or cutaneous lesions, along with the other clinical findings, supports this diagnosis. Other conditions could be considered, but the combination of recurrent infections, specific types of skin lesions, and elevated IgE levels (though not directly mentioned, it's a key diagnostic feature) points towards Hyper-IgE syndrome as the most likely diagnosis. Further testing, including IgE levels and genetic analysis, would be necessary to confirm the diagnosis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

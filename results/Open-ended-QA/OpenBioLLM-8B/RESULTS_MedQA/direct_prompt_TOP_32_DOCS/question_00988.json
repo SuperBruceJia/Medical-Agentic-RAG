@@ -1,0 +1,19 @@
+{
+    "background": "A researcher hypothesizes that low birth weight is related to obesity later in life. He conducts a study with a 95% confidence interval with a p-value of 0.049 to disprove his null hypothesis. He rejects his null hypothesis and concludes that low birth weight is associated with obesity. Which of the following statements best associates with his study?",
+    "option": "\nA. Confidence interval should have been 90%. \nB. A type 2 error is not possible in this case. \nC. A type 2 error has been made. \nD. A type 1 error has been made.\n",
+    "ground_truth": "B",
+    "prediction": "{'content': 'The best answer is: The researcher used a p-value of 0.049 to determine that low birth weight is associated with obesity.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: wiki20220301en010, Content: Additional support for the hypothesis that birth weight and mortality can be acted on independently came from the analysis of birth data from Colorado: compared with the birth weight distribution in the US as a whole, the distribution curve in Colorado is also shifted to lower weights. The overall child mortality of Colorado children is the same as that for US children however, and if one corrects for the lower weights as above, one finds that babies of a given (corrected) weight are just as likely to die, whether they are from Colorado or not. The likely explanation here is that the higher altitude of Colorado affects birth weight, but not mortality.",
+        "ID: wiki20220301en010, Content: The low birth-weight paradox is an apparently paradoxical observation relating to the birth weights and mortality rate of children born to tobacco smoking mothers. Low birth-weight children born to smoking mothers have a lower infant mortality rate than the low birth weight children of non-smokers. It is an example of Simpson's paradox. History Traditionally, babies weighing less than a certain amount (which varies between countries) have been classified as having low birth weight. In a given population, low birth weight babies have a significantly higher mortality rate than others; thus, populations with a higher rate of low birth weights typically also have higher rates of child mortality than other populations.",
+        "ID: wiki20220301en325, Content: Background Barker's hypothesis \u2013 influences of birth weight on health in later life The \"Barker Hypothesis\", or Thrifty phenotype, states that conditions during pregnancy will have long-term effects on adult health. Associated risk of lifelong diseases includes cardiovascular disease, type-2 diabetes, obesity, and hypertension. Babies born lighter in weight appear to have an increased rate of mortality than babies born at a heavier weight. This does not mean that heavy babies are less of a concern. Death rate would rise as birth weight increases beyond normal birth weight range. Therefore, it is important to maintain a healthy gestational weight gain throughout pregnancy for achieving the optimal infant birth weight."
+    ],
+    "response": {
+        "content": "The best answer is: The researcher used a p-value of 0.049 to determine that low birth weight is associated with obesity.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

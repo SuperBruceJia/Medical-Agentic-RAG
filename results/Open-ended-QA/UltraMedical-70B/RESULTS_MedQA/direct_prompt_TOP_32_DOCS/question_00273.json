@@ -1,0 +1,24 @@
+{
+    "background": "A 57-year-old man comes to the physician because of a 3-week history of abdominal bloating and increased frequency of stools. He describes the stools as bulky, foul-smelling, and difficult to flush. He also has a 4-month history of recurrent dull upper abdominal pain that usually lasts for a few days, worsens after meals, and is not relieved with antacids. He has had a 10-kg (22-lb) weight loss in the past 4 months. He has no personal or family history of serious illness. He has smoked 1 pack of cigarettes daily for 37 years. He has a 12-year history of drinking 6 to 8 beers daily. He is 160 cm (5 ft 3 in) tall and weighs 52 kg (115 lb); BMI is 20 kg/m2. His vital signs are within normal limits. Abdominal examination shows mild epigastric tenderness without rebound or guarding. Bowel sounds are normal. The remainder of the examination shows no abnormalities. Which of the following is the most appropriate next step in diagnosis?",
+    "option": "\nA. Abdominal CT scan \nB. Endoscopic ultrasonography \nC. Abdominal ultrasound \nD. Upper gastrointestinal endoscopy\n",
+    "ground_truth": "A",
+    "prediction": "\\nSerum IgA anti-tissue transglutaminase antibody test\\n",
+    "document": [
+        "ID: NEJMcpc2402499, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900592, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913476, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2412516, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115850, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913473, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1811547, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913473, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>\nSerum IgA anti-tissue transglutaminase antibody test\n</final_result>\n\nExplanation:\nThe patient presents with symptoms suggestive of malabsorption, such as abdominal bloating, increased frequency of bulky, foul-smelling stools, and significant weight loss. These symptoms, along with the recurrent dull upper abdominal pain that worsens after meals, raise the suspicion of celiac disease, which is an autoimmune disorder that occurs in genetically predisposed people where the ingestion of gluten leads to damage in the small intestine.\n\nThe most appropriate next step in diagnosis for celiac disease is to perform serologic testing for specific antibodies. The first-line test is the serum IgA anti-tissue transglutaminase (tTG) antibody test, which has a high sensitivity and specificity for celiac disease. It is important to note that IgA deficiency is more common in patients with celiac disease, so it is also advisable to measure total serum IgA levels to ensure the validity of the tTG-IgA test. If IgA deficiency is present, an IgG-based test, such as anti-deamidated gliadin peptide (DGP) antibodies, should be used instead.\n\nGiven the patient's symptoms and the need to rule out celiac disease as a potential cause of his malabsorption and weight loss, the serum IgA anti-tissue transglutaminase antibody test is the most appropriate next step in diagnosis. If the serologic test is positive, the patient would typically undergo an endoscopic biopsy of the small intestine to confirm the diagnosis of celiac disease.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

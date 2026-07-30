@@ -1,0 +1,19 @@
+{
+    "background": "A 61-year-old Caucasian male presents to your office with chest pain. He states that he is worried about his heart, as his father died at age 62 from a heart attack. He reports that his chest pain worsens with large meals and spicy foods and improves with calcium carbonate. He denies dyspnea on exertion and an ECG is normal. What is the most likely cause of this patient's pain?",
+    "option": "\nA. Partially occluded coronary artery \nB. Umbilical hernia \nC. Gastroesophageal junction incompetence \nD. Intestinal metaplasia at the gastroesophageal junction\n",
+    "ground_truth": "C",
+    "prediction": "Gastroesophageal reflux disease (GERD)",
+    "document": [
+        "ID: NEJMcpc1706111, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: pubmed23n0238, Content: Angina-like chest pain frequently arises from the esophagus. However, when a patient has chest pain, the gravity of possible myocardial ischemia indicates that a cardiac workup must be done. Those individuals with typical anginal pain who have normal multistage exercise tests or normal coronary arteriograms and any person with atypical chest pain should be thoroughly evaluated for esophageal disease. This evaluation should include a barium swallow, a Bernstein test, esophageal manometry, and, if indicated, esophagoscopy. Reproduction of the chest pain with the Bernstein test incriminates gastroesophageal reflux disease. Esophageal manometry is required to make the diagnoses of achalasis, DES, and hypertensive LES or esophageal body (Table 1).",
+        "ID: StatPearls, Content: A contrast esophagram is the best confirmatory test. This is a medical emergency, and an immediate surgical consult is warranted. The patient can be given viscous lidocaine mixed with Maalox (known as a GI cocktail). While this is therapeutic, it is not diagnostic. ACS can present with dyspepsia and may respond to a GI cocktail; it is, therefore, important to rule out ACS before assigning GERD as a final diagnosis. Long-term treatment of GERD is best accomplished with proton pump inhibitor (PPI) or H2 blocker therapy. Aortic dissection can cause a stroke. Do not forget to consider this in your workup. Younger patients and those without risk factors can still have an MI. People with diabetes and the elderly may have nerve damage which may make it difficult for them to interpret pain. They may have more atypical presentations of diseases like acute coronary syndrome (ACS)."
+    ],
+    "response": {
+        "content": "<final_result>Gastroesophageal reflux disease (GERD)</final_result>\n\nThe patient's symptoms of chest pain that worsens with large meals and spicy foods and improves with calcium carbonate (an antacid) are suggestive of gastroesophageal reflux disease (GERD). The fact that his pain improves with an antacid further supports this diagnosis. GERD can cause chest pain that may mimic angina, but it is often related to meals and is relieved by antacids. The absence of dyspnea on exertion and a normal ECG also make a cardiac cause of the chest pain less likely. Additionally, the patient's family history of heart disease does not necessarily increase his risk for GERD, and the lack of dyspnea on exertion and normal ECG findings are not typical for GERD, but the symptom profile is highly suggestive of this diagnosis. Further diagnostic testing, such as a barium swallow or esophagogastroduodenoscopy (EGD), might be warranted to confirm the diagnosis and rule out other potential causes of chest pain.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

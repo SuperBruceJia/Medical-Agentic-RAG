@@ -1,0 +1,24 @@
+{
+    "background": "A 67-year-old man is brought to the physician because of increasing forgetfulness, unsteadiness, and falls over the past year. He reports that these symptoms seem to worsen with each fall. Initially, he could not remember directions to his home but now cannot remember recent conversations or appointments he has made. He often repeats questions that he asked shortly before. He has long-standing hypertension, coronary artery disease, and hypercholesterolemia. Current medications include aspirin, carvedilol, enalapril, and atorvastatin. Examination shows a bruise over the left temple and an unsteady gait. On mental status examination, he is oriented to place and person only. Short-term memory is impaired; he can recall 0 out of 5 objects after 10 minutes. Long-term memory is intact. He has no delusions or hallucinations. Muscle strength is decreased in the left lower extremity. The Babinski sign is present on the left. A CT scan of the head is shown. Which of the following is the most appropriate next step in management?",
+    "option": "\nA. Warfarin therapy \nB. Vitamin E therapy \nC. Tetrabenazine therapy \nD. Cognitive training\n",
+    "ground_truth": "D",
+    "prediction": "Referral to a neurologist for further evaluation and consideration of a ventriculoperitoneal shunt",
+    "document": [
+        "ID: NEJMcpc2027090, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312734, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2103460, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802826, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802826, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2103460, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115853, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115853, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Referral to a neurologist for further evaluation and consideration of a ventriculoperitoneal shunt</final_result>\n\nThe patient's symptoms of increasing forgetfulness, unsteadiness, and falls, along with the findings of impaired short-term memory and decreased muscle strength in the left lower extremity, suggest a diagnosis of normal pressure hydrocephalus (NPH). The presence of the Babinski sign on the left also indicates a possible upper motor neuron lesion. The CT scan of the head is likely to show enlarged ventricles, which is consistent with NPH. Given the patient's complex medical history and the potential need for surgical intervention, referral to a neurologist for further evaluation and consideration of a ventriculoperitoneal shunt is the most appropriate next step in management. This specialist can further assess the patient's condition, discuss the risks and benefits of shunting, and determine the best course of treatment.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 55-year-old man with chronic hepatitis B virus infection comes to the physician because of generalized fatigue and a 5.4 kg (12 lb) weight loss over the past 4 months. Physical examination shows hepatomegaly. Laboratory studies show an \u03b1-fetoprotein concentration of 380 ng/ml (N < 10 ng/mL). A CT scan of the abdomen with contrast shows a solitary mass in the left lobe of the liver that enhances in the arterial phase. Which of the following is the most likely underlying pathogenesis of this patient's current condition?",
+    "option": "\nA. Overexpression of secretory hepatitis antigen \nB. Intracellular accumulation of misfolded protein \nC. Gain of function mutation of a proto-oncogene \nD. Integration of foreign DNA into host genome\n\"\n",
+    "ground_truth": "D",
+    "prediction": "C",
+    "document": [
+        "ID: PMC10711845, Content: Case presentation An ECOG 0 man in his 60s was referred to our liver clinic by his general practitioner with abdominal pain, weight loss and fatigue. An ultrasound subsequently demonstrated a large (127\u00d7111\u00d799 mm) heterogeneous mass in the right lobe of the liver. The patient had history of untreated chronic hepatitis B and was undergoing annual surveillance overseas for HCC. During initial consultation, there was no evidence of chronic liver disease on examination, but he had a palpable liver. Investigations Laboratory tests showed bilirubin <4 \u03bcmol/L, ALP 76 unit/L, GGT 88 unit/L, ALT 66 unit/L, AST 142 unit/L, alpha fetoprotein 4.6 ug/L, positive HBsAg and HbeAb and non-reactive HBsAb in keeping with chronic hepatitis B infection."
+    ],
+    "response": {
+        "content": " <final_result>C. Gain of function mutation of a proto-oncogene</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

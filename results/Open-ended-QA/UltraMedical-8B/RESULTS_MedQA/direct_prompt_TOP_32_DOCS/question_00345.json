@@ -1,0 +1,19 @@
+{
+    "background": "A 52-year-old man comes to the physician because of generalized pruritus and raised, erythematous plaques on the skin over his hands, chest, and legs for 6 hours. He reports having clear liquid discharge from his nose and sneezing. He says that his symptoms began suddenly the previous night, 30 minutes after he had dinner at a seafood restaurant. He has had similar symptoms occasionally in the past as well. Four months ago, he had an episode of narrow-angle glaucoma. He takes no medications. His vital signs are within normal limits. Nasal exam shows clear, serous secretions, with edematous and erythematous mucosa and turbinates. Paranasal sinuses are not tender to palpation. Which of the following is the most appropriate pharmacotherapy?",
+    "option": "\nA. Diphenhydramine \nB. Fexofenadine \nC. Vitamin K \nD. Calamine lotion\n",
+    "ground_truth": "B",
+    "prediction": "Epinephrine (adrenaline) 1:1000 concentration subcutaneously",
+    "document": [
+        "ID: NEJMcpc2100276, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211421, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402482, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Epinephrine (adrenaline) 1:1000 concentration subcutaneously</final_result>\n\nThe patient's presentation is consistent with an acute allergic reaction, possibly anaphylaxis, given the rapid onset of symptoms after a known allergen exposure (seafood dinner). The generalized pruritus, raised erythematous plaques, and clear liquid discharge from the nose with sneezing are indicative of urticaria and angioedema, which can be part of anaphylaxis. Anaphylaxis is a life-threatening condition requiring immediate treatment.\n\nEpinephrine is the first-line treatment for anaphylaxis. It should be administered as soon as the diagnosis is suspected, without waiting for confirmatory tests, as it can be life-saving. The recommended concentration for subcutaneous administration in the case of anaphylaxis is 1:1000. Intramuscular administration in the mid-outer thigh is preferred for rapid absorption.\n\nOther options, such as antihistamines (e.g., diphenhydramine) or corticosteroids, may be considered for milder allergic reactions or for adjunctive treatment in anaphylaxis, but they are not the primary treatment. It is important to note that antihistamines are not effective in treating anaphylaxis and should not replace epinephrine.\n\nAfter initial treatment, the patient should be monitored for response to therapy and for potential biphasic anaphylaxis, which can occur within 4-6 hours after the initial reaction. Emergency medical services should be contacted, and the patient should be advised to carry an epinephrine auto-injector for future accidental exposures.\n\nFollow-up with an allergist for further evaluation and management, including possible allergy testing and development of an emergency action plan, is recommended.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

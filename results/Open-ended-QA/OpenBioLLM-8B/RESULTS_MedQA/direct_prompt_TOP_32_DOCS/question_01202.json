@@ -1,0 +1,19 @@
+{
+    "background": "A 40-year old man presents to the clinic with vague upper abdominal pain that has been worsening for the last several days. He says that he often gets similar pain but less severe and that it worsens with meals. The pain sometimes radiates to his back. He recently lost 15 kg (33.6 lb) of weight secondary to his lack of appetite since his last visit 2 months ago. He admits to drinking alcohol almost every night since the age of 17. His temperature is 37.0° C (98.6°F), respirations are 15/min, pulse is 67/min, and blood pressure is 122/98 mm Hg. Physical examination reveals moderate epigastric tenderness. An abdominal CT scan reveals calcifications as shown by the white arrows. Which of the following organs is affected in this patient?",
+    "option": "\nA. Pancreas \nB. Jejunum \nC. Duodenum \nD. Gall bladder\n",
+    "ground_truth": "A",
+    "prediction": "{'content': \"The affected organ in this patient is the pancreas. The white arrows on the CT scan indicate calcifications within the pancreas, which are characteristic of chronic pancreatitis. This condition is likely secondary to long-term alcohol abuse, as indicated by the patient's history of heavy alcohol consumption since the age of 17. Chronic pancreatitis can lead to pain that worsens after eating, weight loss due to malabsorption, and can cause calcifications on imaging studies.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc2412516, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC10462936, Content: Case presentation A woman in her 50s with no known prior medical history presented to the emergency department for 5 days of right upper quadrant abdominal pain, nausea and vomiting. She reported that the pain developed gradually and was accompanied by multiple episodes of yellow emesis with one episode of haematemesis. At the time of presentation to the emergency department, she was having minimal abdominal pain. She denied fever, chills, night sweats, diarrhoea or constipation associated with this pain. The patient reported no medical problems and was taking no medications. She denied tobacco, drug or alcohol use. On presentation, the patient was afebrile with a temperature of 36.7°C, her heart rate was 87 beats per minute, respiratory rate was 16 breaths per minute, blood pressure was 139/77 mm Hg and oxygen saturation was 99% on room air. The abdominal exam was soft, non-tender, non-distended and with no guarding.",
+        "ID: NEJMcpc2402499, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The affected organ in this patient is the pancreas. The white arrows on the CT scan indicate calcifications within the pancreas, which are characteristic of chronic pancreatitis. This condition is likely secondary to long-term alcohol abuse, as indicated by the patient's history of heavy alcohol consumption since the age of 17. Chronic pancreatitis can lead to pain that worsens after eating, weight loss due to malabsorption, and can cause calcifications on imaging studies.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

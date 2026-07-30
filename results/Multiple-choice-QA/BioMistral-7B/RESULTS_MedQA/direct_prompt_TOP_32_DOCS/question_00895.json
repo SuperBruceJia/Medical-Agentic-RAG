@@ -1,0 +1,17 @@
+{
+    "background": "A 2-year-old boy is brought to his pediatrician by his parents for a routine visit. Since his 18-month visit, the parents have become concerned that his speech does not seem to be developing appropriately. The parents report that the patient\u2019s vocabulary is still limited to fewer than 10 words, and he is still only using single words to describe things. The parents say that his motor milestones do not seem to be affected, as the patient is very physically active and can run and kick a ball. At times the patient seems hyperactive and can be difficult to redirect. On exam, his temperature is 98.4\u00b0F (36.9\u00b0C), blood pressure is 110/70 mmHg, pulse is 80/min, and respirations are 14/min. The rest of the exam is unremarkable, except that the patient\u2019s face appears to be abnormally long and narrow. The patient is further referred to a geneticist, as he is believed to have a trinucleotide repeat disorder. Which of the following is the most likely inheritance pattern of this disorder?",
+    "option": "\nA. Autosomal dominant \nB. Autosomal recessive \nC. Noninherited somatic mutation \nD. X-linked dominant\n",
+    "ground_truth": "D",
+    "prediction": "B",
+    "document": [
+        "ID: PMC9169635, Content: The patient is a 15-y-old girl, born to healthy nonrelated parents. She was born at term with normal growth. She walked at 18 mo and had speech delay. At the last referral at 13 y, she had moderate to severe ID. She had mild behavioral issues with autistic features. Height was on \u22122 SD, weight on \u22121 SD, and occipitofrontal circumference (OFC) on +0.5 SD. Upon examination, she had a low hanging columella, enlarged naris, and hypertrichosis on the backside and on the arms. She also presented a pyramidal and an extrapyramidal syndrome. Initial head MRI and EEG studies around age 8 y were normal. A panel of 482 genes for neurodevelopmental disorders was performed in trio and showed a de novo heterozygous alteration in KCNQ5 Chr6(GrCh37):g.73821041G > C NM_001160133.1:c.1040G > C, leading to the substitution of the amino acid glycine with an alanine (A), p.G347A. In silico predictions (SIFT, Polyphen-2, MutationTaster) were in favor of a deleterious effect. The CADD score was 26.7."
+    ],
+    "response": {
+        "content": " <final_result>B. Autosomal recessive</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

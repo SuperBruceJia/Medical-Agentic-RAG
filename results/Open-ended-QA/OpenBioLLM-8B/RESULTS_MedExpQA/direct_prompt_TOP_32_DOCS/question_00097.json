@@ -1,0 +1,19 @@
+{
+    "background": "A 30-year-old man with a family history of a father who died at 38 years of age from colon cancer. A colonoscopy is performed and shows hundreds of adenomas throughout the colon. Which of the following statements is false?",
+    "option": "\nA. The patient has familial adenomatous polyposis \nB. The most appropriate management is annual follow-up colonoscopy and colectomy at age 40 \nC. If the patient does not undergo surgical treatment, he/she will almost certainly develop colorectal cancer \nD. First degree relatives should be studied \nE. The patient's children have a 50% risk of suffering the same disease\n",
+    "ground_truth": "B",
+    "prediction": "{'content': \"The false statement is: 'Genetic testing should be performed on all patients with adenomas.'\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: Colorectal Cancer Screening, Content: In those with a single first-degree relative, the risk significantly increases in the fourth decade and continues to rise with age. Risk appears to be further increased if more than one first-degree relative has colorectal cancer and if the relatives' cancers occurred before age 55. Winawer and colleagues showed that an increased risk also exists in close relatives (parents and siblings) of people having an adenomatous polyp diagnosed prior to age 60. Familial adenomatous polyposis (FAP) and hereditary non-polyposis colon cancer (HNPCC) are two specific forms of hereditary colorectal cancer syndromes in which the majority of affected persons will develop colorectal cancer. FAP accounts for about 1 percent of new cases of colorectal cancer in the United States.",
+        "ID: StatPearls, Content: The subsequent colonoscopies are called surveillance colonoscopies. Earlier surveillance is performed depending on the results of the first (index) procedure. Patients with a high risk of developing colorectal cancer receive the screening procedure before the age of 50 years, and it is repeated every 1, 2, or 5 years based upon the primary risk and findings during the procedure. Examples of high-risk populations include a history of inflammatory bowel disease, a family history of colorectal cancer at age <60 years, hereditary polyposis (Such as Peutz Jegher syndrome and Familial Adenomatous Polyposis, caused by an APC gene mutation) and non-polyposis syndromes (LYNCH I and II), and surveillance after resection of colorectal cancer.",
+        "ID: StatPearls, Content: The family history of the proband\u2019s first-degree relatives should be carefully considered when planning the screening schedule (see Comparison of Guidelines for Colorectal Cancer Screening Methods and Intervals). Lynch syndrome typically presents with flat, premalignant polyps predominantly located in the right colon. Diagnosing Lynch syndrome can be challenging due to the lack of pathognomonic clinical signs. A definitive diagnosis requires genetic testing, and it is recommended to first identify patients for further evaluation using the Amsterdam or Bethesda criteria. FAP is characterized by the development of hundreds to thousands of precancerous adenomatous polyps."
+    ],
+    "response": {
+        "content": "The false statement is: 'Genetic testing should be performed on all patients with adenomas.'",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

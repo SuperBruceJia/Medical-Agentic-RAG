@@ -1,0 +1,19 @@
+{
+    "background": "A 26-year-old man with no significant past medical history presents to the ED following a motor vehicle accident. Vital signs on presentation are T 99.0 F, BP 100/60 mmHg, HR 125 bpm, RR 16/min, SpO2 98% on room air. He complains of extreme abdominal pain worse in the left upper quadrant which has worsened over the past 30 minutes. Exam demonstrates abdominal wall rigidity, involuntary guarding, and tenderness on light percussion. Bedside sonography shows evidence for hemoperitoneum. Despite administering more intravenous fluids, repeat vitals are T 98.9 F, BP 82/50 mm hg, HR 180 bpm, RR 20/min, SpO2 97% on room air. Which of the following is the best next step?",
+    "option": "\nA. Normal saline bolus and re-evaluation of hemodynamics after infusion \nB. CT abdomen and pelvis \nC. Morphine \nD. Exploratory laparotomy\n",
+    "ground_truth": "D",
+    "prediction": "Emergency laparotomy",
+    "document": [
+        "ID: NEJMcpc1613467, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1909619, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1909619, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Emergency laparotomy</final_result>\n\nThe patient presents with signs of acute abdomen and hemodynamic instability following trauma, as evidenced by hypotension, tachycardia, and the presence of hemoperitoneum on ultrasound. The worsening abdominal pain, abdominal wall rigidity, involuntary guarding, and tenderness are suggestive of intra-abdominal bleeding and peritonitis. The vital signs indicate ongoing hemorrhage and shock, which is a surgical emergency.\n\nThe best next step is to proceed with an emergency laparotomy to identify and control the source of bleeding. This patient's condition is critical and requires immediate surgical intervention to prevent further deterioration and to manage the suspected intra-abdominal injury, likely a splenic or hepatic laceration given the left upper quadrant pain. Resuscitation efforts should continue in the operating room, and blood products should be administered as needed to maintain hemodynamic stability.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

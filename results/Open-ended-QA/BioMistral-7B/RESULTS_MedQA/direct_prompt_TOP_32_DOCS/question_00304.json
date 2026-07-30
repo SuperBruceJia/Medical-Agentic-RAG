@@ -1,0 +1,17 @@
+{
+    "background": "A 35-year-old man presents to the emergency room due to shortness of breath that started an hour ago while playing football with some friends. He has had similar episodes in the past when he also had to be rushed to the hospital. Physical examination shows body temperature is 37.2°C (98.9°F), pulse rate is 100/min, respiratory rate is 28/min and blood pressure is 110/60 mm Hg. Also, it shows decreased breath sounds on both sides, the peak expiratory flow rate is 200 L/min and SpO2 is 89% on room air. The man is given an initial treatment with nebulization using an inhaled short-acting β-agonist. An arterial blood gas analysis shows the following:\npH 7.48\nPaO2 59 mm Hg\nPaCO2 26 mm Hg\nHCO3- 26 mEq/L\nAfter administering oxygen by mask, the man’s PaO2 increases to 75 mm Hg. Which of the following is the most likely cause of this patient’s condition?",
+    "option": "\nA. Asthma attack \nB. Carbon monoxide (CO) poisoning \nC. Neuromuscular disease \nD. Acute respiratory distress syndrome (ARDS)\n",
+    "ground_truth": "A",
+    "prediction": "Asthma",
+    "document": [
+        "ID: NEJMcpc1900598, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>Asthma</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

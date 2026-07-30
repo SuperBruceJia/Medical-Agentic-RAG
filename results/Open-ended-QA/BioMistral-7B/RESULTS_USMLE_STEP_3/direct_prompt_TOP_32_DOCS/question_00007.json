@@ -1,0 +1,17 @@
+{
+    "background": "A 35-year-old man, who has been your patient for the past year, comes to the office to request that a copy of his medical records be sent to another physician in town. The patient has an overdue account balance of $750, which he has not paid for several months. He signs an office form authorizing release of health information and provides the name and address of the other physician to whom he would like the records sent. It is most appropriate to inform this patient of which of the following regarding his request for release of his medical records?",
+    "option": "\nA. They will be released to his new physician promptly \nB. They will be released when he makes a payment on his account \nC. They will be released when he pays his balance in full \nD. They will be released when his new physician contacts your office and requests them\n",
+    "ground_truth": "A",
+    "prediction": "The patient should be informed that the health care provider is not required to disclose the health information requested and can choose to disclose it or not. The patient should also be informed that he can agree or disagree with the health care provider\u2019s decision to disclose the information but cannot appeal the decision.",
+    "document": [
+        "ID: pubmed23n0684, Content: While previous records of a new patient can be of great benefit, the process of record transfer often leads to frustration for both the receiving and sending physician. This report describes a survey of the current record-transfer practices of 475 randomly selected Ontario family physicians who responded to a questionnaire. This represented an overall response rate of 84%. Only 36.5% of respondents always or frequently found the transferred information useful. Only 51.5% of physicians regularly obtain past records for their patients. Respondents showed a preference for consultation letters and hospital-discharge summaries. Most of the respondents sent copies of consultation letters written by other physicians, even though the CMA policy on record transfer recommends against this practice. Data on office visits was seldom perceived as useful information. A written summary of the patient's history with photocopies of select information was the most popular format for transfer of patient information. Unfortunately, it is also the most time-consuming and expensive method. Approximately 62.1% of respondents thought that a fee should be charged for transfer of patient information; 42.1% thought the patient's medical care plan should pay; while 41.5% thought that the patient should be responsible. Guidelines for information transfer are suggested."
+    ],
+    "response": {
+        "content": " <final_result>The patient should be informed that the health care provider is not required to disclose the health information requested and can choose to disclose it or not. The patient should also be informed that he can agree or disagree with the health care provider\u2019s decision to disclose the information but cannot appeal the decision.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

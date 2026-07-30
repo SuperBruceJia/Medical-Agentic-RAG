@@ -1,0 +1,19 @@
+{
+    "background": "A 14-year-old girl is brought to the physician by her mother for a well-child examination. Vital signs are within normal limits. On breast examination, the areolae are 3 cm in diameter and form a secondary mound bilaterally. Cardiopulmonary and abdominal examinations show no abnormalities. Pelvic examination shows dark, curly, coarse hair that spreads sparsely over the pubic area but not over the thighs. Which of the following is the most accurate assessment of this patient's development?",
+    "option": "\nA. Pubic Hair Development: Delayed; Breast Development: delayed \nB. Pubic Hair Development: Delayed; Breast Development: normal \nC. Pubic Hair Development: Normal; Breast Development: delayed \nD. Pubic Hair Development: Normal; Breast Development: normal\n",
+    "ground_truth": "D",
+    "prediction": "Breast Tanner stage 3 and pubic hair Tanner stage 2",
+    "document": [
+        "ID: Endotext, Content: In normal boys, stage 2 pubic hair develops at an average of 12 to 20 months after stage 2 genital development. Adapted with permission from Carel JC, L\u00e9ger J. Clinical practice. Precocious puberty. N Engl J Med. 2008;358:2367 and Klein DA, Emerick JE, Sylvester JE, Vogt KS. Disorders of Puberty: An Approach to Diagnosis and Management. Am Fam Physician. 2017 Nov 1;96:590-599. PMID: 29094880. The typical first clinical sign of puberty in girls is the appearance of breast tissue with elevation of the breast and papilla; this is considered to be Tanner Stage 2. Initially, breast development (thelarche) may be unilateral.",
+        "ID: NCT02338609, Content: Up to approximately 14.4 years from the first dose of everolimus in parent study CRAD001M2301 (including up to 9 years of follow-up in study CRAD001M2305), Measure is Participants Age at Tanner Stage II, III, IV, V. Description is Tanner Staging, also known as Sexual Maturity Rating (SMR), is an objective classification system that providers use to document and track the development and sequence of secondary sex characteristics of children during puberty.",
+        "ID: NCT02338609, Content: Population description is The Full Analysis Set for sexual development (FAS Puberty) consisted of all participants enrolled in this study. Reporting status is POSTED. Param type is MEDIAN. Dispersion type is 95% Confidence Interval. Unit of measure is years."
+    ],
+    "response": {
+        "content": "<final_result>Breast Tanner stage 3 and pubic hair Tanner stage 2</final_result>\n\nThe patient's breast development, with areolae that are 3 cm in diameter and forming a secondary mound, corresponds to Tanner stage 3. The presence of dark, curly, coarse hair spreading sparsely over the pubic area but not over the thighs corresponds to Tanner stage 2 for pubic hair. This indicates that the patient is in the early stages of pubertal development, specifically in the breast and pubic hair development. The absence of hair on the thighs suggests that she has not yet reached Tanner stage 3 for pubic hair, which is characterized by the spread of coarser, darker hair over the medial thighs.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

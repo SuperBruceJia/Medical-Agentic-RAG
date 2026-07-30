@@ -1,0 +1,17 @@
+{
+    "background": "A 6-year-old boy with acute lymphoblastic leukemia is brought to the office for a follow-up examination. He is receiving high-dose methotrexate therapy. A drug is added to the patient's medication regimen to decrease the toxicity of this therapy to normal cells. The beneficial effect of this new drug on normal cells is most likely achieved by bypassing the cellular requirement for which of the following enzymes?",
+    "option": "\nA. Dihydrofolate reductase \nB. Methionine synthase \nC. Pyruvate decarboxylase \nD. Thiamine pyrophosphate \nE. Thymidylate synthase\n",
+    "ground_truth": "A",
+    "prediction": "E",
+    "document": [
+        "ID: NCT00165178, Content: The phases of treatment are induction, central nervous system (CNS) therapy, intensification and continuation. * The induction phase of therapy lasts for about one month and its purpose is to kill all detectable leukemia cells. Patients in both groups will receive the following medication: prednisone, vincristine, doxorubicin, methotrexate, leucovorin, asparaginase, cytarabine (ARA-C), and hydrocortisone. Patients in the \"Hight Risk\" group will also receive dexrazoxane. * Patients whose leukemia is found to have a specific genetic abnormality involving a gene on chromosome 11 (known as MLL gene) will have a MLL intensification phase which begins after complete remission and lasts about 1 month. The drugs involved in MLL intensification are: vincristine, methotrexate, leucovorin, hydrocortisone, cytarabine and L-asparaginase. * CNS therapy begins immediately after the end of induction therapy, after remission is documented."
+    ],
+    "response": {
+        "content": " <final_result>E</final_result> Methotrexate is a folate antagonist that inhibits dihydrofolate reductase (DHFR), which is involved in the synthesis of thymidylate. This inhibition leads to a decrease in thymidylate synthesis, which is essential for DNA synthesis. The addition of folinic acid (leucovorin) as an adjunct to methotrexate therapy increases the efficacy of methotrexate by providing a source of DHFR, which can be used to",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 32-year-old woman comes to the emergency department because a 5-week history of abdominal pain and bloody diarrhea that has worsened in the past 24 hours. She was diagnosed with ulcerative colitis 1 year ago but has had difficulty complying with her drug regimen. Her temperature is 38.2°C (100.8°F), pulse is 120/min, and blood pressure is 92/56 mm Hg. Examination shows a distended, rigid abdomen and hypoactive bowel sounds. Fluid resuscitation is initiated. In addition to complete bowel rest, which of the following is the most appropriate next step in management of this patient?",
+    "option": "\nA. Abdominal CT scan with contrast \nB. CT angiography \nC. Abdominal x-ray \nD. Colonoscopy\n",
+    "ground_truth": "C",
+    "prediction": "Colectomy",
+    "document": [
+        "ID: NEJMcpc1810391, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913476, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900594, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Colectomy</final_result>\n\nThe patient presents with signs of severe ulcerative colitis (UC) exacerbation, as evidenced by worsening abdominal pain, bloody diarrhea, fever, tachycardia, hypotension, and a distended, rigid abdomen. These symptoms suggest a severe colitis with possible toxic megacolon or fulminant colitis, both of which are medical emergencies.\n\nIn the setting of severe UC that is refractory to medical therapy or when there is evidence of complications such as perforation or toxic megacolon, urgent colectomy is indicated to prevent further complications and to manage the disease. The patient's history of non-compliance with her drug regimen and the current presentation suggest that medical management alone is unlikely to be sufficient.\n\nFluid resuscitation and bowel rest are initial steps in management, but given the severity of the patient's presentation, they are not sufficient on their own. An urgent colectomy is necessary to remove the diseased colon and to prevent further deterioration of the patient's condition. This is in line with the management guidelines for severe ulcerative colitis, which recommend surgical intervention in cases where medical therapy is not effective or when there are signs of severe colitis with complications.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

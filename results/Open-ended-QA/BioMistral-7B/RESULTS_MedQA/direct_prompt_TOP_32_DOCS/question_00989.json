@@ -1,0 +1,17 @@
+{
+    "background": "A 52-year-old woman presents to her primary care physician for abdominal pain and diarrhea. The patient states that she has been experiencing watery diarrhea for weeks now. During this same period she states she has been constantly thirsty and does not have the same energy levels that she once had. The patient has a past medical history of anxiety and depression and is currently taking fluoxetine. She was recently treated for a middle ear infection and sinusitis with amoxicillin-clavulanic acid one week ago. Her temperature is 99.5\u00b0F (37.5\u00b0C), blood pressure is 110/58 mmHg, pulse is 100/min, respirations are 17/min, and oxygen saturation is 98% on room air. Laboratory values are obtained and shown below.\n\nSerum:\nNa+: 139 mEq/L\nCl-: 100 mEq/L\nK+: 2.9 mEq/L\nHCO3-: 27 mEq/L\nBUN: 25 mg/dL\nGlucose: 99 mg/dL\nCreatinine: 1.4 mg/dL\nCa2+: 10.2 mg/dL\nAST: 12 U/L\nALT: 10 U/L\n\nWhich of the following is associated with the most likely diagnosis?",
+    "option": "\nA. Enterotoxin \nB. Impaired iron absorption \nC. Increased serotonin production \nD. Invasive bacterial infection\n",
+    "ground_truth": "B",
+    "prediction": "Hypokalemia",
+    "document": [
+        "ID: PMC6301448, Content: A man aged 29 years with a past medical history of cerebral palsy, seizures and chronic constipation that presented in late winter with 3 days of fevers, nausea, vomiting and anorexia. On physical examination, he had a temperature of 38.8\u00b0C, heart rate of 167 beats per minute, blood pressure of 75/62 mm Hg, respiratory rate of 30 breaths per minute and an oxygen saturation of 90% on 3 L/min of supplemental oxygen. The remainder of his exam was significant for bibasilar crackles. Labs were significant for lactic acid of 8.6 mmol/L (normal range 0.3\u20131.5 mmol/L), creatinine of 8.48 mg/dL (normal range 0.38\u20131.02 mg/dL) and total CK of 3043 U/L (normal range 0\u2013200 U/L). Urinalysis revealed haemoglobinuria but only 3 red blood cells per high power field (normal range 0\u20135). Myoglobin in the urine was not assessed. CT of the chest showed patchy airspace opacities in bilateral upper lung fields."
+    ],
+    "response": {
+        "content": " <final_result>Hypokalemia</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

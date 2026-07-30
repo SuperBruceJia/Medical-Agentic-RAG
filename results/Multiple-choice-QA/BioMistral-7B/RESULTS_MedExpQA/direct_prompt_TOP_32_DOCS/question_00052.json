@@ -1,0 +1,17 @@
+{
+    "background": "A 45-year-old man consults for a productive cough, pleuritic pain in the right flank and fever of 48 h of evolution. He has a baseline O2 saturation of 88% and rales in the right base. Chest X-ray shows a right basal consolidation. She has a history of HIV infection well controlled with antiretroviral drugs (CD4 lymphocytes 550 ce/uL and undetectable HIV viral load). Which of the following empirical antimicrobial treatments do you consider most appropriate?",
+    "option": "\nA. Cefiriaxone 2 g and azithromycin 500 mg every 24 hours \nB. Cefiriaxone 2 g, azithrornicin 500 mg every 24 h and trimethoprim-sulfamethoxazole 5 mg/kg/8 h (based on trimethoprim doses) \nC. Methyl-prednisolone 40 mg/day, cefiriaxone 2 g IV 124 h and trimethoprim-sulfamethoxazole 5 mg/kg/8 h (based on trimethoprim doses) \nD. Meropenem I g/8 h and vancomycin I g/l2 h\n",
+    "ground_truth": "A",
+    "prediction": "C",
+    "document": [
+        "ID: StatPearls, Content: Second-line agents may be required for macrolide-resistant strains. Treatment 3 times per week is recommended due to its tolerability compared to daily dosing and reduced pill costs. The following treatment dosing scenarios for MAC lung disease are based on the 2020 ATS/ERS/IDSA/ESCMID guidelines. The first regimen for the treatment of bronchiectasis disease includes clarithromycin 1000 mg 3 times per week or azithromycin 500 to 600 mg 3 times per week together with a rifamycin 600 mg 3 times per week and ethambutol 25 mg/kg 3 times per week. The primary treatment regimen for cavitary disease is clarithromycin 500 to 1000 mg daily or azithromycin 250 to 300 mg daily with ethambutol 15 mg/kg daily and rifampin 450 to 600 mg daily. Furthermore, intramuscular streptomycin or intravenous amikacin 10 mg to 15 mg/kg 3 times weekly can be an added therapy."
+    ],
+    "response": {
+        "content": " <final_result>C. Methyl-prednisolone 40 mg/day, cefriiaxone 2 g IV 124 h and trimethoprim-sulfamethoxazole 5 mg/kg/8 h (based on trimethoprim doses)</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

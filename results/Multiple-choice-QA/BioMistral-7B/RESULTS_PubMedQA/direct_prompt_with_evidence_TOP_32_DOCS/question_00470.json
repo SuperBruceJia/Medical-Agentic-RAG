@@ -1,0 +1,17 @@
+{
+    "background": "CONTEXTS: This study aims to evaluate local failure patterns in node negative breast cancer patients treated with post-mastectomy radiotherapy including internal mammary chain only. Retrospective analysis of 92 internal or central-breast node-negative tumours with mastectomy and external irradiation of the internal mammary chain at the dose of 50 Gy, from 1994 to 1998. Local recurrence rate was 5 % (five cases). Recurrence sites were the operative scare and chest wall. Factors associated with increased risk of local failure were age<or = 40 years and tumour size greater than 20mm, without statistical significance. QUESTION: Should chest wall irradiation be included after mastectomy and negative node breast cancer?",
+    "option": "\nA. Yes \nB. No \nC. Maybe\n",
+    "ground_truth": "C",
+    "prediction": "A",
+    "document": [
+        "ID: PMC5015598, Content: The most common site of locoregional cancer recurrence after mastectomy is the chest wall.8, 17 Eight trials have been carried out, including around 2000 women, in which the chest wall was not irradiated. In these eight trials radiotherapy reduced locoregional recurrence in women with pathologically node-positive disease but had no significant effect on overall recurrence and no effect at all on breast cancer mortality. This finding suggests that the chest wall is an important target in postmastectomy radiotherapy. Direct evidence regarding the effect of radiotherapy to the chest wall is being collected,18 but mature results from this current trial will not be available for some time. In the trials that are the main focus of the present report the chest wall, the supraclavicular or the axillary fossa (or both), and the internal mammary chain were all irradiated. Which regional lymph nodes should be irradiated after mastectomy is currently uncertain."
+    ],
+    "response": {
+        "content": " <final_result>A</final_result> The chest wall is an important target in postmastectomy radiotherapy.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "An 18-year-old man is being prepared to undergo left temporal craniotomy for meningioma. General anesthesia has been administered. The surgeon reviews the patient's most recent MRI findings, which are hanging on a view box in the operating room, and prepares to clip the hair from the patient's right scalp. The circulating nurse is concerned because the signed operative consent form indicates a left temporal craniotomy. Which of the following is the most appropriate course of action for the circulating nurse?",
+    "option": "\nA. No action is required \nB. Review the MRI to determine the correct operative site \nC. Ask the surgeon to continue the operation only after the discrepancy is resolved \nD. Change the operative consent to match the surgeon's actions \nE. Call the waiting room to confirm the correct operative site with the patient's parents \nF. Write a postoperative incident report only\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: Although a computed tomography (CT) temporal bone is not required prior to a mastoidectomy, some surgeons find that a review of the CT can be helpful when planning the surgery, particularly revision surgery. If a CT temporal bone is available, it can be reviewed for any aberrant anatomy or congenital malformations. Any dehiscences of the facial nerve canal should be noted. Prior to the induction of anesthesia, the need for facial nerve monitoring is discussed with the anesthesia team to make sure no long-acting paralytic is used. After general anesthesia has been induced and the patient has been intubated, the bed is typically turned 180 degrees. Postauricular hair is shaved to allow a sterile field that is free of hair. Some surgeons will separate the hirsute areas out of the sterile field with adhesive drapes. Facial nerve monitoring is set up. Unless contraindicated, most surgeons will inject local anesthesia to reduce pain and promote vasoconstriction."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

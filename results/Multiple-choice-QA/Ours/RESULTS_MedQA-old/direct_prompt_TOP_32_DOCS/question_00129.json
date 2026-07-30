@@ -1,0 +1,24 @@
+{
+    "background": "A 41-year-old man presents to the emergency room with sudden onset of blurry vision one hour ago. He states that he was resting at home when he noticed he had difficulty reading. Currently, he is also starting to see double, and is seeing two images on top of each other. Earlier today, he felt ill with nausea, vomiting, and watery diarrhea, which he attributed to food he had eaten at a picnic the day before. When asked which foods he ate, he lists potato salad, a hamburger, deviled eggs, and pickles made by his neighbor. He also heard that his friend who went to the picnic with him has developed similar symptoms and was seen in another hospital earlier. While in the emergency room, the patient’s temperature is 98.4°F (36.9°C), pulse is 75/min, blood pressure is 122/84 mmHg, and respirations are 13/min. Cranial nerve exam is notable for fixed pupillary dilation, and difficulty depressing both eyes. The remainder of his exam is normal. Which of the following is the pathogenesis of this patient’s presentation?",
+    "option": "\nA. Decreased acetylcholine release \nB. Overactivation of adenylate cyclase \nC. Release of interferon-gamma \nD. Inhibition of GABA release\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027084, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027080, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402492, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027083, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1710566, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100279, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>A</final_result>\n\nThe patient's symptoms, including sudden onset of blurry vision, diplopia (double vision), and fixed pupillary dilation, along with the history of recent ingestion of foods that could be contaminated, strongly suggest botulism. Botulism is caused by a toxin produced by the bacterium *Clostridium botulinum*, which inhibits the release of acetylcholine at neuromuscular junctions and autonomic nerve endings. This leads to muscle weakness and paralysis, which can affect the muscles of the eyes, causing symptoms like those described. The involvement of cranial nerves, particularly affecting eye movements and pupillary response, is characteristic of botulism. The fact that a friend who attended the same picnic has similar symptoms further supports this diagnosis, indicating a common source of exposure.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

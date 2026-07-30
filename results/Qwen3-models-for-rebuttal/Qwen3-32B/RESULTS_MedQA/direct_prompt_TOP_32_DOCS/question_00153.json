@@ -1,0 +1,25 @@
+{
+    "background": "A 71-year-old man comes to the physician for a routine visit. His psychiatric history is significant for major depression with psychotic features. He was diagnosed after his wife died from pancreatic cancer four years earlier. Three years ago, he deliberately overdosed on sleeping pills. Today, he feels well but still wakes up frequently at night and cannot sleep through the night. He lives alone in his apartment and has no children. He does not possess a firearm at home but has access to weapons at a local hunting club. The patient currently denies suicidal thoughts or thoughts of self-harm. He takes sertraline and olanzapine. He does not smoke or drink alcohol. Which of the following is the strongest risk factor for suicide in this patient?",
+    "option": "\nA. Previous suicide attempt \nB. History of psychosis \nC. Sleeping disorder \nD. Age\n\"\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: PMC5747796, Content: JM is a 46-year-old African-American man with a self-reported history of bipolar disorder, chronic shoulder pain on prescribed cannabinoids, who presents to the emergency department with suicidal ideation. The patient states that he has been having progressed depressed mood over the past week and started to have suicidal ideation for a few days. He endorsed to a plan of drinking bleach or any toxic liquid he could purchase in the grocery store. These thoughts were associated with insomnia, decreased appetite, feelings of hopelessness and helplessness. He states that over the past 2 days, he has noticed increased anxiety associated with ‘shadows’ which have been occurring more frequently in the evening. He reports medication non-compliance in the past 3–4 weeks; quetiapine 400 mg at bedtime and bupropion SR 150 mg twice daily. He states that he got into a verbal altercation with his girlfriend after she found out about his ‘infidelities’ and was kicked out of their home in Delaware.",
+        "ID: NEJMcpc1712229, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1712229, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1609309, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115857, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201237, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1816407, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100272, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "\n\n<final_result>A</final_result>\nA previous suicide attempt is the strongest risk factor for suicide in this patient. Research consistently identifies a history of prior suicide attempts as one of the most significant predictors of future suicidal behavior. While other factors like age, insomnia, and psychiatric history contribute to risk, the presence of a documented suicide attempt (three years ago) directly correlates with increased likelihood of recurrence. Evidence from suicide prevention guidelines emphasizes prior attempts as a critical red flag requiring targeted intervention.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning_content": "\nOkay, let's see. The question is about identifying the strongest risk factor for suicide in a 71-year-old man with a history of major depression with psychotic features. He had a suicide attempt three years ago by overdosing on sleeping pills. Now he's feeling well but has insomnia. He lives alone, has access to weapons at a hunting club, but no firearms at home. He's on sertraline and olanzapine, doesn't smoke or drink.\n\nThe options are A. Previous suicide attempt, B. History of psychosis, C. Sleeping disorder, D. Age.\n\nI remember that in suicide risk assessment, a prior suicide attempt is one of the strongest predictors. The American Foundation for Suicide Prevention lists previous attempts as a significant risk factor. History of mental illness, like depression and psychosis, is also important, but a prior attempt is often considered more immediate. Insomnia can be a symptom of depression and might contribute, but I think it's not as strong as a prior attempt. Age can be a factor, especially in older adults, but again, the history of a suicide attempt is more directly indicative. So the answer is probably A.\n"
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 48-year-old female presents for a follow-up appointment to discuss her ultrasound results. She presented with a lump in her neck 2 weeks ago. On examination, a thyroid nodule was present; the nodule was fixed, immobile, and non-tender. Ultrasound showed a hypoechoic nodule with a size of 2 cm. Histological examination of a fine needle biopsy was performed and cytological examination reported a likely suspicion of neoplasia. CT scan is performed to check for any lesions in the bones and/or lungs, common metastatic sites in this condition. Treatment with radioiodine therapy is planned after near-total thyroidectomy. Considering this tumor, which of the following is the most likely initial metastatic site in this patient?",
+    "option": "\nA. Trachea \nB. Cervical lymph nodes \nC. Inferior thyroid arteries \nD. Thyrohyoid muscle\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: Endotext, Content: Currently, as described previously in the section on diagnosis of thyroid nodules, most reliance is placed on needle aspiration cytology. Fine needle aspiration cytology of cervical nodes under ultrasound guidance also must be remembered as a very useful technique (306). Typical features of ultrasonic scanning can suggest malignancy with rather good sensitivity. Microcalcifications, irregular margins, hypoechogeneicity, intranodular blood vessels and round shape are all in support of malignancy and may dictate the need for FNA. The US procedure has replaced other scanning procedures such as angiography, thermography, iodopaque \"thyrography\", and \ufb02uorescent scanning. US is described in the chapter on thyroid nodules and 6c."
+    ],
+    "response": {
+        "content": " <final_result>C. Inferior thyroid arteries</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

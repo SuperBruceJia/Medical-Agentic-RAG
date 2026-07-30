@@ -1,0 +1,17 @@
+{
+    "background": "Two hours after undergoing open cholecystectomy for complicated cholecystitis, a 48-year-old woman develops dizziness, lethargy, abdominal pain, and nausea. She has systemic lupus erythematosus and hypertension. Prior to hospitalization, her medications included nifedipine and prednisolone. Her pulse is 112/min and blood pressure is 90/64 mm Hg. Examination shows central obesity. The abdomen is soft and non-tender, and the laparoscopic incisions have no discharge. Her serum cortisol and serum ACTH are decreased. Which of the following additional findings is most likely in this patient?",
+    "option": "\nA. Normal anion gap metabolic acidosis \nB. Hyperkalemia \nC. Hyperglycemia \nD. Hyponatremia\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: NEJMcpc1900598, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616020, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1613467, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100274, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1600838, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps2018493, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1512458, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802827, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': '<final_result>D. Hyponatremia</final_result> The patient most likely has hyponatremia. This is suggested by the presence of dizziness, lethargy, abdominal pain, and nausea after undergoing open cholecystectomy. The decreased serum cortisol and ACTH levels indicate adrenal insufficiency, which can lead to hyponatremia. Additionally, the use of nifedipine, a calcium channel blocker, can cause hyponatremia. The soft abdomen and absence of tenderness make anion gap metabolic acidosis less likely. Hyperkalemia is not consistent with the clinical findings, and hyperglycemia would not explain the symptoms or the decreased cortisol and ACTH levels.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

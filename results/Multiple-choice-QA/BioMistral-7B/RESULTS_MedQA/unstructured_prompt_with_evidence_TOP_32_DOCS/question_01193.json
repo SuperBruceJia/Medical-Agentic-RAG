@@ -1,0 +1,17 @@
+{
+    "background": "A 45-year-old man comes to the physician for a routine health maintenance examination. He was diagnosed with HIV 15 years ago. He was taking triple antiretroviral therapy but stopped a few months ago because he was feeling well. He lives in Wyoming. Vital signs are within normal limits. Cardiopulmonary examination shows no abnormalities. His CD4+ T-lymphocyte count is 47/mm3 (N \u2265 500). The patient currently refuses to restart antiretroviral therapy. Which of the following medication regimens is most appropriate at this time?",
+    "option": "\nA. Azithromycin and itraconazole \nB. Azithromycin and amphotericin B \nC. Trimethoprim, sulfamethoxazole, azithromycin \nD. Dapsone, pyrimethamine, itraconazole, azithromycin\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: Virologic suppression to undetectable levels may take up to 24 weeks of continuous therapy. However, if the HIV RNA level has not declined by 2 log10 copies/mL within 12 weeks, further evaluation for resistance with genotype testing for the patient\u2019s regimen is recommended (if adherence is confirmed). Provide education and counseling to inform them about HIV/AIDS and help them understand that complications can essentially be minimized with proper treatment. Monitor weight and educate the patient regarding lifestyle changes that can be used to mitigate weight gain associated with ART. Improve activity and assist in planning daily routines that maintain activity to optimize function and balance."
+    ],
+    "response": {
+        "content": " <final_result>D. Dapsone, pyrimethamine, itraconazole, azithromycin</final_result>The patient was diagnosed with HIV 15 years ago and has not been adherent to antiretroviral therapy for several months. The patient is not interested in restarting antiretroviral therapy. The best option is to treat the patient for Pneumocystis pneumonia with dapsone, pyrimethamine, itraconazole, and azithromycin.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

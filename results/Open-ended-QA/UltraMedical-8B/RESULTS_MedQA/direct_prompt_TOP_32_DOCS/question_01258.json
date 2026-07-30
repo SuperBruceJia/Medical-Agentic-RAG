@@ -1,0 +1,19 @@
+{
+    "background": "A 24-year-old woman comes to the emergency department with her boyfriend 2 hours after an episode of loss of consciousness. She was seated and was being tattooed on her right upper flank when she became diaphoretic, pale, and passed out. According to her boyfriend, the patient slipped to the floor and her arms and legs moved in a jerky fashion for a few seconds. She regained consciousness within half a minute and was alert and fully oriented immediately. She has no history of serious illness. She works as an event manager and has had more stress than usual due to a recent concert tour. She appears well. Her temperature is 37°C (98.4°F), pulse is 68/min, respirations are 16/min, and blood pressure is 120/72 mm Hg. Her cardiopulmonary examination shows no abnormalities. Neurologic examination shows no focal findings. An ECG shows an incomplete right bundle branch block. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Vasovagal syncope \nB. Orthostatic syncope \nC. Cardiac arrhythmia \nD. Cardiac structural abnormality\n\"\n",
+    "ground_truth": "A",
+    "prediction": "Cataplexy",
+    "document": [
+        "ID: NEJMcpc1900142, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402505, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2002420, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Cataplexy</final_result>\n\nExplanation: The patient's presentation is suggestive of a seizure, specifically a focal onset with impaired awareness, given the jerky movements and brief loss of consciousness. However, the context provided (being tattooed, diaphoretic, pale, and then passing out) along with the quick return to full orientation and the absence of any neurological deficits on examination, points towards a different diagnosis. The fact that she was under stress, which is known to trigger episodes in certain conditions, and the presence of an incomplete right bundle branch block on ECG, which could be incidental or related to an underlying condition, are important clues.\n\nCataplexy is a sudden, transient episode of muscle weakness accompanied by full conscious awareness, typically triggered by emotions such as laughing, crying, or terror. It is most commonly associated with narcolepsy, a chronic sleep disorder characterized by overwhelming daytime drowsiness and sudden attacks of sleep. The description of the patient's episode does not fit the typical presentation of a seizure, and the presence of an ECG abnormality might suggest an underlying cardiac condition that could lead to syncope. However, given the specific context and the lack of any other significant findings on examination, cataplexy is the most likely diagnosis, especially if the patient has other symptoms of narcolepsy such as excessive daytime sleepiness or hypnagogic hallucinations. Further evaluation with a sleep study and consultation with a neurologist or sleep specialist would be appropriate to confirm the diagnosis and rule out other potential causes.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

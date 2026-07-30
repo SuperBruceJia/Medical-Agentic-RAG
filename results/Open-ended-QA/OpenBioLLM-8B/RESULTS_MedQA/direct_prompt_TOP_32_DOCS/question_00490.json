@@ -1,0 +1,19 @@
+{
+    "background": "A 14-year-old boy is brought to the physician for evaluation of his sense of smell. Two days ago, his mother found that he had left the gas on in the kitchen, and he was unable to smell the odor of the gas. As a child, he was consistently in the 40th percentile for height; now he is in the 15th percentile. He had bilateral orchidopexy for cryptorchidism as an infant. The patient is unable to identify several common odors when presented with them. Physical examination shows sparse axillary and pubic hair and Tanner stage 1 genitals. Which of the following is the most likely underlying cause of the patient's condition?",
+    "option": "\nA. Compression of pituitary stalk \nB. Hyperprolactinemia \nC. Impaired migration of GnRH neurons \nD. Decreased thyroxine production\n",
+    "ground_truth": "C",
+    "prediction": "{'content': \"The most likely underlying cause of the patient's condition is a mutation in the KAL1 gene.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: StatPearls, Content: If the patient has anosmia, or the absence of smell, Kallman syndrome (KS) merits strong diagnostic consideration. Kallman syndrome results from a genetic mutation of the KAL1 or FGFR1 (fibroblast growth factor receptor 1) genes. The development of the olfactory system has a tight connection with the migration of GnRH neurons during early embryogenesis. When an issue occurs with GnRH migration, the olfactory system becomes negatively impacted, leading to the loss of smell. Other associated physical findings may include cleft lip, cleft palate, hypodontia, eye defects, or hearing impairments. A brain MRI may help to support the diagnosis or rule out the presence of a tumor or lesion along the HPG axis. Brain tumors such as adenomas and craniopharyngiomas are rare causes of hypogonadotropic hypogonadism, but they are a more common cause of pubertal delay in males than in females.",
+        "ID: StatPearls, Content: The presence of associated anatomical aberrations, such as cryptorchidism, micropenis, cleft lip, solitary kidney, or a family history of Kallmann syndrome, supports the diagnosis. Patients with congenital GnRH deficiency generally do not have a significant concomitant growth hormone deficit and do not benefit from growth hormone supplementation. Low inhibin levels, anosmia, and abnormal olfactory bulbs on MRI can differentiate Kallmann syndrome from the more common constitutional delay of growth and puberty. Isolated hypogonadotropic hypogonadism can be differentiated by normal olfactory function and anatomy on MRI imaging.",
+        "ID: StatPearls, Content: Pituitary anatomy is also typically normal. The early diagnosis of Kallmann syndrome before 6 months of age is possible as they lack the normal neonatal surge in gonadotropins and testosterone or estrogen (mini-puberty), especially in boys. They may also present with cryptorchidism, cleft lip or palate, small testes, micropenis, hearing deficits, cleft lip, or renal agenesis. Some patients may have seizures (epilepsy) or various cardiac anomalies. Young girls may not show any suggestive abnormal outward characteristics similar to cryptorchidism and micropenis in boys. A common presentation of Kallmann syndrome in females is primary amenorrhea with significantly reduced or even agent breast development. Anosmia further suggests the diagnosis."
+    ],
+    "response": {
+        "content": "The most likely underlying cause of the patient's condition is a mutation in the KAL1 gene.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

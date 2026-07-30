@@ -1,0 +1,17 @@
+{
+    "background": "A 55-year-old man presents to a rheumatologist with bilateral wrist and knee pain that has been present for the last 10 years. The patient was a professional athlete who retired at age 50. He also notes morning stiffness in his joints that lasts approx. 50 minutes. He denies joint swelling, color changes in his digits, dryness of mucous membranes, and constitutional symptoms such as fever and chills. On physical exam, the physician notes several non-tender nodules on the left 1st, 3rd, and 4th distal interphalangeal joints. There is also tenderness with palpation at the base of both thumbs. The patient\u2019s knees are enlarged, bilaterally, and he has pain and crepitus on passive range of motion. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Ankylosing spondylitis \nB. Gout \nC. Osteoarthritis \nD. Fibromyalgia\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: Classic physical exam findings in hand osteoarthritis include Heberden\u2019s nodes (posterolateral swellings of distal interphalangeal joints), Bouchard\u2019s nodes (posterolateral swellings of PIP joints), and \u201csquaring\u201d at the base of the thumb (first carpometacarpal joints). See Osteoarthritis, Hand. A thorough history and physical exam (with a focused musculoskeletal exam) should be performed on all patients, with some findings summarized above. Osteoarthritis is a clinical diagnosis and can be diagnosed with confidence if the following are present: 1) pain worse with activity and better with rest, 2) age more than 45 years, 3) morning stiffness lasting less than 30 minutes, 4) bony joint enlargement, and 5) limitation in range of motion."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result>The most likely diagnosis for this patient is osteoarthritis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

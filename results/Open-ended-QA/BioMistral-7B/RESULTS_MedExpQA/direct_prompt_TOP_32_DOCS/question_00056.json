@@ -1,0 +1,17 @@
+{
+    "background": "A 52-year-old woman consulted because she had noticed during the previous week a yellowish discoloration of the conjunctivae. She does not refer to risky sexual behaviors or epidemiological history of risk of viral hepatitis. She does not consume alcohol or hepatotoxic drugs. She reports a one-year history of generalized pruritus, asthenia, dry mouth and absence of lacrimation with no known cause. Rest of the anamnesis without pathological data. Physical examination showed scratching lesions, conjunctival jaundice and non-painful hepatomegaly. The patient brings a blood test carried out in his company with the following pathological results: Bilirubin 3 mg/dl, FA 400 UI/ VSG 40mm 1 hour. Indicate which would be the best recommendation to establish the etiological diagnosis of the patient's condition:",
+    "option": "\nA. Anti-mitochondrial antibodies \nB. Study of Fe metabolism \nC. Study of copper metabolism \nD. Hepatic MRI \nE. Serology for B and C viruses\n",
+    "ground_truth": "A",
+    "prediction": "The best recommendation to establish the etiological diagnosis of the patient's condition is to carry out a serological test to detect the presence of the hepatitis B virus (HBV) and hepatitis C virus (HCV).",
+    "document": [
+        "ID: LiverTox, Content: A 44 year old woman with mild reactive depression was treated with sertraline (50 mg daily) and developed fatigue followed by pruritus and jaundice 4-5 weeks later. She was also on levothyroxine and birth control pills which she had been taking for several years. She drank little alcohol and had no previous history of liver disease or known exposures to hepatitis. On presentation, she was jaundiced but had no fever or rash. Laboratory tests showed elevations in serum bilirubin and enzyme levels (Table), which were reported to have been normal in the past. She was admitted for evaluation; sertraline and the oral contraceptives were discontinued. Tests for hepatitis A, B and C were negative. There were low titers of antinuclear antibody (ANA 1:40), but no smooth muscle or mitochondrial antibodies. Abdominal ultrasound showed no evidence of biliary obstruction."
+    ],
+    "response": {
+        "content": " <final_result>The best recommendation to establish the etiological diagnosis of the patient's condition is to carry out a serological test to detect the presence of the hepatitis B virus (HBV) and hepatitis C virus (HCV).</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

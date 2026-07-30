@@ -1,0 +1,68 @@
+{
+    "background": "A previously healthy 17-year-old girl comes to the emergency department because of a 3-day history of moderate right lower quadrant pain, fever, and loss of appetite. She has not had abnormal vaginal discharge. Four months ago, she was treated with oral antibiotics for cystitis. She currently takes no medications. Menses occur at regular 28-day intervals. Her last menstrual period was 10 days ago. She has been sexually active with two male partners during the past 6 months and uses condoms inconsistently. Temperature is 38.5°C (101.3°F), pulse is 105/min, respirations are 14/min, and blood pressure is 127/82 mm Hg. Abdominal examination shows tenderness to palpation of the lower quadrants with rebound in the right lower quadrant; there is no distention. Bowel sounds are decreased. Pelvic examination shows blood-tinged discharge from the cervical os and cervical motion tenderness. There is a 5-cm mass in the right adnexal region. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Appendicitis \nB. Ectopic pregnancy \nC. Ovarian torsion \nD. Pyelonephritis \nE. Tubo-ovarian abscess\n",
+    "ground_truth": "E",
+    "prediction": "E",
+    "document": [
+        "ID: NEJMcpc2211422, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211422, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMicm1907697, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900593, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100273, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC9815000, Content: On examination, there was localised tenderness in the right iliac fossa, there was no guarding or rebound tenderness, pelvic examination show a healthy looking cervix minimally smeared with altered blood, there was no cervical motion tenderness. Her blood results revealed a haemoglobin of 101 g/L, a C reactive protein of 25 mg/L, normal urea and electrolytes and a serum B-HCG of 3 I U/mL. Transvaginal pelvic ultrasound (figure 1) showed a heterogeneous mass in the right adnexa measuring 32×29×61 mm, suggestive of a tubo-ovarian abscess/mass. Figure 1 Transvaginal ultrasound showing pelvic mass. She was admitted and was started on conservative management with intravenous antibiotics and analgesia with a view for consideration of a diagnostic laparoscopy, if there was no clinical improvement. Tumour markers which were normal and an MRI pelvis (figure 2) showed large amounts of fluid, possible blood in the pelvis and a right adnexal structure adjacent to the uterus.",
+        "ID: pubmed23n0652, Content: A case of imperforate hymen discovered after a surgical complication is reported. We discuss the lessons to draw from this case in terms of diagnosis and therapeutic management. An 11-year-old girl was referred with fever and acute lower abdominal pain. A diagnosis of appendicitis was hypothesized because of rigidity located to the right iliac fossa, a psoas sign, polynuclear leukocytosis, and increased serum C-reactive protein. A McBurney laparotomy showed a brownish hemoperitoneum and a dilated right fallopian tube. The appendix appeared normal and an appendicectomy was done. A diagnosis of hematocolpos aggravated by hematometra, hematosalpinx, and hemoperitoneum was suspected. Pelvic examination revealed an imperforate hymen with a taut pelvic mass confirmed by transabdominal and endorectal ultrasonography. Hymenotomy was performed, which allowed the discharge of 400cc of chocolate-colored fluid. The history-taking revealed recurrent intermittent lower abdominal pain with several referrals to emergency departments. The patient recovered uneventfully and was discharged 2 days later. In case of acute abdominopelvic pain in pubertal girls with no previous menstruation, the possibility of an imperforate hymen must be suspected. Examination should include observation of secondary sexual characteristics and inspection of the external genitalia. Treatment is surgical and consists of a hymenotomy.",
+        "ID: NEJMicm1509537, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA previously healthy 17-year-old girl comes to the emergency department because of a 3-day history of moderate right lower quadrant pain, fever, and loss of appetite. She has not had abnormal vaginal discharge. Four months ago, she was treated with oral antibiotics for cystitis. She currently takes no medications. Menses occur at regular 28-day intervals. Her last menstrual period was 10 days ago. She has been sexually active with two male partners during the past 6 months and uses condoms inconsistently. Temperature is 38.5°C (101.3°F), pulse is 105/min, respirations are 14/min, and blood pressure is 127/82 mm Hg. Abdominal examination shows tenderness to palpation of the lower quadrants with rebound in the right lower quadrant; there is no distention. Bowel sounds are decreased. Pelvic examination shows blood-tinged discharge from the cervical os and cervical motion tenderness. There is a 5-cm mass in the right adnexal region. Which of the following is the most likely diagnosis?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Appendicitis \nB. Ectopic pregnancy \nC. Ovarian torsion \nD. Pyelonephritis \nE. Tubo-ovarian abscess\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-e4d681a7dbb743c98f32122051c6a4f4",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Appendicitis: The patient has right lower quadrant pain, fever, and tenderness with rebound, which are consistent with appendicitis. However, the presence of a mass and cervical motion tenderness makes this diagnosis less likely. B. Ectopic pregnancy: The patient is sexually active, has a blood-tinged cervical discharge, and a mass in the right adnexal region, which could suggest an ectopic pregnancy. However, the absence of a missed period and the presence of fever and leukocytosis make this less likely. C. Ovarian torsion: The patient has a mass in the right adnexal region and fever, which could suggest ovarian torsion. However, the presence of cervical motion tenderness and the history of sexual activity with inconsistent condom use make this less likely. D. Pyelonephritis: The patient has fever and a history of a urinary tract infection, but the location of the pain and the presence of a mass and cervical motion tenderness make this diagnosis less likely. E. Tubo-ovarian abscess: The patient has fever, a mass in the right adnexal region, cervical motion tenderness, and a history of sexual activity with inconsistent condom use, which are all consistent with a tubo-ovarian abscess.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-621e097928644b399f114eda784c0bae",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Appendicitis: The patient has right lower quadrant pain, fever, and tenderness with rebound, which are consistent with appendicitis. However, the presence of a mass and cervical motion tenderness makes this diagnosis less likely. B. Ectopic pregnancy: The patient is sexually active, has a blood-tinged cervical discharge, and a mass in the right adnexal region, which could suggest an ectopic pregnancy. However, the absence of a missed period and the presence of fever and leukocytosis make this less likely. C. Ovarian torsion: The patient has a mass in the right adnexal region and fever, which could suggest ovarian torsion. However, the presence of cervical motion tenderness and the history of sexual activity with inconsistent condom use make this less likely. D. Pyelonephritis: The patient has fever and a history of a urinary tract infection, but the location of the pain and the presence of a mass and cervical motion tenderness make this diagnosis less likely. E. Tubo-ovarian abscess: The patient has fever, a mass in the right adnexal region, cervical motion tenderness, and a history of sexual activity with inconsistent condom use, which are all consistent with a tubo-ovarian abscess.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "The most likely diagnosis based on the patient's symptoms, physical examination, and history is a tubo-ovarian abscess. This is supported by the presence of fever, a mass in the right adnexal region, cervical motion tenderness, and a history of sexual activity with inconsistent condom use.\n\n<final_result>E. Tubo-ovarian abscess</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A six-year-old boy with a history of asthma currently uses an albuterol inhaler as needed to manage his asthma symptoms. His mother brings him into your office because she feels she has had to increase the patient\u2019s use of his inhaler to four times per week for the past month. She also reports that he has woken up three times during the night from his symptoms this month. The boy reports that he is upset because he can\u2019t always keep up with his friends in the playground. His past medical history is significant for allergic rhinitis. The patient\u2019s temperature is 98\u00b0F (36.6\u00b0C), blood pressure is 110/70 mmHg, pulse is 88/min, and respirations are 18/min with an oxygen saturation of 98% O2 on room air. Auscultation of his lungs reveals bilateral late expiratory wheezes.\n\nWhat changes should be made to his current asthma treatment regimen?",
+    "option": "\nA. Maintain current therapy \nB. Add fluticasone daily \nC. Add salmeterol twice daily \nD. Add zileuton twice daily\n",
+    "ground_truth": "B",
+    "prediction": "The patient should be prescribed an inhaled corticosteroid (ICS) as regular maintenance therapy. He should use a short-acting beta-agonist (SABA) as needed. In addition, the patient should be referred to an allergist to evaluate the need for allergen immunotherapy and to confirm the diagnosis of asthma. The patient should also be advised to avoid exposure to allergens and irritants. ",
+    "document": [
+        "ID: PMC2846792, Content: A 27 year old female with rhinosinusitis, hypertension, diabetes, osteoporosis, and gastroesophageal reflux, and lifelong severe allergic asthma presents after poor response to a trial of anti-IgE therapy, which was started because of poor control despite high dose inhaled and oral corticosteroids, long-acting beta-agonists, and leukotriene modulators. She awakens with asthma nightly, uses an albuterol inhaler every 3\u20134 hours, and requires frequent corticosteroid bursts. On physical exam she is obese and cushingoid in appearance. She has occasional high-pitched expiratory wheezes and diminished breath sounds. Pulmonary function testing showed moderately severe airflow obstruction with reversible airflow obstruction. Chest computed tomography shows airway wall thickening. Her serum IgE is 356 IU/ml (normal range is 0 \u2013 160 IU/ml) and she has no peripheral blood eosinophilia."
+    ],
+    "response": {
+        "content": " <final_result>The patient should be prescribed an inhaled corticosteroid (ICS) as regular maintenance therapy. He should use a short-acting beta-agonist (SABA) as needed. In addition, the patient should be referred to an allergist to evaluate the need for allergen immunotherapy and to confirm the diagnosis of asthma. The patient should also be advised to avoid exposure to allergens and irritants. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

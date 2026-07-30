@@ -1,0 +1,17 @@
+{
+    "background": "A 35-year-old man comes to the emergency department with acute shortness of breath that developed after a 10-hour international flight. His pulse is 124/min and pulse oximetry on room air shows an oxygen saturation of 90%. He weighs 50-kg (110-lb). A diagnosis of pulmonary embolism is suspected and intravenous heparin is initiated. If the volume of distribution of heparin is equivalent to 60 mL/kg and the target peak plasma concentration is 0.5 units/mL, which of the following is the most appropriate loading dose for this patient?",
+    "option": "\nA. 3,000 units \nB. 1,500 units \nC. 6,000 units \nD. Cannot be calculated, as bioavailability is not known\n",
+    "ground_truth": "B",
+    "prediction": "A",
+    "document": [
+        "ID: NCT01729559, Content: Reporting status is POSTED. Param type is NUMBER. Unit of measure is participants. Time frame is Within 30 days from admission to hospital. Groups includes Id is OG000. Title is 5000 Units Unfractionated Heparin Q 8 Hours. Description is Low Dose Unfractionated Heparin (5000 Units) given every eight hours until primary or secondary outcome measure reached, discharge, or \\>30 days on trauma service. 5000 Units unfractionated Heparin Q 8 hours: Venous thromboembolic prophylaxis medication. Patients were randomly assigned, Id is OG001."
+    ],
+    "response": {
+        "content": " <final_result>A. 3,000 units</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

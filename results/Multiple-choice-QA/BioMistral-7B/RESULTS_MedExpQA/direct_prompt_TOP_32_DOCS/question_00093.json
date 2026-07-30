@@ -1,0 +1,17 @@
+{
+    "background": "A 27-year-old woman, 10 weeks pregnant, with persistent severe allergic asthma. She is currently adequately controlled with daily inhaled budesonide and rescue inhaled salbutamol on demand. She comes to your office concerned about the possible teratogenic effects of her anti-asthma medication. Which of the following would be the correct approach?",
+    "option": "\nA. Given that asthma improves during pregnancy in most patients, the best thing for the patient and the fetus is to suspend anti-asthma treatment \nB. Discontinue budesonide because it has been associated with an increased risk of fetal malformations and replace it with an oral anti-leukotriene (montelukast) \nC. Withdraw current treatment and replace it with oral prednisone at the lowest possible dose \nD. Maintain the current treatment and reassure the patient about its side effects and the need for adequate asthma control during pregnancy \nE. Replace budesonide with an anti-IgE monoclonal antibody (omalizumab) because of its greater safety in pregnancy since it is not a drug\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: The National Asthma Education and Prevention Program recommends treating and managing bronchial asthma in pregnant women the same as in non-pregnant patients (Evidence B). Salbutamol is the preferred reliever due to its high safety profile. Inhaled corticosteroids (ICS) are the preferred controller medications. It is safe to use ICS, theophylline, and montelukast during pregnancy. Prolonged use of systemic steroids has been associated with pregnancy-related complications, especially in the first trimester. But systemic steroids if indicated they should be used the same as in non-pregnancy (Evidence C)."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 2-month-old girl is brought to the pediatrician by her concerned father. He states that ever since her uncomplicated delivery she has failed to gain weight, has had chronic diarrhea, and has had multiple bacterial and viral infections. During the course of the workup, an absent thymic shadow is noted and a lymph node biopsy demonstrates the absence of germinal centers. Which of the following is the most likely cause of this patient's symptoms?",
+    "option": "\nA. Defect in ATM gene \nB. Adenosine deaminase deficiency \nC. NADPH oxidase deficiency \nD. Defect in BTK gene\n",
+    "ground_truth": "B",
+    "prediction": "DiGeorge syndrome",
+    "document": [
+        "ID: StatPearls, Content: Also, palpable lymphoid tissue is not available in certain patients. However, peripheral nodes can be observed depending on the hypertrophy of the T-cell areas. Although it is diagnosed at an early stage due to the existence of a previously affected individual in the family, many patients are presented with recurrent infections. Diagnosis is established at the age of 2.6 in male children with family history, it is the age of 5.4 years in male children with no family history. Term neonates are under a passive control due to immunoglobulin transferred from mother in the last trimester and thus, the clinical symptoms in the patients may not be observed in up to 3 months."
+    ],
+    "response": {
+        "content": " <final_result>DiGeorge syndrome</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

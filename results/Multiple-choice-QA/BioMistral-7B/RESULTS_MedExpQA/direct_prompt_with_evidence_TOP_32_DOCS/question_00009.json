@@ -1,0 +1,17 @@
+{
+    "background": "An 87-year-old woman with a history of hypertension was admitted 48 hours ago to the coronary unit for acute myocardial infarction with ST-segment elevation of anterior location. She reported dyspnea. Examination revealed a systolic murmur with fremitus, radiating to the right sternal border, which was not present on admission. What complication do you suspect?",
+    "option": "\nA. Heart failure due to extensive necrosis \nB. Anterior aneurysm \nC. Left ventricular free wall rupture \nD. Rupture in the interventricular septum\n",
+    "ground_truth": "D",
+    "prediction": "B",
+    "document": [
+        "ID: StatPearls, Content: A pansystolic murmur from an acute mitral regurgitation may be present when anterior wall MI is complicated by papillary muscle rupture, predominantly posteromedial papillary muscle, which is supplied by RCA only; and ventricular septal defect from acute septal wall rupture. Distant heart sounds, raised jugular venous pressure, hypotension, and pulsus paradoxus suggest pericardial tamponade from free wall rupture. While the patient is in the hospital, daily cardiovascular system examinations are important to diagnose post-MI complications in a timely manner. Comprehensive vascular physical examination may give clues about FMD and potential extra coronary vascular abnormalities associated with SCAD. A bounding pulse may suggest an aneurysm, while a diminished and asymmetrical pulse with a bruit may indicate a stenotic or dissected artery."
+    ],
+    "response": {
+        "content": " <final_result>B. Anterior aneurysm</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

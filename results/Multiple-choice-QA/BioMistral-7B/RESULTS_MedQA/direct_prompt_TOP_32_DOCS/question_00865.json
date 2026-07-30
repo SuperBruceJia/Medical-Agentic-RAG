@@ -1,0 +1,17 @@
+{
+    "background": "A 74-year-old man undergoes an open cholecystectomy. Surgery is performed under general anesthesia for which the patient is intubated with an endotracheal tube. Directly following the procedure, his temperature is 37\u00b0C (98.6\u00b0F), pulse is 80/min, and blood pressure is 110/80 mm Hg. He is extubated as soon as he showed signs of alertness. Five minutes later, he becomes unresponsive. He has type 2 diabetes mellitus, coronary artery disease, and hypertension. He underwent stenting of the right coronary artery 10 years ago. He smoked one pack of cigarettes daily for 40 years but quit 2 weeks ago for surgery. He drinks one to two beers daily. His current medications include metformin, enalapril, aspirin, atorvastatin, and a multivitamin. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 102/min, respirations are 20/min, and blood pressure is 130/80 mm Hg. Pulse oximetry shows an oxygen saturation of 73%. He is put on a non-rebreather mask with an FiO2 of 100%. Three minutes later, he is still unresponsive. His arterial blood gas analysis shows:\npH 7.32\nPCO2 33 mm Hg\nPO2 73 mm Hg\nHCO3 22 mEq/L\nO2 saturation 73%\nWhich of the following is the best next step in the management of this patient?\"",
+    "option": "\nA. Perform tracheostomy \nB. Continue using the non-rebreather mask \nC. Reintubate \nD. Start BiPAP\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: pubmed23n0331, Content: A 56-year-old man with cholecystolithiasis was scheduled for laparoscopic cholecystectomy. Anesthesia was induced with pentazocine and propofol i.v., and the trachea was intubated using vecuronium i.v. Anesthesia was maintained with 70% nitrous oxide and 1-3% sevoflurane in oxygen, and vecuronium was used for muscle relaxation. The lungs were mechanically ventilated with a tidal volume of 600 ml and a respiratory rate of 8 cycles.min-1. Following induction of carbon dioxide pneumoperitoneum, blood pressure, PETCO2 and peak inspiratory pressure gradually increased. PETCO2 increased from 33 mmHg to 48 mmHg despite increase in the respiratory rate to 20 cycles.min-1. By 45 minutes after the beginning of surgery, PETCO2 had increased to 60 mmHg, and ventilation of the lungs was impossible. Bronchofiberscopy revealed obstruction of the endotracheal tube by tracheal mucosa. The endotracheal tube was then drawn out by 2 cm with slight recovery of ventilation. After 1 h 16 min of surgery, it was observed that the patient had developed pneumoscrotum and subcutaneous emphysema extending from femoral area, abdomen, and thorax to the right neck. Chest rentogenography revealed a slight tracheal shift and subcutaneous emphysema. One hour after the end of surgery, PaCO2 was 48.9 mmHg under spontaneous respiration. We speculate that the pneumoperitoneum shifted the tracheal carina cephalad, causing obstruction of the endotracheal tube. Our findings show that displacement of the endotracheal tube must be carefully monitored during laparoscopic cholecystectomy."
+    ],
+    "response": {
+        "content": " <final_result>C. Reintubate</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

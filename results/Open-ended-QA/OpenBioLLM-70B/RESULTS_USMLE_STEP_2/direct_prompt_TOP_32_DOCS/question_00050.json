@@ -1,0 +1,12 @@
+{
+    "background": "A 33-year-old woman is admitted to the hospital because of visual field loss following a 48-hour history of acute eye pain. She also has a 3-week history of numbness and a feeling of \"heaviness\" in both legs. She has no history of serious illness and takes no medications. Six weeks ago, she returned from a hiking expedition in the northeastern USA; she has no recent history of international travel. Vital signs are within normal limits. Muscle strength is 5/5 in the upper extremities, 3/5 in the hip flexors and knee extensors, and 4/5 in the knee flexors and ankle dorsiflexors. Patellar and ankle reflexes are 3+ bilaterally, and there is nonsustained ankle clonus bilaterally. Sensation to pinprick is absent throughout the lower extremities. Ophthalmologic examination discloses optic neuritis and reconfirms the visual field loss. Which of the following studies is most likely to confirm the diagnosis?",
+    "option": "\nA. CT scan of the cervical spine \nB. Electromyography and nerve conduction studies \nC. Lumbar puncture for examination of cerebrospinal fluid \nD. Measurement of serum Lyme (Borrelia burgdorferi) antibody concentration \nE. MRI of the brain\n",
+    "ground_truth": "E",
+    "prediction": "Axial T2 FLAIR MRI of the brain with gadolinium contrast",
+    "document": [
+        "ID: NEJMcpc1710564, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115852, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201235, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': \"<final_result>Axial T2 FLAIR MRI of the brain with gadolinium contrast</final_result>  This study is most likely to confirm the diagnosis of multiple sclerosis (MS), which is suggested by the patient's symptoms of visual field loss, numbness, heaviness in the legs, and the presence of optic neuritis. The MRI will show lesions in the white matter of the brain that are characteristic of MS.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

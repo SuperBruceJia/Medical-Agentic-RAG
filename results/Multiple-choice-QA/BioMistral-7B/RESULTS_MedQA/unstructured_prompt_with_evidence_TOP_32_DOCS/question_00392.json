@@ -1,0 +1,17 @@
+{
+    "background": "A previously healthy 60-year-old man comes to his physician because of progressively worsening shortness of breath for the past 2 months. He does not experience shortness of breath at rest. He also occasionally has a dry cough. He has not had fever, chills, or night sweats. He has smoked a pack of cigarettes daily for the past 40 years. He drinks a beer daily and occasionally more on weekends. He does not use illicit drugs. He is 183 cm (6 ft 0 in) tall and weighs 66 kg (145 lbs); BMI is 19.7 kg/m2. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 94/min, respirations are 21/min, and blood pressure is 136/88 mm Hg. Lung auscultation reveals a prolonged expiratory phase and end-expiratory wheezing. Spirometry shows an FEV1:FVC ratio of 62%, an FEV1 of 60% of predicted, and a total lung capacity of 125% of predicted. The diffusion capacity of the lung (DLCO) is decreased. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Interstitial lung disease \nB. Hypersensitivity pneumonitis \nC. Chronic obstructive pulmonary disease \nD. Bronchiectasis\n",
+    "ground_truth": "C",
+    "prediction": "A",
+    "document": [
+        "ID: pubmed23n1083, Content: A 62-year-old man presented with a 3-month history of shortness of breath and a dry cough. He had a medical history of hypertension (without use of angiotensin-converting enzyme inhibitors), hyperlipidemia, depression, and 10-pack-years of cigarette smoking several decades ago. He was a limousine driver and denied any history of occupational high-risk exposures. The patient denied significant weight gain or weight loss, night sweats, fevers, hemoptysis, chest pain, or palpitations. He had a normal physical examination. Pulmonary function studies with a hemoglobin level of 12.9 gm/dL revealed normal spirometry, normal lung volumes, and moderately low diffusion capacity (56% of predicted). A 6-minute walk test showed mild desaturation (97% to 92% after 432 m). Stress echo revealed ejection fraction of 60% with no regional wall motion abnormalities, no evidence of impaired diastolic filling, estimated peak pulmonary artery pressure 35 to 40 mm Hg, and no valvular abnormalities with desaturation to 87% during the test. Extensive rheumatologic, infectious disease, and hypercoagulability workup were unremarkable. BAL was negative for malignancy, infection, or eosinophilic lung disease."
+    ],
+    "response": {
+        "content": " <final_result>A. Interstitial lung disease</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

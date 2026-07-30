@@ -1,0 +1,17 @@
+{
+    "background": "A previously healthy 64-year-old man is brought to the emergency department 3 hours after the sudden onset of severe flank pain. He has no history of similar pain or serious illness. He takes no medications. He appears to be in distress. His pulse is 100/min, and blood pressure is 168/92 mm Hg. Physical examination shows a soft abdomen with left sided tenderness. Urinalysis shows microscopic hematuria. A CT scan of the abdomen shows a small ureteric calculus. Analgesic therapy is initiated and the pain resolves 1 hour later. The urine is then strained and a uric acid calculus is found. Which of the following processes is most likely impaired in this patient?",
+    "option": "\nA. Bile salt metabolism \nB. Cholesterol metabolism \nC. Cytochrome P450 activity \nD. Purine metabolism \nE. Urea cycle\n",
+    "ground_truth": "D",
+    "prediction": "The patient's renal function is impaired by the presence of a uric acid stone. ",
+    "document": [
+        "ID: StatPearls, Content: Although kidney stones are not the only cause of flank pain, their prevalence and the severity of the pain they cause make ureterolithiasis the most likely presumptive diagnosis when sudden, severe flank pain occurs, particularly when associated with hematuria. The nature, onset, location, and severity of the pain vary depending on the underlying cause. However, for most patients, the pain typically peaks 1 to 2 hours after its initial onset. Underlying causes of urolithiasis include inadequate hydration, aciduria, chronic urinary infections, hypercalciuria, hyperoxaluria, hyperuricosuria, and hypocitraturia. The initial evaluation of a patient presenting with acute renal colic involves laboratory testing, urinalysis, and appropriate imaging studies."
+    ],
+    "response": {
+        "content": " <final_result>The patient's renal function is impaired by the presence of a uric acid stone. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

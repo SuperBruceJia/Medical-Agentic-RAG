@@ -1,0 +1,24 @@
+{
+    "background": "A 27-year-old woman was referred to a dermatology clinic due to a changing discoloration of her fingers from white to red to blue. Although she has not had any recent changes in her daily routines, she also complains of increasing fatigue, muscle weakness, and weight loss. She has a blood pressure of 126/77 mm Hg, respiratory rate of 14/min, and heart rate of 88/min. Physical examination reveals regular heart and lung sounds. Anti-U1 RNP antibodies and increased creatinine kinase were found in her serum. What is the most likely diagnosis in this patient?",
+    "option": "\nA. Mixed connective tissue disease \nB. Polymyositis \nC. Systemic sclerosis \nD. Rheumatoid arthritis\n",
+    "ground_truth": "A",
+    "prediction": "Mixed Connective Tissue Disease (MCTD)",
+    "document": [
+        "ID: NEJMcpc2211375, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900143, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: wiki20220301en105, Content: Manifestations include: Skin: Raynaud's phenomenon is universal and almost always is present at the beginning of the disease course. The absence puts the diagnosis in question. The capillary alterations are similar to that of scleroderma. Other cutaneous alterations can be observed similar to the types observed in LES and scleroderma. Arthritis: Swollen fingers and occasionally diffuse edema are distinctive signs. Arthritis usually is more frequent and severe than that observed in SLE. Approximately 60% present with an obvious arthritis, with deformities similar to those observed in rheumatoid arthritis. Myositis: Myalgias – muscular aches and pains – are common, but in the majority of patients muscular debilitation, electromyographic alterations, and elevations in muscular enzymes, like in pure polymyositis are not observed.",
+        "ID: NEJMcpc2211375, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211375, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Other possible manifestations include hand edema, acrosclerosis, calcinosis cutis, telangiectasia, erythema nodosum, hair loss, and vasculitis of digits. Discoid plaques and a malar rash similar to systemic lupus erythematosus can also occur. Case reports describe panniculitis involving the abdomen, legs, and breasts. Patients may develop inflammatory arthritis similar to systemic lupus erythematosus or rheumatoid arthritis, and this type of arthritis is reported in 65.3% to 86% of patients at the time of presentation and in 49.7% to 89.6% after follow-up. Inflammatory myopathy, clinically and histologically similar to polymyositis, often manifests as painless proximal muscle weakness with elevated levels of creatinine kinase and aldolase in the serum. This condition is reported in 13.5% to 27.9% of patients at the time of presentation and in 19% to 32.5% at follow-up.",
+        "ID: NEJMcpc2211375, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107353, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Mixed Connective Tissue Disease (MCTD)</final_result>\n\nThe patient's symptoms of changing discoloration of her fingers (white to red to blue) suggest Raynaud's phenomenon, which is often associated with connective tissue diseases. The presence of anti-U1 RNP antibodies is highly specific for Mixed Connective Tissue Disease (MCTD), which is a condition that overlaps with features of systemic lupus erythematosus, scleroderma, and polymyositis. The increased creatinine kinase indicates muscle involvement, which is consistent with the muscle weakness and weight loss the patient is experiencing. MCTD can present with a variety of symptoms, including those affecting the skin, musculoskeletal system, and internal organs, which aligns with the patient's clinical presentation.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

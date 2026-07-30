@@ -1,0 +1,17 @@
+{
+    "background": "Six days after undergoing surgical repair of a hip fracture, a previously healthy 79-year-old woman is agitated and confused. She is unarousable during the day, but then is awake and impulsive during the night, requiring frequent reorientation. Her husband says that she usually drinks one to two glasses of wine weekly. Her only current medication is oxycodone for pain. Her vital signs are within normal limits. She is distressed and oriented to person but not to place or time. Neurologic examination shows inattentiveness but no focal deficits. Urine dipstick is normal. Which of the following is the most likely cause of her current condition?",
+    "option": "\nA. Dementia \nB. Opioid intoxication \nC. Delirium \nD. Urinary tract infection\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: StatPearls, Content: She has been prescribed a combination of hydrocodone and acetaminophen to allow control of the pain enough for ambulation and daily pool exercises. Lately, the pain has been getting worse, and the husband mentions that occasionally she takes more medicine than prescribed. Physical exam reveals a somnolent and female that arouses to a painful stimulus. The heart, lung, and extremity exam is normal. There are no focal neurologic deficits. Laboratory studies including a CBC, chemistry, and urinalysis are normal except for a moderate elevation of the blood urea nitrogen and creatinine. A chest x-ray and pelvic film are negative for fracture. The ECG was normal. The drug screen is positive for opioids and cannabinoids. The patient is given naloxone and becomes awake and conversant."
+    ],
+    "response": {
+        "content": " <final_result>C. Delirium</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

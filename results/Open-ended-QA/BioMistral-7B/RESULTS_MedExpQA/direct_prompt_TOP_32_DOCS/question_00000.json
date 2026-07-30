@@ -1,0 +1,17 @@
+{
+    "background": "An 18-month-old boy, with complete immunization schedule to date, who consults the Emergency Department for right knee swelling after playing in the park, without obvious trauma. In the directed anamnesis, the mother refers that an uncle of hers had similar problems. The ultrasound examination is compatible with hemarthrosis and in the analytical analysis only an APTT lengthening of 52'' (normal 25-35'') stands out. What is the most probable diagnostic hypothesis?",
+    "option": "\nA. Marfan syndrome \nB. Von-Willebrand's disease \nC. Ehlers-Danlos disease \nD. Hemophilia A \nE. Bernard-Soulier disease\n",
+    "ground_truth": "D",
+    "prediction": "The most probable diagnostic hypothesis is hemophilia A or B. ",
+    "document": [
+        "ID: GeneReviews, Content: Sports with heavy joint strain should be avoided (contact sports, fighting sports, football, running). It is appropriate to clarify the genetic status of apparently asymptomatic older and younger at-risk relatives of an affected individual by molecular genetic testing of the pathogenic variant in the family in order to identify as early as possible those who would benefit from prompt initiation of treatment and preventive measures. Because of the increased risk for skin lacerations, postpartum hemorrhages, and prolapse of the uterus and/or bladder, monitoring of women throughout pregnancy and in the postpartum period is recommended. Ascorbic acid (vitamin C) may reduce easy bruising. In general, 2 g per day is recommended for adults; however, no strict guidelines exist regarding recommended dose during the third trimester of pregnancy."
+    ],
+    "response": {
+        "content": " <final_result>The most probable diagnostic hypothesis is hemophilia A or B. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,51 @@
+{
+    "background": "A 43-year-old woman presents with complaints of retrosternal burning associated with eating. It has persisted for the past several years but has been getting worse. Her past medical history is unknown and this is her first time seeing a doctor. She states she is otherwise healthy and review of systems is notable for episodic hand pain that is worse in the winter as well as a chronic and severe cough with dyspnea which she attributes to her smoking. Her temperature is 97.7°F (36.5°C), blood pressure is 174/104 mmHg, pulse is 80/min, respirations are 22/min, and oxygen saturation is 92% on room air. Physical exam is notable for a young appearing woman with coarse breath sounds. Laboratory studies and urinalysis are ordered and currently pending. Which of the following is the pathophysiology of this patient's chief complaint?",
+    "option": "\nA. Decreased lower esophageal tone \nB. Esophageal fibrosis \nC. Increased lower esophageal tone \nD. Spastic cricopharyngeal muscle\n",
+    "ground_truth": "B",
+    "prediction": "A",
+    "document": [
+        "ID: pubmed23n1085, Content: A 51-year-old woman with a history of diabetes mellitus and anemia sought treatment at the emergency room for a 2-month history of dry cough and shortness of breath and a 1-week history of substernal chest tightness. One month before her presentation, she was seen at a separate hospital for dyspnea and was found to be anemic. She underwent chest radiography and CT scanning of the chest that was unrevealing to the cause of dyspnea. She received a blood transfusion, although no cause of the anemia was found. One week before presentation, she started experiencing dyspnea on exertion with associated chest pressure, prompting her to seek treatment at the emergency room. On presentation, she reported no fevers, night sweats, joint pain, paroxysmal nocturnal dyspnea, orthopnea, edema, palpitations, lightheadedness, or syncope. She noted a 10- to 20-pound involuntary weight loss over 5 to 6 months. Of note, she had never undergone esophagogastroduodenoscopy or colonoscopy. Medications included an oral diabetic medication. She had no significant family history. She never smoked and had no history of illicit drug or alcohol use.",
+        "ID: NEJMcpc2004975, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2004975, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC6157587, Content: Her review of systems was positive for decreased appetite, subjective fever with frequent rigours and sweats. She denied measuring her temperature at home. Social history was significant for intravenous cocaine and subcutaneous morphine abuse. Family history was positive for premature coronary artery disease in her brother and pancreatic cancer in her son. On physical examination, her vital signs were as follows: blood pressure 175/103 mm Hg, heart rate 113 beats per minute, temperature 36.7°C, respiratory rate 22 per minute and oxygen saturation 98% on room air. Her oral mucosa was dry. There was reproducible chest tenderness in the left lower side. Heart sounds S1 and S2 were heard without any murmurs, rubs or gallops. Lungs were clear to auscultation with good air entry bilaterally. Her abdomen appeared normal on gross inspection. Normal bowel sounds were heard in all four quadrants.",
+        "ID: NEJMcpc2211354, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: At that time, she was diagnosed with acute bronchitis and treated with bronchodilators, empiric antibiotics, and a short course oral steroid taper. This management did not improve her symptoms, and she has gradually worsened over six months. She reports a 20-pound (9 kg) intentional weight loss over the past year. She denies camping, spelunking, or hunting activities. She denies any sick contacts. A brief review of systems is negative for fever, night sweats, palpitations, chest pain, nausea, vomiting, diarrhea, constipation, abdominal pain, neural sensation changes, muscular changes, and increased bruising or bleeding. She admits a cough, shortness of breath, and shortness of breath on exertion. Her tobacco use is 33 pack-years; however, she quit smoking shortly prior to the onset of symptoms, six months ago. She denies alcohol and illicit drug use.",
+        "ID: NEJMcpc1512452, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1311794, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 43-year-old woman presents with complaints of retrosternal burning associated with eating. It has persisted for the past several years but has been getting worse. Her past medical history is unknown and this is her first time seeing a doctor. She states she is otherwise healthy and review of systems is notable for episodic hand pain that is worse in the winter as well as a chronic and severe cough with dyspnea which she attributes to her smoking. Her temperature is 97.7°F (36.5°C), blood pressure is 174/104 mmHg, pulse is 80/min, respirations are 22/min, and oxygen saturation is 92% on room air. Physical exam is notable for a young appearing woman with coarse breath sounds. Laboratory studies and urinalysis are ordered and currently pending. Which of the following is the pathophysiology of this patient's chief complaint?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Decreased lower esophageal tone \nB. Esophageal fibrosis \nC. Increased lower esophageal tone \nD. Spastic cricopharyngeal muscle\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-2dc3239742d1422e99e4b15565372515",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Decreased lower esophageal tone: This is a common cause of gastroesophageal reflux disease (GERD), which can present with retrosternal burning, especially after eating. The patient's symptoms are consistent with GERD, making this a likely option.\\nB. Esophageal fibrosis: This can lead to dysphagia and is more commonly associated with chronic GERD or other conditions like eosinophilic esophagitis. The patient does not have a history of dysphagia, making this less likely.\\nC. Increased lower esophageal tone: This is not typically associated with symptoms of heartburn or retrosterial burning. It is more likely to cause dysphagia or chest pain, which the patient does not report.\\nD. Spastic cricopharyngeal muscle: This condition is more likely to cause dysphagia, particularly for solids, and is not typically associated with heartburn or retrosternal burning.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the patient's symptoms of retrosternal burning associated with eating, the most likely pathophysiology is:\n\n<final_result>A. Decreased lower esophageal tone</final_result>\n\nThis is a common cause of gastroesophageal reflux disease (GERD), which can present with retrosternal burning, especially after eating. The patient's symptoms are consistent with GERD, making this the most likely option. The other options are less likely given the absence of dysphagia and the specific nature of the patient's symptoms.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

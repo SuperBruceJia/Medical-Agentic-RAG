@@ -1,0 +1,51 @@
+{
+    "background": "A 30-year-old G4P3 woman at 38 weeks gestation is admitted to the labor and delivery unit complaining of contractions every 5 minutes for the past hour. Her previous births have been via uncomplicated caesarean sections, but she wishes to attempt vaginal delivery this time. Her prenatal care is notable for gestational diabetes controlled with diet and exercise. The delivery is prolonged, but the patient's pain is controlled with epidural analgesia. She delivers a male infant with Apgar scores of 8 and 9 at 1 and 5 minutes, respectively. Fundal massage is performed, but the placenta does not pass. The obstetrician manually removes the placenta, but a red mass protrudes through the vagina attached to the placenta. The patient loses 500 mL of blood over the next minute, during which her blood pressure decreases from 120/80 mmHg to 90/65 mmHg. What is the best next step in management?",
+    "option": "\nA. Hysterectomy \nB. Intravenous oxytocin \nC. Elevate posterior fornix \nD. Red blood cell transfusion\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcpc1904046, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904046, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904046, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC8449948, Content: On the day after caesarean section, day 2 (D2), the maternal condition deteriorated and the patient’s BP and urine output decreased (BP: 100/60 mm Hg, urine output: 160 mL/13 hours). The patient was given fluid resuscitation, but her condition did not improve. On D3, her BP was still low (96/54 mm Hg), and laboratory examination revealed severe anaemia (haemoglobin: 3.8 g/dL). An ultrasound scan of the abdomen revealed significant free fluid, leading to the diagnosis of internal bleeding. Therefore, an exploratory laparotomy was performed. The uterus was found to be enlarged, atonic and resembled a Couvelaire uterus (figure 1). A Couvelaire uterus is a purplish-blue uterus caused by uterine bleeding that penetrates the myometrium. A haematoma was found in the left adnexa, which was considered the source of intrauterine bleeding. Initially, we tried to perform modified B-lynch procedure, but it was unsuccessful; therefore, we decided to perform a supracervical hysterectomy.",
+        "ID: NEJMcpc1904046, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMicm2109363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC8499255, Content: The patient was a 31-year-old nulliparous woman at 41 weeks, 4 days gestation. She was undergoing induction of labour for late term gestational age. She was induced with one application of 2 mg of dinoprostone gel administered vaginally, followed by an oxytocin infusion per the hospital protocol. She experienced a protracted active phase with cervical examination changing from 6 cm, fully effaced and −1 station to full dilation and 0 station over the course of 11 hours. During the second stage, she was reviewed by the clinician and the foetus confirmed to be in direct occiput anterior position via both clinical examination and ultrasonography. One hour later, the clinician was asked to assess because of a change in fetal status. The cardiotocograph at this time exhibited a baseline rate of 160, with normal variability and recurrent variable decelerations lasting 2–3 min with each contraction. Only short periods at a normal baseline were noted between decelerations."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 30-year-old G4P3 woman at 38 weeks gestation is admitted to the labor and delivery unit complaining of contractions every 5 minutes for the past hour. Her previous births have been via uncomplicated caesarean sections, but she wishes to attempt vaginal delivery this time. Her prenatal care is notable for gestational diabetes controlled with diet and exercise. The delivery is prolonged, but the patient's pain is controlled with epidural analgesia. She delivers a male infant with Apgar scores of 8 and 9 at 1 and 5 minutes, respectively. Fundal massage is performed, but the placenta does not pass. The obstetrician manually removes the placenta, but a red mass protrudes through the vagina attached to the placenta. The patient loses 500 mL of blood over the next minute, during which her blood pressure decreases from 120/80 mmHg to 90/65 mmHg. What is the best next step in management?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Hysterectomy \nB. Intravenous oxytocin \nC. Elevate posterior fornix \nD. Red blood cell transfusion\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-4193560146f94f799fe2e80602354825",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Hysterectomy: This is a definitive treatment for postpartum hemorrhage (PPH) but is typically considered after other measures have failed. The patient has just delivered and is experiencing significant blood loss, but the cause has not been fully identified or managed. B. Intravenous oxytocin: This is the first-line treatment for PPH due to uterine atony. The patient has already had a manual removal of the placenta and is experiencing significant blood loss, which could be due to uterine atony. C. Elevate posterior fornix: This maneuver is used to assess the source of bleeding and can help in identifying the cause of PPH, but it is not a treatment. D. Red blood cell transfusion: This is a supportive measure for managing significant blood loss and hypotension, but it does not address the underlying cause of PPH.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the comparison, the best next step in management is to address the underlying cause of the postpartum hemorrhage (PPH). Given the significant blood loss and the possibility that the cause is uterine atony, the most appropriate immediate action is to administer intravenous oxytocin to stimulate uterine contractions and control the bleeding.\n\n<final_result>B. Intravenous oxytocin</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

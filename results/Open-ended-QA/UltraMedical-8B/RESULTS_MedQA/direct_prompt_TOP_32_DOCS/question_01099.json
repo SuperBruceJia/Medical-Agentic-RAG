@@ -1,0 +1,19 @@
+{
+    "background": "A 42-year-old woman comes to the clinic for a routine annual exam. She recently moved from New Jersey, and her medical records show a total colectomy. The patient reports that she has had annual colonoscopies since she was 10 years of age because her father had “a condition with his colon.” What is the genetic inheritance pattern of the patient’s disease?",
+    "option": "\nA. Autosomal dominant \nB. Autosomal recessive \nC. Multifactorial \nD. X-linked dominant\n",
+    "ground_truth": "A",
+    "prediction": " Autosomal dominant ",
+    "document": [
+        "ID: NEJMcpc1408597, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1408597, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1408597, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Autosomal dominant </final_result>\n\nThe patient's history of a total colectomy at a young age and the requirement for annual colonoscopies suggest a diagnosis of familial adenomatous polyposis (FAP), which is an autosomal dominant hereditary condition. FAP is caused by mutations in the APC gene and is characterized by the development of hundreds to thousands of polyps in the colon and rectum during the teenage years and early adulthood. If left untreated, individuals with FAP have a nearly 100% risk of developing colorectal cancer by the age of 40. The fact that the patient's father had \"a condition with his colon\" suggests that this condition was inherited in an autosomal dominant pattern.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

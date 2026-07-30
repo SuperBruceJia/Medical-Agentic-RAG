@@ -1,0 +1,24 @@
+{
+    "background": "A 48-year-old man dies suddenly of a cardiac arrhythmia. Six weeks ago, he was resuscitated from a cardiac arrest caused by coronary artery disease and developed oliguric renal failure. Five weeks ago (1 week after being resuscitated), his serum urea nitrogen (BUN) concentration was 40 mg/dL, his serum creatinine concentration was 3.5 mg/dL, and his urine contained granular casts. Four weeks ago, his oliguria resolved, and his BUN and serum creatinine concentrations returned to normal. Examination of his kidneys at autopsy is most likely to show which of the following?",
+    "option": "\nA. Acute inflammation \nB. Fibrinous exudate \nC. Fibrous scar \nD. Granulation tissue \nE. Normal kidney\n",
+    "ground_truth": "E",
+    "prediction": "C",
+    "document": [
+        "ID: StatPearls, Content: Cholesterol emboli causing renal infarction are often associated with eosinophilia, eosinophiluria, and low serum complement in the acute phase. However, these findings dissipate after about 1 week from the time of the injury. Focal neurological defects, mental confusion, localized cyanosis, and retinal Hollenhorst plaques suggest atherosclerotic emboli. Atheroemboli also tend to produce a slow and often subacute decrease in renal function, which typically plateaus at 3 to 8 weeks. Clinical diagnosis of atheroembolic disease is often missed; renal biopsy can be necessary for a definitive diagnosis. Atheroemboli is detected in over 75% of cases. Intraluminal cholesterol crystals appear as biconvex, needle-shaped defects, or \"ghosts\" as the cholesterol dissolves during the fixation process. Significant vascular intimal inflammation and possibly eosinophilic infiltration. Focal glomerulosclerosis may also be seen.",
+        "ID: NEJMcpc2100274, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402492, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: pubmed23n0303, Content: A 60-year-old man was admitted to the hospital for elective cardiac catheterization. He had had two myocardial infarctions (MI) one and two months earlier. After the second MI, he had been treated with tissue plasminogen activator and heparin. Since then, his blood urea nitrogen concentration had increased from 20 to 63 mg/dL and his blood creatinine concentration from 1.2 to 9.2 mg/dL.",
+        "ID: NEJMcpc1913468, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300970, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211369, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211356, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>C</final_result>\n\nThe patient's history of oliguric renal failure following a cardiac arrest, with subsequent normalization of renal function, suggests an episode of acute kidney injury (AKI), likely due to ischemic or nephrotoxic causes. The presence of granular casts in the urine is indicative of tubular damage. At autopsy, several weeks after the initial insult and following recovery, the kidneys would most likely show evidence of healing, which typically manifests as fibrous scars, as the acute inflammatory changes would have resolved.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

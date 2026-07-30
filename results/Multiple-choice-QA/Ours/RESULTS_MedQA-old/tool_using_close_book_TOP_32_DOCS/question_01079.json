@@ -1,0 +1,51 @@
+{
+    "background": "A 65-year-old man presents with left-sided numbness, diplopia, and blurring of vision. The diplopia is more prominent on his left-side lateral gaze. He denies having fever, headache, ocular pain, lacrimation, changes in color vision, or limb weakness. He has a past medical history of type-2 diabetes mellitus, hypertension, hypercholesterolemia, and ischemic heart disease. In addition, he had an ischemic stroke 9 years ago, from which he recovered completely with physiotherapy and rehabilitation. He has a history of a 56-pack-year cigarette smoking habit. His medications include aspirin, atorvastatin, glimepiride, metformin, metoprolol, and ramipril. The mental status examination is unremarkable. His muscle strength is normal in all 4 limbs. His sensations are decreased on his left side, including his face. The examination of extraocular movements is shown in the image. A lesion in which of the following locations explains the findings during eye examination?",
+    "option": "\nA. Cavernous sinus \nB. Corticospinal tract before pyramidal decussation \nC. Frontal eye field \nD. Medial longitudinal fasciculus\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: PMC4143418, Content: A 78-year-old-male presented with acute onset left sided weakness and dysarthria. Past medical history included low back pain, hyperlipidemia (HLD), hypertension (HTN), and atrial fibrillation. Upon presentation, he was afebrile and complained of a mild persistent headache. Neurologic examination revealed dysarthria, left lower facial weakness, left upper and lower extremity weakness in an upper motor neuron distribution. No meningeal signs were noted. Initial work up was notable for a mild leukocytosis. Magnetic resonance imaging (MRI) of the brain showed a small vessel (lacunar) ischemic infarct of the right anterior superior pons/lower midbrain (Figure 1). Magnetic resonance angiography (MRA) of the head and neck, and transthoracic echocardiogram (TTE) were unremarkable. On hospital day 3, the patient had an exacerbation of left sided weakness.",
+        "ID: PMC8454454, Content: A 78-year-old Japanese man visited our hospital with a 2-week history of left temporal headache and a 2-day history of diplopia. He had lost 2 kg of body weight in 1 month. His medical history included allergic rhinitis for more than 20 years and a 6-month history of uveitis treated with steroid eyedrops. He was a current smoker of 2 packs a day for more than 50 years. He had no notable family history. On physical examination, he showed a left temporal headache with a numerical rating scale of 6/10 and right abducens nerve palsy (figure 1) with right gaze diplopia. The patient did not show cranial nerve palsy, except from the abducens nerve. He showed no deafness or tinnitus. In the four extremities, the manual muscle test was normal, but decreased sensation was observed in the left medial lower extremity in the saphenous nerve region. He showed no ataxia or autonomic dysfunction. He had no generalised malaise, abnormal respiratory sounds, limb swelling, arthritis or purpura.",
+        "ID: NEJMcpc2300973, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312740, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913472, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2004996, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900141, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Some of the motor findings include unilateral weakness in the upper or lower extremities, face, and tongue, increased tone, clonus, rigidity and also abnormal reflexes that could occur with TIA. Cardiac examination and carotid auscultation for a carotid bruit are very important. Fundoscopy is important to look for any fundoscopic evidence of vascular changes as a result of hypertension or diabetes. It may also show a Hollenhorst plaque, which will indicate an underlying internal carotid artery disease. To prove the vascular origin of the symptoms either directly or indirectly. This means to find evidence of hypoperfusion and/or acute infarction or identify a presumptive source such as a large-vessel stenosis. To determine the underlying vascular mechanism, for example, large-vessel atherothrombotic, cardioembolic, and small-vessel lacunar."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 65-year-old man presents with left-sided numbness, diplopia, and blurring of vision. The diplopia is more prominent on his left-side lateral gaze. He denies having fever, headache, ocular pain, lacrimation, changes in color vision, or limb weakness. He has a past medical history of type-2 diabetes mellitus, hypertension, hypercholesterolemia, and ischemic heart disease. In addition, he had an ischemic stroke 9 years ago, from which he recovered completely with physiotherapy and rehabilitation. He has a history of a 56-pack-year cigarette smoking habit. His medications include aspirin, atorvastatin, glimepiride, metformin, metoprolol, and ramipril. The mental status examination is unremarkable. His muscle strength is normal in all 4 limbs. His sensations are decreased on his left side, including his face. The examination of extraocular movements is shown in the image. A lesion in which of the following locations explains the findings during eye examination?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Cavernous sinus \nB. Corticospinal tract before pyramidal decussation \nC. Frontal eye field \nD. Medial longitudinal fasciculus\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-562119935cf74a218cf813aa58c01f94",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Cavernous sinus: This is a potential location for a lesion, but it typically causes cranial nerve VI palsy, leading to an inability to abduct the eye, which is not the specific issue described. The diplopia is more prominent on left-side lateral gaze, which suggests a different location.\\\\nB. Corticospinal tract before pyramidal decussation: This location would cause contralateral hemiparesis, which is not present in the patient. The patient's muscle strength is normal in all 4 limbs, so this is unlikely.\\\\nC. Frontal eye field: This is the area of the brain responsible for voluntary eye movements. A lesion here could cause contralateral gaze palsy, which might explain the diplopia on left-side lateral gaze. However, the patient's diplopia and blurring of vision suggest a more specific involvement of the extraocular muscles or their innervation.\\\\nD. Medial longitudinal fasciculus (MLF): This is a bundle of nerve fibers that connects the cranial nerve nuclei responsible for eye movements. A lesion in the MLF can cause internuclear ophthalmoplegia (INO), characterized by a failure of adduction of the eye on the side of the lesion and nystagmus in the abducting eye. This fits well with the patient's symptoms, particularly the diplopia on left-side lateral gaze, which suggests a right MLF lesion.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the analysis, the most fitting location for the lesion that explains the patient's symptoms, particularly the diplopia on left-side lateral gaze, is the Medial longitudinal fasciculus (MLF). This location is consistent with internuclear ophthalmoplegia (INO), which is characterized by a failure of adduction of the eye on the side of the lesion and nystagmus in the abducting eye.\n\n<final_result>D. Medial longitudinal fasciculus</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 10-year-old boy is brought to the emergency department in the middle of summer because of fever, headache, and photophobia. Several of his camp mates have had a similar illness. Physical examination shows mild nuchal rigidity. A lumbar puncture is performed. Laboratory studies show: Serum glucose 90 mg/dL Cerebrospinal fluid Pressure, opening 50 mm H2O Glucose 65 mg/dL Total protein 70 mg/dL Leukocyte count 43/mm\u00b3 (95% lymphocytes) Which of the following infectious agents is the most likely cause of these findings?",
+    "option": "\nA. Adenovirus \nB. Enterovirus \nC. Herpes simplex virus \nD. Neisseria meningitidis \nE. Streptococcus pneumoniae\n",
+    "ground_truth": "B",
+    "prediction": "The most likely cause of these findings is viral meningitis",
+    "document": [
+        "ID: Pediatric Anthrax, Content: Neurological findings included meningeal signs, eye deviation with horizontal nystagmus and nonreactive pupils, and coma. His initial significant laboratory results included an elevated white blood cell count with predominance of neutrophils and a lumbar puncture with a markedly elevated opening pressure and elevated cerebrospinal fluid protein. He had a normal chest roentenogram. The patient received penicillin and chloramphenicol but succumbed nevertheless. At autopsy, he was found to have hemorrhagic meningoencephalitis, lung and splenic edema, and small bowel ulcerations. Among the five children described in the foreign language reports of patients with primary meningoencephalitis we have little patient or treatment information; however, fever, headache, and abdominal complaints including emesis and diarrhea were common presenting complaints. All five died."
+    ],
+    "response": {
+        "content": " <final_result>The most likely cause of these findings is viral meningitis</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

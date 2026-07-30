@@ -1,0 +1,17 @@
+{
+    "background": "A 19-year-old Caucasian male presents to your office with hypopigmented skin. He undergoes a skin biopsy and is found to have an absence of melanocytes in the epidermis. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Tinea versicolor \nB. Albinism \nC. Vitiligo \nD. Melanoma\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: StatPearls, Content: The diagnosis of vitiligo is usually made on clinical features, through a wood light examination biopsy is sometimes helpful to differentiate vitiligo from other hypopigmented or depigmented disorders. The histopathological examination of the skin reveals the absence of melanocytes and complete epidermal pigmentation loss. Superficial perifollicular and perivascular lymphocytic infiltrates may be present at the margin of the vitiligo lesions, due to the cell-mediated process that destroys the melanocytes. Degenerative changes of both melanocytes and keratinocytes located at the border and also of adjacent skin Pigmentary loss and epidermal melanocytes stained with Fontana-Masson staining and immunohistochemistry testing."
+    ],
+    "response": {
+        "content": " <final_result>B. Albinism</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

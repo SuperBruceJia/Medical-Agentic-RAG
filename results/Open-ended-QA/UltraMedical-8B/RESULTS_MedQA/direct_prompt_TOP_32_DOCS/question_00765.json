@@ -1,0 +1,19 @@
+{
+    "background": "A 7-year-old boy is brought to your office with complaints of wheezing and dyspnea. Laboratory work reveals eosinophilia and positive skin tests for allergens. Which of the following types of drugs would be an effective treatment in this patient?",
+    "option": "\nA. Beta-2 antagonist \nB. Histone deacetylase inhibitor \nC. Muscarinic antagonist \nD. Anticoagulant\n",
+    "ground_truth": "C",
+    "prediction": "Leukotriene receptor antagonists or 5-lipoxygenase inhibitors",
+    "document": [
+        "ID: StatPearls, Content: The most common medications used are short-acting beta-agonists, long-acting beta-agonists, muscarinic antagonists, and inhaled and systemic glucocorticoids The idea behind a beta-agonist is to try to bronchodilate the patient\u2019s lungs when they become constricted during an asthma attack. The mechanism behind beta-agonists is that they are G protein receptors that activate cAMP. cAMP then activates smooth muscle relaxation by a mechanism not fully understood. Also, a glucocorticoid may be used to decrease the inflammation and remodeling of the lungs. The primary mechanism of a glucocorticoid is to increase the production of IL-10. IL-10 inhibits inflammatory cytokines, T-cell activation, and different white cells such as mast cells and eosinophils. These effects decrease inflammation and help the patient breathe better in the short and long term.",
+        "ID: StatPearls, Content: Muscarinic antagonists block the inflammatory effect by diminishing the attraction and life of inflammatory cells, diminishing cytokine release. Muscarinic antagonists can be paired with a beta-agonist or glucocorticoid for a synergistic effect. Pathophysiology of Asthma. Figure A displays the location of the lungs and airways in the body. Figure B shows a cross section of a normal airway. Figure C illustrates a cross section of an airway during asthma symptoms National Institutes of Health A Chest Radiograph Depicting Asthma. The image depicts both anterior and lateral radiographs of a patient with asthma. The image highlights the presence of pneumomediastinum and increased bronchovascular markings. Contributed by H Shulman, MD Allergic Bronchopulmonary Aspergillosis on CT Scan.",
+        "ID: PMC7011897, Content: Wheezing occurring only in response to anaesthesia or medications. Bullous emphysema or pulmonary fibrosis on chest radiograph. PiZZ alpha1-antitrypsin. Cystic fibrosis. Other major chest disease such as juvenile kyphoscoliosis or bronchiectasis. 1\u20132. Asthma Predictive Index (API) Major criteria Minor criteria Physician diagnosis of asthma for parents. Physician diagnosis of eczema for patient. Physician diagnosis of allergic rhinitis for patient. Wheezing apart from colds. Eosinophilia (\u22654%). *Asthma is determined by frequent wheezing episodes (two or more) plus at least one of two major criteria or two of three minor criteria. FEV1, forced expiratory volume in 1 s; FVC, forced vital capacity."
+    ],
+    "response": {
+        "content": "<final_result>Leukotriene receptor antagonists or 5-lipoxygenase inhibitors</final_result>\n\nThese medications, such as montelukast or zileuton, are effective in treating asthma and allergic rhinitis, conditions that can present with wheezing, dyspnea, and eosinophilia. They work by blocking the action of leukotrienes, which are inflammatory chemicals the body releases in response to allergens, or by inhibiting the enzyme responsible for their production. Positive skin tests for allergens suggest an allergic component to the patient's symptoms, and these drugs can help manage the allergic inflammation associated with asthma.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

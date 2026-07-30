@@ -1,0 +1,19 @@
+{
+    "background": "An 80-year-old man is transferred from a step-down unit to a med-surg floor in the hospital. He had undergone a successful hernia surgery 14 hours ago. Before the surgery, he was pre-treated with atropine, scopolamine, and morphine and recovered well in the PACU after the surgery. There were no complications in the step-down unit and the patient continued to recover. On the med-surg floor, his temperature is 36.8°C (98.2°F), the heart rate is 98/min, the respiratory rate is 15/min, the blood pressure is 100/75 mm Hg, the oxygen saturation is 90%. On physical exam, he is a well-developed, obese man. His heart has a regular rate and rhythm and his lungs are clear to auscultation bilaterally. His incision site is clean, dry, and intact with an appropriate level of swelling and erythema. During the physical, the patient mentions some discomfort in his abdomen and pelvis and during a records review it is noted that he has not passed urine in the PACU, step-down unit, or since arriving on the med-surg floor. A bladder scan is inconclusive due to body habitus. What is the next best step in the treatment of this patient?",
+    "option": "\nA. Insert a ‘straight cath’ into the patient’s bladder \nB. Aggressive IV fluids \nC. Digital rectal exam \nD. Renal ultrasound\n",
+    "ground_truth": "A",
+    "prediction": "{'content': \"The next best step in the treatment of this patient is to catheterize the patient's bladder. This is indicated due to the patient's age, the type of surgery, the use of opiates, and the absence of urine output since the surgery.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc1601840, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802829, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC6803094, Content: On arrival to the resuscitation room at Skåne University Hospital in Malmö, the patient was still complaining of pain, now primarily localised to the perianal region, and persistent paraplegia. His vital signs were within normal range, except blood pressure that was elevated at 180/90 mm Hg. His legs were pale, cold and numb with flaccid paralysis. Femoral and distal peripheral pulses were impalpable. Sensory loss extended distally from the umbilical level, whereas examination above the umbilical level was normal. Bedside ultrasonography revealed no free intra-abdominal fluid and the aorta appeared normal. On log-rolling, there was no sign of trauma or midline tenderness on palpation of the spine. Rectal examination revealed total loss of sphincter tone and sensation in the perianal area. Bedside arterial blood gas showed metabolic acidosis with pH 7.2, base excess −13 mmol/L, lactate 6.2 mmol/L, an elevated creatinine at 155 µmol/L and otherwise unremarkable."
+    ],
+    "response": {
+        "content": "The next best step in the treatment of this patient is to catheterize the patient's bladder. This is indicated due to the patient's age, the type of surgery, the use of opiates, and the absence of urine output since the surgery.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

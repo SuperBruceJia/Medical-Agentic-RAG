@@ -1,0 +1,17 @@
+{
+    "background": "A 17-year-old girl comes to the physician because of an 8-month history of severe acne vulgaris over her face, upper back, arms, and buttocks. Treatment with oral antibiotics and topical combination therapy with benzoyl peroxide and retinoid has not completely resolved her symptoms. Examination shows oily skin with numerous comedones, pustules, and scarring over the face and upper back. Long-term therapy is started with combined oral contraceptive pills. This medication decreases the patient's risk developing of which of the following conditions?",
+    "option": "\nA. Hypertension \nB. Ovarian cancer \nC. Cervical cancer \nD. Breast cancer\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: PMC7177662, Content: Acne is a multifactorial condition characterized by excess sebum production, epithelial hyperkeratinization, Cutibacterium acnes colonization in the pilosebaceous unit, and inflammation.6 Current first-line treatments targeting 1 or 2 aspects of acne pathophysiology include benzoyl peroxide, topical retinoids, and topical or oral antibiotics.7,8,9 Antibiotic resistance in acne is a concern.10 Oral isotretinoin, which may be used for more severe cases, affects multiple acnegenic pathways."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result> The relevant document states that acne is a multifactorial condition characterized by excess sebum production, epithelial hyperkeratinization, Cutibacterium acnes colonization in the pilosebaceous unit, and inflammation.6 Current first-line treatments targeting 1 or 2 aspects of acne pathophysiology include benzoyl peroxide, topical retinoids, and topical or oral antibiotics.7,8,9 Antibiotic resistance in acne is a concern.10",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

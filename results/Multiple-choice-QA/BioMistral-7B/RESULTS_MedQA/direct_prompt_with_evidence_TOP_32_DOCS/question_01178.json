@@ -1,0 +1,17 @@
+{
+    "background": "A 6-year-old Russian boy who recently immigrated to the United States presents to your office with fever and dyspnea. On examination of the oropharynx, you note a grayish-white pseudomembrane and uneven elevation of the soft palate. The patient displays marked enlargement of the cervical lymph nodes. Which of the following describes the organism responsible for this patient's disease?",
+    "option": "\nA. Yeast with pseudohyphae \nB. Gram-positive bacteria producing exotoxin that acts via ADP ribosylation \nC. Gram-positive cocci with hyaluronic acid capsule \nD. Gram-negative encapsulated bacteria producing IgA protease\n",
+    "ground_truth": "B",
+    "prediction": "A",
+    "document": [
+        "ID: Streptococcus pyogenes Basic Biology to Clinical Manifestations, Content: Petechiae may be present on the soft palate. Anterior cervical lymph nodes typically are enlarged, firm, and tender. The presence of most or all of these characteristic clinical features is suggestive of, but not specific to, pharyngitis. Without treatment, sore throat usually resolves in 3 to 6 days, and fever abates within 1 week. Despite the resolution of symptoms, throat cultures often remain positive for several weeks in the absence of antibiotic treatment. Infectious mononucleosis from Epstein-Barr virus can have a similar presentation, as can infection with adenovirus or other respiratory viruses. Less commonly, a similar syndrome can be caused by various bacterial or viral pathogens. Conversely, culture-proven pharyngeal infection may be associated with milder signs and symptoms than those described above."
+    ],
+    "response": {
+        "content": " <final_result>A. Yeast with pseudohyphae</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

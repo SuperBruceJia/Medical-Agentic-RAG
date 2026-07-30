@@ -1,0 +1,19 @@
+{
+    "background": "A 25-year-old female presents to her primary care physician complaining of double vision. She first started seeing double after a long day at her work as a radiation technologist. Since then, her vision has appeared to worsen in the evenings. She has also felt worsening fatigue despite no change in her work hours or sleep habits. She has a history of type I diabetes mellitus and her most recent hemoglobin A1c was 7.4%. Her family history is notable for Sjogren’s syndrome in her mother and hypertension, hyperlipidemia, and carotid dissection in her father. Her temperature is 98.9°F (37.2°C), blood pressure is 105/70 mmHg, pulse is 75/min, and respirations are 16/min. On examination, her pupils are equally round and reactive to light. Extraocular movements are intact. Mild ptosis is noted bilaterally but worse on the left. A visual acuity test reveals no abnormalities. Which of the following medications is most appropriate in the management of this patient?",
+    "option": "\nA. Pyridostigmine \nB. Physostigmine \nC. Hydrocortisone \nD. Azathioprine\n",
+    "ground_truth": "A",
+    "prediction": "{'content': \"The patient's symptoms of double vision, worsening in the evenings, and fatigue are concerning for a neurological disorder. Given her history of type I diabetes mellitus and family history of autoimmune conditions, an autoimmune etiology should be considered. The bilateral ptosis suggests a cranial nerve involvement, with the most likely cranial nerve affected being the oculomotor nerve (cranial nerve III). The absence of abnormalities on visual acuity testing suggests that the optic nerves (cranial nerves II and VI) are not primarily involved.  Given these considerations, the most appropriate medication in the management of this patient is a corticosteroid. Corticosteroids are effective in treating many autoimmune conditions, and their anti-inflammatory properties can help reduce the edema and inflammation affecting the oculomotor nerves.  Therefore, the answer is: Corticosteroid\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcps1812367, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1701763, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The patient's symptoms of double vision, worsening in the evenings, and fatigue are concerning for a neurological disorder. Given her history of type I diabetes mellitus and family history of autoimmune conditions, an autoimmune etiology should be considered. The bilateral ptosis suggests a cranial nerve involvement, with the most likely cranial nerve affected being the oculomotor nerve (cranial nerve III). The absence of abnormalities on visual acuity testing suggests that the optic nerves (cranial nerves II and VI) are not primarily involved.  Given these considerations, the most appropriate medication in the management of this patient is a corticosteroid. Corticosteroids are effective in treating many autoimmune conditions, and their anti-inflammatory properties can help reduce the edema and inflammation affecting the oculomotor nerves.  Therefore, the answer is: Corticosteroid",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

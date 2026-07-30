@@ -1,0 +1,17 @@
+{
+    "background": "A research group has created a novel screening test for a rare disorder. A robust clinical trial is performed in a group of 100 subjects comparing the new screening test against the gold standard. The results are given in the table below:\nScreening test\\gold standard Disease present Disease absent\nPositive 45 15\nNegative 5 35\nWhich of the following is most correct regarding the statistical power of this new screening test?",
+    "option": "\nA. Repeating the study would have no effect on the statistical power of the screening test. \nB. The power of the test is 0.8. \nC. If the specificity of this screening test were increased, the statistical power would increase. \nD. If the sensitivity of this screening test were decreased, the statistical power would decrease.\n",
+    "ground_truth": "D",
+    "prediction": "The statistical power of the screening test is 0.86. ",
+    "document": [
+        "ID: Medical Tests-White Paper Series, Content: In most models, the diagnostic accuracy of the test is assessed in one or more subsequent phases. The results of the test under evaluation are compared to those from a reference standard in order to establish how well the test is able to identify patients with the target condition. Diagnostic accuracy can then be characterized in terms of sensitivity and specificity, predictive values, likelihood ratios, or receiver operating characteristic curves and derived measures. Some authors distinguish a series of subphases at this phase. They propose to evaluate the diagnostic accuracy first in a group of subjects with the disease of interest and a group of healthy persons, for an easy comparison. Subsequently, the evaluation is extended to other parts of the disease spectrum."
+    ],
+    "response": {
+        "content": " <final_result>The statistical power of the screening test is 0.86. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

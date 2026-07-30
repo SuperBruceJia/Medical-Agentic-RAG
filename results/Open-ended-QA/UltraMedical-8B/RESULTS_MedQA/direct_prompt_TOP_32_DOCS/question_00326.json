@@ -1,0 +1,19 @@
+{
+    "background": "A 39-year-old African-American woman presents to the emergency room with hip pain. She has a past medical history significant for sarcoidosis which was recently diagnosed 6 months ago and is currently being treated. She reports that the pain started 2 weeks ago and is localized to the left hip and groin. The pain has been getting progressively more intense. Her temperature is 98.1°F (36.7°C), blood pressure is 122/78 mm Hg, pulse is 80/min, respirations are 13/min, and oxygen saturation is 98% on room air. Physical exam is notable for pain with manipulation without restriction of range of motion of the hip. Which of the following is the most sensitive test for this condition?",
+    "option": "\nA. MRI of the hip \nB. Radiograph of the hip \nC. Radionuclide scan of the hip \nD. Ultrasound of the hip\n",
+    "ground_truth": "A",
+    "prediction": " MRI of the hip ",
+    "document": [
+        "ID: NEJMcpc1706097, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC3740370, Content: Mr Y’s blood pressure was 148/61 mm Hg without orthostatic changes. He weighed 158 lb. A grade 3/6 systolic ejection murmur was present without signs of heart failure. Mr Y’s strength and sensation were normal except for left hip and knee weakness. There was tenderness to palpation over the left greater trochanteric region; the hardware from his hip surgery was palpable. The Romberg test result was negative. A mobility screen (with Mr Y’s results) is shown in the Box.7 Results of urinalysis, complete blood cell count, and routine serum chemistries were normal. A left hip radiograph revealed nonunion and bony collapse. A magnetic resonance imaging scan of the brain revealed multiple infarcts. Dr C changed Mr Y’s acetaminophen/hydrocodone to round-the-clock dosing, not to exceed 8 tablets daily, and prescribed vitamin D, 400 IU daily. In September 2007, an orthopedist injected corticosteroids in the area of the left greater trochanteric bursa.",
+        "ID: NEJMcpc2309497, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> MRI of the hip </final_result>\n\nThe patient's presentation with hip pain and a history of sarcoidosis raises suspicion for sarcoid arthritis, which can affect the musculoskeletal system. Sarcoid arthritis is a non-erosive arthritis that can cause pain and swelling in the joints. The most sensitive test for detecting sarcoid arthritis in the hip would be an MRI, as it can detect early inflammatory changes that may not be apparent on plain radiographs or even CT scans.\n\nMRI is particularly sensitive for detecting bone marrow edema, which is a common early finding in sarcoid arthritis. This can help differentiate sarcoid arthritis from other causes of hip pain, such as osteoarthritis or rheumatoid arthritis, which have different radiographic features. Additionally, MRI can help rule out other potential causes of hip pain, such as avascular necrosis or infections, which are important considerations given the patient's history of sarcoidosis.\n\nWhile serum angiotensin-converting enzyme (ACE) levels can be elevated in sarcoidosis, they are not specific for sarcoid arthritis and would not be the most sensitive test for this condition. A joint fluid analysis could provide supportive evidence of sarcoid arthritis if it shows non-caseating granulomas, but it is less sensitive than MRI for detecting joint inflammation.\n\nIn summary, MRI of the hip is the most sensitive test for detecting sarcoid arthritis in the hip and would be the best next step in the evaluation of this patient's hip pain.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

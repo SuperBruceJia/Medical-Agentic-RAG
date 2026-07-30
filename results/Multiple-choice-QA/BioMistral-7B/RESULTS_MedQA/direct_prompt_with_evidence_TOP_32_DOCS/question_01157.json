@@ -1,0 +1,17 @@
+{
+    "background": "A 4-year-old boy with acute lymphoblastic leukemia is admitted to the hospital to undergo allogeneic bone marrow transplantation. Two weeks after the conditioning regimen is started, he develops a temperature of 38.5\u00b0C (101.3\u00b0F). Laboratory studies show:\nHemoglobin 8 g/dL\nLeukocyte count 1400/mm3\nSegmented neutrophils 20%\nEosinophils 0.5%\nLymphocytes 87%\nMonocytes 1%\nPlatelet count 110,000/mm3\nWhich of the following is the most appropriate pharmacotherapy for this patient?\"",
+    "option": "\nA. Transforming growth factor-\u03b2 \nB. Erythropoietin \nC. Interleukin-5 \nD. Granulocyte-macrophage colony-stimulating factor\n",
+    "ground_truth": "D",
+    "prediction": "A",
+    "document": [
+        "ID: NCT00003187, Content: Bone marrow infusion is administered on day 0. Patients receive methylprednisolone IV every 12 hr on days -2,-1, and 5-19. Cyclosporine is administered from day -3 to day 180. All patients on both arms receive filgrastim (granulocyte colony-stimulating factor; G-CSF) beginning on day 7 post-transplant. Patients are followed weekly for the first 14 weeks, at day 100, every 6 months for 2 years, then annually thereafter. PROJECTED ACCRUAL: A total of 560 patients will be accrued for this study within 4 years. Conditions module details: Conditions includes Leukemia, Lymphoma, Myelodysplastic Syndromes."
+    ],
+    "response": {
+        "content": " <final_result>A</final_result>The most appropriate pharmacotherapy for this patient is Granulocyte-macrophage colony-stimulating factor (GM-CSF). This is because the patient is experiencing neutropenia, which is a common side effect of chemotherapy and bone marrow transplantation. GM-CSF can stimulate the production of neutrophils and help to restore the patient's immune system. The relevant document that supports this recommendation is the clinical trial protocol for the bone marrow transplant. The protocol states that patients receive filgrastim (GM",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

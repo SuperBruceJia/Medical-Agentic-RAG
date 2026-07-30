@@ -1,0 +1,17 @@
+{
+    "background": "A 53-year-old male presents to his primary care physician complaining of fatigue and joint and muscle pain. He reports a 6-month history of slowly progressive tiredness associated with dull achy pain in his knees, hips, and shoulders. His past medical history is notable for hypertension, diabetes, and stable angina. He takes lisinopril, metformin, glyburide, and aspirin. He has a history of intravenous drug use and was homeless in his early 30\u2019s. He drinks alcohol socially and has a 30 pack-year smoking history. His temperature is 98.6\u00b0F (37\u00b0C), blood pressure is 130/85 mmHg, pulse is 95/min, and respirations are 18/min. Physical examination reveals a generally well-appearing male without evidence of ascites, peripheral edema, or jaundice. Results from laboratory tests are below:\n\nHepatitis A IgM: Negative\nHepatitis A IgG: Negative\nHepatitis B surface antigen: Negative\nHepatitis B E antigen: Negative\nHepatitis B core antigen: Negative\nHepatitis B surface IgG: Positive\nHepatitis B E IgG: Negative\nHepatitis B core IgG: Negative\nHepatitis C IgG: Positive\nHCV RNA: 100,000,000 IU/ml\n\nThis patient should be started on which of the following medications?",
+    "option": "\nA. Sofosbuvir and simeprevir \nB. Interferon-gamma \nC. Ribavirin \nD. Lamivudine\n",
+    "ground_truth": "A",
+    "prediction": "D",
+    "document": [
+        "ID: PMC6612369, Content: A 56-year-old man with longstanding human immunodeficiency virus (HIV) infection presented for evaluation of new-onset fatigue and malaise. He was adherent to his antiretroviral therapy (ART) regimen (tenofovir/emtricitabine, raltegravir), with a recent CD4 lymphocyte count of 382 cells/mm3 (18%) and HIV RNA below the level of assay detection. Initial evaluation was unremarkable except for new abnormalities inhepatic laboratory results (alanineaminotransferase, 217U/L (3.6 \u03bckat/L); aspartate aminotransferase, 149 U/L (2.5 \u03bckat/L); alkaline phosphatase, 610 U/L (10.2 \u03bckat/L); total bilirubin, 2.2 mg/dL (37.6 \u03bcmol/L); and albumin, 3.1 g/dL). He denied having jaundice, pruritus, abdominal pain, or other gastrointestinal symptoms and reported no alcohol intake or recent use of new medications. He reported taking atorvastatin for dyslipidemia and testosterone gel for hypogonadism."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

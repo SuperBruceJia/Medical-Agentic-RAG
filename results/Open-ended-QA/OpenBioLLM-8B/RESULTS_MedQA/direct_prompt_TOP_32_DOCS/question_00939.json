@@ -1,0 +1,19 @@
+{
+    "background": "A 32-year-old woman comes to the physician because of fatigue and joint pain for the past 4 months. Examination shows erythema with scaling on both cheeks that spares the nasolabial folds and two 1-cm ulcers in the oral cavity. Further evaluation of this patient is most likely to show which of the following findings?",
+    "option": "\nA. Decreased lymphocyte count \nB. Increased platelet count \nC. Increased prothrombin time \nD. Decreased gamma globulin\n",
+    "ground_truth": "A",
+    "prediction": " Anti-double-stranded DNA antibody",
+    "document": [
+        "ID: NEJMicm2400724, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: On physical examination, the lesions are well-demarcated and can appear annular or seen to be expanding peripherally. The surface of the lesions is non-scaly without evidence of follicular plugging or atrophy. The lesions are arranged in crescents of rings ranging from 2 mm to 2 cm in diameter. A thorough skin examination should be performed as patients can have multiple lesions. The most frequent areas of occurrence are the malar area of the face and the upper back. However, lesions can be found in any area, including the forehead, neck, mastoid region, arms, legs, and trunk. Antinuclear antibodies (ANA), and erythrocyte sedimentation rate (ESR) should be done first.",
+        "ID: PMC9055568, Content: The rheumatology service was consulted. The patient had no history of hospitalizations for sustained fever, mucositis, conjunctivitis, or palmar erythema during childhood that would suggest Kawasaki’s disease. A review of systems for rheumatic conditions, including Raynaud’s phenomenon and deep venous thrombosis, was negative. On examination, no mucositis or conjunctival or scleral erythema was present. Carotid and radial pulses were symmetrically palpable and full. No photosensitive rash was noted. No palpable purpura, skin ulceration, splinter hemorrhages, or signs of embolic disease were present. The musculoskeletal examination revealed no synovitis. Although not prominent, multiple papules were scattered over the trunk, arms, legs, and neck, and a hyperpigmented patch was noted on the right side of the midabdomen (Fig."
+    ],
+    "response": {
+        "content": "The best answer is: <final_result> Anti-double-stranded DNA antibody</final_result> The explanation: The patient's symptoms of fatigue and joint pain, along with the characteristic skin findings of erythema with scaling on the cheeks and oral ulcers, suggest a diagnosis of systemic lupus erythematosus (SLE). Anti-double-stranded DNA (anti-dsDNA) antibodies are highly specific for SLE and are often present in the serum of patients with active disease. Therefore, further evaluation of this patient is most likely to show positive anti-dsDNA antibodies.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

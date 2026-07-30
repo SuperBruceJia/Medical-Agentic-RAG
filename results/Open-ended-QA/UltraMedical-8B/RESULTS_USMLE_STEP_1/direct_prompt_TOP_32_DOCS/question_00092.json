@@ -1,0 +1,19 @@
+{
+    "background": "A 36-year-old woman with hypertension comes to the office because she thinks she may be “going through early menopause.” She has not had a menstrual period since her most recent office visit 6 months ago. During this time, she also has been “gaining weight around the middle” despite increased exercise; she has had a 6.3-kg (14-lb) weight gain. She has no other history of major medical illness. Her only medication is lisinopril. She does not smoke, drink alcohol, or use illicit drugs. She is 168 cm (5 ft 6 in) tall and weighs 107 kg (236 lb); BMI is 38 kg/m². Vital signs are within normal limits. Examination shows a uterus consistent in size with a 24-week gestation. Pelvic ultrasonography shows oligohydramnios and a fetus with a misshapen cranium, pericardial effusion, small bladder, and echogenic bowel. The most likely cause of the fetal abnormalities in this patient’s pregnancy is interference with which of the following?",
+    "option": "\nA. Fetal lung/epithelial differentiation \nB. Fetal lung/surfactant development \nC. Fetal renal hemodynamics \nD. Maternal placental perfusion \nE. Maternal prostaglandin synthesis\n",
+    "ground_truth": "C",
+    "prediction": " Folate metabolism ",
+    "document": [
+        "ID: NEJMcpc2115855, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402498, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402498, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Folate metabolism </final_result>\n\nExplanation: The patient's presentation suggests a diagnosis of a molar pregnancy, which is characterized by the absence of a viable fetus and an abnormal growth of trophoblastic tissue. The uterus size consistent with a 24-week gestation despite the absence of a viable fetus, the weight gain around the middle, and the lack of a menstrual period are all indicative of this condition. The fetal abnormalities noted on ultrasonography, such as the misshapen cranium, pericardial effusion, small bladder, and echogenic bowel, are consistent with a molar pregnancy, which can lead to gestational trophoblastic disease.\n\nThe most likely cause of the fetal abnormalities in this patient's pregnancy is interference with folate metabolism. Molar pregnancies are associated with high levels of human chorionic gonadotropin (hCG), which can lead to increased activity of the enzyme dihydrofolate reductase. This enzyme is responsible for the conversion of dihydrofolate to tetrahydrofolate, which is necessary for the synthesis of nucleic acids and the repair of DNA. Interference with folate metabolism can result in abnormal cell growth and the development of molar pregnancy, which can have teratogenic effects on the fetus due to the abnormal environment and high levels of hCG.\n\nThe other options (thyroid hormone, vitamin D, and estrogen receptor signaling) are less likely to be directly involved in the described scenario. While thyroid dysfunction can cause menstrual irregularities and weight changes, it is not typically associated with the development of a molar pregnancy. Vitamin D and estrogen receptor signaling are also less directly involved in the described scenario.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "An 18-year-old woman with sickle cell disease is brought to the emergency department by her parents because of a 2-hour history of severe abdominal pain and nausea. Her parents say that she had a cheeseburger, milk shake, and chocolate bar for lunch. Her temperature is 37\u00b0C (98.6\u00b0F). Physical examination shows tenderness over the right upper quadrant of the abdomen, radiating to the right shoulder. Ultrasonography of the right upper quadrant of the abdomen shows gallstones. Which of the following is the most likely underlying cause of this patient's current condition?",
+    "option": "\nA. Decreased hepatic secretion of lecithin \nB. Decreased reabsorption of bile salts \nC. High ratio of cholesterol to bile acids in bile \nD. Infestation with parasites secreting \u03b2-glucuronidase \nE. Overload of unconjugated bilirubin\n",
+    "ground_truth": "E",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: Sickle cell cholangiopathy results from recurrent episodes of sickle cell crisis generating ischemic damage of the biliary tree secondary to end arterial injury. The initial insult causes dilated ducts. Repeated injury results in necrosis of the epithelium, followed by strictures of the biliary ducts. Histologically, this can show up as ischemic bile duct necrosis and biliary fibrosis. This manifestation can be complicated by ascending cholangitis, bilomas, and biliary abscess formation. Patients with acute sickle cell hepatic crises and acute sickle intrahepatic cholestasis present with right upper quadrant pain and fever, physical exam revealed jaundice and tender hepatomegaly, with jaundice being more prominent in the latter. Overt liver failure presents similarly to acute liver failure in patients without SCD."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> Decreased reabsorption of bile salts is the most likely underlying cause of this patient's current condition.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

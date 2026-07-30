@@ -1,0 +1,17 @@
+{
+    "background": "A 23-year-old man presents with swelling of the left knee. He noticed the swelling a day ago while preparing for the college basketball game. He has had approximately 10 different sexual partners in the past 3 months. Synovial fluid tap shows a WBC count of 90,000 cells/mm3. What is the mechanism of action of the drug which is indicated for the treatment of this patient\u2019s most likely condition?",
+    "option": "\nA. Metabolic inhibitor \nB. Cell wall inhibitor \nC. Neutrophil migration inhibitor \nD. Prostaglandin inhibitor\n",
+    "ground_truth": "B",
+    "prediction": "D",
+    "document": [
+        "ID: PMC7780717, Content: "
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> This patient is most likely suffering from gonococcal arthritis, which is a sexually transmitted infection caused by the bacterium Neisseria gonorrhoeae. The drug of choice for the treatment of gonococcal arthritis is a penicillin derivative, such as penicillin G or ampicillin, in combination with an aminoglycoside, such as gentamicin. These antibiotics work by disrupting the cell wall of the bacteria, leading to their death.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

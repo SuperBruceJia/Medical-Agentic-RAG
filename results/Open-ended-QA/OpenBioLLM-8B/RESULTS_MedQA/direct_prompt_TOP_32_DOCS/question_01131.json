@@ -1,0 +1,19 @@
+{
+    "background": "A 78-year-old right-handed man is brought to the emergency department by his daughter for sudden onset speech changes. The patient lives with his daughter and was chatting with her when suddenly his speech became distorted with random and disconnected words that made no sense. He seems to be physically frustrated that no one understands him. Physical examination demonstrates weakness of the right arm. Damage to which location would best explain this patient’s symptoms?",
+    "option": "\nA. Left frontal lobe \nB. Left temporal lobe \nC. Right frontal lobe \nD. Right temporal lobe\n",
+    "ground_truth": "A",
+    "prediction": "Left hemisphere of the brain",
+    "document": [
+        "ID: NEJMcpc1916252, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107358, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616022, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Left hemisphere of the brain</final_result>Explanation: The patient's sudden onset of distorted speech and weakness of the right arm are indicative of a neurological deficit. Given the symptoms of nonfluent aphasia and right-sided weakness, the most likely location of damage is in the left hemisphere of the brain. This is because the left hemisphere is responsible for language production and the majority of motor control. The combination of speech changes and right-sided weakness suggests a lesion in the dominant hemisphere, which is typically the left side in right-handed individuals.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

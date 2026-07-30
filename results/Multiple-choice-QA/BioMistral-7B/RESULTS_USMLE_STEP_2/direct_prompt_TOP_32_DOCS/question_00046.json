@@ -1,0 +1,17 @@
+{
+    "background": "A 23-year-old woman who is an active-duty enlisted airman in the US Air Force comes to the base clinic because of a 4-week history of an itchy sensation in her right ear. She has not had ringing in her ears or hearing loss. She works as a fuel specialist and at first attributed her symptom to the earplugs she uses when she is on the flight line. The symptom has not improved despite the patient's wearing headphones instead of the earplugs during the past 2 weeks. She has no history of serious illness and takes no medications. Vital signs are within normal limits. During examination, pulling of the right pinna inferiorly to examine the ear canal produces pain. The right ear canal appears erythematous and edematous. The tympanic membrane cannot be fully visualized because of the presence of cerumen. Examination of the left ear shows no abnormalities. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Cerumen impaction \nB. Ear canal trauma \nC. Otitis externa \nD. Polychondritis \nE. Seborrheic dermatitis\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: There is a strong association with high humidity, higher temperature, swimming, local trauma to the ear canal, hearing aid use, and a history of diabetes mellitus. The hallmark symptom is otalgia, primarily associated with pinna manipulation. Pruritus is a common precursor symptom. Patients also complain of ear fullness and hearing loss secondary to canal edema and debris accumulation. Otoscope findings include ear canal edema and erythema with thick seropurulent otorrhea, which can be malodorous. Audiologic testing can help rule out middle ear involvement. Most cases of otitis externa are bacterial in origin; however, approximately 10% of cases are due to fungal pathogens. In these cases, whitish studs or small black \u201cfungal balls\u201d are present. Treatment of uncomplicated OE includes clearing the EAC, topical antimicrobials, and adequate pain control."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> Polychondritis is the most likely diagnosis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

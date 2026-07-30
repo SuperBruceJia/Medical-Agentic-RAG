@@ -1,0 +1,17 @@
+{
+    "background": "A 49-year-old woman is brought to the emergency department with progressive dyspnea and cough which she developed approx. 8 hours ago. 2 weeks ago she had a prophylactic ovariectomy because of a family history of ovarian cancer. She is known to have type 2 diabetes mellitus and stage 1 hypertension, but she does not take her antihypertensives because she is not concerned about her blood pressure. Also, she has a history of opioid abuse. She takes metformin 1000 mg and aspirin 81 mg. She has been smoking 1 pack of cigarettes per day for 22 years. Her vital signs are as follows: blood pressure 155/80 mm Hg, heart rate 101/min, respiratory rate 31/min, and temperature 37.9\u2103 (100.2\u2109). Blood saturation on room air is 89%. On examination, the patient is dyspneic and acrocyanotic. Lung auscultation reveals bilateral rales over the lower lobes. A cardiac examination is significant for S2 accentuation best heard in the second intercostal space at the left sternal border and S3 presence. There is no leg edema. Neurological examination is within normal limits. Arterial blood gases analysis shows the following results:\npH 7.49\nPaO2 58 mm Hg\nPaCO2 30 mm Hg\nHCO3-  22 mEq/L\nBased on the given data, which of the following could cause respiratory failure in this patient?",
+    "option": "\nA. Increased alveolar dead space due to absent perfusion of certain alveoli \nB. Alveolar fibrosis \nC. Depression of the respiratory center via opioid receptors activation \nD. Decreased V/Q due to bronchial obstruction\n",
+    "ground_truth": "A",
+    "prediction": "C",
+    "document": [
+        "ID: StatPearls, Content: Past surgical history is significant for an appendectomy, cardiac catheterization with stent placement, hysterectomy, and nephrectomy. Her current medications include fluticasone-vilanterol 100-25 mcg inhaled daily, hydralazine 50 mg by mouth, 3 times per day, hydrochlorothiazide 25 mg by mouth daily, albuterol-ipratropium inhaled every 4 hours PRN, levothyroxine 175 mcg by mouth daily, metformin 500 mg by mouth twice per day, nebivolol 5 mg by mouth daily, aspirin 81 mg by mouth daily, vitamin D3 1000 units by mouth daily, clopidogrel 75 mg by mouth daily, isosorbide mononitrate 60 mg by mouth daily, and rosuvastatin 40 mg by mouth daily. Initial physical exam reveals temperature 97.3 F, heart rate 74 bpm, respiratory rate 24, BP 104/54, HT 160 cm, WT 100 kg, BMI 39.1, and O2 saturation 90% on room air. Extremely obese, acutely ill-appearing female. Well-developed and well-nourished with BiPAP in place. Lying on a hospital stretcher under 3 blankets."
+    ],
+    "response": {
+        "content": " <final_result>C. Depression of the respiratory center via opioid receptors activation</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

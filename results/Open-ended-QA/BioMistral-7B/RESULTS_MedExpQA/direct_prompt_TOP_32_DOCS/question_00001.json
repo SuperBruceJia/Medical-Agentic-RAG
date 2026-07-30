@@ -1,0 +1,17 @@
+{
+    "background": "We are consulted by an 84-year-old woman for insomnia of conciliation. After failing sleep hygiene measures, it is decided to initiate pharmacological treatment. Which of the following drugs would you select for the patient?",
+    "option": "\nA. Diacepam \nB. Lormetacepam \nC. Phenobarbital \nD. Chlordiazepoxide \nE. Chloracepate\n",
+    "ground_truth": "B",
+    "prediction": "I would choose zolpidem 10 mg at bedtime for the patient. ",
+    "document": [
+        "ID: PMC11202642, Content: Regarding Clinical Practice Guideline for the Pharmacologic Treatment of Chronic Insomnia in Adults: An American Academy of Sleep Medicine Clinical Practice Guideline,18 they suggested that clinicians use zolpidem, eszopiclone and temazepam as a treatment for sleep onset and sleep maintenance insomnia; suvorexant as a treatment for sleep maintenance insomnia and ramelteon as a treatment for sleep onset insomnia. In addition, they suggested that clinicians should not use trazodone, tiagabine, diphenhydramine, melatonin, tryptophan or valerian as a treatment for sleep onset or sleep maintenance insomnia."
+    ],
+    "response": {
+        "content": " <final_result>I would choose zolpidem 10 mg at bedtime for the patient. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

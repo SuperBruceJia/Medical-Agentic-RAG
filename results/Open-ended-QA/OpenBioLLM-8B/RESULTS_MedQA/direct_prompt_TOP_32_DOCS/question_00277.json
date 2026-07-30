@@ -1,0 +1,19 @@
+{
+    "background": "A 60-year-old man with a history of osteoarthritis has been awaiting hip replacement surgery for 3 years. During his annual physical, he reports that he has been taking over the counter pain medications, but that no amount of analgesics can relieve his constant pain. Laboratory results reveal that his renal function has deteriorated when compared to his last office visit 2 years ago. Serum creatinine is 2.0 mg/dL, and urinalysis shows 1+ proteinuria. There are no abnormalities seen on microscopy of the urine. A renal biopsy shows eosinophilic infiltration and diffuse parenchymal inflammation. What is the most likely explanation for this patient's deterioration in renal function?",
+    "option": "\nA. Focal segmental glomerulosclerosis \nB. Ischemic acute tubular necrosis \nC. Nephrotoxic acute tubular necrosis \nD. Toxic tubulointerstitial nephritis\n",
+    "ground_truth": "D",
+    "prediction": "{'content': \"The most likely explanation for this patient's deterioration in renal function is a side effect of the nonsteroidal anti-inflammatory drugs (NSAIDs) that he has been taking for his osteoarthritis pain.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcps1404086, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: In this article, we will review the current etiology, diagnosis, and treatment of secondary osteonecrosis of the knee (SON). SON has numerous well recognized predisposing factors that can be categorized into direct causes, including sickle cell disease, myeloproliferative disorders, and Gaucher's disease, and indirect causes such as alcohol, obesity, and corticosteroid use. Alcohol abuse and steroid usage are seen in over 90% of cases of SON. Research has shown that alcohol excess and corticosteroid use cause bone marrow adipose cell enlargement, which in turn increases intra-osseous pressure leading to bone ischemia. This theory has been extended to several risk factors like Gaucher's disease (glycogen storage disease), dysbaric disorders, and some myeloproliferative disorders. Other risk factors, smoking and sickle cell disease, are thought to cause SON due to their vaso-occlusive effects.",
+        "ID: StatPearls, Content: It is a highly fatal condition with 1-year mortality rates greater than 50%, most often due to sepsis. Although calciphylaxis can develop in the absence of kidney disease, most cases occur in patients with advanced renal failure. The incidence of calciphylaxis in dialysis patients ranges from 0.04% to 4%, and the rate appears to be rising over the last decade. Calciphylaxis typically results from calcification of the medial layer of arterioles and small arteries. Blood flow is further reduced by endothelial injury and formation of microthrombi leading to luminal narrowing and occlusion. These changes cause tissue ischemia, necrosis, and ulceration. The cause and mechanisms leading to calciphylaxis remain poorly understood, and its development is likely dependent on multiple factors that lead to medial calcification of arterioles."
+    ],
+    "response": {
+        "content": "The most likely explanation for this patient's deterioration in renal function is a side effect of the nonsteroidal anti-inflammatory drugs (NSAIDs) that he has been taking for his osteoarthritis pain.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

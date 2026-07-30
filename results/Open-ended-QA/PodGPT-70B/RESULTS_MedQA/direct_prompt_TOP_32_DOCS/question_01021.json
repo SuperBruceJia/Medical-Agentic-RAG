@@ -1,0 +1,24 @@
+{
+    "background": "Two hours following an elective cholecystectomy, a 43-year-old woman has fever and chills. The patient received cephalexin for antibiotic prophylaxis and one unit of packed red blood cells during the procedure. She underwent a hysterectomy 9 years ago for leiomyomata uteri. She has a 5-year history of hypertension treated with lisinopril. Her temperature is 39.5°C (102.3°F), pulse is 90/min, respirations are 18/min, and blood pressure is 125/90 mm Hg. Examination shows a mildly tender abdominal wound without erythema. The lungs are clear to auscultation. Cardiac examination shows no abnormalities. She had a Foley catheter and peripheral line access placed at the time of the procedure. Which of the following is the most likely cause of this patient's symptoms?",
+    "option": "\nA. Adverse effect of medication \nB. Malignant hyperthermia \nC. Urinary tract infection \nD. Transfusion reaction\n",
+    "ground_truth": "D",
+    "prediction": "Atelectasis or postoperative pneumonia",
+    "document": [
+        "ID: NEJMcpc1501306, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1609308, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802829, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC5836706, Content: Case presentation We describe a 75-year-old Hispanic man with a medical history of hypertension, hyperlipidaemia and nephrolithiasis presenting to the emergency department (ED) with right flank pain for 2 days and dysuria and frequency for 1 week. In the ED the patient was given antibiotics and fluids. Within 12 hours the patient underwent emergency ureteral stent placement for impacted renal stones. During surgery the patient developed acute respiratory distress syndrome with severe hypoxaemia and was transferred to the intensive care unit for treatment of urosepsis. The patient was intubated, given antibiotics and intravenous fluids (IVF), and started on vasopressors to support systolic blood pressure and mean arterial pressure goals. Dopamine 2 µg/kg/min (max 20 µg/kg/min) and norepinephrine 1 µg/min (max 30 µg/min) were initiated. Several hours later the patient was started on vasopressin 2.4 units/hour infusion and the patient’s lactate was 5.35 the same day.",
+        "ID: NEJMcpc2211363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps2017588, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMicm2114692, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Atelectasis or postoperative pneumonia</final_result>\n\nThe patient's symptoms of fever and chills two hours after an elective cholecystectomy, along with a mildly tender abdominal wound but without significant erythema, suggest a respiratory cause rather than a surgical site infection, which would typically present with more localized signs such as erythema, swelling, and increased warmth around the wound. The patient's history of recent surgery and the presence of a fever and chills shortly after the procedure point towards a common postoperative complication. Atelectasis, which is the collapse or closure of a lung resulting in reduced or absent gas exchange, is a frequent cause of postoperative fever, especially in the first 48 hours after surgery. Postoperative pneumonia is another possibility, although the lungs being clear to auscultation might make this less likely at this early stage. Other potential causes, such as a urinary tract infection from the Foley catheter or a reaction to the blood transfusion, are less likely given the information provided and the timing of the symptoms. Therefore, atelectasis or early postoperative pneumonia is the most plausible explanation for the patient's symptoms, considering the clinical context and the absence of clear evidence pointing to other causes like surgical site infection or transfusion reaction.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

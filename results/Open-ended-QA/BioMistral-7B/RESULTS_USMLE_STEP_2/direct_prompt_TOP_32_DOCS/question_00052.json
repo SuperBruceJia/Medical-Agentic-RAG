@@ -1,0 +1,17 @@
+{
+    "background": "A 55-year-old man with major depressive disorder is brought to the emergency department 1 1/2 hours after he was found by his brother in his home acting strangely. On arrival, he is babbling incoherently and cannot answer questions. There are two empty pill bottles in his pockets; one is for paroxetine and the other is for duloxetine. He is restless, diaphoretic, and says he has a severe headache. Temperature is 38.5°C (101.3°F), pulse is 130/min, and blood pressure is 145/105 mm Hg. The pupils are 8 mm and reactive to light. Deep tendon reflexes are 4+ and symmetric in all extremities. There is spontaneous myoclonus in the upper extremities. Results of laboratory studies, including a complete blood count, serum electrolyte concentrations, creatine phosphokinase activity, and thyroid function tests, are within the reference ranges. After admitting the patient to the hospital for observation and supportive care, what are you going to give or change in terms of pharmacotherapy?",
+    "option": "\nA. Add carbamazepine to the medication regimen \nB. Add dantrolene to the medication regimen \nC. Add haloperidol to the medication regimen \nD. Discontinue paroxetine and duloxetine \nE. Switch from duloxetine to olanzapine\n",
+    "ground_truth": "D",
+    "prediction": "Duloxetine should be discontinued. Paroxetine should be avoided in the future. Treatment of delirium with haloperidol or olanzapine is recommended.",
+    "document": [
+        "ID: NEJMcpc2201237, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>Duloxetine should be discontinued. Paroxetine should be avoided in the future. Treatment of delirium with haloperidol or olanzapine is recommended.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

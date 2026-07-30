@@ -1,0 +1,17 @@
+{
+    "background": "A 26-year-old woman consults for a feeling of generalized weakness that has progressively set in over the course of three weeks, becoming particularly intense in the last two days. For the last couple of years, she reports episodes of joint pain in the hands that have required the use of anti-inflammatory drugs, as well as the appearance of an erythematous lesion of unclear cause in the neckline area, mainly in summer. In the physical examination there was only an evident cutaneous-mucosal pallor and a heart rate of 100 bpm. The hemogram shows: Hb 6 gr/dL, Hto 27 %, MCV 105 fL, 3,420 leukocytes/mm3 (2300 neutrophils/mm3, 800 lymphocytes/mm3, 250 monocytes/mm3, 50 eosinophils/mm3, 20 basophils/mm3), platelets 170,000/mm3. Biochemistry: AST 30 IU/L, ALT 35 IU/L, GGT 59 IU/L, alkaline phosphatase 105 IU/L, LDH 490 IU/L, urea 20 mg/dL, creatinine 0.8 mg/dL. Taking into account the available information, indicate which of the following additional analytical parameters you would need to know in order to make the most appropriate immediate decision:",
+    "option": "\nA. Vitamin B12 \nB. Antinuclear antibodies \nC. Direct Coombs' test \nD. Anti-DNA antibodies\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcpc2412515, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result> Antinuclear antibodies should be requested in order to make the most appropriate immediate decision for this patient.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

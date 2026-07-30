@@ -1,0 +1,17 @@
+{
+    "background": "A 5-year-old boy of African descent is presented to the emergency department by his parents. The child is clutching his abdomen and crying about pain in his belly. His mother reports intermittent episodes of jaundice with joint and bone pain since he was 5 months old. At presentation, the patient\u2019s vital signs are within normal limits. Physical examination reveals slight jaundice and pale conjunctiva. The spleen is tender and easily palpable. After a complete blood count with differential and an abdominal ultrasound, the patient is found to have sickle-cell disease with splenic infarct. A partial splenectomy is performed. After the operation, the physician provides vaccines against Neisseria meningitidis, Haemophilus influenzae, and Streptococcus pneumoniae. The picture shows a slide obtained from the resected portion of the patient\u2019s spleen. Dysfunction of the zone marked with which number predisposes the patient to the aforementioned infections?",
+    "option": "\nA. 2 only \nB. 1 only \nC. 1 and 2 \nD. 1, 2, and 3\n",
+    "ground_truth": "C",
+    "prediction": "The zone with dysfunction is zone 3",
+    "document": [
+        "ID: Sickle Cell Disease Screening, Diagnosis, Management, and Counseling in Newborns and Infants, Content: The best immediate, intrinsic defenses to pneumococcal infection are the phagocytic cells and the endothelial macrophages that line the splenic cords. This defense is unavailable to the child with sickle cell anemia or sickle Bo-thalassemia, as splenic function is lost during the first 2 years of life due to the congestion of the spleen with sickled cells. This deficiency, as well as a lack of opsonins and defective complement activation via the alternate pathway, contributes to the infant's increased vulnerability to sepsis from encapsulated bacteria. Once infection with these organisms begins, events move with frightening swiftness. Death occurs in approximately 25 percent of cases. Two reviews on spleen function are particularly relevant to the child with sickle cell disease ."
+    ],
+    "response": {
+        "content": " <final_result>The zone with dysfunction is zone 3</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

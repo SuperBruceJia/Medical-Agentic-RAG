@@ -1,0 +1,12 @@
+{
+    "background": "A 52-year-old man comes to the Emergency Department with headache and fever (37.8°C) of 2 days' evolution. In the last few hours, he also had difficulty in nomination and comprehension. The examination did not show nuchal rigidity, the most striking finding being the presence of a mixed aphasia. The cranial CT shows a faint hypodensity in the left temporal lobe without mass effect and without contrast uptake. Which of the following statements is correct?",
+    "option": "\nA. Bacterial meningitis is the first diagnostic impression and treatment with 3rd generation cephalosporin should be initiated as soon as possible \nB. Most likely this patient's CSF shows a lymphocyte-predominant pleocytosis with normal glycorrhachia \nC. We would suspect limbic encephalitis \nD. This is an early stage brain abscess\n",
+    "ground_truth": "B",
+    "prediction": "Herpes simplex encephalitis is the most likely diagnosis.",
+    "document": [
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMicm2002401, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1516450, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': \"<final_result>Herpes simplex encephalitis is the most likely diagnosis.</final_result> The patient's symptoms of headache, fever, and mixed aphasia, along with the presence of a hypodensity in the left temporal lobe on cranial CT, are consistent with herpes simplex encephalitis. This diagnosis is supported by the clinical presentation and imaging findings, which are characteristic of herpes simplex virus infection in the central nervous system.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

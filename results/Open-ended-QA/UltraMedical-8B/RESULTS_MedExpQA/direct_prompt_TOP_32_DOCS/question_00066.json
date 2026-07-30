@@ -1,0 +1,19 @@
+{
+    "background": "Gustavo comes to the emergency room with skin lesions and general malaise of several days of evolution. He has psoriasiform lesions on the trunk with involvement of palms and soles. He also presents asymmetric non-suppurative joint inflammation and bilateral ocular redness as well as erosions on the glans penis. In the subsequent anamnesis Gustavo recognizes a risky sexual contact 20 days before. What is his diagnosis?",
+    "option": "\nA. HIV infection \nB. Secondary syphilis \nC. Reiter's syndrome \nD. Erythema multiforme\n",
+    "ground_truth": "C",
+    "prediction": "Reactive arthritis (formerly known as Reiter's syndrome)",
+    "document": [
+        "ID: NEJMcpc2211421, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1600611, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: pubmed23n0992, Content: Erythematous scaly papules on the palms and soles are a common manifestation of secondary syphilis. We report a case of 19-year-old male who presented with erythematous, scaly, psoriasiform lesions over the palms and glans penis. The papules over the palms showed tenderness on blunt vertical pressure. There was a history of sexual contact and ulcer over the glans around 2 months back, which resolved on its own. Venereal Disease Research Laboratory test was positive in 1:32 dilution. <iTreponema pallidum</i hemagglutination test was also positive. This case highlights the atypical presentation of secondary syphilis."
+    ],
+    "response": {
+        "content": "<final_result>Reactive arthritis (formerly known as Reiter's syndrome)</final_result>\n\nExplanation:\nGustavo's presentation is consistent with reactive arthritis, which is a sterile inflammatory arthritis that develops in response to an infection elsewhere in the body. The classic triad of reactive arthritis includes arthritis, conjunctivitis, and urethritis, although not all patients present with all three components. The presence of psoriasiform skin lesions, asymmetric joint inflammation, bilateral ocular redness (suggestive of conjunctivitis), and erosions on the glans penis (suggestive of urethritis) fits the clinical picture of reactive arthritis. The timeline of the appearance of symptoms following a risky sexual contact (which could have led to a sexually transmitted infection such as Chlamydia trachomatis or Ureaplasma urealyticum) supports this diagnosis. Reactive arthritis is a type of spondyloarthritis and is associated with the HLA-B27 genotype, although this is not always present. Diagnosis is clinical, supported by laboratory findings such as elevated inflammatory markers and negative infectious workup for joint inflammation.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

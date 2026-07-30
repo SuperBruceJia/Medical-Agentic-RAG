@@ -1,0 +1,17 @@
+{
+    "background": "A stillborn infant is delivered at 38 weeks' gestation to a 32-year-old woman. The mother had no prenatal care. Examination of the stillborn shows a small pelvis, shallow intergluteal cleft, and club feet. An x-ray shows the absence of the sacrum and lumbar vertebrae. Which of the following is the strongest predisposing factor for this patient's condition?",
+    "option": "\nA. Maternal oligohydramnios \nB. Intrauterine alcohol exposure \nC. Maternal diabetes \nD. Chromosome 18 trisomy\n",
+    "ground_truth": "C",
+    "prediction": "The strongest predisposing factor for this patient's condition is a chromosomal abnormality (e.g., Down syndrome).",
+    "document": [
+        "ID: wiki20220301en031, Content: Timing of Delivery Idiopathic, uncomplicated, and persistent oligohydramnios can be delivered at 36 0/7 weeks - 37 6/7 weeks of gestation or at diagnosis if diagnosis is later. Complications Complications may include cord compression, musculoskeletal abnormalities such as facial distortion and clubfoot, pulmonary hypoplasia and intrauterine growth restriction. Amnion nodosum is frequently also present (nodules on the fetal surface of the amnion). The use of oligohydramnios as a predictor of gestational complications is controversial. Potter syndrome is a condition caused by oligohydramnios. Affected fetuses develop pulmonary hypoplasia, limb deformities, and characteristic facies. Bilateral agenesis of the fetal kidneys is the most common cause due to the lack of fetal urine."
+    ],
+    "response": {
+        "content": " <final_result>The strongest predisposing factor for this patient's condition is a chromosomal abnormality (e.g., Down syndrome).</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

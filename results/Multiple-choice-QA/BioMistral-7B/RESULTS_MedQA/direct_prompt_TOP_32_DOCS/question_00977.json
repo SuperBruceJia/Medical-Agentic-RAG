@@ -1,0 +1,17 @@
+{
+    "background": "A 77-year-old man comes to your office for a routine visit. He is doing well, and his only complaint is the recent appearance of several brown greasy appearing lesions on his forehead (figure A) that he can't seem to peel off. What is the most likely diagnosis?",
+    "option": "\nA. Melanoma \nB. Seborrheic keratosis \nC. Acanthosis nigricans \nD. Erythema nodosum\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: wiki20220301en037, Content: Epidemiology Seborrheic keratosis is the most common benign skin tumor. Incidence increases with age. There is less prevalence in people with darker skin. In large-cohort studies, 100% of the patients over age 50 had at least one seborrheic keratosis. Onset is usually in middle age, although they are common in younger patients too\u2014found in 12% of 15-year-olds to 25-year-olds\u2014making the term \"senile keratosis\" a misnomer."
+    ],
+    "response": {
+        "content": " <final_result>B. Seborrheic keratosis</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

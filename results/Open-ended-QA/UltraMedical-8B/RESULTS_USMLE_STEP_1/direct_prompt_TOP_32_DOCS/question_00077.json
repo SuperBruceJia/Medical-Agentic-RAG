@@ -1,0 +1,19 @@
+{
+    "background": "A 20-year-old woman is brought to the urgent care center because of a 2-month history of progressive weakness of her arms. She also has a 1-week history of moderate back pain and headache. Her only medication is ibuprofen as needed for pain. Muscle strength is 3/5 in the upper extremities. Sensation to pinprick is decreased over the upper extremities. MRI of the spine shows a central syrinx in the cervical spinal cord. It is most appropriate to obtain specific additional history regarding which of the following in this patient?",
+    "option": "\nA. Diet \nB. Family illness \nC. Recent travel \nD. Trauma \nE. Unintended weight loss\n",
+    "ground_truth": "D",
+    "prediction": "Menstrual history and family history of genetic disorders or spinal abnormalities",
+    "document": [
+        "ID: PMC9273048, Content: He had fatigue and had lost 10 kg intentionally over a period of 3 months with dietary changes and exercise. He had no fevers, chills, night sweats, weakness or paresthesias in his legs, saddle anesthesia, or urinary or fecal incontinence. Low back pain in adults is frequently mechanical in origin. This patient has had no worrisome neurologic symptoms, but the fatigue and the magnitude of the associated weight loss, although intentional, arouse concern about infection, inflammatory disease, or cancer. Further evaluation is needed to assess for injection drug use or other infectious risks, immunocompromised states, or a personal or family history of cancer.",
+        "ID: NEJMcpc1810387, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1505482, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Menstrual history and family history of genetic disorders or spinal abnormalities</final_result>\n\nExplanation: The patient's presentation of progressive weakness in the arms, decreased sensation over the upper extremities, and the MRI findings of a central syrinx in the cervical spinal cord suggest a diagnosis of syringomyelia. Syringomyelia is a disorder characterized by the development of a fluid-filled cyst, or syrinx, within the spinal cord. This can cause a variety of neurological symptoms depending on the location and extent of the syrinx.\n\nGiven the patient's age and the progressive nature of her symptoms, it is important to obtain a detailed history to help identify the underlying cause of the syrinx. One of the known causes of syringomyelia is Chiari malformation, which can be a congenital condition. A detailed family history of genetic disorders or spinal abnormalities would be pertinent, as there may be a hereditary component to her condition. Additionally, a history of menstrual irregularities could be relevant, as some reports suggest a link between menstruation and the development or progression of syringomyelia, although this is not well understood.\n\nThe patient's use of ibuprofen for pain is also noteworthy, as chronic use of NSAIDs can potentially affect renal function and lead to pseudotumor cerebri, which can mimic some of the symptoms of syringomyelia. However, the MRI findings are more suggestive of a syrinx rather than pseudotumor cerebri.\n\nTherefore, the most appropriate additional history to obtain would be regarding menstrual history and family history of genetic disorders or spinal abnormalities to help identify the underlying cause of the syrinx and guide further management.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

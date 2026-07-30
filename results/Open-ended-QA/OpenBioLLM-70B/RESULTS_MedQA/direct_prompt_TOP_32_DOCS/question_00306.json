@@ -1,0 +1,12 @@
+{
+    "background": "A 61-year-old man presents to his primary care provider complaining of abdominal pain and constipation. He reports a 4-day history of steady right lower quadrant pain. He has had one small bowel movement in 4 days. Normally he has a bowel movement once a day. His medical history is notable for poorly controlled hypertension and hyperlipidemia. He takes enalapril, hydrochlorothiazide, aspirin, and atorvastatin. He has a 40 pack-year smoking history and drinks 3-4 beers per day. His diet consists primarily of fast food. His temperature is 101.8°F (38.8°C), blood pressure is 160/95 mmHg, pulse is 90/min, and respirations are 16/min. A review of the patient’s medical record reveals colonoscopy results from 1 year ago. Relevant findings included multiple small, pedunculated polyps which were removed, multiple colonic mucosal outpouchings, and no other masses. This patient’s condition is most strongly associated with which of the following disorders?",
+    "option": "\nA. Alpha-1-antitrypsin deficiency \nB. Autosomal recessive polycystic kidney disorder \nC. Ehlers-Danlos syndrome \nD. Goodpasture syndrome\n",
+    "ground_truth": "C",
+    "prediction": "Diverticulitis",
+    "document": [
+        "ID: NEJMcpc2211360, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1503829, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1810391, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': \"<final_result>Diverticulitis</final_result> The patient's symptoms of abdominal pain and constipation, along with his history of right lower quadrant pain and elevated temperature, are suggestive of diverticulitis. This condition is characterized by inflammation or infection of the diverticula, which are small outpouchings in the colon wall. The patient's age, smoking history, and diet consisting primarily of fast food are also risk factors for diverticulitis. The presence of multiple colonic mucosal outpouchings on the previous colonoscopy further supports this diagnosis.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

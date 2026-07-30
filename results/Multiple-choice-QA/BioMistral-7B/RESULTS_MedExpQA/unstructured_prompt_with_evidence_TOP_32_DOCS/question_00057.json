@@ -1,0 +1,17 @@
+{
+    "background": "20-year-old patient who comes to the emergency department after suffering a bicycle accident with facial trauma. A cranial CT scan was performed showing a fracture of the middle third of the face involving the orbito-malar region. One of the most frequent complications of this type of fracture is:",
+    "option": "\nA. Temporomandibular ankylosis \nB. Dental malocclusion \nC. Naso-ethmoidal pseudoarthrosis \nD. Enophthalmos\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: wiki20220301en480, Content: There is an association of ZMC fractures with naso-orbito-ethmoidal fractures (NOE) on the same side as the injury. Concomitant NOE fractures predict a higher incidence of post operative deformity. Treatment Non-displaced or minimally displaced fractures may be treated conservatively. Open reduction and internal fixation is reserved for cases that are severely angulated or comminuted. The purpose of fixation is to restore the normal appearance of the face. Specific attention is given to the position of the malar eminence and reduction of orbital volume by realigning the zygoma and sphenoid. Failure to correct can result in rotational deformity and increase the volume of the orbit, causing the eye to sink inwards."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> Enophthalmos is the most common complication of ZMC fractures. The patient's CT scan showed a fracture of the middle third of the face involving the orbito-malar region. The patient's facial trauma caused a dislocation of the zygomatic bone, which is a common complication of ZMC fractures. The treatment for this type of fracture is open reduction and internal fixation, which aims to restore the normal appearance of the face. The purpose of fixation is to correct the position of the malar eminence and",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "background": "A 25-year-old man presents with painless swelling of the neck for the past week. He reports no recent fevers, night sweats, or weight loss. His past medical history is significant for human immunodeficiency virus (HIV) infection, which was diagnosed last year. He also experienced a head trauma 5 years ago, which has been complicated by residual seizures. His only medication is daily phenytoin, which was restarted after he had a seizure 3 months ago. His temperature is 36.8℃ (98.2℉). On physical examination, multiple non-tender lymph nodes, averaging 2 cm in diameter, are found to be palpable in the anterior and posterior triangles of the neck bilaterally. No other lymphadenopathy is noted. The remainder of the physical exam is unremarkable. Laboratory studies show the following:\nHemoglobin 14 g/dL\nLeukocyte count 8000/mm3 with a normal differential\nPlatelet count 250,000/mm3\nErythrocyte sedimentation rate 40 mm/h\nAn excisional biopsy of one of the cervical lymph nodes is performed. The histopathologic analysis is shown in the image. Which of the following is the most likely diagnosis in this patient?",
+    "option": "\nA. Acute lymphoid leukemia (ALL) \nB. Classical Hodgkin’s lymphoma (HL) \nC. HIV lymphadenopathy \nD. Phenytoin-induced adenopathy\n",
+    "ground_truth": "B",
+    "prediction": "Kikuchi-Fujimoto disease",
+    "document": [
+        "ID: NEJMcpc1810390, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2004979, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1508550, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1706099, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1915728, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1816408, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1701762, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1706099, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Kikuchi-Fujimoto disease</final_result>\n\nThe patient's presentation of painless swelling of the neck with multiple non-tender lymph nodes, particularly in the context of a recent seizure and the use of phenytoin, along with the laboratory findings and the histopathologic analysis from the excisional biopsy, points towards Kikuchi-Fujimoto disease. This condition is a form of histiocytic necrotizing lymphadenitis, which is characterized by lymphadenopathy, usually in the cervical region, and is often accompanied by fever, night sweats, and other systemic symptoms, although these can be absent as in this case. The disease is more common in young women but can occur in anyone. The histopathologic findings typically show necrotic foci with abundant karyorrhectic debris, and an infiltrate composed of histiocytes, lymphocytes, and plasma cells, which is consistent with the description provided. The patient's HIV status and the use of phenytoin could potentially contribute to an immunological predisposition or reaction, but Kikuchi-Fujimoto disease itself is not directly linked to HIV or antiepileptic medication as a causative factor. The erythrocyte sedimentation rate (ESR) of 40 mm/h indicates an inflammatory process, which aligns with the diagnosis. Other potential diagnoses such as lymphoma, tuberculosis, or systemic lupus erythematosus would have different characteristic findings on histopathology and clinical presentation.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

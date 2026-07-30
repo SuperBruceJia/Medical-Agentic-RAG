@@ -1,0 +1,17 @@
+{
+    "background": "A 52-year-old woman presents with a complaint of headache for the past 10 days. Her headache is diffuse, dull in character, moderate in intensity, and is worse in the morning. It is not associated with fever and sensitivity to light or sound. She experiences occasional nausea but no vomiting. She did not have similar headaches in the past. Her blood pressure is 140/90 mm Hg; pulse, 60/min, and body mass index is 33.5 kg/m2. The neurological examination reveals normal extraocular movements. Mild bilateral papilledema is present. A magnetic resonance imaging of the brain reveals a solitary lesion in the left temporal region with predominant hemorrhage. Refer to the image below of the MRI of the brain. Which of the following types of cancer has the highest tendency to cause this brain lesion?",
+    "option": "\nA. Lung cancer \nB. Melanoma \nC. Multiple myeloma \nD. Thyroid cancer\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: StatPearls, Content: A headache presents in up to 90% of patients. Headaches may be generalized or diffuse and tend to mimic migraines but may increase in severity slowly over days and weeks and are not relieved with sleep. In some instances, the headache may be thunderclap in nature, starting suddenly and maximal in intensity at onset, thereby mimicking the presentation of subarachnoid hemorrhage. A headache is often worsened with Valsalva or coughing, indicative of increased intracranial pressure. Papilledema and visual symptoms, such as diplopia caused by a sixth cranial nerve palsy when the intracranial pressure is too high, may accompany a headache. The funduscopic examination will reveal papilledema, which, depending on the severity, can cause visual impairment and even permanent blindness if left untreated."
+    ],
+    "response": {
+        "content": " <final_result>B. Melanoma</final_result> Melanoma has the highest tendency to cause this brain lesion. The solitary lesion in the left temporal region with predominant hemorrhage could be caused by melanoma metastasis to the brain. Melanoma is a type of cancer that arises from the melanocytes in the skin. These melanocytes are located in the epidermis, which is the outermost layer of the skin. Melanoma can be caused by exposure to ultraviolet (UV) radiation from the sun, and it is",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

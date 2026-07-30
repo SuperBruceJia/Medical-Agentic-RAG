@@ -1,0 +1,17 @@
+{
+    "background": "After a T cell progenitor leaves the bone marrow, most of its development takes place in the thymus. It passes through several stages during its maturation. Positive selection is an important process during maturation of T lymphocytes, and it ensures the preservation of self-major histocompatibility complex (MHC)-restricted T cells. During which of the following developmental stages does a T cell undergo this process?",
+    "option": "\nA. Pre-T cell \nB. Double-positive T cell \nC. Single-positive CD4+ T cell \nD. Single-positive CD8+ T cell\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: PMC11226319, Content: Progenitor cells from the bone marrow migrate to the thymus entering through the cortical-medullary junction through blood vessels. These progenitors are double-negative cells lacking the coreceptors CD4 and CD8.1 They become committed to a T-cell lineage through the expression of both CD4 and CD8. These progenitor T cells begin the critical stage of gene rearrangement at the T-cell receptor (TCR) locus to ultimately generate a unique TCR, as well as generating mature, double-positive thymocytes. A double-positive cell interacts with cortical thymic epithelial cells, which express major histocompatibility (MHC) complexes. This positive selection process identifies T cells that will interact with antigens in context of the MHC of the individual."
+    ],
+    "response": {
+        "content": " <final_result>B. Double-positive T cell</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

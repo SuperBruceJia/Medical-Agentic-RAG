@@ -1,0 +1,19 @@
+{
+    "background": "A 16-year-old female presents to her physician’s office after noticing a round lump in her left breast 2 months ago. She reports that the lump seemed to enlarge and became tender just preceding her last 2 menses. It is otherwise painless, and the patient denies any discharge or skin changes. She has no past medical history but her grandmother, age 72, was just diagnosed with invasive ductal carcinoma of the breast. The patient is an avid softball player at her high school and denies alcohol, smoking, or illicit drug use. On exam, the breasts appear symmetric and normal. A 3-cm round, mobile mass is palpated in the upper outer quadrant of the left breast. There is slight tenderness to deep palpation of the mass. There is no axillary lymphadenopathy on either side. Which of the following is the most likely outcome of this patient’s condition?",
+    "option": "\nA. This mass will decrease in size if the patient starts oral contraceptives \nB. This mass slightly increases this patient’s risk of breast cancer in the future \nC. This mass will most likely decrease in size or disappear over time \nD. If this mass grows rapidly to greater than 5 cm, radiation and chemotherapy are indicated\n",
+    "ground_truth": "C",
+    "prediction": "{'content': \"The most likely outcome of this patient's condition is that she will undergo a biopsy of the breast mass.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc1609109, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC7970286, Content: A 31-year-old patient was admitted at the Institut Curie hospital centre in Paris, France after self-palpating nodules in her right breast. She had no personal or family history of malignancy or significant medical problems. She had stopped breast feeding her 16-month-old child 3 months prior to hospital admission. The patient was 159 cm tall and weighed 57 kg, with an E cup bra size. Clinical breast examination revealed a main mass of 50 mm in the lower inner quadrant of the right breast and a second mass located 25 mm lower in the submammary fold. Mammography was classified as American College of Radiology (ACR) category 2 on the left breast and ACR category 5 on the right breast. In the right breast, the mammography showed the presence of four irregular masses: a single bilobed mass in the lower inner quadrant and three masses at the union of the lower quadrants. There was no evidence of calcifications.",
+        "ID: NEJMcpc1913470, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The most likely outcome of this patient's condition is that she will undergo a biopsy of the breast mass.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

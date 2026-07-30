@@ -1,0 +1,12 @@
+{
+    "background": "An 8-year-old girl comes to the physician because of a 2-day history of hematuria. Two weeks ago, she had a sore throat that resolved without treatment. Physical examination shows 1+ pitting edema of the lower legs and ankles. Urinalysis shows numerous RBCs and 3+ proteinuria. Her antistreptolysin O titer is elevated. Formation of which of the following is most likely involved in the underlying mechanism of this patient's symptoms?",
+    "option": "\nA. Antigen-specific IgE binding to mast cells \nB. Tissue-specific antibodies \nC. Antigen-antibody complexes \nD. Presensitized CD8+ cytotoxic T-cells\n",
+    "ground_truth": "C",
+    "prediction": "immune complex deposition",
+    "document": [
+        "ID: StatPearls, Content: Symptoms are usually apparent between 1 and 3 weeks after a streptococcal throat infection or 3-6 weeks in cases of skin infection. The presenting features could include microscopic or gross hematuria, proteinuria, hypertension, edema, and elevation in serum creatinine. In serum sickness, a complete blood count (CBC) with a differential count may show neutropenia, eosinophilia, or thrombocytopenia. Hepatitis serologies can be performed to assess for hepatitis B infection. Inflammatory markers, erythrocyte sedimentation rate (ESR), and C-reactive protein (CRP) are elevated. Complement consumption will result in low C3, C4, and CH50 levels. Urinalysis may show mild proteinuria. Skin lesions, when biopsied, may show leukocytoclastic vasculitis that is non-specific.",
+        "ID: NEJMicm2216266, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps2034802, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': '<final_result>immune complex deposition</final_result>', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

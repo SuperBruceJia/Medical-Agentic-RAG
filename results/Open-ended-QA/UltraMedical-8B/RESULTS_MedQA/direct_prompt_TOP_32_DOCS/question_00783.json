@@ -1,0 +1,19 @@
+{
+    "background": "A 3-year-old male is brought by his mother to the pediatrician's office. The mother and child are refugees from Somalia and arrived in the United States one week ago. They were recently placed in temporary housing. The mother reports that the child has been chronically tired and subdued since before their arrival in the United States. The child was born at 38 weeks gestation with the help of a local midwife. The child’s temperature is 98.2°F (36.8°C), blood pressure is 105/60 mmHg, pulse is 90/min, and respirations are 18/min. Physical examination reveals a listless child with a rotund abdomen and positive fluid wave. Notable lower extremity edema is present. This patient's condition is most likely caused by a deficiency in which of the following?",
+    "option": "\nA. Total caloric intake \nB. Relative protein intake \nC. Relative carbohydrate intake \nD. Relative fat intake\n",
+    "ground_truth": "B",
+    "prediction": " Vitamin B1 (Thiamine) ",
+    "document": [
+        "ID: PMC11409344, Content: Approximately 1 week prior to the ED presentation in this case report, she was transitioned off the 3232A formula to breastmilk. On examination, the patient’s vitals were as follows: blood pressure of 77/53 mm Hg, a heart rate of 174 beats/min, a body temperature of 35.7°C, respiratory rate of 50 breaths/min, oxygen saturation was 100% and she weighed 4.77 kg. The patient appeared well developed and well nourished. She was active, fussy and ill appearing with mild respiratory distress, nasal flaring, mild grunting with prolonged expiratory phase. Her breath sounds were normal. Her cardiovascular exam showed tachycardia with good pulses in her extremities. The patient’s abdomen was distended and firm (figure 1). An umbilical hernia was present and easily reduced. She had a healed surgical scar in the right abdomen. There was no hepatosplenomegaly. There was no tenderness and bowel sounds were increased.",
+        "ID: NEJMcpc1904048, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2309725, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Vitamin B1 (Thiamine) </final_result>\n\nThe patient's presentation with chronic fatigue, a rotund abdomen, positive fluid wave (suggesting ascites), and lower extremity edema is suggestive of beriberi, which is caused by a deficiency of thiamine (vitamin B1). Beriberi can present in two forms: wet beriberi, which affects the cardiovascular system, and dry beriberi, which affects the nervous system. The child's symptoms of fatigue and physical signs of edema and ascites could be indicative of wet beriberi, which is characterized by high output heart failure. This condition is more common in populations with diets deficient in thiamine, which is often the case in refugee populations with limited access to a variety of foods. The child's history of being born at 38 weeks gestation and delivered by a midwife may also suggest that the child did not receive the necessary thiamine supplementation that is typically given to newborns to prevent this deficiency.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

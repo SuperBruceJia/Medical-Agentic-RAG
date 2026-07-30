@@ -1,0 +1,24 @@
+{
+    "background": "A 25-year-old female with Hodgkin's lymphoma presents with a several day history of edema. Lab studies show:\n\nSerum Na+: 140 mmol/L\nSerum K+: 3.5 mmol/L\nSerum albumin: 1.9 g/dL\nTotal serum bilirubin: 1.0 mg/dL\nSerum creatinine: 1.2 mg/dL\n\nUrinalysis shows 4+ proteinuria and fatty casts. What is the most likely diagnosis?",
+    "option": "\nA. Focal segmental glomerulosclerosis \nB. Membranous nephropathy \nC. Minimal change disease \nD. Amyloidosis\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: NEJMcpc1712228, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211356, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1916252, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1712228, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC6229221, Content: A review of her outpatient laboratories 3 months prior showed a baseline creatinine of 2.4 mg/dL with corresponding eGFR of 21 mL/min/1.73 m2 (MDRD). Prior urinalysis was positive for 100 of protein with no RBC or blood. Prior serologies including Hepatitis B Ag, Hepatitis C Ab, HIV and antinuclear antibody (ANA) were all negative. Her spot urine protein creatinine ratio was 2.1 g. Investigations Serological work up, bronchoscopy, CT and renal biopsy. Differential diagnosis Acute renal failure with pulmonary oedema and uremic haemoptysis. Acute heart failure. Respiratory tract infection with prerenal renal failure and or postinfectious GN. Systemic lupus erythematosus.",
+        "ID: NEJMcpc2402483, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402498, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Amyloid can accumulate in the liver, spleen, kidney, heart, nerves, and blood vessels causing different clinical syndromes including cardiomyopathy, hepatomegaly, proteinuria, macroglossia, autonomic dysfunction, ecchymoses, neuropathy, renal failure, hypertension, and corneal and vitreous abnormalities. This disease is treated most likely in the framework of clinical trials and depending on the risk stratification according to the Standard Mayo Clinic staging system. Systemic AL Amyloidosis, Pathology, red-positive glomerular deposits in the mesangium, Capillary walls, Bowman's Capsule, Kidney Biopsy, Microscopy, Congo red stained Contributed by Desport et al. ; BioMed Central (CC By 2.0) http://creativecommons.org/licenses/by/2.0 Systemic AL Amyloidosis, Pathology, Immunofluorescence, Glomerular amyloid deposits positively stained with anti-lambda conjugate Contributed by Desport et al."
+    ],
+    "response": {
+        "content": "<final_result>C. Minimal change disease</final_result>\n\nThe patient's presentation with significant edema, heavy proteinuria (4+ on urinalysis), and the presence of fatty casts, in the context of a normal serum creatinine and relatively normal electrolytes, strongly suggests a nephrotic syndrome. The low serum albumin (1.9 g/dL) further supports this diagnosis, as albumin is lost in the urine in nephrotic syndrome. Among the options provided, minimal change disease (MCD) is the most common cause of nephrotic syndrome in adults, especially in the absence of other specific findings that would point to other causes like focal segmental glomerulosclerosis or membranous nephropathy. Amyloidosis, while possible, typically presents with more systemic involvement and a higher serum creatinine, which is not seen in this patient.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

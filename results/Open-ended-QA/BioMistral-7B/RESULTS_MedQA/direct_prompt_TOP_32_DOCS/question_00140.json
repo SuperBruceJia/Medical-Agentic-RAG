@@ -1,0 +1,17 @@
+{
+    "background": "A 24-year-old pregnant woman at 28 weeks gestation presents to the emergency department with complaints of fever with chills and pain in her knee and ankle joints for the past 2 days. She also complains of headaches and difficulty moving her neck. Further questioning reveals that she had a tick bite on her arm while gardening a few days ago. Past medical history is noncontributory. She takes a multivitamin with iron and folate every day and has been receiving regular prenatal care and the pregnancy is progressing normally. On examination, an erythematous rash is seen on her right arm, as shown in the accompanying photograph. Her obstetric examination is normal. Ultrasound of the fetus is reassuring with a normal heartbeat and no gross abnormalities. A specimen is collected to test for Lyme disease. What is the next best step for this patient?",
+    "option": "\nA. Ibuprofen \nB. Tetracycline \nC. Amoxicilin \nD. Gentamicin\n",
+    "ground_truth": "C",
+    "prediction": "The next best step for this patient is to start doxycycline treatment while awaiting the results of the Lyme disease test. If the test is positive, the treatment can be continued. If the test is negative, the treatment can be discontinued.",
+    "document": [
+        "ID: NEJMcpc1516451, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>The next best step for this patient is to start doxycycline treatment while awaiting the results of the Lyme disease test. If the test is positive, the treatment can be continued. If the test is negative, the treatment can be discontinued.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

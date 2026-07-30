@@ -1,0 +1,17 @@
+{
+    "background": "A 56-year-old patient is being treated with oral amoxicillin for community-acquired pneumonia. The plasma clearance of the drug is calculated as 15.0 L/h. Oral bioavailability of the drug is 75%. Sensitivity analysis of a sputum culture shows a minimal inhibitory concentration of 1 \u03bcg/mL for the causative pathogen. The target plasma concentration is 2 mg/L. If the drug is administered twice per day, which of the following dosages should be administered at each dosing interval to maintain a steady state?",
+    "option": "\nA. 270 mg \nB. 480 mg \nC. 240 mg \nD. 540 mg\n\"\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: Amoxicillin duration and dose for community-acquired pneumonia in children the CAP-IT fact, Content: However, there are few data to inform whether or not three times daily dosing is likely to achieve pharmacokinetic/pharmacodynamic parameters better than twice-daily dosing. The available data suggest that, in the case of total amoxicillin doses of 25\u201350 mg/kg/day, twice-daily dosing should be sufficient to achieve adequate T > MIC and a Brazilian group recently demonstrated non-inferiority of twice-daily dosing compared with thrice-daily dosing in childhood CAP. Together with a likely improvement in adherence to less frequent administration, twice-daily dosing is, therefore, widely recommended."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

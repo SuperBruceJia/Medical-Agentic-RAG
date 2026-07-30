@@ -1,0 +1,17 @@
+{
+    "background": "A 32-year-old woman with cerebral palsy from childbirth comes to the emergency department for a few days of dark urine associated with an episode of high fever and dry cough. On admission, the CBC showed 16900 leukocytes/mm3 (85% S, 11% L, 4% M), hemoglobin 6.3 g/dL; MCV 109 fl, 360000 platelets/mm3. In the biochemistry LDH 2408; bilirubin 6.8 mg/dl, (unconjugated bilirubin 6.1 mg/dl), normal GOT and GPT. The morphological study of blood showed macrocytic anisocytosis with frequent spherocytic forms and polychromatophilia without blasts. The irregular antibody study is positive for panagglutinin, making crossmatching difficult. What would be your suspicion and the most appropriate treatment?",
+    "option": "\nA. Medullary aplasia and immunotherapy with thymoglobulin and cyclosporine \nB. Hereditary spherocytosis and splenectomy \nC. Autoimmune hemolytic anemia associated with respiratory infection and corticosteroids \nD. Pernicious anemia and periodic injections of vitamin B12 \nE. Acute leukemia and chemotherapy\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: pubmed23n0357, Content: We present a four-month-old girl with severe hemolytic anemia and reticulocytopenia. This case is the youngest with hemolytic anemia encountered in our hospital. Findings of autoimmune hemolytic anemia were preceded by diphtheria-pertussis-tetanus (DPT) and oral polio vaccines which were given one month before. At admission, she had heart failure, her hemoglobin (Hb) was 27 gm/L, hematocrit (Hct) 8.5 percent, reticulocyte count 0.2 percent, and gamma and non-gamma Coombs tests were positive. Plasma Hb was 23 percent (N &lt; 3%) and haptoglobin 0 mg/dl. Bone marrow aspiration smear revealed erythroid hyperplasia. No infection, immunodeficiency or malignancy could be established. She received multiple transfusions and did not respond to methyl prednisolone therapy of seven days' duration, but was successfully treated with a combination of immunosuppressive therapy (cyclophosphamide, 6-mercaptopurine, intravenous immunoglobulin and prednisolone, which was added later). This case is interesting in that the disease was preceded by DPT vaccination, was associated with reticulocytopenia and was resistant to steroids."
+    ],
+    "response": {
+        "content": " <final_result>C</final_result>The patient presented with a leukocytosis with a left shift, elevated LDH, and spherocytosis, which led to the suspicion of autoimmune hemolytic anemia associated with respiratory infection. The patient was treated with corticosteroids and antibiotics.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

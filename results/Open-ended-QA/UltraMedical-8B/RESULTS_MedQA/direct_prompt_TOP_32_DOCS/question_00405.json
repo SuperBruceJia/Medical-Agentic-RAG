@@ -1,0 +1,19 @@
+{
+    "background": "A 58-year-old male with a history of obesity and hypertension presents to his primary care physician for a follow-up visit. He reports that he feels well and has no complaints. He currently takes hydrochlorothiazide. His temperature is 98.6°F (37°C), blood pressure is 135/80 mmHg, pulse is 86/min, and respirations are 17/min. His BMI is 31 kg/m2. Results of a lipid panel are: Total cholesterol is 280 mg/dl, triglycerides are 110 mg/dl, HDL cholesterol is 40 mg/dl, and LDL cholesterol is 195 mg/dl. Her physician considers starting her on atorvastatin. Which of the following will most likely decrease after initiating this medication?",
+    "option": "\nA. Mevalonate \nB. Acetoacetyl-CoA \nC. Diacyglycerol \nD. High-density lipoprotein\n",
+    "ground_truth": "A",
+    "prediction": "LDL cholesterol",
+    "document": [
+        "ID: NEJMcps1800926, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NCT00133094, Content: Eligibility module details: Eligibility criteria is Inclusion Criteria: 1. Diagnosis of atherosclerosis and/or diabetes mellitus 2. Males age 45-70 3. Females age 55-70, at least 1 year post-menopausal 4. No contraindication to HMG-Co A inhibitor therapy 5. No administration of lipid lowering agents, except simvistatin less than or equal to 10 mg/day 6. TSH level greater than 0.34 and less than 5.6 IU 7. Urine protein less than or equal to 300 mg% 8. Lipid profile consistent with Fredrickson type hyperlipidemia: total cholesterol greater than or equal to 140 mg% and less than or equal to 300 mg%; LDL-C greater than or equal to 100 mg%; and triglycerides less than 400 mg% 9. Normal liver function tests (SGOT \\< 42 IU; SGPT \\<60 IU and CPK \\<269 IU) 10.",
+        "ID: StatPearls, Content: Blood pressure: Greater than or equal to 130/85 mm Hg, or individuals on drug treatment for hypertension. Coronary heart disease presents as myocardial infarction, angina pectoris, heart failure, or coronary death. Atherosclerosis is the primary culprit in most cases of coronary heart disease. Lipids and lipoproteins are well-established risk factors for developing ASCVD. Large clinical trials have demonstrated that lipid-lowering therapy can significantly reduce the risk of ASCVD events. Risk-enhancing factors such as a family history of premature ASCVD, metabolic syndrome, chronic kidney disease, premature menopause, chronic inflammatory disorders, high-risk ethnic groups (eg, South Asian), persistent elevations of LDL-C greater than or equal to 160 mg/dL or triglycerides greater than or equal to 175 mg/dL, high-sensitivity C-reactive protein greater than or equal to 2.0 mg/L, and ankle-brachial index less than 0.9. For dyslipidemia, obtaining a detailed family history is crucial."
+    ],
+    "response": {
+        "content": "<final_result>LDL cholesterol</final_result>\n\nAtorvastatin is a statin medication that works by inhibiting HMG-CoA reductase, an enzyme involved in the synthesis of cholesterol in the liver. This action primarily reduces the production of low-density lipoprotein (LDL) cholesterol, which is often referred to as \"bad\" cholesterol due to its association with an increased risk of cardiovascular diseases. While atorvastatin can also modestly increase high-density lipoprotein (HDL) cholesterol and decrease triglycerides, the most significant and consistent effect is the reduction in LDL cholesterol levels.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

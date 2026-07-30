@@ -1,0 +1,19 @@
+{
+    "background": "Patients with the diagnosis of sickle cell anemia make a specific type of hemoglobin known as HgbS. This mutation results in the sickling of their red blood cells when exposed to inciting factors such as hypoxic conditions. Patients are often treated with hydroxyurea, which has which of the following direct effects on their hemoglobin physiology?",
+    "option": "\nA. Decreases oxygen carrying capacity of hemoglobin \nB. Increases levels of fetal hemoglobin (HgbF) \nC. Decreases levels of HgbS \nD. Decreases levels of fetal hemoglobin (HgbF)\n",
+    "ground_truth": "B",
+    "prediction": "{'content': 'The correct answer is that hydroxyurea directly inhibits the polymerization of HgbS.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: PMC11459696, Content: The most common and severe form occurs when HbS (HbSS) is inherited from both parents, with the compound heterozygous states HbSC and HbS/\u03b2 thalassaemia making up most of the remainder in most populations.",
+        "ID: PMC7962145, Content: In utero and during infancy, the abnormal HbS protein is produced at very low levels because the erythrocytes have not yet shifted from expression of the \u03b3-globin gene (HBG), which encodes the developmentally regulated component of HbF, to expression of the HBB gene, a phenomenon known as hemoglobin switching. Thus, infants with sickle cell disease are typically free of clinical symptoms, owing to the potent antisickling properties of HbF combined with the lower levels of HbS.13 In older children and adults, a higher level of HbF is associated with lower disease severity in sickle cell disease,14,15 as has been observed in persons with hereditary persistence of HbF and in those who have a good response to hydroxyurea.15\u201318 The overall percentage of HbF is important, but equally critical is the level of HbF within each red cell. To exert a beneficial effect, HbF must be distributed broadly enough to protect a high proportion of cells from intracellular HbS polymerization.",
+        "ID: wiki20220301en130, Content: Hemoglobin F is the primary hemoglobin produced by the fetus. The hemoglobin transports oxygen efficiently in a low oxygen environment. The hemoglobin production stops at birth and decreases to adult levels by the age of one or two. The levels can be normal to increased in beta thalassemia. Hemoglobin F frequently increases in individuals with sickle cell anemia and sickle cell-beta thalassemia. Individuals with sickle cell and increase of Hb F have a milder case of the disease. There are situations where the Hb F is increased. This rare condition is called Hereditary Persistence of Fetal Hemoglobin (HPFH). This is a group of disorders where the Hemoglobin F is increased without signs or clinical features of thalassemia. Some different ethnic groups have different mutations that cause HPFH. Hb F can also be increase by acquired conditions that involve the red blood cells. Elevated Hemoglobin F levels are also associated with Leukemia and myeloproliferative disorders."
+    ],
+    "response": {
+        "content": "The correct answer is that hydroxyurea directly inhibits the polymerization of HgbS.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

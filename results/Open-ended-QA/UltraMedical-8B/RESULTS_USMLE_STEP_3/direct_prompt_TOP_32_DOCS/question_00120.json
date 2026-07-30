@@ -1,0 +1,19 @@
+{
+    "background": "A 30-year-old man comes to the office because of an itchy and painful facial rash that has worsened since he first noticed it 1 day ago. He has no other symptoms and says he otherwise has been generally healthy. Medical history is unremarkable and he takes no medications. He does not use any substances. He is unmarried and is not currently in a romantic relationship but has been sexually active with multiple female partners during the past year. Vital signs are within normal limits. Physical examination shows an erythematous macular rash with several 1- to 2-mm raised vesicles that do not cross the midline over the left forehead and periorbital area. There are no other abnormalities. Acyclovir therapy is initiated. Which of the following is the most appropriate next step?",
+    "option": "\nA. Referral to a dermatologist \nB. Serum HIV antibody test \nC. Skin biopsy \nD. Tzanck test\n",
+    "ground_truth": "B",
+    "prediction": "Advise the patient to abstain from sexual activity until the rash has completely resolved to prevent potential transmission of the virus to his sexual partners.",
+    "document": [
+        "ID: NEJMcpc2402482, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107352, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211511, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Advise the patient to abstain from sexual activity until the rash has completely resolved to prevent potential transmission of the virus to his sexual partners.</final_result>\n\nThe patient's presentation is consistent with herpes zoster (shingles), which is caused by the reactivation of the varicella-zoster virus (VZV), the same virus that causes chickenpox. The characteristic rash, which is erythematous and vesicular, and its distribution on one side of the face, suggest this diagnosis. The fact that the rash does not cross the midline is a key clinical feature that supports this.\n\nHerpes zoster is highly contagious to individuals who have not had chickenpox or the vaccine, and can be transmitted through direct contact with the vesicular lesions. Although the varicella-zoster virus is typically transmitted through the respiratory route in children (chickenpox), it can also be transmitted to non-immune individuals through direct contact with the lesions in herpes zoster (shingles).\n\nThe patient's sexual history and the fact that he has multiple female partners increase the risk of transmission to them if they are non-immune. Advising the patient to abstain from sexual activity until the rash has completely resolved is important to prevent potential transmission of the virus to his sexual partners, who may not be immune and could develop a more severe form of the infection if they contract VZV.\n\nAdditionally, the patient should be informed about the importance of completing the full course of antiviral therapy (acyclovir in this case), as this can help to reduce the severity and duration of the rash, as well as the risk of postherpetic neuralgia, a common complication of herpes zoster.\n\nPublic health considerations also come into play, as the patient should be counseled on the importance of not attending school or work until the lesions have crusted over, to prevent spreading the virus to others, especially in settings like schools where the population may include individuals who are at higher risk for severe disease (e.g., immunocompromised individuals).",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

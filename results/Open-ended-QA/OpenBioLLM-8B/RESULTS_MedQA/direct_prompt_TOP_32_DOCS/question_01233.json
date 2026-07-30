@@ -1,0 +1,19 @@
+{
+    "background": "A 30-year-old Japanese woman is brought to the emergency department after fainting at work. She says she was only unconscious for a moment and recovered quickly. She reports increasing fatigue and joint pain for the past 4 months. Her blood pressure is 90/60 mm Hg, and her temperature is 36.6°C (98.0°F). On physical examination, the patient is fully conscious. Her radial pulse is absent at her right wrist and 1+ at her left wrist. Laboratory findings are significant for the following:\nHemoglobin: 10.9 g/dL\nHematocrit: 34.7%\nLeukocyte count: 5,500/mm3\nNeutrophils: 65%\nLymphocytes: 30%\nMonocytes: 5%\nMean corpuscular volume: 78.2 μm3\nPlatelet count: 190,000/mm3\nErythrocyte sedimentation rate: 56 mm/h\nWhat complications is this patient at risk for?",
+    "option": "\nA. Myocardial infarction \nB. Tongue infarction \nC. Palpable purpura \nD. Polyneuropathy\n",
+    "ground_truth": "A",
+    "prediction": "{'content': \"The patient is at risk for hypovolemic shock. The low blood pressure (90/60 mm Hg), along with the absence of a radial pulse on one side and a weak pulse on the other, suggests significant reduced blood flow to vital organs. The laboratory findings of a low hemoglobin (10.9 g/dL) and hematocrit (34.7%), along with a high erythrocyte sedimentation rate (56 mm/h), suggest anemia and inflammation, which can lead to decreased blood volume and subsequent shock. The patient's symptoms of fatigue and joint pain, along with the physical examination findings and laboratory results, do not support other specific complications such as pulmonary embolism, acute myocardial infarction, or sepsis.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc2107347, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1703513, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC7029838, Content: On physical examination, the patient was afebrile (with a temperature of 36.3°C); the heart rate was 91 beats per minute, the blood pressure 96/51 mm Hg, and the oxygen saturation 100% while she was breathing ambient air. She was thin and appeared fatigued. She had conjunctival pallor. There was no cervical or supraclavicular lymphadenopathy. Her heart rate and rhythm were regular, and there was a grade 2/6 systolic flow murmur. Jugular venous pressure was not elevated. Her lungs were clear on auscultation, and her abdomen was soft, nontender, and nondistended, without hepatosplenomegaly. She had no edema in the legs and no bruising or petechiae. There was no clubbing or cyanosis of the feet or hands. The gait was normal, strength was intact in the legs and arms, and proprioception and sensation to light touch and temperature were normal. The deep tendon reflexes were 2+ throughout. The Babinski sign was absent."
+    ],
+    "response": {
+        "content": "The patient is at risk for hypovolemic shock. The low blood pressure (90/60 mm Hg), along with the absence of a radial pulse on one side and a weak pulse on the other, suggests significant reduced blood flow to vital organs. The laboratory findings of a low hemoglobin (10.9 g/dL) and hematocrit (34.7%), along with a high erythrocyte sedimentation rate (56 mm/h), suggest anemia and inflammation, which can lead to decreased blood volume and subsequent shock. The patient's symptoms of fatigue and joint pain, along with the physical examination findings and laboratory results, do not support other specific complications such as pulmonary embolism, acute myocardial infarction, or sepsis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

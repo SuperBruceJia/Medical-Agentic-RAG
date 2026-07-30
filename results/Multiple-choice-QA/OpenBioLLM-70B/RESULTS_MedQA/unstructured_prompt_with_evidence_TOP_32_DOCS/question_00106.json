@@ -1,0 +1,17 @@
+{
+    "background": "A 50-year-old man presents to his primary care doctor following an inguinal hernia repair. The patient reports no pain in his lower abdomen or groin, no constipation, and states that he enjoys his usual diet. He denies any use of alcohol, tobacco, or illicit drugs. He has returned to work as a cruise ship attendant. Preoperative workup included chest radiography which demonstrated an opacification in his right middle lobe. The patient agrees to undergo computed tomography (CT) of his chest without contrast for further evaluation. The radiologist reports an 8 mm nodule in the patient's peripheral right middle lobe that has regular margins and appears calcified. One year later, the patient obtains another chest CT without contrast that reports the nodule size as 10 mm with similar characteristics. What is the most appropriate next step in management?",
+    "option": "\nA. CT chest without contrast in 24 months \nB. Positive emission tomography (PET) of chest now \nC. Right middle lobectomy now \nD. Bronchoscopy-guided biopsy now\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcpc1610100, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201234, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1509455, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802831, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211354, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616023, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1610100, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616023, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': '<final_result>B. Positive emission tomography (PET) of chest now</final_result>  The most appropriate next step in management for this patient is to perform a positive emission tomography (PET) of the chest now. This decision is based on the presence of an 8 mm nodule in the peripheral right middle lobe that has regular margins and appears calcified, with a slight increase in size from 8 mm to 10 mm over a one-year period.  Given the characteristics of the nodule and its growth, it is important to assess for metabolic activity using PET scan, which can help differentiate between benign and malignant nodules. PET scan can detect increased uptake of 18F-fluorodeoxyglucose (FDG) by cancer cells, indicating malignancy.  Therefore, performing a PET scan of the chest now will provide valuable information regarding the nature of the nodule and guide further management decisions.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

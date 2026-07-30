@@ -1,0 +1,17 @@
+{
+    "background": "A 27-year-old college student presents to his physician for constant fatigue. The patient states that for the past several weeks he has felt oddly fatigued and has struggled to complete his work. He is a foreign exchange student and is concerned he will fail out of his academic program. He has experienced some occasional nausea and vomiting which has caused him to lose weight. The patient is a first year college student, drinks alcohol regularly, smokes marijuana, and has unprotected sex with multiple partners. His temperature is 99.5\u00b0F (37.5\u00b0C), blood pressure is 127/68 mmHg, pulse is 90/min, respirations are 17/min, and oxygen saturation is 98% on room air. Laboratory values are ordered as seen below.\n\nSerum:\nNa+: 139 mEq/L\nCl-: 100 mEq/L\nK+: 4.3 mEq/L\nHCO3-: 25 mEq/L\nBUN: 20 mg/dL\nGlucose: 99 mg/dL\nCreatinine: 1.1 mg/dL\nCa2+: 10.2 mg/dL\nTotal bilirubin: 2.0 mg/dL\nAST: 85 U/L\nALT: 92 U/L\n\nUrine\nColor: Amber/brown\nMarijuana: Positive\nAmphetamines: Positive\nCocaine: Positive\n\nThe patient refuses an examination of his genitals. Which of the following is the best diagnostic test?",
+    "option": "\nA. CAGE questions \nB. Uretheral swab and culture \nC. Viral core antibody \nD. Viral surface antibody\n",
+    "ground_truth": "C",
+    "prediction": "The best diagnostic test is a CT scan of the abdomen and pelvis to evaluate for appendicitis and retroperitoneal abscesses. ",
+    "document": [
+        "ID: PMC5747796, Content: Investigations Medical screening labs were ordered and yielded the following: urine screen positive for tetrahydrocannabinoids and negative for phencyclidine, benzodiazepine, cocaine metabolites, amphetamines, opiate, barbiturates, methadone and ethanol; white cell count 8.38 10^3/uL, haemoglobin 14.8 g/dL, haematocrit 43 %, platelet count 321 10^3/uL, Na 140 mmol/L, K 3.9 mmol/L, Cl 101 mmol/L, CO2 24 mmol/L, blood urea nitrogen 13 mg/dL, Cr 0.93 mg/dL, glucose 88 mg/dL, alkaline phosphatase 111, total bilirubin 0.2 mg/dL, direct bilirubin <0.2 mg/dL, alanine aminotransferase 16 U/L, aspartate aminotransferase 15 U/L, albumin 4.2 g/dL, protein 6.7 g/dL, and thyroid-stimulating hormone 2.64 u[IU]/ml. Chest radiograph (posterioranterior, lateral): no acute cardiopulmonary disease."
+    ],
+    "response": {
+        "content": " <final_result>The best diagnostic test is a CT scan of the abdomen and pelvis to evaluate for appendicitis and retroperitoneal abscesses. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

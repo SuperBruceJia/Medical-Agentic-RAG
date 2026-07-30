@@ -1,0 +1,17 @@
+{
+    "background": "A 27-year-old male suddenly develops severe abdominal cramping and bloody diarrhea. The patient reports consuming undercooked ground beef four days prior to the onset of the symptoms. Which of the following best describes the toxin-mediated mechanism of this disease process?",
+    "option": "\nA. Depolymerization of actin filaments in gastrointestinal mucosal cells, leading to mucosal cell death \nB. Increased pH of gastrointestinal lumen resulting in reduced mucosal absorption \nC. Increased intracellular cAMP in gastrointestinal mucosal cells, resulting in decreased absorption and increased secretion in the digestive tract \nD. Inhibition of the 60S ribosomal subunit, resulting in decreased protein synthesis in gastrointestinal mucosal cells\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: Large intestinal biopsy of hemorrhagic colitis specimens demonstrates cellular hemorrhage and edema characteristic of intestinal inflammation. The histologic features resemble a pattern similar to ischemic colitis and other toxin-mediated infectious colitis like,making O157: H7 challenging to differentiate on histology alone. After ingestion of O157: H7, the bacteria bind to the intestinal mucosa and begin releasing Shiga toxin. The toxin, in turn, disrupts protein synthesis in the epithelial cells lining intestinal mucosa, leading to cell death, sloughing of the mucosa, and eventual bloody diarrhea. Following exposure to the Shiga toxin, diarrhea, often the hemorrhagic variety, develops three days after exposure to the contaminated food specimen. After three days of diarrheal symptoms, diarrhea will become bloody in approximately 90% of affected patients."
+    ],
+    "response": {
+        "content": " <final_result>D. Inhibition of the 60S ribosomal subunit, resulting in decreased protein synthesis in gastrointestinal mucosal cells</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

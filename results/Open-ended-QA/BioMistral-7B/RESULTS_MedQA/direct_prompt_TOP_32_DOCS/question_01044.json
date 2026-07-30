@@ -1,0 +1,17 @@
+{
+    "background": "A 4-year-old boy presents to the pediatrician\u2019s office. His mother complains that he has been sleeping poorly, and she has noticed that he often scratches his perianal area. A scotch tape test is found to be positive and mebendazole is prescribed. Into which of the following subsets have the na\u00efve T cells (TH0) developed due to the infection in this patient?",
+    "option": "\nA. TH1 cells \nB. TH2 cells \nC. TH17 \nD. T0 cells\n",
+    "ground_truth": "B",
+    "prediction": "CD4+ T helper 1 cells (TH1)",
+    "document": [
+        "ID: PMC11323209, Content: Patient 5 Patient 5 was an 11-year-old girl from Bosnia and Herzegovina who had severe autoimmune enteritis\u2013associated constipation and abdominal pain and distention. She took multiple laxatives and enemas to facilitate a bowel movement, which culminated in numerous hospitalizations, totaling 23 days over a period of 6 months (Fig. S30O through S30R). This adversely affected her school attendance, recorded on 40% of open school days (Fig. S30S). She was malnourished (Fig. 5C and Fig. S30T and S30U) and had anti-histamine-refractory urticaria and recurrent oral candidiasis, with an average of three episodes per year treated with fluconazole. Endoscopy revealed gastric and duodenal T-cell infiltration, increased interferon-\u03b3 pathway signals, and reduced presence of enteroendocrine cells (Figs. S37 and S38)."
+    ],
+    "response": {
+        "content": " <final_result>CD4+ T helper 1 cells (TH1)</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

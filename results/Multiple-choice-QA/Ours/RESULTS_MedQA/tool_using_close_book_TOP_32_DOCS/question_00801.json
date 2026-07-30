@@ -1,0 +1,51 @@
+{
+    "background": "A 32-year-old woman comes to the physician because of fatigue, breast tenderness, increased urinary frequency, and intermittent nausea for 2 weeks. Her last menstrual period was 7 weeks ago. She has a history of a seizure disorder treated with carbamazepine. Physical examination shows no abnormalities. A urine pregnancy test is positive. The child is at greatest risk of developing which of the following complications?",
+    "option": "\nA. Renal dysplasia \nB. Meningocele \nC. Sensorineural hearing loss \nD. Vaginal clear cell carcinoma\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcpc1710566, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402498, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Alternative potential diagnoses should be based on the patient’s history and physical exam findings. Differential diagnoses to consider include: Patients who have experienced eclampsia are at a higher risk of developing preeclampsia in future pregnancies, with a recurrence rate of approximately 25% for preeclampsia and 2% for eclampsia, especially if eclampsia occurred in the second trimester. Patients with eclampsia are associated with a 12-fold increased risk of cardiovascular complications, including heart attacks, strokes, and heart failure during the same hospitalization.",
+        "ID: PMC4691866, Content: The patient reported a history of seizures, first noted by her family in the first few days to weeks after her birth. Her delivery was complicated by a nuchal cord, and emergency caesarean section was required. She was medicated with antiepileptic drugs for 2–3 years during childhood. She discontinued the medications and was seizure free until she experienced five seizures between the ages of 15 and 19 years. She did not undergo a formal work up nor did she receive treatment with antiepileptic drugs during adolescence; however, she did not have another episode since the final seizure. The patient also described mild-to-severe headaches throughout her life, attributed to migraine. She was born and lived in central Mexico prior to immigrating to California, USA, at age 6. She denied any travel to Mexico since, and had not recently consumed raw or undercooked foods.",
+        "ID: PMC11191011, Content: The patient is a gravida 1 para 0 female in her mid 20s at 16 weeks 5 days dated by 6 week ultrasound who presented to an outside emergency department with a 3 day history of progressive generalised abdominal worse in the epigastric region which ‘felt like someone punched me’ which radiated to her back, arms and shoulders. She has no significant risk factors for pre-eclampsia other than nulliparity. At the outside facility, the patient had multiple systolic blood pressures greater than 160 mm Hg and had a witnessed 30 s seizure which resolved with an intravenous (IV) injection of 2 mg of lorazepam and 4 g magnesium sulfate loading dose. She received a CT scan of her head which was negative for signs of mass effect or gross haemorrhage or ischaemia. She then received two doses of IV labetalol and was initiated on a magnesium sulfate infusion for seizure prophylaxis pending transfer to our institution.",
+        "ID: NEJMcpc1610098, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: The overdose of sympathomimetic agents presents with tachycardia, hypertension, diaphoresis, and agitation. Withdrawal from benzodiazepines or ethanol can present with tremors, tachycardia, hypertension, and hyperthermia and progress to seizures. Anticholinergic toxicity is characterized by altered mental status, anhidrotic hyperthermia, mydriasis, flushing, and urinary retention. Finally, delivery can precipitate thyroid storm, which presents with hyperthermia, hyperreflexia, nausea, vomiting, and abdominal pain. Morbidity from postpartum infections affects 5 to 10% of pregnant patients. The prognosis of puerperal infections is directly related to the severity of the infection. Patients who develop sepsis have estimated mortality of 20%. Mortality for septic shock is approximately 40%. All postpartum infections can progress to sepsis, bacteremia, shock, and death if not treated appropriately."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 32-year-old woman comes to the physician because of fatigue, breast tenderness, increased urinary frequency, and intermittent nausea for 2 weeks. Her last menstrual period was 7 weeks ago. She has a history of a seizure disorder treated with carbamazepine. Physical examination shows no abnormalities. A urine pregnancy test is positive. The child is at greatest risk of developing which of the following complications?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Renal dysplasia \nB. Meningocele \nC. Sensorineural hearing loss \nD. Vaginal clear cell carcinoma\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-5e6cad02eaa642b58525680a4d1dce38",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Renal dysplasia - This is a congenital disorder where the kidneys do not develop properly. It is not typically associated with carbamazepine exposure. B. Meningocele - This is a type of neural tube defect where the meninges protrude through a defect in the vertebral column. Carbamazepine is known to increase the risk of neural tube defects. C. Sensorineural hearing loss - This condition involves damage to the inner ear or the auditory nerve. It is not commonly linked to carbamazepine exposure during pregnancy. D. Vaginal clear cell carcinoma - This is a rare cancer that has been associated with diethylstilbestrol (DES) exposure in utero, not carbamazepine.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "The best answer based on the patient's specific condition and the known risks associated with carbamazepine use during pregnancy is:\n\n<final_result>B. Meningocele</final_result>\n\nCarbamazepine is known to increase the risk of neural tube defects, such as meningocele, in the developing fetus. The other options (renal dysplasia, sensorineural hearing loss, and vaginal clear cell carcinoma) are not typically associated with carbamazepine exposure.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

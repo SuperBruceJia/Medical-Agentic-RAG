@@ -1,0 +1,51 @@
+{
+    "background": "A 25-year-old man comes to the emergency department because he developed chest pain and shortness of breath 1 hour ago, shortly after snorting cocaine for the first time. He rates the chest pain as a 7 on a 10-point scale and notes that the pain is radiating down his left arm. Medical history is unremarkable and the patient takes no medications or any other illicit drugs. He is 178 cm (5 ft 10 in) tall and weighs 70 kg (154 lb); BMI is 22 kg/m². The patient is diaphoretic. Vital signs are temperature 37.5°C (99.5°F), pulse 110/min, respirations 16/min, and blood pressure 200/100 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 95%. Pupils are equal, round, and reactive to light and accommodation. Lungs are clear to auscultation and percussion. Auscultation of the heart discloses an audible S1 and S2. There is no edema, cyanosis, or clubbing of the digits. The patient is fully oriented. He is treated with supplemental oxygen, a 325-mg aspirin tablet, and intravenous nitroglycerin and lorazepam. Despite therapy, he continues to have chest pain and shortness of breath. ECG shows sinus tachycardia with no ST-segment or T-wave abnormalities. Which of the following is the most appropriate additional pharmacotherapy to initiate at this time?",
+    "option": "\nA. Carvedilol \nB. Furosemide \nC. Metoprolol \nD. Phentolamine \nE. Streptokinase\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: NEJMcpc1706111, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100283, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300908, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300906, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027094, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1512452, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900142, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC7213505, Content: On physical examination, her temperature was 37°C, blood pressure 113/69 mm Hg, pulse 108 beats per minute, respiratory rate 24 breaths per minute, oxygen saturation 88% while she was breathing ambient air, and body-mass index (the weight in kilograms divided by the square of the height in meters) 23.5. The mucous membranes were moist, and the nasopharynx and oropharynx had no ulcerations or exudates. The jugular venous pressure was estimated at 6 cm of water. Cardiac examination revealed tachycardia, prominent P2 (the pulmonic component of the second heart sound), and a regular rhythm with no appreciable murmurs. Tachypnea without the use of accessory muscles was noted. Inspiratory crackles were present in the base of both lungs. No wheezing or rhonchi were present. No clubbing, cyanosis, or edema of the arms, hands, legs, or feet was noted. Results of abdominal, neurologic, musculo-skeletal, and cutaneous examinations were normal."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 25-year-old man comes to the emergency department because he developed chest pain and shortness of breath 1 hour ago, shortly after snorting cocaine for the first time. He rates the chest pain as a 7 on a 10-point scale and notes that the pain is radiating down his left arm. Medical history is unremarkable and the patient takes no medications or any other illicit drugs. He is 178 cm (5 ft 10 in) tall and weighs 70 kg (154 lb); BMI is 22 kg/m². The patient is diaphoretic. Vital signs are temperature 37.5°C (99.5°F), pulse 110/min, respirations 16/min, and blood pressure 200/100 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 95%. Pupils are equal, round, and reactive to light and accommodation. Lungs are clear to auscultation and percussion. Auscultation of the heart discloses an audible S1 and S2. There is no edema, cyanosis, or clubbing of the digits. The patient is fully oriented. He is treated with supplemental oxygen, a 325-mg aspirin tablet, and intravenous nitroglycerin and lorazepam. Despite therapy, he continues to have chest pain and shortness of breath. ECG shows sinus tachycardia with no ST-segment or T-wave abnormalities. Which of the following is the most appropriate additional pharmacotherapy to initiate at this time?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Carvedilol \nB. Furosemide \nC. Metoprolol \nD. Phentolamine \nE. Streptokinase\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-9447b8b54d88481396f6151d0e4313b8",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Carvedilol: A non-selective beta-blocker with alpha-1 blocking properties. It could theoretically help with hypertension but is not the first-line treatment for cocaine-induced chest pain and hypertension due to its potential to cause unopposed alpha-adrenergic receptor stimulation.\\nB. Furosemide: A loop diuretic that can reduce preload and afterload, but it is not typically used as a first-line agent in acute cocaine-induced chest pain and hypertension.\\nC. Metoprolol: A selective beta-1 blocker that can reduce heart rate and blood pressure. However, it can also cause unopposed alpha-adrenergic receptor stimulation, which may worsen cocaine-induced vasoconstriction and hypertension.\\nD. Phentolamine: An alpha-adrenergic receptor antagonist that can reverse the vasoconstriction caused by cocaine. It is a more appropriate choice in this scenario to manage cocaine-induced hypertension and chest pain.\\nE. Streptokinase: A thrombolytic agent used to dissolve blood clots. It is not indicated in this case as there is no evidence of an acute coronary syndrome requiring thrombolysis.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the analysis of the patient's condition and the available treatment options, the most appropriate additional pharmacotherapy to initiate at this time is:\n\n<final_result>D. Phentolamine</final_result>\n\nPhentolamine is an alpha-adrenergic receptor antagonist that can effectively reverse the vasoconstriction caused by cocaine. This is particularly important in this case, as the patient is experiencing chest pain and hypertension following cocaine use. Phentolamine can help reduce the blood pressure and alleviate the chest pain by counteracting the effects of cocaine on the sympathetic nervous system. Other options, such as beta-blockers (Carvedilol and Metoprolol), could potentially worsen the condition by causing unopposed alpha-adrenergic receptor stimulation, leading to further vasoconstriction. Furosemide and Streptokinase are not indicated in this scenario.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

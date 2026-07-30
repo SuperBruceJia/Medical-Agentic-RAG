@@ -1,0 +1,24 @@
+{
+    "background": "A 35-year-old man comes to the physician because of itchy, watery eyes for the past week. He has also been sneezing multiple times a day during this period. He had a similar episode 1 year ago around springtime. He has iron deficiency anemia and ankylosing spondylitis. Current medications include ferrous sulfate, artificial tear drops, and indomethacin. He works as an elementary school teacher. His vital signs are within normal limits. Visual acuity is 20/20 without correction. Physical examination shows bilateral conjunctival injection with watery discharge. The pupils are 3 mm, equal, and reactive to light. Examination of the anterior chamber of the eye is unremarkable. Which of the following is the most appropriate treatment?",
+    "option": "\nA. Erythromycin ointment \nB. Ketotifen eye drops \nC. Warm compresses \nD. Fluorometholone eye drops\n",
+    "ground_truth": "B",
+    "prediction": "Antihistamines or mast cell stabilizers",
+    "document": [
+        "ID: NEJMcpc2211511, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC4398344, Content: A healthy 37 year old male complains of “shimmering” lights” and blurry vision in his right eye. He denies any other ocular discomfort. His best-corrected visual acuity is 20/30 OD and 20/20 OS. His pupils, intraocular pressure, motility and confrontational visual fields are normal OU. External examination and slit-lamp examination of the anterior segment of both eyes are unremarkable. Dilated fundus exam shows clear vitreous OU, and small yellow-white retinal lesions OD. The patient denies history of recent illnesses. [Image: Fundus photo, FA, 4 panels] What would you do next?",
+        "ID: NEJMcpc2115854, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1600611, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201235, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1810395, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201235, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1909623, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Antihistamines or mast cell stabilizers</final_result>\n\nThe patient's symptoms of itchy, watery eyes, and sneezing, particularly with a similar episode occurring around the same time the previous year, suggest an allergic reaction, likely allergic conjunctivitis. This condition is common in individuals with a history of allergies and is often triggered by environmental allergens such as pollen, which is more prevalent in the spring. Given the patient's occupation as an elementary school teacher and the time of year, it's plausible that his symptoms are exacerbated by allergens in his environment.\n\nAntihistamines or mast cell stabilizers are the most appropriate initial treatments for allergic conjunctivitis. Antihistamines can help relieve the symptoms of itching and watery discharge by blocking the action of histamine, a key mediator in allergic reactions. Mast cell stabilizers prevent the release of histamine and other mediators from mast cells, thereby reducing the allergic response. These treatments are specifically targeted at alleviating the symptoms of allergic conjunctivitis and are a first-line approach in managing this condition. \n\nThe patient's current medications, including ferrous sulfate for iron deficiency anemia, artificial tear drops which might provide some relief for dryness but not address the underlying allergy, and indomethacin for ankylosing spondylitis, do not directly address the allergic component of his conjunctivitis. Therefore, adding antihistamines or mast cell stabilizers to his treatment regimen would be the most appropriate next step in managing his symptoms.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

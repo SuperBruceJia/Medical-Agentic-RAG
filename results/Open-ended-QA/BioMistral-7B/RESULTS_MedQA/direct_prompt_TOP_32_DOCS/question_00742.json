@@ -1,0 +1,17 @@
+{
+    "background": "A 23-year-old woman visits her obstetrician for an antenatal appointment. She is at the 24th week of gestation. She has had type 1 diabetes mellitus for 5 years and is on insulin. She also has mitral stenosis, for which she has been advised to undergo a balloon valvotomy. Her temperature is 37.1\u00b0C (98.7\u00b0F), blood pressure is 120/60 mm Hg, and pulse is 90/minute. Her random blood glucose is 220 mg/dL and HbA1C is 8.5%. She wants to discuss possible complications concerning her pregnancy. Which of the following cardiac complications is her infant at high risk for?",
+    "option": "\nA. Hypertrophic obstructive cardiomyopathy \nB. Transient hypertrophic cardiomyopathy \nC. Tetralogy of Fallot \nD. Mitral valve prolapse\n",
+    "ground_truth": "B",
+    "prediction": "The infant is at high risk for transient hypoglycemia and neonatal hyperbilirubinemia.",
+    "document": [
+        "ID: Endotext, Content: This includes pregnant women with T1DM or T2DM, as noted in the ADA Standard of care guidelines [96], a history of preeclampsia, chronic nephropathy, or chronic hypertension. Still birth rates are increased in women with T1DM and T2DM, especially those with poor glycemic control, vascular complications, hypertension, or nephropathy, who are at the highest risk for abnormal placentation and fetal overgrowth. Fetal hypoxia and cardiac dysfunction secondary to poor glycemic control are probably the most important pathogenic factors in stillbirths among pregnant women with diabetes [218]. An early dating ultrasound is necessary to accurately determine the gestational age of the fetus and a formal anatomy scan at 18-20 weeks should be done to evaluate for fetal anomalies."
+    ],
+    "response": {
+        "content": " <final_result>The infant is at high risk for transient hypoglycemia and neonatal hyperbilirubinemia.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

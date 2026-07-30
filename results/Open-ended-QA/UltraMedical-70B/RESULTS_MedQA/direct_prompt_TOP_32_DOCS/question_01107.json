@@ -1,0 +1,24 @@
+{
+    "background": "A 76-year-old woman comes to the physician for a routine examination. She has a history of hypertension well controlled with diet and exercise. She has no history of smoking or illicit drug use. She walks one mile daily. Her pulse is 68/min, respirations are 16/min, and blood pressure is 119/76 mm Hg. Physical examination shows no abnormalities. When compared to a healthy 20-year-old woman, which of the following changes in respiratory function is most likely present in this patient?",
+    "option": "\nA. Increased lung compliance \nB. Decreased residual volume \nC. Increased chest wall compliance \nD. Decreased A-a gradient\n",
+    "ground_truth": "A",
+    "prediction": "Decreased vital capacity",
+    "document": [
+        "ID: PMC5539768, Content: A 67-year-old man with a 45-pack-year smoking history presented with worsening dyspnea. His resting oxygen saturation was 94%, declining to 86% after walking for 60 meters. A pulmonary examination revealed inspiratory crackles at the bases and diminished breath sounds at the apices. A cardiovascular examination showed normal results, without peripheral edema. A chest x-ray showed hyperinflation and increased interstitial markings. Pulmonary function tests were obtained (Table; Figure). Test Characteristics Pulmonary function tests are essential for diagnosing and assessing severity of many pulmonary disorders (eTable in the Supplement).",
+        "ID: NEJMcpc1904041, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300906, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312734, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NCT00882141, Content: for 72 hours prior) * Abnormal liver or renal function; chronic pulmonary disease (on supplemental oxygen); anemia * MMSE (Mini-Mental State Examination) below 24, dementia or unstable clinical depression by exam * Women of ethnicity other than Caucasian or African American * Symptomatic heart disease, coronary artery disease, congestive heart failure, or uncontrolled hypertension unless medically stabilized * Abnormal response to exercise test (chest pain, significant arrhythmias, extreme shortness of breath, cyanosis, exercising blood pressure above 240/120mm Hg, or other contraindications to exercise) Exercise plus weight loss group only * Medical history of CVD (cardiovascular disease) with symptoms limiting ability to exercise * Physical impairment limiting normal activity * Aerobically trained with VO2max greater than 2 SD (standard deviation) above age-adjusted mean. Healthy volunteers is True. Sex is FEMALE. Minimum age is 45 Years. Maximum age is 80 Years.",
+        "ID: NEJMcpc2027088, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904041, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300906, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Decreased vital capacity</final_result>\n\nExplanation:\nAs people age, various changes occur in the respiratory system. One of the most notable changes is a decrease in lung volumes, particularly the vital capacity (VC). Vital capacity is the maximum amount of air a person can exhale after a maximum inhalation. It decreases with age due to changes in the structure of the lungs and chest wall, including increased stiffness of the lung tissue and decreased strength of the respiratory muscles. This can also be associated with a decrease in the total lung capacity (TLC). \n\nOther changes in respiratory function with aging include a decrease in the forced expiratory volume in one second (FEV1), an increase in residual volume (RV), and an increase in the closing volume (the volume at which small airways begin to collapse during expiration). However, the most significant and consistent change that can be compared between a healthy young adult and an elderly individual is the decrease in vital capacity. \n\nIn the context of the question, the 76-year-old woman is likely to have a decreased vital capacity when compared to a healthy 20-year-old woman, assuming both have no underlying pulmonary pathology.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

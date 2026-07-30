@@ -1,0 +1,51 @@
+{
+    "background": "A 39-year-old man presents to his primary care physician because he has been having severe headaches and fever for the last 2 days. He also says his right eyelid has been painlessly swelling and is starting to block his vision from that eye. He recently returned from a tour of the world where he visited Thailand, Ethiopia, and Brazil. Otherwise his past medical history is unremarkable. On presentation, his temperature is 102°F (38.8°C), blood pressure is 126/81 mmHg, pulse is 125/min, and respirations are 13/min. Physical exam reveals a nontender swelling of the right eyelid, lymphadenopathy, and an indurated red patch with surrounding erythema and local swelling on his left leg. Which of the following drugs should be used to treat this patient's condition?",
+    "option": "\nA. Benznidazole \nB. Ivermectin \nC. Mebendazol \nD. Sodium stibogluconate\n",
+    "ground_truth": "A",
+    "prediction": "D",
+    "document": [
+        "ID: NEJMcpc1616399, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC5878384, Content: On examination, the patient was febrile to 39.5°C, tachycardic to 110s, tachypneic with a respiratory rate of 40 beats/min, oxygen saturation 88% on room air and blood pressure 114/73 mm Hg. He had no lymph node enlargement or jugular venous distension. There was a healed ulcer at the palate (figure 1). His left eye was injected. Heart rhythm was regular; no murmurs were heard. There were decreased basilar lung sounds bilaterally. The abdomen was mildly distended, non-tender with hepatomegaly. He had two discrete areas of erythema with palpable cords on the extensor surface of the left arm. Two ulcers were noted on the scrotum (figure 2). His neurological and musculoskeletal examinations were normal. The patient was triaged to the intensive care unit given his respiratory distress and hypoxia.",
+        "ID: NEJMcpc2107353, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100276, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900419, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616399, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1508550, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1613461, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 39-year-old man presents to his primary care physician because he has been having severe headaches and fever for the last 2 days. He also says his right eyelid has been painlessly swelling and is starting to block his vision from that eye. He recently returned from a tour of the world where he visited Thailand, Ethiopia, and Brazil. Otherwise his past medical history is unremarkable. On presentation, his temperature is 102°F (38.8°C), blood pressure is 126/81 mmHg, pulse is 125/min, and respirations are 13/min. Physical exam reveals a nontender swelling of the right eyelid, lymphadenopathy, and an indurated red patch with surrounding erythema and local swelling on his left leg. Which of the following drugs should be used to treat this patient's condition?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Benznidazole \nB. Ivermectin \nC. Mebendazol \nD. Sodium stibogluconate\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-d6b1105e0aa447db8447324cc705f924",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Benznidazole - Used for the treatment of Chagas disease, which is endemic in parts of South America. The patient's travel history to Brazil makes this a relevant consideration. B. Ivermectin - Used for treating various parasitic infections, including onchocerciasis and strongyloidiasis, which are found in some of the regions the patient visited. C. Mebendazol - Used for treating intestinal worm infections, such as ascariasis and hookworm, but not typically associated with the symptoms described. D. Sodium stibogluconate - Used for the treatment of leishmaniasis, which can be found in parts of South America and Africa, and the symptoms (fever, lymphadenopathy, and skin lesions) are consistent with cutaneous or visceral leishmaniasis.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the patient's symptoms and travel history, the most likely diagnosis is leishmaniasis, which is endemic in both South America and Africa, where the patient has traveled. The symptoms of fever, lymphadenopathy, and an indurated red patch with surrounding erythema and local swelling on the leg are consistent with cutaneous or visceral leishmaniasis. Sodium stibogluconate is the drug of choice for treating leishmaniasis.\n\n<final_result>D. Sodium stibogluconate</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

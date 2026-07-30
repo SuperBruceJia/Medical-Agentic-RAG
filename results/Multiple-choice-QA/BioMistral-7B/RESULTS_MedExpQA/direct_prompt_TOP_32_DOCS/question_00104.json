@@ -1,0 +1,17 @@
+{
+    "background": "A 78-year-old patient with no past history who consults for asthenia and dyspnea of 3 months of evolution, which has progressed to rest in the last few days. In the previous days he also refers chest pain with anginal characteristics with small efforts. On examination, blood pressure of 110/80 mmHg, heart rate of 85 bpm and auscultation with a rough systolic murmur in the right second intercostal space and crackles in both lung bases. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Mitral insufficiency \nB. Aortic stenosis \nC. Aortic insufficiency \nD. Dilated cardiomyopathy of ischemic origin\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: wiki20220301en063, Content: On auscultation of a patient with mitral stenosis, typically the most prominent sign is a loud S1. Another finding is an opening snap followed by a low-pitched diastolic rumble with presystolic accentuation. The opening snap follows closer to the S2 heart tone with worsening stenosis. The murmur is heard best with the bell of the stethoscope lying on the left side and its duration increases with worsening disease. Advanced disease may present with signs of right-sided heart failure such as parasternal heave, jugular venous distension, hepatomegaly, ascites and/or pulmonary hypertension (presenting with a loud P2). Signs increase with exercise and pregnancy. Mitral regurgitation Patients with mitral regurgitation may present with heart failure symptoms, such as dyspnea on exertion, orthopnea and paroxysmal nocturnal dyspnea, palpitations, or pulmonary edema."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result>Aortic stenosis is the most likely diagnosis. The rough systolic murmur in the right second intercostal space and the presence of crackles in both lung bases are compatible with the presence of a restrictive cardiac disease. The presence of a murmur in the aortic valve area is also compatible with the presence of aortic stenosis. The auscultation of a systolic murmur in the aortic valve area is compatible with the presence of aortic stenosis. The presence of a systolic murmur",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

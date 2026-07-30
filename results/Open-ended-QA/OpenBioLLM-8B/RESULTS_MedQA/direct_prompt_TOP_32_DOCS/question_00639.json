@@ -1,0 +1,19 @@
+{
+    "background": "A 1-month-old girl is brought to the pediatrician by her parents. They are concerned that she becomes lethargic and irritated between meals. They found that feeding her often with small servings helps. She was born at 39 weeks via spontaneous vaginal delivery and is meeting all developmental milestones. Her mother has one brother that occasionally requires blood transfusions. Today, her blood pressure is 55/33 mm Hg, his heart rate is 120/min, respiratory rate is 40/min, and temperature of 37.0°C (98.6°F). On physical exam, the infant is irritated. She is slightly jaundiced. Her heart has a regular rate and rhythm and her lungs are clear to auscultation bilaterally. Her blood work shows normocytic anemia with elevated reticulocyte count and decreased haptoglobin. Sickle cell anemia and other hemoglobinopathies are also ruled out. A Coombs test is negative. Red blood cell osmotic fragility gap is normal. The physician determined that these findings are related to an enzyme deficiency. Which of the following allosterically inhibits this enzyme?",
+    "option": "\nA. Alanine \nB. Adenosine monophosphate \nC. Fructose 1,6-bisphosphate \nD. Fructose 2,6-bisphosphate\n",
+    "ground_truth": "A",
+    "prediction": "{'content': 'The answer is Glucose-6-phosphate dehydrogenase (G6PD). The enzyme deficiency described in the patient is consistent with G6PD deficiency, which is the most common red blood cell enzyme deficiency. It is an X-linked recessive disorder. The clinical manifestations include jaundice, irritability, lethargy, poor feeding, and pallor. The laboratory findings include normocytic anemia with increased reticulocyte count, decreased haptoglobin, and elevated indirect bilirubin. The condition is triggered by certain foods, infections, and drugs that lead to oxidative stress. The main cause of hemolysis in G6PD deficiency is the inability to regenerate reduced glutathione, which is crucial for protecting red blood cells from oxidative damage. Allosteric inhibition of G6PD by glucose-6-phosphate is a protective mechanism to prevent further hemolysis.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc2309725, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201243, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904048, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The answer is Glucose-6-phosphate dehydrogenase (G6PD). The enzyme deficiency described in the patient is consistent with G6PD deficiency, which is the most common red blood cell enzyme deficiency. It is an X-linked recessive disorder. The clinical manifestations include jaundice, irritability, lethargy, poor feeding, and pallor. The laboratory findings include normocytic anemia with increased reticulocyte count, decreased haptoglobin, and elevated indirect bilirubin. The condition is triggered by certain foods, infections, and drugs that lead to oxidative stress. The main cause of hemolysis in G6PD deficiency is the inability to regenerate reduced glutathione, which is crucial for protecting red blood cells from oxidative damage. Allosteric inhibition of G6PD by glucose-6-phosphate is a protective mechanism to prevent further hemolysis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

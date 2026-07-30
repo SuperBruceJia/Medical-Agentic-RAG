@@ -1,0 +1,19 @@
+{
+    "background": "A 45-year-old man comes to the physician for a routine health maintenance examination. He was diagnosed with HIV 15 years ago. He was taking triple antiretroviral therapy but stopped a few months ago because he was feeling well. He lives in Wyoming. Vital signs are within normal limits. Cardiopulmonary examination shows no abnormalities. His CD4+ T-lymphocyte count is 47/mm3 (N \u2265 500). The patient currently refuses to restart antiretroviral therapy. Which of the following medication regimens is most appropriate at this time?",
+    "option": "\nA. Azithromycin and itraconazole \nB. Azithromycin and amphotericin B \nC. Trimethoprim, sulfamethoxazole, azithromycin \nD. Dapsone, pyrimethamine, itraconazole, azithromycin\n",
+    "ground_truth": "C",
+    "prediction": "None of the above",
+    "document": [
+        "ID: StatPearls, Content: Virologic suppression to undetectable levels may take up to 24 weeks of continuous therapy. However, if the HIV RNA level has not declined by 2 log10 copies/mL within 12 weeks, further evaluation for resistance with genotype testing for the patient\u2019s regimen is recommended (if adherence is confirmed). Provide education and counseling to inform them about HIV/AIDS and help them understand that complications can essentially be minimized with proper treatment. Monitor weight and educate the patient regarding lifestyle changes that can be used to mitigate weight gain associated with ART. Improve activity and assist in planning daily routines that maintain activity to optimize function and balance.",
+        "ID: Primary Care for Adults With HIV, Content: Lifelong prophylaxis to prevent recurrence is indicated in adults or adolescents with a childhood history of toxoplasmosis. Oral health care is a critical component of comprehensive HIV medical management. Development of oral pathology is frequently associated with an underlying progression of HIV disease status. A thorough soft-tissue examination may reveal pathology associated with dysphagia or odynophagia. Dental problems can result in or exacerbate nutritional problems. In addition, psychosocial and quality of life issues frequently are associated with the condition of the oral cavity and the dentition. Many of the medications taken by patients with HIV have adverse effects that may manifest in the oral cavity.",
+        "ID: StatPearls, Content: Symptoms include fever, exertional dyspnea, and dry cough, and the diagnosis should be suspected in anyone with compromised immunity, such as cancer, transplant patients, or those on immunosuppressive therapies. Treatment is trimethoprim-sulfamethoxazole, although other lines of therapy exist for those with allergies or severe illness. Prevention is also with trimethoprim-sulfamethoxazole and recommended in certain populations such as HIV- infected individuals with CD4+ counts less than 200 cells/\u00b5L or CD4+ less than 14%, presence of oropharyngeal candidiasis, and a CD4+ of 200-250 cells/microL when antiretroviral therapy cannot be started or if monitoring of CD4+ counts every 3 months is not possible."
+    ],
+    "response": {
+        "content": "<final_result>None of the above</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,51 @@
+{
+    "background": "A 6-day-old male newborn is brought to the physician because he has become increasingly irritable and restless over the past 2 days. During this period, he has had 12 bowel movements. He feeds 10 to 12 times a day. He was born at 38 weeks' gestation and weighed 1800 g (3 lb 15 oz); he currently weighs 1700 g (3 lb 12 oz). His mother has Graves' disease and received propylthiouracil during the last trimester of pregnancy. She has a history of intravenous heroin use. His temperature is 36.9°C (98.4°F), pulse is 180/min, and respirations are 50/min. Examination shows mild diaphoresis and a firm 2-cm midline neck swelling. The lungs are clear to auscultation. Which of the following is the most appropriate next step in management?",
+    "option": "\nA. Methimazole and propranolol therapy \nB. Potassium iodide therapy \nC. Naloxone therapy \nD. Calcium gluconate therapy\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: NEJMcpc2100277, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: Endotext, Content: The fetus converts T4 to T3 poorly in utero, but switches to normal T4 to T3 deiodination at birth. This phenomenon may normally provide a measure of protection in utero that is lost at birth, allowing the development of thyrotoxicosis in a few days. The syndrome may persist for two to five weeks, until the effects of the maternal antibodies have disappeared. The patient may be treated with propranolol, antithyroid drugs given according to the schedule above, and iodide. The antithyroid drug can be given parenterally if necessary in saline solution after sterilization by filtration through a Millipore filter. Newborn infants with thyrotoxicosis are frequently extremely ill, and ancillary therapy, including sedation, cooling, fluids in large amounts, electrolyte replacement, and oxygen, are probably as important in management as specific therapy for the thyrotoxicosis. Propranolol is used to control the tachycardia (236).",
+        "ID: NEJMcpc2309725, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904048, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC7986683, Content: A female newborn term infant (Ballard-Score: estimated 40 postgestational weeks) was hospitalised 6 hours after birth due to asphyxia needing cardiopulmonary resuscitation for 30 min in a public obstetric clinic. She arrived by taxi in a bad general condition with cyanosis, body temperature of 35.9°C and heart rate of 100 beats/min. Her body weight was 2500 g. At admission, cervical subcutaneous emphysema was noted. She was warmed externally with a heating lamp and manually ventilated with an Ambu bag due to respiratory insufficiency. After improvement of her spontaneous breathing pattern, oxygen was administered via nasal cannula. Her oxygen saturation was 82% with and 60% without supplementary oxygen. The Silverman Score was 6/10 with a respiratory rate of 100 cycles/min and a heart rate of 152 beats/min. Antibiotic treatment was started with ampicillin 100 mg/kg, cefotaxime 100 mg/kg both two times a day and 24-hourly gentamicin 5 mg/kg.",
+        "ID: NEJMcpc2201243, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107346, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC11795244, Content: A female infant was born to non-consanguineous parents at 26 weeks of gestation. The pregnancy was complicated by preterm prelabour rupture of membranes and labour was thereafter induced due to the presence of multiple additional risk factors for intrauterine infection, including maternal tachycardia, fetal tachycardia and increased maternal C reactive protein. Maternal rectovaginal culture for Group B Streptococcus was negative. Birth weight was 940 g (50th percentile) and Apgar scores 6/4 (at 1 and 5 min post partum). NBS for CH, performed on day 4 of life, was normal with a TSH of 7 mIU/L. There was no relevant family history of thyroid diseases. She developed hyponatraemia at 2 weeks of age (lowest serum value 126 mmol/L) and hypophosphataemia at 3 weeks of age (lowest serum value 1.88 mmol/L) presumed at that moment to be caused by prematurity; both were supplemented until 7 weeks of age."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 6-day-old male newborn is brought to the physician because he has become increasingly irritable and restless over the past 2 days. During this period, he has had 12 bowel movements. He feeds 10 to 12 times a day. He was born at 38 weeks' gestation and weighed 1800 g (3 lb 15 oz); he currently weighs 1700 g (3 lb 12 oz). His mother has Graves' disease and received propylthiouracil during the last trimester of pregnancy. She has a history of intravenous heroin use. His temperature is 36.9°C (98.4°F), pulse is 180/min, and respirations are 50/min. Examination shows mild diaphoresis and a firm 2-cm midline neck swelling. The lungs are clear to auscultation. Which of the following is the most appropriate next step in management?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Methimazole and propranolol therapy \nB. Potassium iodide therapy \nC. Naloxone therapy \nD. Calcium gluconate therapy\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-0b7aaebe014549f4bb721851074f3f2f",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Methimazole and propranolol therapy: This option is used for the management of hyperthyroidism. The patient's mother has Graves' disease and was treated with propylthiouracil, which can cross the placenta and cause neonatal hyperthyroidism. The symptoms of irritability, tachycardia, and a firm midline neck swelling (likely an enlarged thyroid gland) are consistent with neonatal hyperthyroidism. B. Potassium iodide therapy: This is used to block the uptake of radioactive iodine and is not typically used for the acute management of neonatal hyperthyroidism. C. Naloxone therapy: This is used to reverse opioid overdose and is not relevant to the clinical presentation of this neonate. D. Calcium gluconate therapy: This is used to treat hypocalcemia, which is not indicated by the clinical presentation of the patient.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the patient's history and clinical presentation, the most appropriate next step in management is:\n\n<final_result>A. Methimazole and propranolol therapy</final_result>\n\nThe patient's symptoms, including irritability, tachycardia, and a firm midline neck swelling, are consistent with neonatal hyperthyroidism, likely due to maternal Graves' disease and exposure to propylthiouracil. Methimazole is an antithyroid medication that can be used to manage hyperthyroidism, and propranolol can help control symptoms such as tachycardia. The other options do not address the underlying condition or symptoms.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

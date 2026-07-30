@@ -1,0 +1,17 @@
+{
+    "background": "A patient on enteral nutritional support presents 72 hours after starting enteral nutrition with a CBC showing hypophosphoremia and hypokalemia, with clinical signs of heart failure. The patient is diagnosed with refeeding syndrome. Indicate which of the following is NOT considered a risk factor for a patient presenting with this condition:",
+    "option": "\nA. Previous caloric malnutrition \nB. Anorexia nervosa \nC. Non-morbid obesity \nD. Elderly \nE. Prolonged vomiting and diarrhea\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: PMC3549252, Content: This was a prospective cohort study conducted at a large, single-site university teaching hospital. Criteria to determine risk of refeeding syndrome is displayed in table 1. The risk factors were body mass index <16 (kg/m2), unintentional weight loss >15% in the preceding 3\u20136 months, very little or no nutritional intake for more than 10 days and low levels of serum potassium, phosphate or magnesium prior to artificial nutrition support. The three-facet diagnostic criteria used by the research team to confirm refeeding syndrome is displayed in table 2. Each participant's medical team diagnosed the refeeding syndrome using serum electrolyte shifts and observed clinical complications of acute circulatory fluid overload and organ dysfunction. The medical teams documented this information in the participant's medical record as daily clinical observations and treatment."
+    ],
+    "response": {
+        "content": " <final_result>B. Anorexia nervosa</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

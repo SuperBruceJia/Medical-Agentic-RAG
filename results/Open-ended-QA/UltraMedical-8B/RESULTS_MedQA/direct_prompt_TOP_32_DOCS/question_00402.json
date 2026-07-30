@@ -1,0 +1,19 @@
+{
+    "background": "A 27-year-old woman with a history of bipolar disorder presents for a 3-month follow-up after starting treatment with lithium. She says she has been compliant with her medication but has experienced no improvement. The patient has no other significant past medical history and takes no other medications. She reports no known allergies. The patient is afebrile, and her vital signs are within normal limits. A physical examination is unremarkable. The patient is switched to a different medication. The patient presents 2 weeks later with an acute onset rash on her torso consisting of targetoid lesions with a vesicular center. She says the rash developed 2 days ago which has progressively worsened. She also says that 1 week ago she developed fever, lethargy, myalgia, and chills that resolved in 3 days. Which of the following drugs was this patient most likely prescribed?",
+    "option": "\nA. Lamotrigine \nB. Valproate \nC. Olanzapine-fluoxetine combination (OFC) \nD. Paroxetine\n",
+    "ground_truth": "A",
+    "prediction": "Valproate or Lamotrigine",
+    "document": [
+        "ID: PMC8191624, Content: Case presentation We present a case of a 52-year-old woman with a history of bipolar disorder, who had been treated for more than 10 years with lithium (1650 mg/day) and risperidone (2.5 mg/day). One week before admission, she presented to her general practitioner with a 2-day history of dry cough, sweats and feeling feverish. She was diagnosed with upper respiratory tract infection and was treated symptomatically. However, as symptoms persisted, she was addressed to our emergency department. On admission, the patient was in delirium and complained of pain in the upper right abdominal quadrant. Clinical examination revealed fever (39°C), tachycardia with an irregular heart rhythm, a blood pressure of 149/87 mm Hg and tenderness of the upper right abdominal quadrant.",
+        "ID: NEJMcpc2300907, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211356, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Valproate or Lamotrigine</final_result>\n\nThe clinical presentation described is suggestive of a severe skin reaction, which can occur with certain medications used to treat bipolar disorder. The acute onset of a rash with targetoid lesions and a vesicular center, following a prodromal phase of fever, lethargy, myalgia, and chills, is characteristic of drug-induced hypersensitivity syndrome (DIHS), also known as drug reaction with eosinophilia and systemic symptoms (DRESS).\n\nValproate and lamotrigine are both medications that can be used to treat bipolar disorder. Valproate is known to cause DIHS, particularly in women, and can present with the symptoms described. Lamotrigine, while generally well-tolerated, can cause a rash, and in rare cases, a more severe reaction known as Stevens-Johnson syndrome (SJS) or toxic epidermal necrolysis (TEN), which are also severe skin reactions.\n\nGiven the information provided and the typical presentation of these reactions, either valproate or lamotrigine could be the culprit. However, valproate is more commonly associated with DIHS/DRESS, and the patient's demographic (a young woman) and the description of the rash (targetoid lesions with a vesicular center) make valproate a more likely suspect. It is important to note that the patient should be evaluated immediately by a healthcare professional, as DIHS/DRESS is a life-threatening condition that requires prompt recognition and management.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

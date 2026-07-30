@@ -1,0 +1,17 @@
+{
+    "background": "A 56-year-old man of Korean descent visits his primary care provider for an annual health check-up. His personal history is relevant for cigarette smoking and a sedentary lifestyle. He has type-2 diabetes mellitus which is under control with oral medications. Upon physical examination, he is found to have a blood pressure of 130/70 mm Hg, a pulse of 72/min, a respiratory rate of 18/min, and a body temperature of 36.5\u00b0C (97.7\u00b0F). The rest of the examination is unremarkable except for an enlarged, nontender left supraclavicular node. In addition to a fine needle aspiration or biopsy, which of the following tests should also be included in further assessment of this patient?",
+    "option": "\nA. Chest radiograph \nB. Upper gastointestinal endoscopy \nC. Magnetic resonance imaging of the brain \nD. Ultrasound of the neck\n",
+    "ground_truth": "B",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: Laboratory blood tests are unlikely to be diagnostic but are essential when considering the patient\u2019s treatment plan and their ability to tolerate certain therapies. Full blood count to exclude either anemia from occult blood loss, chronic disease, or macrocytic anemia as seen in patients with high alcohol intake, which is common in this subgroup. Renal studies, including creatinine clearance, to assess tolerance to chemotherapy. Liver enzymes for underlying alcoholic cirrhosis and liver metastasis. Serum albumin to assess the patient\u2019s nutritional status. Chest x-ray looking for underlying pulmonary or cardiac disease as is common in the heavy smoking population. Also, to look for lung metastases or a synchronous lung tumor."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

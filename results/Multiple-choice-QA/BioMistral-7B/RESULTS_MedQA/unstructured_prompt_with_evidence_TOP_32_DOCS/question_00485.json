@@ -1,0 +1,17 @@
+{
+    "background": "A 35-year-old woman presents to the physician because of episodes of difficulty swallowing for the past 3 months. She feels solid food getting stuck in her chest behind the sternum. She does not have any issues with liquids. She has no coughing or nasal regurgitation. She has no hoarseness or weight loss. She reports occasional heartburn that has lasted for about a year. Her past medical history is significant for asthma and eczema. She has no history of any serious illness and takes no medications. Her vital signs are within normal limits. Physical examination shows no abnormal findings. An endoscopic image of the esophagus is shown. Mucosal biopsy shows eosinophilic infiltration. Which of the following is the most appropriate pharmacotherapy at this time?",
+    "option": "\nA. Budesonide \nB. Fluconazole \nC. Nitroglycerin \nD. Omeprazole\n",
+    "ground_truth": "D",
+    "prediction": "B",
+    "document": [
+        "ID: StatPearls, Content: A history of various atopic conditions such as asthma, atopic dermatitis, seasonal allergy, food allergy, allergic rhinitis, and eczema may be present as well. A physical exam is less useful than the history in making the diagnosis of EoE. The most common finding is tenderness to palpation of the abdomen without signs of peritonitis. Clinicians should arrive at the diagnosis of EoE only after positive findings on clinical, endoscopic, and histopathologic examinations. Patients who present with food impaction, dysphagia, and history of atopy should undergo an upper endoscopy evaluation with esophageal biopsy to diagnose EoE. Upper endoscopy with esophageal biopsy also should be done on patients with a presumed diagnosis of GERD who are resistant to optimal proton pump inhibitor (PPI) dose (20 to 40 mg orally twice daily) and duration (8 to 12 weeks). Esophageal biopsies normally should be taken from the proximal, mid, and distal esophagus."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result> Fluconazole is not recommended for the treatment of EoE. The recommended first-line therapy for EoE is swallowed topical corticosteroids, such as budesonide, which has been shown to be effective in achieving clinical remission and reducing eosinophil count in biopsy specimens.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

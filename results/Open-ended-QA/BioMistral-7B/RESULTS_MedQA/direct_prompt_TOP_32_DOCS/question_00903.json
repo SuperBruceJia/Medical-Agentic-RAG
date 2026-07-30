@@ -1,0 +1,17 @@
+{
+    "background": "A 54-year-old man comes to the clinic for management of his gastroesophageal reflux disease (GERD). He is currently on cimetidine for his condition and reports that his GERD initially improved. However, following his recent move to Michigan, he is experiencing more frequent episodes of chest pain (4-5 times a week). The pain is described as burning in quality and is concentrated around his epigastric region following food ingestion. It does not radiate anywhere and is alleviated when he takes antacids. A physical examination demonstrates a healthy male with unremarkable findings. He is subsequently prescribed a new medication for control of his symptoms. What is the most likely mechanism of action of this new medication?",
+    "option": "\nA. Irreversible inactivation of cyclooxygenase enzyme \nB. Irreversible inhibition of H+/K+-ATPase at parietal cells \nC. Reversible inhibition of H+/K+-ATPase at parietal cells \nD. Reversible inhibition of histamine H2 receptors\n",
+    "ground_truth": "B",
+    "prediction": "The most likely mechanism of action of this new medication is the inhibition of the proton pump. ",
+    "document": [
+        "ID: Therapeutics Letter, Content: Elimination of agents that increase acid, such as coffee; cause ulceration, such as NSAIDS; delay gastric emptying, such as narcotics or fatty foods; or decrease lower esophageal sphincter pressure, such as cigarettes, alcohol and many drugs. Weight loss and elevation of the head of the bed on 15 cm blocks can be helpful. Anticholinergic drugs, antispasmodic drugs, many anti-histamine and antiemetic drugs, tricyclic anti-depressants, phenothiazine neuroleptics, nitrates and calcium channel blockers. If possible these should be reduced in dose or discontinued. Most patients with heartburn do not seek medical attention, and the vast majority of those who do, respond to intermittent courses of antacid therapy."
+    ],
+    "response": {
+        "content": " <final_result>The most likely mechanism of action of this new medication is the inhibition of the proton pump. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 62-year-old Caucasian male presents to the emergency room with severe substernal chest pain, diaphoresis, and nausea. Imaging reveals transmural myocardial infarction in the posterior 1/3 of the ventricular septum. Which of this patient's coronary arteries is most likely occluded?",
+    "option": "\nA. Left circumflex \nB. Diagonal perforators \nC. Septal perforators \nD. Right main\n",
+    "ground_truth": "D",
+    "prediction": "C",
+    "document": [
+        "ID: PMC9055568, Content: An electrocardiogram shows sinus rhythm, right bundle-branch block, and Q waves in leads II, III, and aVF, with ST-segment elevations in leads V2 to V5. Figure 2. Coronary Angiography. Panel A shows proximal aneurysmal dilatation of an otherwise completely occluded left anterior descending artery (arrowhead) supplying a large first diagonal branch. A previously placed drug-eluting stent (arrow) is seen in a nonperfused middle segment of the left anterior descending artery. Panel B shows diffuse aneurysmal dilatation of the left circumflex artery (arrow), which is of very large caliber; the left anterior descending artery is also seen (arrowhead). Panel C shows a partially occluded right coronary artery with proximal aneurysm (arrowhead). Figure 3. Papules and a Hyperpigmented Patch on the Abdomen. A photograph of the right side of the abdomen shows a hyperpigmented patch (arrowhead) and multiple small sessile papules (arrows)."
+    ],
+    "response": {
+        "content": " <final_result>C. Septal perforators</final_result> The patient's symptoms are consistent with an inferior myocardial infarction, which is most likely caused by occlusion of the posterior septal perforators.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

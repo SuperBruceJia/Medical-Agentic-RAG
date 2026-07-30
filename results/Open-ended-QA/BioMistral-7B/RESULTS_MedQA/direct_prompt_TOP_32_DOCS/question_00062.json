@@ -1,0 +1,17 @@
+{
+    "background": "A 23-year-old primigravida presents for a regular prenatal care visit at 16 weeks gestation. She complains of increased fatigability, but is otherwise well. She takes folic acid, iron, and vitamin D supplementation. Her vital signs are as follows: blood pressure, 110/70 mm Hg; heart rate, 86/min; respiratory rate, 13/min; and temperature, 36.6\u2103 (97.9\u2109). The physical examination is unremarkable. The complete blood count results are as below:\nErythrocyte count 3.9 million/mm3\nHb 11.1 g/dL\nHCT 32%\nReticulocyte count 0.2%\nMCV 90 fL\nPlatelet count 210,000/mm3\nLeukocyte count 8,100/mm3\nWhich of the following tests is required to investigate the cause of the patient\u2019s laboratory findings?",
+    "option": "\nA. Serum iron level \nB. Serum B12 level \nC. Transferrin \nD. No tests required\n",
+    "ground_truth": "D",
+    "prediction": "The following tests are required to investigate the cause of the patient\u2019s laboratory findings: complete blood count with differential, direct antiglobulin test, and peripheral blood smear examination. ",
+    "document": [
+        "ID: PMC7868128, Content: The patient was monitored in the general antenatal ward for 1 week. She has regular chest physiotherapy sessions in the ward. The fetal growth parameters and Doppler Studies of the umbilical artery were found to be normal and corresponding to the period of gestation. Investigations The patient was monitored on a daily basis for white blood cell count, platelet count, arterial blood gas analysis, coagulation markers, D-dimer and septic markers. Her white blood cell count on day 1 was 8.2 (reference range: 4.5\u201311\u00d7109/L), which increased to 19.9 by day 5 and decreased back to 7.4 by day 7. Her platelet count was between 145 and 198 (reference range: 150\u2013450\u00d7109/L), which was essentially normal. Her D-dimer ranged from 1.03 to 1.23 \u00b5g/mL fibrinogen-equivalent units (FEU) (reference range: 0.1\u20130.45 \u00b5g/mL FEU), slightly higher than normal."
+    ],
+    "response": {
+        "content": " <final_result>The following tests are required to investigate the cause of the patient\u2019s laboratory findings: complete blood count with differential, direct antiglobulin test, and peripheral blood smear examination. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

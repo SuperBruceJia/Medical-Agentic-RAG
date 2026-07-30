@@ -1,0 +1,24 @@
+{
+    "background": "A 50-year-old man presents to his primary care doctor following an inguinal hernia repair. The patient reports no pain in his lower abdomen or groin, no constipation, and states that he enjoys his usual diet. He denies any use of alcohol, tobacco, or illicit drugs. He has returned to work as a cruise ship attendant. Preoperative workup included chest radiography which demonstrated an opacification in his right middle lobe. The patient agrees to undergo computed tomography (CT) of his chest without contrast for further evaluation. The radiologist reports an 8 mm nodule in the patient's peripheral right middle lobe that has regular margins and appears calcified. One year later, the patient obtains another chest CT without contrast that reports the nodule size as 10 mm with similar characteristics. What is the most appropriate next step in management?",
+    "option": "\nA. CT chest without contrast in 24 months \nB. Positive emission tomography (PET) of chest now \nC. Right middle lobectomy now \nD. Bronchoscopy-guided biopsy now\n",
+    "ground_truth": "B",
+    "prediction": "A",
+    "document": [
+        "ID: NEJMcpc1610100, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201234, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1509455, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802831, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211354, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616023, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1610100, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616023, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>A</final_result>\n\nThe most appropriate next step in management for this patient is to schedule a follow-up CT chest without contrast in 24 months. The nodule is small, has regular margins, and appears calcified, which are features that suggest a benign process. The slight increase in size from 8 mm to 10 mm over a year is not sufficiently concerning to warrant immediate invasive procedures such as a biopsy or lobectomy. PET scanning is generally not recommended for nodules of this size and characteristics, especially when there is a low suspicion of malignancy. Therefore, continued surveillance with a follow-up CT in 24 months is the most appropriate course of action to monitor for any changes in the nodule.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 65-year-old woman comes to the office for a follow-up examination 1 year after she underwent operative resection of the right colon and chemotherapy for stage III colon cancer. She reports fatigue. Physical examination shows no abnormalities. A staging CT scan of the chest and abdomen shows five new 2- to 3-cm masses in the liver and both lungs. This patient's cancer most likely spread to the lungs via which of the following structures?",
+    "option": "\nA. Inferior mesenteric vein \nB. Inferior vena cava \nC. Left colic vein \nD. Middle colic artery \nE. Pulmonary vein \nF. Superior mesenteric artery \nG. Superior vena cava\n",
+    "ground_truth": "B",
+    "prediction": "Via the portal venous system",
+    "document": [
+        "ID: pubmed23n0687, Content: A 61-year-old man undergoes a sigmoid colectomy for a T3N1 (two of 18 nodes) adenocarcinoma of the sigmoid colon. He recovers well and receives 6 months of adjuvant FOLFOX (5-fluorouracil, leucovorin, and oxaliplatin) uneventfully. At his first follow-up visit, the oncologist recommended every 3 month visits for a physical, liver function tests, and carcinoembryonic antigen (CEA) measurement; every 6 month chest, abdomen, and pelvic computed tomography (CT) scans for 3 years; and aspirin, vitamin D supplementation, and exercise. Is CT scanning appropriate in the follow-up of colon cancer patients? (This case was presented at Massachusetts General Hospital Cancer Center."
+    ],
+    "response": {
+        "content": " <final_result>Via the portal venous system</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

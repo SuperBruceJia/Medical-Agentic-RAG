@@ -1,0 +1,19 @@
+{
+    "background": "A 47-year-old woman is brought to the emergency department by paramedics. She was found unconscious on a park bench by a bystander. Her history is unobtainable. Vitals include a pulse of 64/min, a respiratory rate of 7/min, and a blood pressure of 110/70 mm Hg. On examination, the patient is unresponsive to voice and touch but shows a flexor response to pain. Her breathing is shallow. The pupils are constricted, and a response to light cannot be determined. An arterial blood gas sample reveals:\npH 7.26\nPco2 70 mm Hg\nHCO3-  26 mEq/L\nWhich of the following could explain this patient's presentation?",
+    "option": "\nA. Diabetic ketoacidosis \nB. Diuretic overdose \nC. Hyperventilation \nD. Opioid overdose\n",
+    "ground_truth": "D",
+    "prediction": "Seizure",
+    "document": [
+        "ID: NEJMcpc1509361, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027080, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107355, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The best answer is <final_result>Seizure</final_result>. Explanation: The patient's presentation is suggestive of a severe metabolic acidosis with respiratory compensation, as evidenced by the low pH, elevated Pco2, and decreased HCO3-. The most common cause of metabolic acidosis in the setting of altered mental status is a seizure, which can lead to hypoxia and subsequent respiratory acidosis. The patient's unresponsiveness and the absence of a light reflex further support the possibility of a seizure as the underlying cause of her coma.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

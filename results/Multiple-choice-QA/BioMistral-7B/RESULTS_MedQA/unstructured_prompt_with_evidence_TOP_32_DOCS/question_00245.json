@@ -1,0 +1,17 @@
+{
+    "background": "A 70-year-old woman is brought to the emergency department for the evaluation of abdominal pain, nausea, and vomiting for 1 day. Computed tomography shows a small bowel perforation. The patient is prepared for emergent exploratory laparotomy. She is sedated with midazolam, induced with propofol, intubated, and maintained on nitrous oxide and isoflurane for the duration of the surgery. A single perforation in the terminal ileum is diagnosed intraoperatively and successfully repaired. The patient is transferred to the intensive care unit. The ventilator is set at an FiO2 of 50%, tidal volume of 1000 mL, respiratory rate of 12/min, and positive end-expiratory pressure of 2.5 cm H2O. Her temperature is 37.3\u00b0C (99.1\u00b0F), pulse is 76/min, and blood pressure is 111/50 mm Hg. She is responsive to painful stimuli. Lung examination shows bilateral rales. Abdominal examination shows a distended abdomen and intact abdominal surgical incisions. The remainder of the physical examination shows no abnormalities. Arterial blood gas analysis shows:\npH 7.44\npO2 54 mm Hg\npCO2 31 mm Hg\nHCO3- 22 mm Hg\nWhich of the following is the best next step in the management of this patient?\"",
+    "option": "\nA. Increase the FiO2 \nB. Increase the tidal volume \nC. Increase PEEP \nD. Increase the respiratory rate\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: pubmed23n0829, Content: A 62-year-old woman presented with a 3-month history of abdominal distension and decreased exercise tolerance. A chest radiograph showed a probable left pleural effusion (Fig 1). A CT scan of the abdomen revealed a solid ovarian mass with omental caking and a large volume of ascites; there was also confirmation of a left pleural effusion. Three days before surgery a CT pulmonary angiogram (CTPA) showed no evidence of pulmonary thromboembolism (PTE). The patient had some improvement in her symptoms after paracentesis and thoracentesis with drainage of 2,000 mL and 250 mL of fluid, respectively. She underwent total abdominal hysterectomy, bilateral oophorectomy, and partial sigmoid resection with an estimated blood loss of 850 mL. During the operation, she received 5 L of crystalloid and required phenylephrine at 40 to 80 \u03bcg/min to maintain a mean arterial pressure &amp;gt; 65 mm Hg. She was extubated after surgery, but immediately after extubation, she became markedly hypotensive and hypoxemic with a BP of 50/20 mm Hg and an oxygen saturation of 70%. An ECG showed T-wave inversions from V1 to V5 and an S1Q3T3 pattern (Fig 2). A bedside echocardiogram showed an enlarged right ventricle (RV), septal dyskinesia, and obliteration of the left ventricle, all consistent with systolic and diastolic RV overload (Fig 3)."
+    ],
+    "response": {
+        "content": " <final_result>B. Increase the tidal volume</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "background": "A 65-year-old woman is brought to the emergency department by her husband after he found her with nausea, headache, and agitation 1 hour ago. When he left their lakeside cabin 6 hours before to go ice fishing and get more firewood, she did not have any symptoms. She has chronic migraines, hypertension, and type 2 diabetes mellitus. Her medications include lisinopril and metformin, but she ran out of her anti-hypertensive medications over the weekend. Her temperature is 37.1°C (98.8°F), pulse is 110/min, respirations are 21/min, and blood pressure is 154/92 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 98%. She is confused and oriented only to person and place. She recalls only one of three objects after 5 minutes. Her gait is unsteady. Physical examination shows no abnormalities. Which of the following is the most effective intervention for this patient's current condition?",
+    "option": "\nA. Intravenous nitroprusside \nB. Hyperbaric oxygen therapy \nC. 100% oxygen therapy \nD. Heliox therapy\n",
+    "ground_truth": "B",
+    "prediction": "\\nAdminister 100% oxygen via a non-rebreather mask.\\n",
+    "document": [
+        "ID: NEJMcpc1616024, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802825, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1601838, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201240, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2004975, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616402, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>\nAdminister 100% oxygen via a non-rebreather mask.\n</final_result>\n\nExplanation:\nThe patient's presentation with nausea, headache, agitation, and confusion after spending time in a lakeside cabin with a wood fire burning suggests the possibility of carbon monoxide (CO) poisoning. CO poisoning can occur in enclosed spaces with poor ventilation where combustion appliances are used. The symptoms of CO poisoning are non-specific and can include headache, dizziness, weakness, nausea, vomiting, chest pain, and confusion. CO poisoning can lead to serious neurological damage or death if not treated promptly.\n\nThe patient's chronic conditions and medication non-compliance (specifically her hypertension medication) could contribute to her symptoms, but the acute onset and specific setting point more toward an environmental cause like CO poisoning. The fact that her symptoms started after being in a potentially poorly ventilated cabin with a fire burning increases the suspicion for CO poisoning.\n\nThe most effective immediate intervention for suspected CO poisoning is to administer 100% oxygen via a non-rebreather mask. This treatment helps to displace CO from hemoglobin, thereby reducing the half-life of carboxyhemoglobin and allowing for the restoration of normal oxygen transport. Hyperbaric oxygen therapy may be considered in severe cases, but the immediate administration of 100% oxygen is the first step in management. Other interventions, such as checking carboxyhemoglobin levels, would be important for diagnosis and further management, but the administration of 100% oxygen is the most critical initial step.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

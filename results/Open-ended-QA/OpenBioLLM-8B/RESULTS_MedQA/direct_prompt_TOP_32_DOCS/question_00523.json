@@ -1,0 +1,19 @@
+{
+    "background": "A 28-year-old Caucasian woman presents to your office with recurrent abdominal cramping on her left side for 6 months. She additionally reports bloody diarrhea and tenesmus. You suspect ulcerative colitis. Which of the following findings would most strongly confirm your diagnosis?",
+    "option": "\nA. Involvement of terminal ileum \nB. Noncaseating granulomas \nC. Transmural inflammation \nD. Continuous mucosal damage\n",
+    "ground_truth": "D",
+    "prediction": "{'content': 'The finding that would most strongly confirm the diagnosis of ulcerative colitis in this patient is the presence of bloody diarrhea.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: PMC6487890, Content: Up to 10% of patients with proctitis or left-sided colitis can suffer from paradoxical constipation. Physical examination might reveal signs of anaemia, abdominal tenderness, and blood on rectal exam. Abdominal distention and tympany on percussion might indicate colonic dilatation, requiring prompt radiological assessment. Patients with ulcerative colitis might have anal fissures or skin tags due to irritation from diarrhoea, but the presence of anal or perianal fistulas should raise suspicion for Crohn’s disease. Clostridium diffi cile is an important precipitant of flares and is associated with an increased risk of surgery and mortality, and should be ruled out at diagnosis and flare-ups.72,73 The panel lists the differential diagnoses.",
+        "ID: NEJMcpc1900594, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: This surgical emergency should always be in consideration as it is fatal if missed. Diagnosing inflammatory bowel disease (IBD) requires a combination of clinical findings, inflammatory laboratory markers, imaging findings, and endoscopic biopsies. Hematologic findings include microcytic anemia, leukocytosis, and thrombocytosis. Inflammatory markers such as the erythrocyte sedimentation rate (ESR) and high-sensitivity C-reactive protein (hs-CRP) are commonly elevated. In some patients, the diagnosis may require ruling out parasitic diseases like giardia, amebiasis,and also tuberculosis."
+    ],
+    "response": {
+        "content": "The finding that would most strongly confirm the diagnosis of ulcerative colitis in this patient is the presence of bloody diarrhea.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

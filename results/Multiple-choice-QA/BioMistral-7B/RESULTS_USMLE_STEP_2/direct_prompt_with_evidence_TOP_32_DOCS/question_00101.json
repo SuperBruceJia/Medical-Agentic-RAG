@@ -1,0 +1,17 @@
+{
+    "background": "A 14-year-old girl is brought to the physician by her mother for a well-child examination. Vital signs are within normal limits. On breast examination, the areolae are 3 cm in diameter and form a secondary mound bilaterally. Cardiopulmonary and abdominal examinations show no abnormalities. Pelvic examination shows dark, curly, coarse hair that spreads sparsely over the pubic area but not over the thighs. Which of the following is the most accurate assessment of this patient's development?",
+    "option": "\nA. Pubic Hair Development: Delayed; Breast Development: delayed \nB. Pubic Hair Development: Delayed; Breast Development: normal \nC. Pubic Hair Development: Normal; Breast Development: delayed \nD. Pubic Hair Development: Normal; Breast Development: normal\n",
+    "ground_truth": "D",
+    "prediction": "B",
+    "document": [
+        "ID: Endotext, Content: In normal boys, stage 2 pubic hair develops at an average of 12 to 20 months after stage 2 genital development. Adapted with permission from Carel JC, L\u00e9ger J. Clinical practice. Precocious puberty. N Engl J Med. 2008;358:2367 and Klein DA, Emerick JE, Sylvester JE, Vogt KS. Disorders of Puberty: An Approach to Diagnosis and Management. Am Fam Physician. 2017 Nov 1;96:590-599. PMID: 29094880. The typical first clinical sign of puberty in girls is the appearance of breast tissue with elevation of the breast and papilla; this is considered to be Tanner Stage 2. Initially, breast development (thelarche) may be unilateral."
+    ],
+    "response": {
+        "content": " <final_result>B. Pubic Hair Development: Delayed; Breast Development: normal</final_result>The patient's age and lack of pubic hair development suggest that she is not at puberty yet. However, since she has breast development, she is likely to be at thelarche, which is the first sign of puberty in girls. The patient's breast development is within normal limits, and she is likely to have normal breast development in the future.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

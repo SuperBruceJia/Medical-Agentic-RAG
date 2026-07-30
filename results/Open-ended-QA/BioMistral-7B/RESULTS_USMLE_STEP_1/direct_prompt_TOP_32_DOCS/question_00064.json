@@ -1,0 +1,17 @@
+{
+    "background": "A 78-year-old woman undergoes an outpatient laparoscopic cholecystectomy. During the procedure, ligation of the cystic artery is planned. It is most appropriate to ligate this artery at its junction with which of the following arteries?",
+    "option": "\nA. Gastroduodenal \nB. Left gastric \nC. Left hepatic \nD. Right gastric \nE. Right hepatic\n",
+    "ground_truth": "E",
+    "prediction": "The cystic artery should be ligated at its junction with the right hepatic artery.",
+    "document": [
+        "ID: wiki20220301en086, Content: Low-lying cystic artery When a single cystic artery arises from gastroduodenal artery it forms a configuration is known as low-lying cystic artery, as it passes inferior to the cystic duct through the cholecystoduodenal ligament, and therefore remains outside the hepatobiliary triangle. This condition has alternatively been described as an inferior cystic artery and transposition of the cystic artery and duct with a prevalence at approximately 5%. In 25% of these patients with this course there will be a secondary arterial supply to the gallbladder, with the low-lying artery acting as the equivalent of the posterior branch. Enlarged cystic artery Sometimes enlarged cystic artery can be found during cholecystectomy. Clinical significance It must be identified and ligated in operations that remove the gallbladder (cholecystectomies)."
+    ],
+    "response": {
+        "content": " <final_result>The cystic artery should be ligated at its junction with the right hepatic artery.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

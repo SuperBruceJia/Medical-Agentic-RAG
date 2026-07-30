@@ -1,0 +1,17 @@
+{
+    "background": "An immunodeficient patient who presents a pneumonia with meniscus halo sign or crescentic contour on chest X-ray/CT suggests infection by a microorganism:",
+    "option": "\nA. Staphylococcus aureus \nB. Streptococcus pneumoniae \nC. Candida albicans \nD. Pseudomonas aeruginosa \nE. Aspergillus fumigatus\n",
+    "ground_truth": "E",
+    "prediction": "Pneumocystis jirovecii pneumonia",
+    "document": [
+        "ID: NEJMcpc2201234, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>Pneumocystis jirovecii pneumonia</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

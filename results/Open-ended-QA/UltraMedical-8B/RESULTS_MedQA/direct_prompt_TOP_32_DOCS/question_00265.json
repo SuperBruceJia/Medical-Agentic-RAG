@@ -1,0 +1,19 @@
+{
+    "background": "A 76-year-old man with chronic obstructive pulmonary disease (COPD) presents complaining of 3 weeks of cough and progressive dyspnea on exertion in the setting of a 20 pound weight loss. He is a 60 pack-year smoker, worked as a shipbuilder 30 years ago, and recently traveled to Ohio to visit family. Chest radiograph shows increased bronchovascular markings, reticular parenchymal opacities, and multiple pleural plaques. Labs are unremarkable except for a slight anemia. Which of the following is the most likely finding on this patient's chest CT?",
+    "option": "\nA. Nodular mass spreading along pleural surfaces \nB. Honeycombing \nC. Air bronchogram \nD. Lower lobe cavitary mass\n",
+    "ground_truth": "D",
+    "prediction": "Asbestosis with pleural changes",
+    "document": [
+        "ID: NEJMcpc1900143, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027088, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Although childhood disease has been rarely reported as mentioned above, the most common age of presentation is 40 to 60 years. There is a male predominance in the prevalence of this disease, consistent with its correlation with exposures. Less than 10% of patients are asymptomatic at diagnosis. Symptoms are however nonspecific including dyspnea on exertion (90%), persistent cough (70%), with or without sputum production (about 40%). Hemoptysis is very rare. Clinical examination reveals clubbing in 50% of patients, along with coarse rales in bilateral bases. Pulmonary function tests show a restrictive defect, with impaired diffusion capacity unlike usual obstructive pattern in respiratory bronchiolitis. Chest x-ray may show a reticulonodular infiltrate in lower lung zones but appears fairly subtle and nonspecific. They are reported to be normal in 3% to 22% of biopsy-proven cases."
+    ],
+    "response": {
+        "content": "<final_result>Asbestosis with pleural changes</final_result>\n\nThe patient's history of working as a shipbuilder 30 years ago is significant because shipbuilding is an industry known for asbestos exposure. The presence of multiple pleural plaques on the chest radiograph is a finding commonly associated with asbestos exposure and is consistent with asbestosis. Asbestosis is a form of interstitial lung disease caused by inhalation of asbestos fibers, leading to lung fibrosis. The reticular parenchymal opacities seen on the chest radiograph also support the diagnosis of asbestosis. The slight anemia could be a result of chronic disease or nutritional deficiency, which is not uncommon in patients with chronic lung diseases and weight loss. The cough, progressive dyspnea on exertion, and weight loss are clinical manifestations that fit with the diagnosis of asbestosis. The patient's smoking history could have also contributed to his COPD, but the findings on the imaging studies are more suggestive of asbestosis with pleural changes.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

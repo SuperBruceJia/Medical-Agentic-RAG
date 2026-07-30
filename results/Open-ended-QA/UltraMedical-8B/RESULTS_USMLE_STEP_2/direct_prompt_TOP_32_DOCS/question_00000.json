@@ -1,0 +1,19 @@
+{
+    "background": "A 68-year-old man is brought to the emergency department because of a 2-day history of progressive lethargy and tremors. He has alcoholism and opiate, cocaine, and amphetamine use disorder, but he has abstained from alcohol and illicit substances during the past 2 weeks. He also has alcoholic cirrhosis. His only medication is a daily multivitamin. He previously drank six 12-oz beers daily. He appears chronically ill and is somnolent. Temperature is 36.8°C (98.2°F), pulse is 100/min, respirations are 18/min, and blood pressure is 100/60 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 94%. Examination shows conjunctival icterus, ascites, and 2+ edema of the lower extremities. Cranial nerves are intact. Muscle strength is 4/5 throughout. When he is awake, there is a postural and action tremor of the forearms and hands that is accompanied by a sudden, brief loss of muscle strength. His speech is normal, and he is able to follow simple commands. Serum total bilirubin concentration is 3 mg/dL. Blood and urine cultures grow no pathogens. Which of the following is most likely to improve this patient’s cognition and movement disorder?",
+    "option": "\nA. Intravenous vancomycin and cefepime therapy \nB. Intravenous vitamin B1 (thiamine) therapy \nC. Oral lactulose therapy \nD. Oral lorazepam therapy\n",
+    "ground_truth": "C",
+    "prediction": "Thiamine supplementation",
+    "document": [
+        "ID: NEJMcpc1600838, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1902835, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913474, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Thiamine supplementation</final_result>\n\nThe patient's presentation is consistent with Wernicke's encephalopathy, which is caused by a deficiency of thiamine (vitamin B1) and is commonly seen in individuals with chronic alcoholism. The classic triad of symptoms includes confusion, ataxia, and ophthalmoplegia, but not all symptoms need to be present. The patient's history of alcoholism, recent abstinence, and nutritional deficiencies, along with the presence of a postural and action tremor and a sudden, brief loss of muscle strength (which could be indicative of myoclonus), support this diagnosis. The fact that the patient's symptoms are not fully explained by his known alcoholic cirrhosis and the absence of pathogens in cultures also point towards a nutritional deficiency rather than an infectious or metabolic cause of his symptoms.\n\nThiamine supplementation is the mainstay of treatment for Wernicke's encephalopathy and can improve both cognitive and movement disorders if administered early. It is crucial to administer thiamine before any glucose-containing fluids to prevent exacerbation of the condition. The patient should also be monitored for potential progression to Korsakoff syndrome, a chronic and debilitating condition that can occur as a sequel to Wernicke's encephalopathy.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

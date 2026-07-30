@@ -1,0 +1,17 @@
+{
+    "background": "A 43-year-old woman comes to the physician because of a 1-day history of rash on the trunk and lower extremities. Three days ago, she visited a spa resort with multiple swimming pools and whirlpools. A friend of hers who also visited the spa has developed a similar rash. She does not smoke or drink alcohol and takes no medications. She appears well. Her vital signs are within normal limits. Examination shows multiple erythematous, excoriated papules and pustules over the trunk and upper thighs. The inflammation seen in this patient's condition most likely originated in which of the following parts of the skin?",
+    "option": "\nA. Superfical epidermis \nB. Hair follicles \nC. Papillary dermis \nD. Eccrine sweat glands\n",
+    "ground_truth": "B",
+    "prediction": "The inflammation seen in this patient's condition most likely originated in the stratum corneum of the skin.",
+    "document": [
+        "ID: StatPearls, Content: This condition presents with 1 or multiple well-circumscribed circular red to brown patches or edematous plaques that recur in the exact location when the patient is exposed to the implicated drug. This condition appears as arcuate or round plaques with central clearing with a trailing scale at the outermost edge. This condition can present with nonspecific, pruritic, eczematous lesions for a prolonged period before the appearance of classic blisters. This condition presents with one or multiple circular erythematous scaly plaques with central clearing. A potassium hydroxide (KOH) preparation will show the segmented hyphae and arthrospores characteristic of all dermatophyte infections. This condition demonstrates multiple perifollicular pustules coalescing to form erythematous scaly plaques. This condition presents as \"honey-colored\" or golden-crusted papules and plaques with an erythematous base."
+    ],
+    "response": {
+        "content": " <final_result>The inflammation seen in this patient's condition most likely originated in the stratum corneum of the skin.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

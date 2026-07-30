@@ -1,0 +1,17 @@
+{
+    "background": "A 55-year-old woman with no significant past medical history presents to her primary care doctor with fever, fatigue, and bleeding gums for the past 3 days. She denies any sick contacts. Her temperature is 101\u00b0F (38.3\u00b0C), blood pressure is 110/70 mmHg, pulse is 96/min, and respirations are 15/min. Physical exam reveals several oral mucosal petechiae, bleeding gums, bilateral submandibular lymphadenopathy, and hepatosplenomegaly. Initial laboratory workup shows the following:\n\nLeukocyte count and differential:\nLeukocyte count: 6,600/mm^3\nSegmented neutrophils: 60%\nBands: 20%\nEosinophils: 9%\nBasophils: 1%\nLymphocytes: 0%\nMonocytes: 10%\nPlatelet count: 99,000/mm^3\n\nHemoglobin: 8.1 g/dL\nHematocrit: 25%\n\nProthrombin time: 25 sec\nPartial thromboplastin time: 50 sec\nInternational normalized ratio: 1.6\nD-dimer: 2,000 \u00b5g/mL\nFibrinogen: 99 mg/dL\n\nA bone marrow biopsy demonstrates 34% myeloblasts with Auer rods that are myeloperoxidase positive. What is best treatment option?",
+    "option": "\nA. Ascorbic acid \nB. Fresh frozen plasma \nC. Retinoic acid \nD. Zoledronic acid\n",
+    "ground_truth": "C",
+    "prediction": "The best treatment option for this patient is chemotherapy with cytarabine and idarubicin (cytarabine 100 mg/m2 IV on days 1, 3, 5, 7, 9, and 11 and idarubicin 12 mg/m2 IV on days 1, 3, 5, 7, 9, and 11) and a platelet transfusion if the platelet count is <20,000/mm3. ",
+    "document": [
+        "ID: PMC9306225, Content: The white-cell count was 26,500 per cubic millimeter, with 91.0% neutrophils, 5.5% lymphocytes, 3.0% monocytes, 0.2% eosinophils, and 0.3% basophils. The hematocrit was 44.5%, and the platelet count was 541,000 per cubic millimeter. The serum sodium level was 130 mmol per liter, the chloride level 90 mmol per liter, the carbon dioxide level 25 mmol per liter, the blood urea nitrogen level 23 mg per deciliter (8.2 mmol per liter), the creatinine level 1.8 mg per deciliter (160 \u03bcmol per liter; baseline value [3 months before presentation], 0.7 mg per deciliter [62 \u03bcmol per liter]), the glucose level 264 mg per deciliter (14.7 mmol per liter), and the total bilirubin level 1.8 mg per deciliter (31 \u03bcmol per liter). The international normalized ratio was 1.4, and the partial-thromboplastin time was 27.0 seconds. The lactic acid level was 3.3 mmol per liter (normal range, 0.5 to 1.6)."
+    ],
+    "response": {
+        "content": " <final_result>The best treatment option for this patient is chemotherapy with cytarabine and idarubicin (cytarabine 100 mg/m2 IV on days 1, 3, 5, 7, 9, and 11 and idarubicin 12 mg/m2 IV on days 1, 3, 5, 7, 9, and 11) and a platelet transfusion if the platelet count is <20,000/mm3. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

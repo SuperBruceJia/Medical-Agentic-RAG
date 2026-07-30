@@ -1,0 +1,24 @@
+{
+    "background": "A 55-year-old man is brought to the emergency room by his wife for severe abdominal pain for the past 1 hour. He is unable to give more information about the nature of his pain. His wife says that he has peptic ulcer disease and is being treated with antacids without a good response. She adds that he vomited repeatedly  in the last couple of hours, his vomitus being brown/red in color. His temperature is 98.6°F (37°C), respiratory rate is 16/min, pulse is 97/min, and blood pressure is 100/68 mm Hg. A physical exam reveals a tense abdomen with a board like rigidity and positive rebound tenderness. An erect abdominal x-ray is ordered. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Duodenal peptic ulcer \nB. Gastric peptic ulcer \nC. Pancreatitis \nD. Perforated gastric peptic ulcer\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: NEJMcpc1609308, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: To obtain a thorough history, clinicians should query patients regarding perforated peptic ulcer risk factors. However, if the PPU occurred, the patient's history does not change the treatment plan. Typical symptoms for a PPU are defined by sudden onset of abdominal pain, which never completely subsides, even with premedical remedies. The classic triad in PPU patients is tachycardia, sudden onset of abdominal pain, and abdominal rigidity. Abdominal tenderness with rigidity and tachycardia are common clinical signs. Three phases define the clinical manifestations of PPU. Within 2 hours of onset (initial phase), tachycardia, epigastric pain, and cold extremities are characteristic. Within 2 to 12 hours (second phase), pain becomes generalized and increases with movement.",
+        "ID: NEJMcpc2402499, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2412516, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616020, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402499, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913476, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616020, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>D. Perforated gastric peptic ulcer</final_result>\n\nThe patient's presentation of severe abdominal pain, a tense abdomen with board-like rigidity, and positive rebound tenderness, along with the history of peptic ulcer disease and hematemesis (vomiting blood), strongly suggests a perforated peptic ulcer. The erect abdominal x-ray, which is ordered, can help confirm the diagnosis by showing free air under the diaphragm, a classic sign of perforation.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 45-year-old woman comes to the office because of a 3-day history of nasal congestion, headache, sore throat, and general malaise. She has developed a cough during the past 24 hours that is mildly productive of clear sputum. Except for occasional seasonal allergies, she has no previous history of medical problems. She takes no medications on a regular basis but during the past 3 days she has been taking an over-the-counter oral cold medication. She follows a strict low-fat vegetarian diet and she drinks three to four glasses of wine per week. She jogs 3 miles a day when she is not sick. Vital signs today are temperature 37.5\u00b0C (99.5\u00b0F), pulse 90/min, and blood pressure 140/94 mm Hg. Height is 170 cm (5 ft 7 in); weight is 54 kg (120 lb); BMI is 19 kg/m\u00b2. On physical examination she appears slightly anxious. Nasal mucosa is erythematous and swollen, and sinuses are nontender. Posterior pharynx is also erythematous but there are no exudates. Lungs are clear on auscultation and cardiac examination is normal. Repeat blood pressure measurement at the end of the examination is 142/96 mm Hg in the left arm and 138/94 mm Hg in the right arm. Which of the following is the most likely cause of her elevated blood pressure?",
+    "option": "\nA. Acute viral illness \nB. Chronic sinusitis \nC. Essential hypertension \nD. Her alcohol intake \nE. Over-the-counter cold medication\n",
+    "ground_truth": "E",
+    "prediction": "E",
+    "document": [
+        "ID: PMC7213505, Content: On physical examination, her temperature was 37\u00b0C, blood pressure 113/69 mm Hg, pulse 108 beats per minute, respiratory rate 24 breaths per minute, oxygen saturation 88% while she was breathing ambient air, and body-mass index (the weight in kilograms divided by the square of the height in meters) 23.5. The mucous membranes were moist, and the nasopharynx and oropharynx had no ulcerations or exudates. The jugular venous pressure was estimated at 6 cm of water. Cardiac examination revealed tachycardia, prominent P2 (the pulmonic component of the second heart sound), and a regular rhythm with no appreciable murmurs. Tachypnea without the use of accessory muscles was noted. Inspiratory crackles were present in the base of both lungs. No wheezing or rhonchi were present. No clubbing, cyanosis, or edema of the arms, hands, legs, or feet was noted. Results of abdominal, neurologic, musculo-skeletal, and cutaneous examinations were normal."
+    ],
+    "response": {
+        "content": " <final_result>E</final_result>The most likely cause of her elevated blood pressure is the acute viral illness.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

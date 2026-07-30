@@ -1,0 +1,12 @@
+{
+    "background": "A 31-year-old man with a history of schizophrenia is brought to the emergency department by police after being found agitated and attempting to steal from a grocery store. His past medical history is only notable for a recent office note from his primary care doctor for treatment of seasonal allergies. His temperature is 101°F (38.3°C), blood pressure is 173/97 mmHg, pulse is 105/min, respirations are 16/min, and oxygen saturation is 98% on room air. Physical exam is notable for a man who is very irritable and restless. He is not cooperative with exam or history and becomes combative requiring intramuscular medications and security restraining him. After this event, the rest of his exam is notable for 7 mm pupils which are equal and reactive to light, spontaneous movement of all limbs, normal sensation, and warm and sweaty skin. The patient is answering questions and states he wants to kill himself. Which of the following substances was most likely used by this patient?",
+    "option": "\nA. Alcohol \nB. Cocaine \nC. Diphenhydramine \nD. Haloperidol\n",
+    "ground_truth": "B",
+    "prediction": "Phencyclidine",
+    "document": [
+        "ID: NEJMcpc1900591, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201237, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201240, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': \"<final_result>Phencyclidine</final_result>  Based on the patient's presentation of agitation, irritability, restlessness, combative behavior, and hallucinations (as evidenced by the desire to kill himself), along with vital signs of tachycardia and hypertension, the most likely substance used by this patient is phencyclidine, also known as PCP. This drug is known to cause a wide range of psychological effects, including severe changes in body image, loss of ego boundaries, hallucinations, and feelings of detachment from the environment. It can also lead to violent behavior, aggressiveness, and impulsivity. The physical exam findings of dilated pupils and warm, sweaty skin are consistent with PCP use.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

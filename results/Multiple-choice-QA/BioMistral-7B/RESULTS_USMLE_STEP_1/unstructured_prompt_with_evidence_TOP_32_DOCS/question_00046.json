@@ -1,0 +1,17 @@
+{
+    "background": "A 1-month-old boy is brought to the emergency department because of a 1-day history of fever and cough. His temperature is 38.2\u00b0C (100.8\u00b0F), pulse is 140/min, and respirations are 54/min. Physical examination shows intercostal retractions. Wheezes are heard in all lung fields. A blood culture grows coagulase-negative, catalase-positive, gram-positive cocci in clusters. Which of the following best represents the infectious agent in this patient's blood culture?",
+    "option": "\nA. Staphylococcus aureus, contaminant \nB. Staphylococcus aureus, pathogen \nC. Staphylococcus epidermidis, contaminant \nD. Staphylococcus epidermidis, pathogen \nE. Streptococcus pneumoniae, contaminant \nF. Streptococcus pneumoniae, pathogen \nG. Streptococcus sanguis, contaminant \nH. Streptococcus sanguis, pathogen\n",
+    "ground_truth": "C",
+    "prediction": "H",
+    "document": [
+        "ID: PMC11425944, Content: When looking at blood cultures\u2019 analyses, 15% were tested positive, and coagulase-negative staphylococci (Staphylococcus hominis, Staphylococcus epidermidis, Staphylococcus haemolyticus, Staphylococcus capitis and Staphylococcus warneri) were found in 61% of cases. In addition, it was noted that pulmonary infections appear to be very rarely bacteraemic, and positive blood cultures often suggest contamination by cutaneous flora. Haemophilus influenzae, Moraxella catarrhalis, Pseudomonas aeruginosa, Staphylococcus aureus, other streptococci (Streptococcus parasanguinis, Streptococcus oralis, Streptococcus agalactiae) and other germs (Enterococcus faecalis, Acinetobacter junii, Acinetobacter odontolyticus, Moraxella osloensis, Klebsiella pneumoniae, Candida) were also found."
+    ],
+    "response": {
+        "content": " <final_result>H. influenzae, pathogen</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

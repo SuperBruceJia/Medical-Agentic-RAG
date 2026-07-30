@@ -1,0 +1,19 @@
+{
+    "background": "A 22-year-old woman with polycystic ovarian syndrome comes to the emergency department because of a 1-day history of left lower abdominal pain that began suddenly while she was running. Her last menstrual period was 2 weeks ago. Physical examination shows tenderness to palpation over the left adnexa and rebound tenderness in the left lower quadrant. There is no tenderness in the right lower quadrant. Urine pregnancy test is negative. An ultrasound is ordered to confirm the diagnosis of ruptured ovarian cyst. Visualization of fluid in which of the following locations would be most consistent with this diagnosis?",
+    "option": "\nA. Rectouterine pouch \nB. Hepatorenal space \nC. Splenorenal angle \nD. Rectovesical pouch\n",
+    "ground_truth": "A",
+    "prediction": "free pelvic fluid or peritoneal fluid in the cul-de-sac (pouch of Douglas) or elsewhere within the pelvis",
+    "document": [
+        "ID: NEJMcpc2211422, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211422, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211422, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>free pelvic fluid or peritoneal fluid in the cul-de-sac (pouch of Douglas) or elsewhere within the pelvis</final_result>\n\nThe patient's symptoms of sudden onset lower abdominal pain, along with the physical examination findings of tenderness over the left adnexa and rebound tenderness in the left lower quadrant, are suggestive of a ruptured ovarian cyst. The absence of tenderness in the right lower quadrant and a negative urine pregnancy test help to rule out other causes of acute abdomen such as appendicitis or ectopic pregnancy.\n\nVisualization of fluid in the pelvis on an ultrasound would be consistent with a ruptured ovarian cyst if the fluid is seen in the cul-de-sac or elsewhere within the pelvis. This fluid could be blood from the ruptured cyst, which is often referred to as \"free fluid\" or \"free pelvic fluid.\" It can accumulate in the peritoneal cavity and is often found in the dependent portions of the pelvis, such as the cul-de-sac, due to gravity. The presence of free fluid, particularly in the context of a negative pregnancy test and the patient's clinical presentation, would be most consistent with a ruptured ovarian cyst.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

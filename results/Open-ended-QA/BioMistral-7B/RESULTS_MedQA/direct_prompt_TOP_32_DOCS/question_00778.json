@@ -1,0 +1,17 @@
+{
+    "background": "A 3rd year resident in good standing with his residency training program would like to work more hours outside his residency obligations to gain more experience and pay for his medical school loans. He currently works and trains 60 hours per week as a resident and has a 10-hour shift external to his residency program on Saturdays. He is free of any educational and work obligations on Sundays. Based on the most recent standards set by the Accreditation Council for Graduate Medical Education (ACGME), which of the following is the most accurate statement regarding this resident\u2019s moonlighting and patient safety?",
+    "option": "\nA. He is already overcommitting and must reduce the number of hours \nB. He is not allowed to work outside the scope of his residency training \nC. He may work longer shifts \nD. He may work up to 20 more hours\n",
+    "ground_truth": "C",
+    "prediction": "The most accurate statement regarding this resident\u2019s moonlighting and patient safety is: \u201cMoonlighting is a potential risk to patient safety because the resident is working more hours than he is allowed to work. The resident\u2019s fatigue level may be higher than is safe for patient care.\u201d",
+    "document": [
+        "ID: wiki20220301en080, Content: However, junior doctors may choose to work more than 48 hours a week, or opt out of the EWTD entirely by signing a waiver with the employer. They may not be punished for not working more than the directed hours. Many trainees nonetheless feel obliged to work longer hours. The rest times are mandatory, but may be taken at another time if it cannot be taken as scheduled. American regulation The issue is politically controversial in the United States, where federal regulations did not limit the number of hours that can be assigned during a graduate medical student's medical residency. Starting in 2003, with revisions in 2011, regulations from the Accreditation Council for Graduate Medical Education capped the work-week at 80 hours. for first, second, and third year residents."
+    ],
+    "response": {
+        "content": " <final_result>The most accurate statement regarding this resident\u2019s moonlighting and patient safety is: \u201cMoonlighting is a potential risk to patient safety because the resident is working more hours than he is allowed to work. The resident\u2019s fatigue level may be higher than is safe for patient care.\u201d</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

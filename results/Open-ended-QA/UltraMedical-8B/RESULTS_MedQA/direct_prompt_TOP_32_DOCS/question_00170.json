@@ -1,0 +1,19 @@
+{
+    "background": "A 25-year-old man presents to the emergency department with altered mental status. He was found down in the middle of the street. His past medical history is unknown. His temperature is 99.0°F (37.2°C), blood pressure is 104/64 mmHg, pulse is 70/min, respirations are 5/min, and oxygen saturation is 91% on room air. The patient is being resuscitated in the trauma bay. Which of the following was most likely to be found on exam?",
+    "option": "\nA. Ataxia \nB. Conjunctival injection \nC. Miosis \nD. Nystagmus\n",
+    "ground_truth": "C",
+    "prediction": " Bradycardia and hypothermia ",
+    "document": [
+        "ID: NEJMcpc1509361, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201240, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201240, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Bradycardia and hypothermia </final_result>\n\nThe patient's presentation with altered mental status, found down in the street, and the vital signs indicating bradycardia (pulse of 70/min is low for a trauma patient, especially with respiratory depression as indicated by a respiratory rate of 5/min), hypothermia (temperature of 99.0°F is on the lower end of normal for a core temperature), and hypoxemia (oxygen saturation of 91% on room air) suggest a possible opioid overdose or severe intoxication with central nervous system depressants. Opioids are known to cause respiratory depression, bradycardia, and hypothermia due to decreased metabolic rate and peripheral vasodilation leading to decreased heat production. Immediate resuscitation and administration of naloxone (an opioid antagonist) would be indicated in this case to reverse the effects of the overdose.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

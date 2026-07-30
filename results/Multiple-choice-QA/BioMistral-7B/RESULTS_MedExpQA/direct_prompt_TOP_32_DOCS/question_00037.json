@@ -1,0 +1,17 @@
+{
+    "background": "A 70-year-old female patient is admitted to the ICU after suffering anterior AMI treated by coronary angioplasty and stent placement in the anterior descending artery. Four days later she suddenly presented hypotension that required vigorous volume support, initiation of vasoactive drugs, orotracheal intubation and connection to mechanical ventilation. Physical examination revealed a murmur not previously present. Suspicion of a mechanical complication of the infarction led to transthoracic echocardiography showing pericardial effusion. Mark the CORRECT answer:",
+    "option": "\nA. Mortality with medical treatment is 20% \nB. In case of free wall rupture there is an oximetric jump in the right ventricle in the Swan-Ganz catheterization \nC. In case of free wall rupture, there is no palpable fr\u00e9mito \nD. Mechanical complications usually appear on the first post-infarction day\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: StatPearls, Content: A pansystolic murmur from an acute mitral regurgitation may be present when anterior wall MI is complicated by papillary muscle rupture, predominantly posteromedial papillary muscle, which is supplied by RCA only; and ventricular septal defect from acute septal wall rupture. Distant heart sounds, raised jugular venous pressure, hypotension, and pulsus paradoxus suggest pericardial tamponade from free wall rupture. While the patient is in the hospital, daily cardiovascular system examinations are important to diagnose post-MI complications in a timely manner. Comprehensive vascular physical examination may give clues about FMD and potential extra coronary vascular abnormalities associated with SCAD. A bounding pulse may suggest an aneurysm, while a diminished and asymmetrical pulse with a bruit may indicate a stenotic or dissected artery."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

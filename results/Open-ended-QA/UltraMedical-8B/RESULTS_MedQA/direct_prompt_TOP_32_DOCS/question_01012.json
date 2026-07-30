@@ -1,0 +1,19 @@
+{
+    "background": "During the normal catabolism of protein, urea and ammonia are produced as waste products. If these waste products are not cleared by the liver and kidneys, hyperammonemia can occur, leading to confusion and delirium. Fortunately, a healthy liver can clear these waste products via the urea cycle. Which of the following reactions is the rate limiting step in this cycle?",
+    "option": "\nA. NH3 + HCO3- + 2 ATP --> carbamoyl phosphate + 2 ADP + Pi \nB. Carbamoyl phosphate + ornithine --> citrulline+ Pi \nC. Citrulline + aspartate + ATP --> arginosuccinate + AMP + PPi \nD. Arginine + H20 --> ornithine + urea\n",
+    "ground_truth": "A",
+    "prediction": "Argininosuccinate synthetase",
+    "document": [
+        "ID: wiki20220301en001, Content: Reactions The entire process converts two amino groups, one from and one from aspartate, and a carbon atom from , to the relatively nontoxic excretion product urea. This occurs at the cost of four \"high-energy\" phosphate bonds (3 ATP hydrolyzed to 2 ADP and one AMP). The conversion from ammonia to urea happens in five main steps. The first is needed for ammonia to enter the cycle and the following four are all a part of the cycle itself. To enter the cycle, ammonia is converted to carbamoyl phosphate. The urea cycle consists of four enzymatic reactions: one mitochondrial and three cytosolic. This uses 6 enzymes.",
+        "ID: StatPearls, Content: Aspartate is the source of the second amine group on urea. Recall that aspartate results from the transamination of oxaloacetate and glutamate via aspartate transaminase, which requires vitamin B. Argininosuccinate is converted into arginine via argininosuccinate lyase. This reaction also gives off fumarate, which is involved in the mitochondrial generation of NADH in the TCA cycle, as well as tyrosine catabolism. Arginine undergoes hydrolysis via arginase to form urea and ornithine. Take a moment to review step 2. Note that the regeneration of ornithine in step 5 is involved in step 2. The urea cycle is the body\u2019s way of converting toxic ammonia into urea. Ammonia originates from protein catabolism whether that is secondary to a high-protein diet, deaminations, or during the period of prolonged starvation. Ammonia is also naturally produced by gut flora.",
+        "ID: StatPearls, Content: The liver catabolizes toxic ammonia into urea, as shown in figure 1. This energy-dependent process occurs only within the liver\u2019s mitochondria and cytoplasm. When this process is not working efficiently, toxic ammonia (NH3) accumulates within the body and may elicit clinical manifestations such as lethargy, slurred speech, cerebral edema, and asterixis. Here, we will review the underlying physiology of the urea cycle. The urea cycle begins in the mitochondria of hepatocytes and ends in the cytoplasm. The following reactions will be shown schematically below each described step. Note that the enzyme responsible for each respective step will not be shown but can be found in the preceding text. The first step, which is also rate-limiting, involves the conversion of CO and ammonia into carbamoyl phosphate via the enzyme carbamoyl phosphate synthetase I (CPS I)."
+    ],
+    "response": {
+        "content": "<final_result>Argininosuccinate synthetase</final_result>\n\nThe urea cycle is a metabolic pathway that converts ammonia to urea, which can then be excreted by the kidneys. The rate-limiting step of the urea cycle is catalyzed by the enzyme argininosuccinate synthetase. This enzyme catalyzes the reaction of citrulline and aspartate to form argininosuccinate, which is then cleaved to form arginine and fumarate. The rate-limiting step is critical because it is subject to the most stringent regulation and can become a bottleneck in the cycle.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

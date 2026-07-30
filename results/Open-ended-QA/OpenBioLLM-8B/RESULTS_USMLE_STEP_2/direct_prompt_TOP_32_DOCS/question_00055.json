@@ -1,0 +1,19 @@
+{
+    "background": "A 47-year-old woman comes to the office for a routine health maintenance examination. She feels well and has no history of serious illness. Examination shows a 2-cm, soft, nontender nodule in the right lobe of the thyroid gland. There is no lymphadenopathy. Her serum thyroid-stimulating hormone concentration is within the reference range. Which of the following is the most appropriate initial step in management?",
+    "option": "\nA. CT scan of the neck \nB. Fine-needle aspiration biopsy \nC. Reexamination in 3 months \nD. Surgical excision \nE. Ultrasonography of the thyroid gland\n",
+    "ground_truth": "E",
+    "prediction": " The most appropriate initial step in management is a thyroid scan. ",
+    "document": [
+        "ID: wiki20220301en184, Content: Diagnosis After a nodule is found during a physical examination, a referral to an endocrinologist, a thyroidologist or otolaryngologist may occur. Most commonly an ultrasound is performed to confirm the presence of a nodule, and assess the status of the whole gland. Measurement of thyroid stimulating hormone and anti-thyroid antibodies will help decide if there is a functional thyroid disease such as Hashimoto's thyroiditis present, a known cause of a benign nodular goitre. Fine needle biopsy for cytopathology is also used. Thyroid nodules are extremely common in young adults and children. Almost 50% of people have had one, but they are usually only detected by a physician during the course of a health examination or fortuitously discovered during the investigation of an unrelated condition.",
+        "ID: PMC4445367, Content: Vital signs are normal. The thyroid gland is asymmetric with a 1.5 \u00d7 2.0-cm firm, nontender nodule in the left lobe. The cervical lymph nodes are not enlarged. Physical examination is otherwise normal. Serum thyroid-stimulating hormone is 5.5 U/mL (0.5\u20134.0), thyroglobulin is 5 ng/dL (less than 20), and free thyroxine (T4) is 1.2 ng/dL (0.8\u20132.4). Chest radiograph is normal. Which of the following should you do? Start l-thyroxine: coded as \u22121 Refer for total thyroidectomy: +1 Obtain fine-needle aspiration of the nodule Obtain radioiodine (123i) scan of the thyroid gland: +1 Reassure the patient and reevaluate in 6 months: \u22121 Author Contributions: Dr Sirovich had full access to all the data in the study and takes responsibility for the integrity of the data and the accuracy of the data analysis. Study concept and design: Sirovich, Lipner, Holmboe. Acquisition, analysis, or interpretation of data: All authors. Drafting of the manuscript: Sirovich.",
+        "ID: PMC9597611, Content: "
+    ],
+    "response": {
+        "content": "<final_result> The most appropriate initial step in management is a thyroid scan. </final_result> The thyroid scan is indicated to further evaluate the characteristics of the thyroid nodule.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

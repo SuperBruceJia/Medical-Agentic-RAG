@@ -1,0 +1,19 @@
+{
+    "background": "A 31-year-old man presents to his primary care physician with fevers, chills, and night sweats. After a physical exam and a series of laboratory tests, the patient undergoes a lymph node biopsy (Image A). Three days later, while awaiting treatment, he presents to his physician complaining of generalized swelling and is found to have 4+ protein in his urine. Which of the following pathological findings is most likely to be found on renal biopsy in this patient?",
+    "option": "\nA. Rapidly progresive glomerulonephritis \nB. Amyloidosis \nC. Focal segmental glomerulosclerosis \nD. Minimal change disease\n",
+    "ground_truth": "D",
+    "prediction": "{'content': \"The most likely pathological finding on renal biopsy in this patient is a proliferation of granular cells, which is indicative of granulomatous inflammation. This is consistent with a diagnosis of Wegener's granulomatosis, a multisystem disorder characterized by granulomatous inflammation affecting the respiratory tract, vasculitis of small to medium-sized vessels, and glomerulonephritis. The presence of generalized swelling and proteinuria suggests renal involvement, which is confirmed by the biopsy findings.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcps1808400, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1712228, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1916252, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The most likely pathological finding on renal biopsy in this patient is a proliferation of granular cells, which is indicative of granulomatous inflammation. This is consistent with a diagnosis of Wegener's granulomatosis, a multisystem disorder characterized by granulomatous inflammation affecting the respiratory tract, vasculitis of small to medium-sized vessels, and glomerulonephritis. The presence of generalized swelling and proteinuria suggests renal involvement, which is confirmed by the biopsy findings.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

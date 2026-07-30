@@ -1,0 +1,19 @@
+{
+    "background": "A 40-year-old patient is brought into the emergency department after suffering a motor vehicle crash where he was pinned underneath his motorcycle for about 30 minutes before a passerby called 911. While evaluating him per your institution's trauma guidelines, you discover pain upon palpation of his right lower extremity which is much larger than his left counterpart. The patient admits to decreased sensation over his right lower extremity and cannot move his leg. There are no palpable dorsalis pedis or posterior tibial pulses on this extremity, and it is colder and paler in comparison to his left side. Measured compartment pressure of his distal right leg is 35 mm Hg. What is the next best step in this patient's care?",
+    "option": "\nA. Emergent fasciotomy \nB. Venous doppler \nC. Arteriogram \nD. External fixation\n",
+    "ground_truth": "A",
+    "prediction": "Immediate fasciotomy of the right lower extremity",
+    "document": [
+        "ID: NEJMicm1701729, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMicm1904635, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1909619, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Immediate fasciotomy of the right lower extremity</final_result>\n\nThe patient presents with signs of acute compartment syndrome (ACS) of the right lower extremity, which is a surgical emergency. The clinical presentation includes pain upon palpation, decreased sensation, inability to move the leg, and absent palpable pulses. The measured compartment pressure of 35 mm Hg is above the threshold of 30 mm Hg, which is suggestive of ACS. The definitive treatment for ACS is surgical decompression via fasciotomy to relieve the pressure and prevent irreversible muscle and nerve damage. This should be performed as soon as possible to minimize the risk of permanent harm to the limb.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

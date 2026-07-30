@@ -1,0 +1,51 @@
+{
+    "background": "A 35-year-old man comes to the emergency department with acute shortness of breath that developed after a 10-hour international flight. His pulse is 124/min and pulse oximetry on room air shows an oxygen saturation of 90%. He weighs 50-kg (110-lb). A diagnosis of pulmonary embolism is suspected and intravenous heparin is initiated. If the volume of distribution of heparin is equivalent to 60 mL/kg and the target peak plasma concentration is 0.5 units/mL, which of the following is the most appropriate loading dose for this patient?",
+    "option": "\nA. 3,000 units \nB. 1,500 units \nC. 6,000 units \nD. Cannot be calculated, as bioavailability is not known\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: NCT01729559, Content: Reporting status is POSTED. Param type is NUMBER. Unit of measure is participants. Time frame is Within 30 days from admission to hospital. Groups includes Id is OG000. Title is 5000 Units Unfractionated Heparin Q 8 Hours. Description is Low Dose Unfractionated Heparin (5000 Units) given every eight hours until primary or secondary outcome measure reached, discharge, or \\>30 days on trauma service. 5000 Units unfractionated Heparin Q 8 hours: Venous thromboembolic prophylaxis medication. Patients were randomly assigned, Id is OG001.",
+        "ID: PMC7919556, Content: Figure 1 Bilateral pulmonary embolism with pneumomediastinum and pneumopericardium. Bedside echocardiogram demonstrated ballooning of the right ventricle, suggestive of significant pulmonary hypertension and his troponin I was elevated at 162 ng/L (<21 ng/L). Treatment He was at high risk according to the simplified PE severity index with a 30-day mortality prediction of 8.9%. Due to the high oxygen requirement and severity of clot burden with persistent tachycardia and right ventricular strain, it was decided to thrombolyse him. He received intravenous alteplase 10 mg loading followed by a 90 mg infusion. His saturation improved gradually over a 6-hour period up to 100% on room air. He received therapeutic dose subcutaneous enoxaparin for 7 days following thrombolysis and was changed to oral apixaban 5 mg two times per day for life-long therapy on discharge.",
+        "ID: NEJMcpc2002417, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100283, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027093, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027093, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC7244285, Content: A 63-year-old woman with poorly controlled type 2 diabetes mellitus was admitted to the intensive care unit for increased respiratory support following large-volume fluid administration to treat diabetic ketoacidosis. The patient was intubated and diagnosed with mild acute respiratory distress syndrome; the clinical status was improving when a unit of blood was administered for chronic anaemia. Ten minutes into blood administration, the patient became acutely hypoxic (SpO2 70%) and hypertensive (200/100 mm Hg). Administration was halted, and a stat chest X-ray (CXR) obtained. Clinical examination was notable for prominent jugular venous distension, unremarkable on earlier examination. A morning CXR obtained 90 min prior (figure 1) was compared with the one obtained post-reaction (figure 2), demonstrating sudden, dramatic worsening of bilateral lung opacities.",
+        "ID: NEJMcpc1909619, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 35-year-old man comes to the emergency department with acute shortness of breath that developed after a 10-hour international flight. His pulse is 124/min and pulse oximetry on room air shows an oxygen saturation of 90%. He weighs 50-kg (110-lb). A diagnosis of pulmonary embolism is suspected and intravenous heparin is initiated. If the volume of distribution of heparin is equivalent to 60 mL/kg and the target peak plasma concentration is 0.5 units/mL, which of the following is the most appropriate loading dose for this patient?\n</background>\n\nThe available answer options are:\n<option>\n\nA. 3,000 units \nB. 1,500 units \nC. 6,000 units \nD. Cannot be calculated, as bioavailability is not known\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-694f6be51a484c81a45af8ce7a239fbe",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. 3,000 units: This dose is calculated as 60 mL/kg * 50 kg * 0.5 units/mL = 1,500 units, which is half of this option. This is not the correct dose.\\\\nB. 1,500 units: This dose is calculated as 60 mL/kg * 50 kg * 0.5 units/mL = 1,500 units. This matches the calculation and is the correct dose.\\\\nC. 6,000 units: This dose is four times the calculated dose of 1,500 units. This is not the correct dose.\\\\nD. Cannot be calculated, as bioavailability is not known: This is incorrect because the volume of distribution and target peak plasma concentration are provided, allowing for the calculation of the loading dose.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "<final_result>B</final_result>\n\nThe most appropriate loading dose for this patient is 1,500 units. This is calculated based on the volume of distribution of heparin (60 mL/kg) and the target peak plasma concentration (0.5 units/mL), taking into account the patient's weight (50 kg). The formula for the loading dose is: Volume of distribution * weight * target peak plasma concentration, which equals 60 mL/kg * 50 kg * 0.5 units/mL = 1,500 units.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 23-year-old woman presents to the emergency department with abdominal pain. The patient states she has pain in the right side of her abdomen which started yesterday and has been worsening. She has experienced a few episodes of vomiting and diarrhea during this time. The patient has a past medical history of constipation which is treated with fiber supplements. Her temperature is 99.5°F (37.5°C), blood pressure is 110/68 mmHg, pulse is 110/min, respirations are 17/min, and oxygen saturation is 98% on room air. On physical exam, you note a young woman who appears to be in pain. Cardiopulmonary exam is within normal limits. Abdominal exam is notable for right lower quadrant pain that is reproducible when the left lower quadrant is palpated. The patient is given morphine. Which of the following is the next best step in management?",
+    "option": "\nA. Abdominal radiograph \nB. ß-hCG \nC. CT scan \nD. Stool occult blood\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcpc1609308, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>B. ß-hCG</final_result>The patient's age and sex suggest the possibility of ectopic pregnancy, which is a pregnancy outside the uterus, most commonly in the fallopian tube. Ectopic pregnancy can cause severe abdominal pain and bleeding. The patient's history of constipation can also cause abdominal pain. However, the patient's age, sex, and history of constipation do not definitively diagnose ectopic pregnancy. A blood test for ß-hCG can help determine whether the patient has an e",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

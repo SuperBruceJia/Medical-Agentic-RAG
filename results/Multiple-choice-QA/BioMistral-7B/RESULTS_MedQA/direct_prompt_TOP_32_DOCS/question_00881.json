@@ -1,0 +1,17 @@
+{
+    "background": "A 52-year-old man presents to the physician with a 6-month history of shortness of breath and nonproductive cough. He was recently diagnosed with stage 3 embryonal carcinoma testicular cancer. Following an orchiectomy, he was placed on chemotherapy. Cardiopulmonary examination shows fine inspiratory crackles bilaterally. There is clubbing present in the fingers bilaterally. Pulmonary function tests (PFTs) show FVC is 78% of expected and FEV1/FVC ratio is 92%. A CT scan of the chest is shown. Which of the following drugs is responsible for the patient\u2019s condition?",
+    "option": "\nA. Bleomycin \nB. Carboplatin \nC. Cisplatin \nD. Ifosfamide\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: PDQ Cancer Information Summaries, Content: Although acute pulmonary toxic effects may occur with bleomycin, they are rarely fatal at total cumulative doses of less than 400 units. Because life-threatening pulmonary toxic effects can occur, the drug should be discontinued if early signs of pulmonary toxicity develop. Although decreases in pulmonary function are frequent, they are rarely symptomatic and are reversible after chemotherapy ends. Survivors of testis cancer who were treated with chemotherapy have been reported to be at increased risk of death from respiratory diseases, but it is unknown whether this finding is related to bleomycin exposure. Radiation therapy, often used in the management of pure seminomatous germ cell cancers, has been linked to the development of secondary cancers, especially solid tumors in the radiation portal, usually after a latency period of a decade or more."
+    ],
+    "response": {
+        "content": " <final_result>A. Bleomycin</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

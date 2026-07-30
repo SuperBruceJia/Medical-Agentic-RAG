@@ -1,0 +1,17 @@
+{
+    "background": "A patient with a history of fever and chest pain comes to the hospital with dyspnea and tachypnea. On physical examination, the blood pressure cyphrads are low, jugular venous pressure is elevated with a deep descending sinus X, and he has a pulsus paradoxus. What pathology should be suspected?",
+    "option": "\nA. Ischemic heart disease \nB. Dilated cardiomyopathy \nC. Severe aortic valve stenosis \nD. Constrictive pericarditis \nE. Pericardial effusion with cardiac tamponade\n",
+    "ground_truth": "E",
+    "prediction": "E",
+    "document": [
+        "ID: StatPearls, Content: On physical examination, the jugular venous pressure (JVP) is usually elevated, however, may be normal in early constrictive pericarditis. JVP does not decrease with inspiration, and this is known as Kussmaul's sign. Kussmaul's sign is also present in tricuspid valve disease, and right-sided heart failure.Pulsus paradoxus (more than 10 mm Hg drop in systolic blood pressure during inspiration) can be seen however this is more common in patients with cardiac tamponade. An accentuated heart sound heard earlier than third heart sound called pericardial knock can be heard in almost half of the patients. Abdominal examination may reveal ascites or hepatomegaly. Other signs of chronic illness like muscle wasting may be present based upon the etiology. Peripheral edema may be present as well."
+    ],
+    "response": {
+        "content": " <final_result>E</final_result> Pericardial effusion with cardiac tamponade",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

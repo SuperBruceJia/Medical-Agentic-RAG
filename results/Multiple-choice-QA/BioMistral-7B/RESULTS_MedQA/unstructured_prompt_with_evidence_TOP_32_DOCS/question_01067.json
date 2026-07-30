@@ -1,0 +1,17 @@
+{
+    "background": "A 27-year-old woman, gravida 1, para 0, at 38 weeks' gestation is admitted to the hospital for active labor. The pregnancy was complicated by gestational diabetes and fetal weight is estimated to be at the 90th percentile for gestational age. During delivery, there is an arrest in the second stage of labor, and a vacuum-assisted delivery is performed. Postpartum examination shows a third-degree laceration in the vagina extending into the perineum at the 6 o'clock position. This patient is most likely to experience which of the following complications?",
+    "option": "\nA. Urge incontinence \nB. Vesicovaginal fistula \nC. Fecal incontinence \nD. Stress incontinence\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: PMC4458685, Content: Scenario Case description 1 An 18-year-old female patient had obstructed labour and delivery of a stillbirth 1 month ago. She has a large vesicovaginal fistula that obliterated the anterior vaginal wall, resulting in total loss of the urethra. On examination, she has involvement of both ureters, with partial obstruction of one. The main long-term complications are the constant leakage of urine (urinary incontinence) and functional loss of a kidney 2 A 22-year-old female patient presents with urinary incontinence after having a stillbirth. She has a small fistula but bilateral foot drop."
+    ],
+    "response": {
+        "content": " <final_result>D. Stress incontinence</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "background": "A 45-year-old woman presents with sudden-onset dyspnea. Her past medical history is significant for varicose veins in her lower extremities, well-controlled diabetes mellitus type 2, and a 25 pack-year smoking history. The patient currently takes metformin and pioglitazone. Family history is significant for her sister who died at the age of 35 because of a pulmonary embolism. Her temperature is 37.8°C (100.0°F), the pulse is 111/min, the respirations are 18/min, and the blood pressure is 130/60 mm Hg. On physical examination, the patient is pale and diaphoretic. Cardiac exam is significant for an S3 gallop. There is erythema and swelling over multiple varicose veins in her left leg. Ultrasound of her left leg is positive for a deep vein thrombosis. The patient is admitted, and anticoagulation is started with a vitamin K inhibitor. However, despite these interventions, she dies shortly after admission. Which of the following was the most likely etiology of this patient’s condition?",
+    "option": "\nA. Distal peripheral microembolism \nB. Necrotizing fasciitis \nC. Protein S deficiency \nD. Waldenström macroglobulinemia\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: NEJMcpc1904040, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904040, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100281, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913468, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps2210419, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1703534, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC5073913, Content: A 24-year-old man with a medical history of SLE, stage IV lupus nephritis, antiphospholipid syndrome (aPL) and recurrent deep vein thromboses (DVTs) requiring life-long anticoagulation presented to the emergency department after the acute onset of a cool, painful, numb right leg and foot. The patient's home medications included low-dose prednisone, hydroxychloroquine and mycophenolate for SLE as well as rivaroxaban after multiple DVTs. On physical examination, the patient had both a grade II/VI systolic and diastolic murmur and did not have palpable or Doppler ultrasound-detectable pulses in the right foot. Arterial ultrasonography revealed an acute occlusion in the distal common femoral artery, and the patient was taken to the operating room for an emergent embolectomy for acute limb ischaemia. On admission, the prothrombin and partial thromboplastin times were prolonged, and the International Normalised Ratio was 1.8. Rivaroxaban was stopped and the patient was placed on heparin.",
+        "ID: StatPearls, Content: Affected individuals rarely survive childhood without early diagnosis and treatment. The results of the physical examination are generally nonspecific and often misleadingly lead to the diagnosis of DVT. Uncommon sites of thrombosis, such as a mesenteric vein, cerebral sinuses, etc., are rare. Venous thrombosis is the most common presentation in almost 90% of cases. The classic presentation of DVT includes calf pain, edema, and pain on dorsiflexion of the foot (i.e., Homan sign). All these 3 findings are present in less than a third of DVT cases. The most common finding is unilateral leg or calf swelling with mild or moderate pain. Superficial thrombophlebitis can also be seen in some cases, with or without DVT. Patients with pulmonary embolism present with dyspnea, chest pain, syncope, and palpitations. Tachypnea is the most frequent sign. Massive pulmonary embolism can present with syncope or cyanosis."
+    ],
+    "response": {
+        "content": "<final_result>C</final_result>\n\nThe patient's history, including a family history of pulmonary embolism, varicose veins, and a positive ultrasound for deep vein thrombosis, strongly suggests a hypercoagulable state. Protein S deficiency is a known risk factor for deep vein thrombosis and pulmonary embolism, which can be fatal, especially if not promptly and effectively treated. The clinical presentation and rapid deterioration despite anticoagulation suggest that a large pulmonary embolism, likely due to her underlying hypercoagulable state, was the cause of her death.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

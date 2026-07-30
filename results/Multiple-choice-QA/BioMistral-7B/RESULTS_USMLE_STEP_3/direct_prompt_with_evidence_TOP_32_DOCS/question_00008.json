@@ -1,0 +1,17 @@
+{
+    "background": "A 47-year-old man is admitted to the intensive care unit because of lower gastrointestinal bleeding. He has a history of alcohol-induced cirrhosis. Physical examination shows marked ascites and splenomegaly; the spleen tip is palpated 4 cm below the left costal margin. Results of laboratory studies are shown: Serum Blood Creatinine 1.5 mg/dL Hematocrit 29% Hemoglobin 9.7 g/dL Platelet count 105,000/mm\u00b3 PT 25 seconds INR 2.5 Which of the following mechanisms most increases this patient\u2019s risk for bleeding?",
+    "option": "\nA. Decreased production of factor VII \nB. Defective platelet aggregation \nC. Deficiency of thrombopoietin \nD. Inhibition of vitamin K epoxide reductase \nE. Splenic sequestration\n",
+    "ground_truth": "A",
+    "prediction": "E",
+    "document": [
+        "ID: LiverTox, Content: A spleen tip was felt in the left upper quadrant, but there was no hepatomegaly, jaundice, ascites, peripheral edema, wasting or spider angiomata. Laboratory testing showed a hematocrit of 34%, white blood count 2,700/\u00b5L and platelet count 70,000/\u00b5L, but routine liver tests were normal. Gastrointestinal radiology showed esophageal varices and splenomegaly. A splenoportogram showed an elevated splenic pulp pressure [29 mm Hg, normal 3-17], but no evidence of splenic or portal vein thrombosis. He underwent splenectomy and anastomosis of the splenic vein to the left renal vein, which normalized the elevated portal pressure. He recovered from surgery uneventfully and had no further gastrointestinal bleeding or symptoms of liver disease, but had mildly abnormal liver test results (AST and Alk P < twice ULN) and an abnormal liver-spleen scan. He also developed several skin carcinomas, but died as a result of a farm accident 27 years after initial presentation and surgery."
+    ],
+    "response": {
+        "content": " <final_result>E</final_result> Splenic sequestration is the most likely cause of bleeding in this patient.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

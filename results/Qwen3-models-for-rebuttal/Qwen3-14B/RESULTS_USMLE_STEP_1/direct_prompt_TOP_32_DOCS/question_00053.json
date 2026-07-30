@@ -1,0 +1,25 @@
+{
+    "background": "A 5-year-old girl is brought to the office by her mother because of a 6-hour history of bloody diarrhea. She is interactive and in no acute distress. Her blood pressure is 90/55 mm Hg. Abdominal examination shows normoactive bowel sounds. Stool cultures are obtained, and the patient's mother is advised to give the girl plenty of fluids. Five days later, the patient develops decreased urine output and is brought back to the office. Her blood pressure is now 135/88 mm Hg. Physical examination shows pallor. Laboratory studies show: Hemoglobin 8.5 g/dL (N=11–15) Hematocrit 26% (N=28%–45%) Platelet count 45,000/mm³ (N=150,000–400,000) Serum creatinine 3.3 mg/dL (N=0.3–0.7) Which of the following infectious agents is the most likely cause of these findings?",
+    "option": "\nA. Campylobacter jejuni \nB. Escherichia coli \nC. Rotavirus \nD. Salmonella enterica serovar enteritidis \nE. Yersinia pestis\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcpc1703512, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1703512, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211367, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616393, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300903, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC6536245, Content: Six months previously, he had developed non-febrile bloody diarrhoea (5–15 stools per day). He consulted his general practitioner only 3 months after the start of symptoms. The bacterial stool culture was negative at this time. Ciprofloxacin 500 mg two times per day for 7 days was not effective. Three months later, he presented to the emergency room for right upper quadrant pain, associated with fever for the past 48 hours. He had a low-grade fever (38.5°C), blood pressure was 120/60 mm Hg and his pulse was 110 bpm and regular. He reported losing 5 kg over the past 6 months. His right upper abdominal quadrant was hypersensitive, but there was no clinical hepatomegaly or jaundice. No other abnormality was detected.",
+        "ID: NEJMcpc1616020, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1810391, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "\n\n<final_result>\nB\n</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning_content": "\nOkay, let's tackle this question. The patient is a 5-year-old girl with a history of bloody diarrhea, which initially presented as a 6-hour issue. She was given fluids, but five days later, she's back with decreased urine output, elevated blood pressure (135/88), pallor, low hemoglobin, low hematocrit, low platelets, and high serum creatinine.\n\nFirst, I need to think about the possible causes of bloody diarrhea in children. The options are various pathogens: Campylobacter, E. coli, Rotavirus, Salmonella, Yersinia pestis.\n\nBloody diarrhea is often associated with invasive pathogens. Rotavirus typically causes non-bloody diarrhea, so maybe C is not the answer. Yersinia pestis is more of a severe, systemic infection, but I'm not sure about its association with bloody diarrhea. \n\nNow, the lab results show hemolytic anemia (low Hb and Hct), thrombocytopenia, and acute kidney injury (high creatinine). These findings make me think of hemolytic uremic syndrome (HUS), which is a complication of certain infections. The classic cause of HUS in children is Shiga toxin-producing E. coli, like E. coli O157:H7. This usually follows a diarrheal illness, often with bloody stools. The progression to HUS involves microangiopathic hemolytic anemia, thrombocytopenia, and acute kidney injury, which matches the patient's lab results.\n\nCampylobacter can cause bloody diarrhea, but HUS is less commonly associated with it compared to E. coli. Salmonella might cause gastroenteritis but not typically HUS. Yersinia can cause enterocolitis, but again, HUS is more linked to E. coli. \n\nSo the most likely answer is B. Escherichia coli.\n"
+    }
+}

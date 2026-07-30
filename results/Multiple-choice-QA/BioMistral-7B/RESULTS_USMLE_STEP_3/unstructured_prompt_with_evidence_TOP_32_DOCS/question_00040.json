@@ -1,0 +1,17 @@
+{
+    "background": "A 2-stage screening program for ovarian cancer is being designed. Which of the following sets of sensitivity and specificity is most likely preferred for Stage 1 and Stage 2 of the program?",
+    "option": "\nA. Stage 1: High Sensitivity, Low Specificity; Stage 2: High Sensitivity, Low Specificity \nB. Stage 1: High Sensitivity, Low Specificity; Stage 2: Low Sensitivity, High Specificity \nC. Stage 1: Low Sensitivity, High Specificity; Stage 2: High Sensitivity, Low Specificity \nD. Stage 1: Low Sensitivity, High Specificity; Stage 2: Low Sensitivity, Low Specificity\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: pubmed23n0672, Content: The overall mortality rate for ovarian cancer is 75%, but when diagnosed at stage I, 90% of patients can be cured. Strategies for early detection require high sensitivity (&gt;75%) and extremely high specificity (99.6%) to attain a positive predictive value of at least 10%. When functioning alone, conventional markers fall short of this required sensitivity or specificity. Greater specificity can be achieved by combining multiple markers. Meanwhile, technological developments offer the potential identification of new candidate markers. Panels of new markers have been discovered with improved sensitivity and specificity for early-stage detection, but these require prospective validation. Through empirical development of: biotechnology (including monoclonal antibodies, gene expression, cloning of gene families and proteomics); statistical methods; and guidelines from specialized institutions, more candidate markers might be discovered and validated with systematic, efficient and cost-effective screenings."
+    ],
+    "response": {
+        "content": " <final_result>B. Stage 1: High Sensitivity, Low Specificity; Stage 2: Low Sensitivity, High Specificity </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

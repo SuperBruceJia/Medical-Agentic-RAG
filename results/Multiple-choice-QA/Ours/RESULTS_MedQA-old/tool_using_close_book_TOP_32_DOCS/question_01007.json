@@ -1,0 +1,51 @@
+{
+    "background": "A 3-day-old male is evaluated in the hospital nursery for delayed passage of meconium. His mother is breastfeeding and has started to produce milk. The patient has been feeding well every two hours and is urinating over eight times per day. The patient was born at 35 weeks gestation to a 27-year-old gravida 4. The patient is of Ashkenazi Jewish descent, and the patient’s parents denied all prenatal genetic testing. The pregnancy was uncomplicated until the patient’s mother had spontaneous rupture of membranes at 35 weeks gestation. The patient’s three older siblings are all healthy. In the hospital nursery, the patient’s temperature is 98.2°F (36.8°C), blood pressure is 48/32 mmHg, pulse is 164/min, and respirations are 48/min. On physical exam, he appears to be in moderate distress. He has no dysmorphic features, and his abdomen is distended and non-tender. Bowel sounds are absent.\n\nWhich of the following is the best next step in management?",
+    "option": "\nA. Abdominal radiograph \nB. Contrast enema \nC. Upper gastrointestinal series \nD. Sweat testing\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: NEJMcpc1616393, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC11409344, Content: Approximately 1 week prior to the ED presentation in this case report, she was transitioned off the 3232A formula to breastmilk. On examination, the patient’s vitals were as follows: blood pressure of 77/53 mm Hg, a heart rate of 174 beats/min, a body temperature of 35.7°C, respiratory rate of 50 breaths/min, oxygen saturation was 100% and she weighed 4.77 kg. The patient appeared well developed and well nourished. She was active, fussy and ill appearing with mild respiratory distress, nasal flaring, mild grunting with prolonged expiratory phase. Her breath sounds were normal. Her cardiovascular exam showed tachycardia with good pulses in her extremities. The patient’s abdomen was distended and firm (figure 1). An umbilical hernia was present and easily reduced. She had a healed surgical scar in the right abdomen. There was no hepatosplenomegaly. There was no tenderness and bowel sounds were increased.",
+        "ID: NEJMcpc1516451, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1516451, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1703512, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1703512, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2309725, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC11429255, Content: He was breastfed after birth and had first-day vital signs check which revealed a blood pressure of 83/36 on the right upper limb (RUL), his mean heart rate (HR) was 128 beats per minute, and his oxygen saturation was also normal at 98%. A grade 3/6 ejection systolic murmur was noted at the left upper sternal border on cardiovascular examination. A chromosomal microarray test was ordered. At 2 weeks old, he was reviewed by a consultant neonatologist which revealed subtle dysmorphic features of fused filtrum, ulnar deviation of fingers and wide anterior fontanelle as well as mild gaseous distension of the abdomen. All neonatal reflexes were normal, including routing and Moro reflexes. At 3 weeks old, he presented with excessive crying and was diagnosed with infantile colic and treated with simethicone drops. At 6 weeks old, he was referred for cardiology review for grade 2/6 systolic murmur."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 3-day-old male is evaluated in the hospital nursery for delayed passage of meconium. His mother is breastfeeding and has started to produce milk. The patient has been feeding well every two hours and is urinating over eight times per day. The patient was born at 35 weeks gestation to a 27-year-old gravida 4. The patient is of Ashkenazi Jewish descent, and the patient’s parents denied all prenatal genetic testing. The pregnancy was uncomplicated until the patient’s mother had spontaneous rupture of membranes at 35 weeks gestation. The patient’s three older siblings are all healthy. In the hospital nursery, the patient’s temperature is 98.2°F (36.8°C), blood pressure is 48/32 mmHg, pulse is 164/min, and respirations are 48/min. On physical exam, he appears to be in moderate distress. He has no dysmorphic features, and his abdomen is distended and non-tender. Bowel sounds are absent.\n\nWhich of the following is the best next step in management?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Abdominal radiograph \nB. Contrast enema \nC. Upper gastrointestinal series \nD. Sweat testing\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-0d7f6e4b9ac74d7883ead7bc1bc985a4",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Abdominal radiograph: This can help identify bowel obstruction or other abnormalities, which is relevant given the distended abdomen and absence of bowel sounds. B. Contrast enema: This is useful for diagnosing conditions like Hirschsprung disease, which can cause delayed passage of meconium. C. Upper gastrointestinal series: This is more useful for evaluating upper gastrointestinal issues, which are less likely given the clinical presentation. D. Sweat testing: This is used to diagnose cystic fibrosis, which is less likely in this case given the absence of other typical symptoms and the patient's gestational age.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the patient's clinical presentation of delayed passage of meconium, distended abdomen, and absence of bowel sounds, the most appropriate next step in management is an **abdominal radiograph**. This will help identify any bowel obstruction or other abnormalities that could be causing the symptoms. While a contrast enema is useful for diagnosing Hirschsprung disease, it is not the first-line test in this scenario. An upper gastrointestinal series is more relevant for upper GI issues, and sweat testing is less likely to be diagnostic given the absence of other typical symptoms of cystic fibrosis.\n\n<final_result>A. Abdominal radiograph</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

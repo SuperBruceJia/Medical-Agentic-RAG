@@ -1,0 +1,24 @@
+{
+    "background": "An 11-year-old boy was brought in by his mother with red tender bumps on his legs. The patient’s mother says that his symptoms started 3 days ago with a low-grade fever, malaise, and joint pain. He began to improve over the next 2 days, but this morning, when he woke up, she noticed multiple painful red bumps on his shins. Past medical history is significant for a recent severe sore throat and fever 1 week ago which resolved without treatment. The vital signs include: temperature 38.0°C (100.4°F), blood pressure 120/70 mm Hg, pulse 85/min, and respiratory rate 15/min. Physical examination reveals multiple, firm and tender erythematous nodules with indistinct borders, averaging 4 cm in diameter. Lesions are localized to the anterior surface of the lower legs. No evidence of drainage, bleeding, abscess formation or ulceration. Which of the following is the next best diagnostic step in this patient?",
+    "option": "\nA. Throat culture \nB. Chest radiograph \nC. Bone marrow biopsy \nD. Colonoscopy\n",
+    "ground_truth": "A",
+    "prediction": "\\nErythrocyte sedimentation rate (ESR)\\n",
+    "document": [
+        "ID: NEJMcpc1616397, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211421, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107357, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115850, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1916257, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107353, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312736, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMicm2404869, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>\nErythrocyte sedimentation rate (ESR)\n</final_result>\n\nThe patient's presentation with red tender bumps on the legs, a recent history of a severe sore throat, fever, and joint pain is suggestive of erythema nodosum. Erythema nodosum is a type of panniculitis characterized by the sudden appearance of tender red nodules, usually on the anterior aspects of the lower legs. It is often associated with systemic diseases, infections, or drug reactions. The recent sore throat and fever could indicate a preceding streptococcal infection, which is a common trigger for erythema nodosum.\n\nThe erythrocyte sedimentation rate (ESR) is a nonspecific test that can be used to assess the presence of inflammation in the body. An elevated ESR would support the diagnosis of erythema nodosum and suggest an underlying inflammatory process. While ESR is not diagnostic on its own, it is a useful initial test to help guide further investigation into potential underlying causes.\n\nFurther diagnostic steps may include throat culture, antistreptolysin O (ASO) titer, and other tests to evaluate for underlying conditions, depending on the clinical suspicion and the results of the initial ESR test. However, the ESR is a reasonable next step to confirm the presence of an inflammatory process and to help guide further diagnostic evaluation.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

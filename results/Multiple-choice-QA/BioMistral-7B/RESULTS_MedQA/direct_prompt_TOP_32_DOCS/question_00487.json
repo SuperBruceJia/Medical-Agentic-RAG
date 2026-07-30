@@ -1,0 +1,17 @@
+{
+    "background": "A 70-year-old woman with no significant medical history begins to experience memory loss and personality changes. Over the next few months, her symptoms become more severe, as she experiences rapid mental deterioration. She also starts to have sudden, jerking movements in response to being startled and gait disturbances. Eventually, she lapses into a coma and dies eight months after the onset of symptoms. What process likely caused this woman's illness?",
+    "option": "\nA. Loss of dopaminergic neurons in the substantia nigra pars compacta. \nB. Autoimmune inflammation and demyelination of the peripheral nervous system. \nC. Conversion of a protein from an a-helix to a \u00df-pleated form, which resists degradation. \nD. Frontotemporal atrophy and the accumulation of intracellular, aggregated tau protein.\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: GeneReviews, Content: Slowly, over a period of years, the memory loss becomes more severe and is eventually incapacitating. Other common symptoms include confusion, poor judgment, language disturbance, agitation, withdrawal, and hallucinations. Some individuals may develop seizures, Parkinsonian features, increased muscle tone, myoclonus, incontinence, and mutism. Death usually results from general inanition, malnutrition, and pneumonia. Age of onset is usually in the 40s or early 50s. Onset in the 30s and early 60s has been reported. Onset after age 65 years is thought to be rare. Relatively rapid progression over six to seven years is common and the disease is often associated with seizures, myoclonus, and language deficits [ ,]. Several families have had associated spastic paraplegia with \"cotton wool\" amyloid plaques [ ,]. PET scans with Pittsburgh compound-B show early amyloid deposition in the striatum in persons with variants. AD4 has a wider range of onset age than either AD1 or AD3."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> The patient likely experienced a form of frontotemporal dementia (FTD), specifically behavioral variant FTD (bvFTD). The bvFTD is characterized by behavioral and personality changes, as well as cognitive impairment. It is caused by the accumulation of intracellular, aggregated tau protein.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 40-year-old woman consults for approximately 20 episodes per day of intense left periocular pain lasting 15 minutes, accompanied by intense tearing and rhinorrhea. Her examination and MRI are normal. His treatment of choice would be:",
+    "option": "\nA. Indomethacin \nB. Lamotrigine \nC. Verapamil \nD. Prednisone \nE. Lithium carbonate\n",
+    "ground_truth": "A",
+    "prediction": " Carbamazepine ",
+    "document": [
+        "ID: pubmed23n0418, Content: A 62 year old woman has come to the practice complaining of an irritable, red eye (Figure 1). This has occurred intermittently over a number of years. The condition tends to resolve over a week or so with the help of a series of lid bathes and hot compresses. For mild to moderate episodes she has previously been prescribed Predsol steroid eye drops for which she has responded quickly. The patient feels that the episodes are increasing and the eye is remaining 'gritty' for longer. Vision in the right eye has become poorer than the left eye.",
+        "ID: pubmed23n0021, Content: A syndrome of acute periorbital pain, followed by the onset of ophthalmoplegia, has, in recent years, been recognised as a distinct entity. Six patients conforming to this clinical picture are presented from Zambia, and the characteristics of the syndrome is described. Attention is drawn to the existence of the condition in Arica and to its dramatic improvement with systemic steroid treatment. Particularly in those areas with limited investigatory facilities, the use of steroids can constitute a therapeutic test.",
+        "ID: pubmed23n1037, Content: A 70-year-old woman presented with new onset of left eye and facial pain. Ophthalmic and neurological examinations, magnetic resonance imaging brain, erythrocyte sedimentation rate, and C-reactive protein were unrevealing. A few days later, she developed vision loss in her left eye. Examination revealed decreased visual acuity with a relative afferent pupillary defect in the left eye and a diffuse mild swelling of the left optic nerve head. Repeat magnetic resonance imaging showed T2 hyperintensity and enhancement of the intraorbital optic nerve and surrounding tissues with no other intracranial abnormalities. Serum studies showed elevated myelin oligodendrocyte glycoprotein IgG titer. She was treated with IV methylprednisolone 1000 mg daily for 3 days and was discharged on prolonged prednisone taper with return of vision to baseline."
+    ],
+    "response": {
+        "content": "<final_result> Carbamazepine </final_result>\n\nThe patient's symptoms are suggestive of cluster headaches, which are characterized by severe, unilateral periorbital pain with associated autonomic symptoms such as tearing and rhinorrhea. These headaches are typically short in duration (15 minutes to 3 hours) and occur frequently (from one every other day to several times a day).\n\nThe first-line treatment for cluster headaches is the rapid administration of oxygen at 100% concentration, typically for 15-20 minutes. However, if the patient requires prophylactic treatment or if oxygen is not available, carbamazepine is an appropriate choice. Carbamazepine is an anticonvulsant that has been shown to be effective in the prophylactic treatment of cluster headaches.\n\nOther treatment options include verapamil, which is another first-line prophylactic medication for cluster headaches, and sumatriptan for acute attacks. However, the question specifically asks for the treatment of choice given the patient's presentation and normal MRI, suggesting that an acute treatment is not being sought, and thus, a prophylactic medication like carbamazepine is the most appropriate answer.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

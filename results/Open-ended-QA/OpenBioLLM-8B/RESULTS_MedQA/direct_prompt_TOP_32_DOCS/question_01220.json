@@ -1,0 +1,19 @@
+{
+    "background": "A 67-year-old woman with depression comes to the physician because of easy bruising and bleeding of her gums for the past 2 months. She has been living alone since the death of her husband 1 year ago. She appears thin and has temporal wasting bilaterally. Physical examination shows bruises on her lower legs, swollen gums, and petechiae on the hard palate. This patient's symptoms are most likely due to defective synthesis of a substance that is composed primarily of which of the following amino acids?",
+    "option": "\nA. Glycine \nB. Proline \nC. Lysine \nD. Arginine\n",
+    "ground_truth": "A",
+    "prediction": "{'content': \"The answer is Vitamin C. The patient's symptoms, including easy bruising, bleeding gums, and temporal wasting, are suggestive of scurvy, which is caused by a deficiency in vitamin C. Vitamin C is essential for the synthesis of collagen, and its deficiency leads to impaired collagen formation, resulting in the clinical manifestations seen in this patient.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: StatPearls, Content: Thiamine (vitamin B1, RDA= 1.1mg/day) in the form of thiamine pyrophosphate (TPP) serves as a coenzyme in catabolic reactions of sugars and amino acids. Deficiency of vitamin B1 can cause wet beriberi, dry beriberi, and Wernicke-Korsakoff syndrome. Wernicke syndrome has distinct features of ophthalmoplegia, gait disturbances, and confusion, while Korsakoff syndrome includes confabulation and amnesia. It is a medical emergency and should be treated with intravenous thiamine and dextrose. Scurvy presents with symptoms of skin bruises, petechiae, loosening of teeth, bleeding gums, slow wound healing, and mood changes. It occurs due to deficiency of vitamin C (RDA= 90 mg/day), which acts as a cofactor for both prolyl hydroxylase and lysyl hydroxylase, which help stabilize collagen.",
+        "ID: NEJMcpc2115853, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027090, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The answer is Vitamin C. The patient's symptoms, including easy bruising, bleeding gums, and temporal wasting, are suggestive of scurvy, which is caused by a deficiency in vitamin C. Vitamin C is essential for the synthesis of collagen, and its deficiency leads to impaired collagen formation, resulting in the clinical manifestations seen in this patient.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

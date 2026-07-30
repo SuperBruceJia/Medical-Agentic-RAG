@@ -1,0 +1,19 @@
+{
+    "background": "A 38-year-old woman presents to an urgent care clinic with the complaint of epigastric discomfort and cramping pain for the past 2 hours. She states that she has experienced similar pain in the past. These episodes occur mostly after meals and often subside several hours after she finishes eating. Due to this reason she mostly avoids eating. She says she has lost a few pounds in the last couple of months. She is a smoker and drinks alcohol occasionally. Past medical history is insignificant except for chronic knee pain, for which she takes over the counter painkillers. Her temperature is 37°C (98.6°F), respiratory rate is 16/min, pulse is 77/min, and blood pressure is 120/89 mm Hg. A physical abdominal exam is unremarkable, including examination of the abdomen. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Choledocholithiasis \nB. Pancreatitis \nC. Gastric peptic ulcer \nD. Gallbladder cancer\n",
+    "ground_truth": "C",
+    "prediction": "{'content': \"The most likely diagnosis for this patient is peptic ulcer disease. The patient's symptoms of epigastric pain that improves with eating and the reported weight loss are consistent with peptic ulcer disease. Additionally, the fact that she avoids eating due to the pain suggests that she may have a duodenal ulcer, which is common in peptic ulcer disease. Other options such as gastroesophageal reflux disease (GERD) typically present with burning chest pain that worsens after eating, which is not consistent with this patient's symptoms. Gastritis usually presents with diffuse abdominal pain and tenderness, which is not described in this case.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc2402499, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2412516, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802831, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The most likely diagnosis for this patient is peptic ulcer disease. The patient's symptoms of epigastric pain that improves with eating and the reported weight loss are consistent with peptic ulcer disease. Additionally, the fact that she avoids eating due to the pain suggests that she may have a duodenal ulcer, which is common in peptic ulcer disease. Other options such as gastroesophageal reflux disease (GERD) typically present with burning chest pain that worsens after eating, which is not consistent with this patient's symptoms. Gastritis usually presents with diffuse abdominal pain and tenderness, which is not described in this case.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

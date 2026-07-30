@@ -1,0 +1,19 @@
+{
+    "background": "Serum LDL-cholesterol concentrations are maeasured in blood samples collected from 25 healthy volunteers. The data follow a normal distribution. The mean and standard deviation for this group are 130 mg/dL and 25 mg/dL, respectively. The standard error of the mean is 5.0. With a 95% confidence level, the true mean for the population from which this sample was drawn falls within which of the following ranges (in mg/dL)?",
+    "option": "\nA. 105-155 \nB. 120-140 \nC. 125-135 \nD. 128-132 \nE. 129-131\n",
+    "ground_truth": "B",
+    "prediction": "120 - 140",
+    "document": [
+        "ID: wiki20220301en011, Content: When the sample size is large (n\u226530) This method is often acceptably accurate if the standard deviation, as compared to the mean, is not very large. A more accurate method is to perform the calculations on logarithmized values, as described in separate section later. The following example of this (not logarithmized) method is based on values of fasting plasma glucose taken from a reference group of 12 subjects: As can be given from, for example, a table of selected values of Student's t-distribution, the 97.5% percentile with (12-1) degrees of freedom corresponds to Subsequently, the lower and upper limits of the standard reference range are calculated as: Thus, the standard reference range for this example is estimated to be 4.4 to 6.3 mmol/L.",
+        "ID: wiki20220301en002, Content: There are limitations to this method, most notably that samples must be obtained after a 12 to 14 h fast and that LDL-C cannot be calculated if plasma triglyceride is >4.52 mmol/L (400 mg/dL). Even at triglyceride levels 2.5 to 4.5 mmol/L, this formula is considered inaccurate. If both total cholesterol and triglyceride levels are elevated then a modified formula, with quantities in mg/dl, may be used This formula provides an approximation with fair accuracy for most people, assuming the blood was drawn after fasting for about 14 hours or longer, but does not reveal the actual LDL particle concentration because the percentage of fat molecules within the LDL particles which are cholesterol varies, as much as 8:1 variation.",
+        "ID: pubmed23n0086, Content: Duplicate plasma specimens from 24 persons were sent to a community hospital, a commercial laboratory, and a university lipid research laboratory at two separate times to assess the intralaboratory and interlaboratory variations of total and high-density cholesterol measurements. For all three laboratories, the 95% confidence limits for the reproducibility of total cholesterol levels are about +/- 5.5%. For high-density lipoprotein (HDL) values, they are +/- 7%, +/- 14.45%, and +/- 9%. Interlaboratory differences for total cholesterol at the 95% confidence level are +/- 7.7% and for HDL +/- 18.4%. Construction of a \"cardiac risk ratio\" of total to HDL cholesterol levels is subject to confusion because small errors in HDL cholesterol levels produce large errors in the ratio."
+    ],
+    "response": {
+        "content": "<final_result>120 - 140</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

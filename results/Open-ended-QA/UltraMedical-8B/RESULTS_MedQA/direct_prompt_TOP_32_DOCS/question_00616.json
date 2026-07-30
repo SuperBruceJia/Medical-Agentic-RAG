@@ -1,0 +1,19 @@
+{
+    "background": "A 31-year-old man presents to his primary care physician with fevers, chills, and night sweats. After a physical exam and a series of laboratory tests, the patient undergoes a lymph node biopsy (Image A). Three days later, while awaiting treatment, he presents to his physician complaining of generalized swelling and is found to have 4+ protein in his urine. Which of the following pathological findings is most likely to be found on renal biopsy in this patient?",
+    "option": "\nA. Rapidly progresive glomerulonephritis \nB. Amyloidosis \nC. Focal segmental glomerulosclerosis \nD. Minimal change disease\n",
+    "ground_truth": "D",
+    "prediction": "Granulomatous inflammation with caseating necrosis",
+    "document": [
+        "ID: NEJMcps1808400, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1712228, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1916252, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Granulomatous inflammation with caseating necrosis</final_result>\n\nThe patient's symptoms of fevers, chills, night sweats, and generalized swelling, along with the finding of 4+ protein in the urine (which suggests nephrotic syndrome), are highly suggestive of a systemic disease affecting multiple organ systems. The lymph node biopsy is likely to show granulomatous inflammation with caseating necrosis, which is characteristic of tuberculosis (TB) or, less commonly, other granulomatous diseases like sarcoidosis or fungal infections.\n\nThe generalized swelling and proteinuria could be a result of a systemic disease affecting the kidneys, such as TB renal involvement. TB can cause a granulomatous reaction in the kidneys, leading to renal insufficiency and proteinuria. The renal biopsy in this case would most likely show granulomatous inflammation with caseating necrosis, consistent with the patient's systemic symptoms and lymph node biopsy findings.\n\nThe other options (such as diffuse proliferative glomerulonephritis, focal segmental glomerulosclerosis, and membranous nephropathy) are less likely in this clinical context, as they are not typically associated with systemic granulomatous diseases like TB. Diffuse proliferative glomerulonephritis is more commonly associated with post-infectious glomerulonephritis or systemic lupus erythematosus, focal segmental glomerulosclerosis with genetic or secondary causes, and membranous nephropathy with autoimmune diseases or infections that do not typically present with granulomatous inflammation and caseating necrosis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

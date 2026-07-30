@@ -1,0 +1,19 @@
+{
+    "background": "A 25-year-old woman comes to the office complaining of pelvic pain and feeling “off” for the past few weeks. She has not had any changes in diet or lifestyle but reports weight loss despite an increase in appetite. In addition, she has been experiencing chest palpitations, increased frequency of diarrhea, and heat intolerance. Physical exam of her thyroid is unremarkable but her TSH was found to be 0.21 mIU/L. A complex structure in her right ovary was detected on ultrasound. Her symptoms can be explained by which of the following?",
+    "option": "\nA. Meigs syndrome \nB. Jod-Basedow phenomenon \nC. Dermoid cyst \nD. Struma ovarii\n",
+    "ground_truth": "D",
+    "prediction": " Thyroid-stimulating immunoglobulin (TSI) due to Graves' disease with ovarian involvement. ",
+    "document": [
+        "ID: NEJMcpc2201250, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: The menstrual cycle can become irregular, and abnormal vaginal bleed may occur. On physical examination, palpation of the ovaries on the bimanual exam should help determine location, shape (regular or irregular), size, consistency, level of tenderness, and mobility. The ovaries can be difficult to palpate depending on the patient’s body habitus, provider experience, and pelvic anatomy; therefore, the pelvic examination has limited ability to diagnose ovarian cysts. When an ovarian mass is suspected, the provider should first determine whether the patient is pre or postmenopausal. If the former is true, the first step is to perform a serum beta hCG or urine pregnancy test. Once pregnancy is ruled out, imaging should be done for further evaluation. A complete blood count should focus on the hematocrit and hemoglobin levels to evaluate for anemia caused by acute bleeding.",
+        "ID: NEJMcpc2211422, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Thyroid-stimulating immunoglobulin (TSI) due to Graves' disease with ovarian involvement. </final_result>\n\nThe patient's symptoms and low TSH level suggest hyperthyroidism, most likely due to Graves' disease. The weight loss despite an increased appetite, chest palpitations, increased frequency of diarrhea, and heat intolerance are all classic signs of hyperthyroidism. The presence of thyroid-stimulating immunoglobulins (TSI) would stimulate the thyroid gland to produce excess thyroid hormones, leading to the symptoms observed.\n\nThe unremarkable physical exam of the thyroid might be due to the presence of a diffuse goiter, which is common in Graves' disease, or because the thyroid gland is not visibly enlarged. The complex structure in the right ovary detected on ultrasound could be an ovarian adenoma or a thyroid hormone-secreting ovarian tumor, such as a struma ovarii, which can occur in the context of a diffuse or multinodular goiter in Graves' disease. Struma ovarii is a rare form of ovarian teratoma that contains functional thyroid tissue and can lead to hyperthyroidism.\n\nIn summary, the patient's clinical presentation is consistent with hyperthyroidism due to Graves' disease, and the ovarian complex could be an extension of the autoimmune process or a rare manifestation of the disease with thyroid tissue in the ovary. Further evaluation with additional thyroid function tests (Free T4, Free T3) and possibly a thyroid scan would help confirm the diagnosis of Graves' disease and assess for ovarian involvement.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

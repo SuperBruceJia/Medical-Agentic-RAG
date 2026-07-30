@@ -1,0 +1,24 @@
+{
+    "background": "A 27-year-old woman comes to the physician because of increasing shortness of breath and a non-productive cough for 2 months. She has been unable to perform her daily activities. She has had malaise and bilateral ankle pain during this period. She noticed her symptoms after returning from a vacation to Arizona. She is a research assistant at the university geology laboratory. She is originally from Nigeria and visits her family there twice a year; her last trip was 3 months ago. Her temperature is 37.8°C (100°F), pulse is 100/min, respirations are 24/min, and blood pressure is 112/72 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 94%. There is no palpable cervical or axillary lymphadenopathy. The lungs are clear to auscultation. Her left eye is notable for ciliary injection and photophobia. The remainder of the examination shows no abnormalities. A complete blood count is within the reference range. An x-ray of the chest is shown. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Sarcoidosis \nB. Pulmonary tuberculosis \nC. Hodgkin's lymphoma \nD. Histoplasmosis\n",
+    "ground_truth": "A",
+    "prediction": "D",
+    "document": [
+        "ID: NEJMcps2304844, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107356, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900595, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps2214685, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107356, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900589, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300968, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312724, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>D. Histoplasmosis</final_result>\n\nThe patient's history of travel to Arizona, a region endemic for Histoplasma capsulatum, along with her symptoms of shortness of breath, non-productive cough, malaise, and bilateral ankle pain, suggests a possible exposure to histoplasmosis. The presence of ocular symptoms (ciliary injection and photophobia) can also be associated with histoplasmosis, particularly in disseminated forms of the disease. The chest x-ray, which is not described in detail but is implied to show abnormalities, and the mild hypoxemia (oxygen saturation of 94% on room air) further support this diagnosis. While other conditions like sarcoidosis, pulmonary tuberculosis, and Hodgkin's lymphoma can present with similar symptoms, the specific travel history and the combination of symptoms make histoplasmosis the most likely diagnosis in this context.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

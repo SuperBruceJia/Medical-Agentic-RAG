@@ -1,0 +1,19 @@
+{
+    "background": "A 61-year-old woman presents to an outpatient clinic with fatigue and mild neck pain for a month. She adds that she is having difficulty swallowing. She denies trouble with her breathing but endorses 5–10 lb of unintentional weight loss over the past few months. On physical exam, the patient’s fingernails appear flat and mild conjunctival pallor is noted. An upper barium esophagram shows an upper esophageal web. A complete blood count reveals:\nHb% 10 gm/dL\nTotal count (WBC) 11,000 /mm3\nDifferential count:\nNeutrophile 70%\nLymphocytes 25%\nMonocytes 5%\nESR 10 mm/hr\nWhat is the most likely diagnosis?",
+    "option": "\nA. Plummer-Vinson syndrome \nB. Esophageal squamous cell carcinoma \nC. Zenker’s diverticulum \nD. Achalasia\n",
+    "ground_truth": "A",
+    "prediction": "Plummer-Vinson syndrome (PVS), also known as Paterson-Brown-Kelly syndrome, is the most likely diagnosis for this patient.",
+    "document": [
+        "ID: NEJMicm2309721, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Dysphagia becomes symptomatic only when the luminal diameter in the region of the esophageal web becomes less than 12 mm. Dysphagia in PVS is generally divided into 2 classes, grade I (occasional dysphagia on taking solids) or grade II (able to swallow only semi-solid diet). Other clinical findings can be glossitis and angular cheilitis. Interestingly, splenomegaly, enlarged nodular thyroid glands, and edentia (loss of teeth) have also been found in a few patients with PVS. Although Plummer-Vinson syndrome is a rare diagnosis, there should be high clinical suspicion in patients with iron-deficiency anemia, esophageal webs, and post-cricoid dysphagia. Hematological testing is done to ascertain the cause of iron deficiency and the severity of anemia.",
+        "ID: NEJMcpc1610714, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Plummer-Vinson syndrome (PVS), also known as Paterson-Brown-Kelly syndrome, is the most likely diagnosis for this patient.</final_result>\n\nThe patient's symptoms of dysphagia, neck pain, and the physical findings of a flat nail bed (koilonychia) and mild conjunctival pallor, along with the radiographic evidence of an upper esophageal web, are characteristic of Plummer-Vinson syndrome. This syndrome is associated with iron-deficiency anemia, which is supported by the low hemoglobin level (Hb% 10 gm/dL) and the findings on the complete blood count. PVS is a rare condition that can lead to upper esophageal webs, causing dysphagia, and it is often seen in middle-aged women. The unintentional weight loss may be a result of difficulty swallowing, leading to inadequate nutrition. The diagnosis is typically confirmed by endoscopy, which would reveal the esophageal web, and by iron studies showing iron deficiency. The patient would likely benefit from iron supplementation and possibly esophageal dilation. Further workup should include iron studies to confirm iron deficiency and to guide treatment.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

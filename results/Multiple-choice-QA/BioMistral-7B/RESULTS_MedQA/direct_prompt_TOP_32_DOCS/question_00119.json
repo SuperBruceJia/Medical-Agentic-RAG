@@ -1,0 +1,17 @@
+{
+    "background": "A 25-year-old zookeeper presents to the office complaining of a dry cough, fever, and chills for the past month. He states that the symptoms come in episodes at the end of the workday and last a few hours. He also mentions that he is fatigued all the time. His job includes taking care of various types of birds. He is otherwise fine and denies recent travel or trauma. Medical history is unremarkable and he does not take any medications. He does not smoke cigarettes or drinks alcohol. Allergies include peanuts, dust, and pollen. Childhood asthma runs in the family. Chest X-ray reveals diffuse haziness in both lower lung fields. A PPD skin test is negative. What is the most appropriate treatment for this patient?",
+    "option": "\nA. Thoracocentesis \nB. Inhaled beclomethasone \nC. Avoid exposure to birds \nD. Isoniazid for 6 months\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: StatPearls, Content: Infection is caused by inhalation (including transient) of aerosolized particles from dried feces, respiratory secretions, bird bites, and feather dust. usually presents in young to middle-aged adults as a sudden fever with pulse-temperature dissociation, headache, myalgia, and dry cough. The physical exam may be remarkable for rales and rarely a pleural rub. Chest radiography may show single lobe changes, although multi-lobar changes are also possible. Infection may manifest with systemic involvement such as respiratory failure, endocarditis, myocarditis, encephalopathy, and/or hepatitis. Diagnosis is usually established clinically with the presence of fever, headache, dry cough, lobar changes on chest radiography, and recent exposure to birds- treatment should be initiated when suspected. Serologic testing is the gold standard for diagnosis. Cultures are highly discouraged and are only performed in specialized labs."
+    ],
+    "response": {
+        "content": " <final_result>B. Inhaled beclomethasone</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

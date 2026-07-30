@@ -1,0 +1,19 @@
+{
+    "background": "A 69-year-old male with a history of metastatic small cell lung carcinoma on chemotherapy presents to his oncologist for a follow-up visit. He has responded well to etoposide and cisplatin with plans to undergo radiation therapy. However, he reports that he recently developed multiple “spots” all over his body. He denies any overt bleeding from his gums or joint swelling. His past medical history is notable for iron deficiency anemia, osteoarthritis, and paraneoplastic Lambert-Eaton syndrome. He has a 40 pack-year smoking history. His temperature is 98.5°F (36.9°C), blood pressure is 130/70 mmHg, pulse is 115/min, and respirations are 20/min. On examination, a rash is noted diffusely across the patient’s trunk and bilateral upper and lower extremities.\n\nResults from a complete blood count are shown below:\nHemoglobin: 11.9 mg/dl\nHematocrit: 35%\nLeukocyte count: 5,000/mm^3\nPlatelet count: 20,000/mm^3\n\nThe oncologist would like to continue chemotherapy but is concerned that the above results will limit the optimal dose and frequency of the regimen. A recombinant version of which of the following is most appropriate in this patient?",
+    "option": "\nA. Interleukin 2 \nB. Interleukin 8 \nC. Interleukin 11 \nD. Granulocyte colony stimulating factor\n",
+    "ground_truth": "C",
+    "prediction": "Granulocyte colony-stimulating factor (G-CSF)",
+    "document": [
+        "ID: NEJMcps2304154, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211516, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMicm1611205, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Granulocyte colony-stimulating factor (G-CSF)</final_result>\n\nThe patient is presenting with a low platelet count (thrombocytopenia) as evidenced by the platelet count of 20,000/mm^3, which is below the normal range (150,000 to 450,000/mm^3). This is a common side effect of chemotherapy due to myelosuppression. The oncologist is concerned about the ability to continue chemotherapy at optimal doses due to this thrombocytopenia.\n\nTo mitigate this risk and allow for the continuation of chemotherapy at higher doses or more frequent intervals, the use of a recombinant version of granulocyte colony-stimulating factor (G-CSF) would be appropriate. G-CSF is a growth factor that stimulates the bone marrow to produce more white blood cells, specifically neutrophils, and can also increase platelet production. This can help reduce the risk of infection and bleeding associated with chemotherapy-induced myelosuppression.\n\nWhile G-CSF is commonly used to prevent neutropenia (low neutrophil count), it can also help in cases of thrombocytopenia by enhancing the bone marrow's ability to produce more platelets. It is important to note that while G-CSF can help increase platelet counts, it may not be sufficient to allow for full-dose chemotherapy in all cases, and dose adjustments may still be necessary. The oncologist should also consider other supportive care measures and monitor the patient closely.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

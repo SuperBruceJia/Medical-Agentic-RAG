@@ -1,0 +1,19 @@
+{
+    "background": "A 45-year-old man presents to the doctor’s office with shortness of breath, cough, and fatigue for 3 days. This has been progressively worsening. He has a medical history significant for chronic obstructive pulmonary disease and osteoarthritis. He takes albuterol, ipratropium and aspirin. He smoked 2 and a half packs per day, and had done so for the past 26 years. After ceasing tobacco use for 1 year, he has recently begun smoking again. The blood pressure is 138/88 mm Hg, the respiratory rate is 12/min, the heart rate is 76/min, and the pulse oximetry is 87% on room air. On physical examination, the patient appears disoriented and is only somewhat comprehensible. The pupils are equal, round, and reactive to light with extraocular movements intact. Cranial nerves VII-XII also intact. The auscultation of the heart is absent of murmur, rubs, or gallops. The auscultation of the lungs demonstrate audible rales in the bases bilaterally. Which of the stages of change is the patient currently experiencing based on the clinical vignette?",
+    "option": "\nA. Precontemplation \nB. Contemplation \nC. Maintenance \nD. Relapse\n",
+    "ground_truth": "D",
+    "prediction": " The patient is currently in the 'Contemplation' stage of change. ",
+    "document": [
+        "ID: PMC3815613, Content: Mr. V. had difficulty in talking because of his shortness of breath when evaluated in the Emergency, Department He was feeling fine the night before but awoke feeling very short of breath. Physical examination revealed vital signs of: T 98.4 F; P 114; BP 169/80; and R 30. He was observed to be experiencing moderate respiratory distress. Apart from his lungs, which showed poor air movement with bilateral expiratory wheezes, his physical examination was unremarkable. Mr V had a tachycardic regular rhythm with a normal S1 and S2, no murmurs on his heart examinaton. He scored 9/15 on the Geriatric Depression Scale and 29/30 on the Mini-Mental State Examination. His hemoglobin was 11.4 g/dL, hematocrit 33.6%, MCV 81.8, and WBC 23,300. Serum electrolytes, creatinine and BUN were normal. Chest radiography showed large lung fields, but no infiltrates or effusions. The pH was 7.19, pCO2 66.1 mm Hg, pO2 55.8 mm Hg, O2 saturation 80.3%.",
+        "ID: NEJMcpc1900419, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312734, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> The patient is currently in the 'Contemplation' stage of change. </final_result> The patient's recent relapse in smoking after having quit for a year indicates that he is struggling with changing a harmful behavior. The 'Contemplation' stage is characterized by the individual acknowledging the problem but not yet taking action to change it. The patient's symptoms and physical examination findings suggest that his COPD is worsening, which could be attributed to his recent smoking relapse. However, without further information on his thoughts or actions regarding smoking cessation, it is likely that he is still in the contemplation stage, considering but not yet committing to change.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

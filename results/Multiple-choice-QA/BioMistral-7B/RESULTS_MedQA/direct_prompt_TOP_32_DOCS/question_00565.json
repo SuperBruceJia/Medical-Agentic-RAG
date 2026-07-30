@@ -1,0 +1,17 @@
+{
+    "background": "A 63-year-old man comes to the physician for the evaluation of an unintentional 10-kg (22-lb) weight loss over the past 6 months. During this period, the patient has had recurrent episodes of high-grade fever, night sweats, and feelings of fatigue. Two months ago, he had herpes zoster that was treated with acyclovir. He appears pale. Temperature is 38.5\u00b0C (101.3\u00b0F), pulse is 90/min, and blood pressure 130/80 mm Hg. Physical examination shows generalized painless lymphadenopathy. The liver and the spleen are palpated 2\u20133 cm below the right and the left costal margin, respectively. Laboratory studies show:\nHematocrit 42%\nLeukocyte count 15,000/mm3\nSegmented neutrophils 46%\nEosinophils 1%\nLymphocytes 50%\nMonocytes 3%\nPlatelet count 120,000/mm3\nBlood smear shows mature lymphocytes that rupture easily and appear as artifacts on a blood smear. Flow cytometry shows lymphocytes expressing CD5, CD19, CD20, and CD23. Which of the following is the most appropriate treatment?\"",
+    "option": "\nA. All-trans retinoic acid \nB. Fludarabine, cyclophosphamide, rituximab \nC. Observation and disease progression monitoring \nD. Imatinib only\n\"\n",
+    "ground_truth": "B",
+    "prediction": "D",
+    "document": [
+        "ID: PMC5774010, Content: The leukocyte count was 9480 cells per cubic millimeter, with 31% neutrophils, 24% lymphocytes, 6% monocytes, and 39% eosinophils. The hematocrit was 32.6%, with a mean corpuscular volume of 88 fl. The platelet count was 295,000 per cubic millimeter. A peripheral-blood smear showed no dysplastic cells. The serum sodium level was 139 mmol per liter; potassium, 3.8 mmol per liter; blood urea nitrogen, 16 mg per deciliter (5.7 mmol per liter); creatinine, 1.3 mg per deciliter (115 \u03bcmol per liter); glucose, 126 mg per deciliter (7 mmol per liter); calcium, 9.0 mg per deciliter (2.2 mmol per liter); total protein, 6.6 g per deciliter; and albumin, 4.1 g per deciliter. Liver function and lipase levels were normal. The thyrotropin level was 3.3 mIU per liter (normal range, 0.5 to 5.0). The prothrombin and partial thromboplastin times were not prolonged. An electrocardiogram and a chest radiograph were unremarkable."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

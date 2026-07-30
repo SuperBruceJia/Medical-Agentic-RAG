@@ -1,0 +1,19 @@
+{
+    "background": "A 6-week-old male infant is brought to the physician by his mother because of a 2-day history of recurrent nonbilious vomiting. Vomiting occurs almost immediately after most feeds. Each time, he becomes irritable while feeding and refuses to finish the bottle. He was born at 37 weeks' gestation and weighed 3300 g (7 lb 4 oz); he currently weighs 4000 g (8 lb 13 oz). He has Down syndrome. His vaccinations are up-to-date. He appears agitated and cries during the examination. His temperature is 37.2°C (99°F), pulse is 156/min, respirations are 32/min, and blood pressure is 100/49 mm Hg. Examination shows upward slanting of the eyelids, a broad and flat nasal bridge, and a single transverse palmar crease on both hands. The abdomen is soft and nontender. A 2.5-cm (1-inch) epigastric mass is palpated. Cardiac examination shows no abnormalities. Arterial blood gas analysis is within normal limits. Further diagnostic evaluation of the patient is most likely to show which of the following?",
+    "option": "\nA. Dilated colon segment on abdominal x-ray \nB. Detection of rotavirus antigen on enzyme immunoassay (EIA) \nC. Elongated and thickened pylorus on abdominal ultrasound \nD. Tripple bubble sign on abdominal x-ray\n",
+    "ground_truth": "C",
+    "prediction": "Pyloric stenosis",
+    "document": [
+        "ID: NEJMcpc2309725, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904048, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904048, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Pyloric stenosis</final_result>\n\nExplanation:\nThe clinical presentation of recurrent nonbilious vomiting in a 6-week-old infant, along with the palpable 2.5-cm (1-inch) epigastric mass, is highly suggestive of pyloric stenosis. This condition is characterized by hypertrophy and hyperplasia of the pyloric sphincter, which leads to obstruction of the gastric outlet. The classic \"olive-like\" mass is the hypertrophied pylorus, and the vomiting is due to the inability of the stomach contents to pass into the duodenum. The vomiting is nonbilious because it occurs before the bile ducts are involved in digestion. The infant's weight gain is consistent with pyloric stenosis, as the vomiting can lead to a failure to thrive despite adequate caloric intake. The presence of Down syndrome in this infant increases the risk for pyloric stenosis, as it is associated with a higher incidence of congenital anomalies, including gastrointestinal tract anomalies. The normal arterial blood gas analysis indicates that the infant has not yet developed the respiratory alkalosis that is often seen in pyloric stenosis due to persistent vomiting and subsequent loss of gastric acid. Further diagnostic evaluation, such as an ultrasound of the abdomen, would likely confirm the diagnosis by showing the thickened pyloric muscle.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

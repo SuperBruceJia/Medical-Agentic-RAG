@@ -1,0 +1,17 @@
+{
+    "background": "A microbiologist has isolated several colonies of Escherichia coli on an agar plate. The microbiologist exposes the agar plate to ciprofloxacin, which destroys all of the bacteria except for one surviving colony. Which of the following is the most likely mechanism of antibiotic resistance in the surviving colony?",
+    "option": "\nA. Replacement of D-alanine \nB. Mutation of DNA gyrase \nC. Inactivation by bacterial transferase \nD. Modification of surface binding proteins\n",
+    "ground_truth": "B",
+    "prediction": "Mutation in the DNA gyrase gene resulting in a change in the amino acid sequence of the DNA gyrase enzyme",
+    "document": [
+        "ID: pubmed23n0632, Content: We recently reported a simple new in situ diffusion assay, developed as a kit, to visualize DNA fragmentation in single bacterial cells. Use of this assay in a collection of 95 genetically unrelated Escherichia coli clinical strains resulted in correct identification of all of the isolates as resistant or susceptible to ciprofloxacin, consistent with the MIC results. This relevant information is obtained in 80 min."
+    ],
+    "response": {
+        "content": " <final_result>Mutation in the DNA gyrase gene resulting in a change in the amino acid sequence of the DNA gyrase enzyme</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 2-week-old boy is evaluated in the neonatal intensive care unit because of temperature instability and decreased activity. He was born by cesarean delivery at 30 weeks’ gestation because of premature rupture of membranes. Since birth, he has been fed breast milk by orogastric tube. He was feeding and growing appropriately until today, when his axillary temperature was 36.5°C (97.7°F) and he had decreased activity. During the past 4 hours, gastric residue has been noted in the orogastric tube when it is aspirated prior to feedings. Temperature is now 37.0°C (98.6°F), pulse is 160/min, respirations are 50/min, and blood pressure is 70/40 mm Hg. The anterior fontanel is soft. Cardiopulmonary examination shows no abnormalities. The abdomen is mildly distended, and there is mild tenderness to palpation diffusely; there are no masses. Bowel sounds are decreased. There is a small amount of blood-streaked stool in the diaper. The remainder of the examination shows no abnormalities. Leukocyte count is 18,000/mm³ (N=5000–34,000) (80% segmented neutrophils, 5% bands, 10% lymphocytes, and 5% monocytes), and platelet count is 100,000/mm³. Blood culture results are pending. Which of the following is most likely to confirm the diagnosis?",
+    "option": "\nA. Measurement of prothrombin time and partial thromboplastin time \nB. Measurement of stool reducing substances \nC. Stool culture \nD. Upper gastrointestinal series \nE. X-ray of the abdomen\n",
+    "ground_truth": "E",
+    "prediction": " Gram stain and culture of the gastric aspirate ",
+    "document": [
+        "ID: NEJMcpc2027094, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904048, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904048, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Gram stain and culture of the gastric aspirate </final_result>\n\nThe clinical presentation of the infant, including temperature instability, decreased activity, and the recent finding of gastric residue in the orogastric tube, suggests a possible nosocomial infection, such as necrotizing enterocolitis (NEC) or a gastrointestinal infection. The presence of blood-streaked stool and the abnormal leukocyte count with a left shift (increased segmented neutrophils and bands) are concerning for an infection. The low platelet count may also be indicative of a systemic response to infection.\n\nGram stain and culture of the gastric aspirate would be the most appropriate next step to confirm the diagnosis of a gastrointestinal infection, which could be the cause of the patient's symptoms. If the infant has NEC, one might also expect to find pneumatosis intestinalis on an abdominal x-ray, which is a hallmark of this condition. However, the blood culture results are also pending and could provide additional information if they grow a pathogen. If the blood cultures are positive, it would further support the diagnosis of a systemic infection. Given the prematurity and the clinical presentation, the infant should be closely monitored and managed with supportive care while awaiting culture results.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

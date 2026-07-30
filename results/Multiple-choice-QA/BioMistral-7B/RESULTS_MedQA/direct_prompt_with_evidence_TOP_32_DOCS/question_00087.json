@@ -1,0 +1,17 @@
+{
+    "background": "A 50-year-old man visits his physician after 20 years of not seeking any medical care. He is concerned about his health after a colleague recently had a heart attack. The patient has no active complaints and says he feels healthy; however, he does not exercise regularly and lives a sedentary lifestyle. He is employed as an administrative position at a local college, and is seated at a desk most of the day. His father had a heart attack at age 54 and his mother is still alive with no health concerns. He does not smoke, only drinks socially, and does not use drugs. Today, his blood pressure is 130/90 mm Hg, pulse is 84/min, and respiratory rate is 14/min. Physical examination reveals an obese male with no significant findings. An ECG shows no abnormalities, and laboratory testing shows the following:\nLaboratory test\nSerum glucose (fasting)  105 mg/dL\nSerum electrolytes \nSodium  142 mEq/L\nPotassium 3.9 mEq/L\nChloride 101 mEq/L\nSerum creatinine 0.8 mg/dl\nBlood urea nitrogen 10 mg/dl\nCholesterol, total 250 mg/dL\nHDL-cholesterol 35 mg/dL\nLDL-cholesterol 186 mg/dL\nTriglycerides 170 mg/dL\nUrinalysis \nGlucose  negative\nKetones negative\nLeucocytes negative\nNitrites negative \nRed blood cells (RBC) negative \nCasts negative \nWhich of the following lab abnormalities in this patient is an indication for treatment?",
+    "option": "\nA. Blood pressure reading \nB. Patient\u2019s weight \nC. High LDL-cholesterol \nD. Serum glucose level\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: Therapeutics Letter, Content: He has been healthy, except for an occasional upper respiratory tract infection. He has no history of heart disease or stroke. Family history reveals that his mother died of a stroke age 79, and father died of colon cancer age 75. He is a non-smoker, drinks 2 ounces of scotch daily and does no regular exercise. He is 5\u20328\u2033 (173 cm) tall and weighs 200 lb (91 kg). His general physical examination is normal, except for resting BP, which averaged 150/98 mmHg on repeated measurements in the sitting position. On review of his chart you discover that BP was 138/88 mmHg 1 year ago. You recommend an exercise program and a reduced calorie, no added salt diet. Laboratory investigations: CBC, creatinine, electrolytes, FBS, urinalysis, and EKG are normal. Over the next 6 months you repeat the BP measurements during three office visits. He is reducing calories and exercising, his weight has decreased by 5 lbs and his average seated BP is 146/94."
+    ],
+    "response": {
+        "content": " <final_result>C</final_result> The patient's blood pressure is the only lab abnormality that requires treatment. <explanation> The patient's blood pressure is above the normal range and requires treatment to lower it. The patient's weight, cholesterol level, and glucose level are not abnormal and do not require treatment.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

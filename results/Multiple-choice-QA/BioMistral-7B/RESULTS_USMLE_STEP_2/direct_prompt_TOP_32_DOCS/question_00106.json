@@ -1,0 +1,17 @@
+{
+    "background": "A 23-year-old woman is brought to the emergency department by her friends 30 minutes after the sudden onset of nausea, facial flushing, and chest pressure while eating at a Thai restaurant. She does not have any known allergies to foods or medications. She had asthma during childhood but has not required treatment for 5 years. On arrival, she is diaphoretic and appears anxious. Temperature is 37.1\u00b0C (98.8\u00b0F), pulse is 92/min, respirations are 20/min, and blood pressure is 126/68 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 99%. Examination of the neck shows erythema; no masses or nodules are palpated. Cardiopulmonary examination shows no abnormalities. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Asthma exacerbation \nB. Carcinoid syndrome \nC. Panic attack \nD. Reaction to food additive \nE. Systemic mastocytosis \nF. Thyrotoxicosis\n",
+    "ground_truth": "D",
+    "prediction": "E",
+    "document": [
+        "ID: PMC7213505, Content: On physical examination, her temperature was 37\u00b0C, blood pressure 113/69 mm Hg, pulse 108 beats per minute, respiratory rate 24 breaths per minute, oxygen saturation 88% while she was breathing ambient air, and body-mass index (the weight in kilograms divided by the square of the height in meters) 23.5. The mucous membranes were moist, and the nasopharynx and oropharynx had no ulcerations or exudates. The jugular venous pressure was estimated at 6 cm of water. Cardiac examination revealed tachycardia, prominent P2 (the pulmonic component of the second heart sound), and a regular rhythm with no appreciable murmurs. Tachypnea without the use of accessory muscles was noted. Inspiratory crackles were present in the base of both lungs. No wheezing or rhonchi were present. No clubbing, cyanosis, or edema of the arms, hands, legs, or feet was noted. Results of abdominal, neurologic, musculo-skeletal, and cutaneous examinations were normal."
+    ],
+    "response": {
+        "content": " <final_result>E</final_result>Systemic mastocytosis is the most likely diagnosis in this case.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 4-year-old boy is brought to the emergency department because of severe abdominal pain and bilious vomiting for 6 hours. He has not had bowel movements in the past 24 hours. He appears ill. His temperature is 37.8°C (100°F) and pulse is 122/min. Examination shows a distended abdomen. There is tenderness to palpation in the lower abdomen; guarding and rebound tenderness are present. Bowel sounds are decreased. An x-ray of the abdomen shows dilated loops of bowel. He has been accompanied by his 14-year-old brother. The surgeon recommends an emergency laparotomy. The parents are away visiting friends and cannot be reached. Which of the following is the most appropriate next best step in management?",
+    "option": "\nA. Get consent from the patient's brother \nB. Get consent from the patient \nC. Perform emergency laparotomy \nD. Delay surgery until parental consent\n",
+    "ground_truth": "C",
+    "prediction": "Emergency laparotomy",
+    "document": [
+        "ID: NEJMcpc1616020, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616020, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC8094322, Content: Differential diagnosis The initial presentation and the persistent severe pain with the clinical findings of a tense abdomen with palpable bowel loops and worsening vital signs suggested bowel strangulation or acute ischaemia. There was no external hernia visible and the possibilities included internal hernias, midgut volvulus, superior mesenteric arterial occlusion, intussusception and entrapment in bands and adhesions. Since the hospital had no access to CT or MRI scans, the diagnosis could only be confirmed through an exploratory laparotomy. Treatment The patient was kept fasting, a nasogastric tube was inserted and aspirated, he was started on antibiotics and intravenous fluids, and he was being prepared for surgery after consent, about 4 hours after admission he suddenly became restless and tachypnoeic, and he had an unrecordable blood pressure. He was given 3 L of fluids and started on norepinephrine and taken for emergency surgery with a pulse rate of 160/min."
+    ],
+    "response": {
+        "content": "<final_result>Emergency laparotomy</final_result>\n\nThe clinical presentation of severe abdominal pain, bilious vomiting, absence of bowel movements, fever, tachycardia, abdominal distension, tenderness, guarding, rebound tenderness, and decreased bowel sounds in a 4-year-old boy is highly suggestive of intussusception or volvulus, both of which are surgical emergencies. The abdominal x-ray showing dilated loops of bowel further supports the need for urgent surgical intervention. The presence of guarding and rebound tenderness indicates peritoneal irritation, which increases the urgency for surgery.\n\nIn the absence of the parents, who are unable to be reached, the surgeon should proceed with the recommended emergency laparotomy. The surgeon's recommendation should be based on the clinical findings and the x-ray results, which indicate a surgical abdomen. The child's condition appears to be deteriorating, as evidenced by the symptoms and vital signs, which justifies immediate surgical intervention without parental consent in an emergency situation where the child's life or health is at risk.\n\nThe surgeon should document the reasons for proceeding with surgery without parental consent and should notify the child protective services or social services as soon as possible to report the situation and to facilitate communication with the parents.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

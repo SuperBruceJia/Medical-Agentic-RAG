@@ -1,0 +1,24 @@
+{
+    "background": "A 22-year-old man presents to a psychiatrist complaining of mood fluctuations. He is accompanied by his mother who reports that the patient recently experienced a 5-day episode of minimal sleep and unusual levels of energy. The patient admits to spending $2,000 of his parent’s money, without asking, on a down payment for a motorcycle. The episode resolved after 5 days, at which point the patient felt guilty and upset. The patient’s medical history is notable for multiple month-long episodes in the past 2 years of feeling sad, sleeping more than usual, being uninterested in his hobbies, and feeling constantly tired and guilty. The patient has a history of severe meningoencephalitis at the age of 17 requiring four days in the intensive care unit. During that episode, he reported seeing monkeys in his hospital room. On exam, he is a well-appearing, cooperative male in no acute distress. He is alert and oriented with a normal affect. He states that he feels sad and guilty about what happens. He denies suicidal ideation. Which of the following is the most likely diagnosis in this patient?",
+    "option": "\nA. Bipolar II disorder \nB. Cyclothymic disorder \nC. Persistent depressive disorder \nD. Schizoaffective disorder\n",
+    "ground_truth": "A",
+    "prediction": "Bipolar Disorder",
+    "document": [
+        "ID: NEJMcpc2027090, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1712229, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201237, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027090, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1609309, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115857, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1712229, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115857, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Bipolar Disorder</final_result>\n\nThe patient's symptoms, including a 5-day episode of minimal sleep, unusual levels of energy, and impulsive spending, are indicative of a manic or hypomanic episode. Additionally, his history of month-long episodes of feeling sad, sleeping more than usual, being uninterested in his hobbies, and feeling constantly tired and guilty suggests depressive episodes. The combination of these two types of episodes is characteristic of Bipolar Disorder. The patient's history of severe meningoencephalitis and reporting seeing monkeys in his hospital room may suggest a potential trigger for his condition, but it is not directly related to the diagnosis. The patient's normal affect and lack of suicidal ideation during the exam do not rule out the diagnosis, as Bipolar Disorder can have periods of remission between episodes. \n\nIt's worth noting that the patient's age, sex, and history of meningoencephalitis could suggest other potential diagnoses, such as Schizoaffective Disorder or Post-Infectious Psychosis, but the information provided best supports a diagnosis of Bipolar Disorder. A comprehensive diagnostic evaluation, including a detailed psychiatric history, physical exam, and laboratory tests, would be necessary to confirm the diagnosis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

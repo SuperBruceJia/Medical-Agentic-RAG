@@ -1,0 +1,17 @@
+{
+    "background": "A 75-year-old man is admitted to the hospital because of a 3-day history of a productive cough and shortness of breath. His temperature is 38\u00b0C (100.4\u00b0F) and respirations are 32/min. Crackles are heard over the right upper and the entire left lung fields. Sputum culture confirms infection with Streptococcus pneumoniae. Despite appropriate therapy, the patient dies. A photomicrograph of a section of the lung obtained during the autopsy is shown. Which of the following mediators is most likely responsible for the presence of the cell-type indicated by the arrow?",
+    "option": "\nA. Platelet activating factor \nB. Interferon-gamma \nC. Interleukin-10 \nD. Leukotriene D4\n",
+    "ground_truth": "A",
+    "prediction": "D",
+    "document": [
+        "ID: wiki20220301en070, Content: Other typical laboratory abnormalities include an elevated white blood cell count, erythrocyte sedimentation rate, and immunoglobulin G level. Pulmonary function testing usually reveals a restrictive process with reduced diffusion capacity for carbon monoxide. Chronic eosinophilic pneumonia is most likely when the symptoms have been present for more than a month. Laboratory tests typical of chronic eosinophilic pneumonia include increased levels of eosinophils in the blood, a high erythrocyte sedimentation rate, iron deficiency anemia, and increased platelets."
+    ],
+    "response": {
+        "content": " <final_result>D. Leukotriene D4</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 56-year-old man presents to the clinic complaining of subacute back pain for the past month. The pain is described as a dull, constant ache that is worse at night. He could not recall any precipitating event except for an amateur weight-lifting competition that he participated in 2 months ago. Past medical history is significant for non-small cell lung cancer that was diagnosed and successfully treated. A PET scan 1 year ago demonstrated no recurrence. Physical exam was unremarkable except for some point tenderness along the lumbosacral area. What is the most likely imaging finding in this patient?",
+    "option": "\nA. Bulging disc impinging on lumbar spinal nerve \nB. Lytic lesions of the lumbar spine \nC. Narrowing of the lumbar disc space \nD. Sacroilitis and fusion of the lumbar spine\n",
+    "ground_truth": "B",
+    "prediction": "D",
+    "document": [
+        "ID: Acute Low Back Problems in Adults, Content: From 833 patients with back pain at walk-in clinic as reported in Deyo, Rainville, and Kent . All received plain lumbar roentgenograms. A few key questions on the medical history can help ensure that a serious underlying condition, such as cancer or spinal infection, will not be missed. These questions include: age, history of cancer, unexplained weight loss, immunosuppression, duration of symptoms, responsiveness to previous therapy, pain that is worse at rest, history of intravenous drug use, and urinary or other infection. Symptoms of sciatica (leg pain) or neurogenic claudication (walking limitations due to leg pain) suggest possible neurologic involvement. Pain radiating below the knee is more likely to indicate a true radiculopathy than pain radiating only to the posterior thigh. A history of persistent numbness or weakness in the leg(s) further increases the likelihood of neurologic involvement."
+    ],
+    "response": {
+        "content": " <final_result>D. Sacroilitis and fusion of the lumbar spine</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,25 @@
+{
+    "background": "A 15-year-old girl is brought to the rehabilitation facility for physical therapy. Two months ago, she was involved in a motor vehicle collision in which she sustained a crush injury to the ulnar nerve at the right elbow. Neurologic examination shows severe weakness and atrophy of the intrinsic muscles of the right hand. When the patient is asked to grasp the therapist’s fingers, right handgrip is noticeably weaker than left handgrip. Sensation to pinprick and fine touch is decreased at the palmar aspect of the ring and small fingers of the right hand. No other deficits are noted. Which of the following cell types is critical for recovery of neurologic function in this patient?",
+    "option": "\nA. Astrocytes \nB. Oligodendrocytes \nC. Satellite cells \nD. Schwann cells \nE. Tanycytes\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: It is reversible and heals without any complications. Axonometric lesions involve disruption of axon and myelin sheath. Recovery of axonometric lesions depends on the level of the lesion, and it may take months to heal with proper treatment, including physiotherapy. Neurometric has the worst prognosis, with avulsion of the roots from the spinal cord causing irreversible damage affecting the axon, myelin sheath, and supporting structures through the nerve. The proximal end of the nerve tries to regenerate by forming a neuroma. Erb palsy most commonly presents with a history of birth injury. The signs of Erb's palsy include loss of sensation in the arm and paralysis and atrophy of the deltoid, biceps, and brachialis muscles.",
+        "ID: NEJMcpc2300895, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115852, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115844, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1701762, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312725, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115852, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC7597510, Content: Within the next week, she began to develop weakness in the extremities. Neurological examination revealed no findings suggestive of abnormalities in the central nervous system. Tendon reflexes in the upper extremities were normal, although they were absent in the lower extremities. The Medical Research Council Scale grade for muscle strength was 4/4 for proximal and 5/5 for distal muscles of the lower extremities, and 4/4 for proximal and 4/4 for distal muscles of the upper extremities; she was able to walk. Her modified Erasmus GBS Outcome Score (mEGOS) was 3/9, while her Hughes’ functional grade was 2. Superficial sensation was mildly impaired in the distal extremities, deep sensation was normal and she had no ataxia."
+    ],
+    "response": {
+        "content": "\n\n<final_result>\nD\n</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning_content": "\nOkay, let's tackle this question. The patient is a 15-year-old girl with a crush injury to the ulnar nerve at the elbow. She has weakness and atrophy in the intrinsic hand muscles, decreased sensation in the ring and small fingers, and weaker grip. The question is asking which cell type is critical for recovery of neurologic function here.\n\nFirst, I need to recall the role of each cell type listed. The options are astrocytes, oligodendrocytes, satellite cells, Schwann cells, and tanycytes. \n\nThe ulnar nerve is a peripheral nerve, so the injury is in the peripheral nervous system (PNS). In the PNS, Schwann cells are crucial for nerve repair. They help in the regeneration of axons by forming the myelin sheath and guiding the regrowth of nerve fibers. \n\nAstrocytes are in the central nervous system (CNS) and play roles in support and repair there, but since this is a peripheral nerve injury, they might not be the main players. Oligodendrocytes are also CNS-specific, responsible for myelination. Satellite cells are in the PNS but are more related to supporting neurons in the ganglia, maybe not directly involved in axon regeneration. Tanycytes are a type of glial cell found in the hypothalamus, so probably not relevant here.\n\nSo, the key is that Schwann cells are essential for peripheral nerve regeneration. They secrete growth factors and help in the remyelination process. Therefore, the answer should be D. Schwann cells.\n"
+    }
+}

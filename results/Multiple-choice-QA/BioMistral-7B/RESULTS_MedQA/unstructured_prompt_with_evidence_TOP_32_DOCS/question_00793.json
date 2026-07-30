@@ -1,0 +1,17 @@
+{
+    "background": "A 5-year-old girl is brought to her pediatrician for evaluation of difficulties noted at school. Her kindergarten teacher voiced her concern that the child \u2018spaces out\u2019 often and thinks she may have ADHD. The parents deny any history of head trauma or infection. Her blood pressure is 106/74 mm Hg, the heart rate is 69/min, and the respiratory rate is 14/min. Physical exam demonstrates a happy child who has reached developmental milestones. Laboratory results are within normal limits. EEG demonstrates a 3-Hz spike and wave pattern (see image). The decision is made to start the child on medical therapy. What should be advised to the parents as a potential side effect of the first-line medication?",
+    "option": "\nA. Nystagmus \nB. GI upset \nC. Facial rash and blood in the urine \nD. Weight gain and change in hair color\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: PMC10801864, Content: Then, at age 5 y, the patient presented with altered mental status characterized by urinary incontinence and decreased responsiveness; EEG revealed generalized spike-wave stupor characterized by persistent 1 to 2 Hz generalized spike-and-wave discharges. The patient continued to cycle in and out of this electroclinical pattern for the ensuing year despite treatment with various antiseizure medications (clobazam, felbamate, lamotrigine, levetiracetam, and valproic acid). Developmental history was notable for language regression at 2 y, and the patient remained nonverbal at the most recent follow-up; she was diagnosed with autism spectrum disorder at age 3 y. At age 6 y, neurologic examination showed truncal and appendicular hypotonia; there was no ataxia. At the last visit at age 7 y, the patient remained nonverbal; epilepsy continued to be treated with felbamate and clobazam."
+    ],
+    "response": {
+        "content": " <final_result>B. GI upset</final_result>The patient has been diagnosed with JME, which is a rare epilepsy syndrome characterized by generalized spike-wave discharges on EEG and behavioral arrest. Although there are no specific recommendations for the management of JME, the first-line therapy is often valproate, which was not started in this case. Clobazam is another first-line medication, which can be used as monotherapy or in combination with other AEDs. Side effects of clobazam include sedation, weight gain, and behavioral",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

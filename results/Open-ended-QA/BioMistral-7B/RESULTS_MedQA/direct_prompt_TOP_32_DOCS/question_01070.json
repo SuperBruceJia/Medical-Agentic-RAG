@@ -1,0 +1,17 @@
+{
+    "background": "A 72-year-old Caucasian male presents to your office with dysphagia and halitosis. If this patient is also found to have cricopharyngeal muscle dysfunction, which of the following is the most likely cause of his presenting symptoms?",
+    "option": "\nA. Gastroesophageal reflux disease \nB. Esophageal candidiasis \nC. Meckel's diverticulum \nD. Zenker's diverticulum\n",
+    "ground_truth": "D",
+    "prediction": "The most likely cause of his presenting symptoms is Parkinson\u2019s disease. ",
+    "document": [
+        "ID: pubmed23n0709, Content: Cricopharyngeal dysphagia and Zenker 's diverticulum result from cricopharyngeal dysfunction, a failure of the upper esophageal sphincter to relax at the initiation of swallowing. The focus of surgical management involves a cricopharyngeal myotomy that is performed by either an open or an endoscopic approach. The endoscopic approach offers faster operating times, a shorter hospital stay, earlier time to oral intake, and lower complication rates, but a role for open cricopharyngeal myotomy remains."
+    ],
+    "response": {
+        "content": " <final_result>The most likely cause of his presenting symptoms is Parkinson\u2019s disease. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

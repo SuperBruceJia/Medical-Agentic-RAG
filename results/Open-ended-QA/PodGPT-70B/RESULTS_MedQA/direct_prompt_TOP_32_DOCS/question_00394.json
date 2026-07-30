@@ -1,0 +1,24 @@
+{
+    "background": "A 54-year-old woman presents with fatigue, malaise, and shortness of breath over the past 5 months. Past medical history is significant for rheumatoid arthritis diagnosed 23 years ago for which she takes naproxen as needed. Her vital signs include: temperature 36.9°C (98.4°F), blood pressure 135/88 mm Hg, pulse 92/min. Physical examination is significant for conjunctival pallor and bilateral ulnar deviation of the metacarpophalangeal joints. Laboratory findings are significant for the following:\nHemoglobin 9.2 g/dL\nMean corpuscular volume 76 fL\nLeukocyte count 7,000/mm3\nPlatelet count 220,000/mm3\nSerum ferritin 310 ng/mL\nErythrocyte sedimentation rate 85 mm/h\nWhich of the following is a feature of this patient's anemia?",
+    "option": "\nA. ↑ serum transferrin receptors \nB. ↑ transferrin saturation \nC. Upregulation of hepcidin \nD. ↑ reticulocyte count\n",
+    "ground_truth": "C",
+    "prediction": "Microcytic anemia",
+    "document": [
+        "ID: NEJMcps1900774, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1909627, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1502149, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC10314548, Content: On admission, she was afebrile and normotensive with a pulse rate of 74 beats per minute and SpO2 of 95% on room air. A physical examination of the patient revealed cachexia, mild oropharyngeal mucositis, angular cheilitis and a right subclavian port without surrounding erythema or purulence. A focused dermatological examination was significant for diffuse violaceous plaques and erosions with adherent haemorrhagic crusting on her face, bilateral upper and lower extremities, and dorsal surfaces of her hands (figure 1). Multiple lesions on the upper and lower extremities exhibited purulence. The left lower extremity also had erosions with a negative Nikolsky sign. There were no targetoid or dusky lesions, facial swelling, conjunctivitis or lymphadenopathy. The patient’s laboratory findings were notable for a normal leucocyte count with an elevated erythrocyte sedimentation rate and C reactive protein at 39 mm/hour (normal range: 0–29 mm/hour) and 95.9 mg/L (0–8.0 mg/L), respectively.",
+        "ID: NEJMcpc2100275, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2412515, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC6700592, Content: At its nadir, his MCV was 71.6 fL with an associated red blood cell count of 6.1 (million cells/μL), resulting in a Mentzer index of 11.7.1 Iron studies demonstrated a ferritin of 520 μg/L (20–300), total iron binding content 206 μg/dL (230–400) and iron 47 μg/dL (45–160). His serum vitamin B12 and serum folate were normal. Serum copper and serum zinc levels were normal. His comprehensive metabolic panel was normal, including total and indirect bilirubin. Lactate dehydrogenase was 511 U/L. The erythrocyte sedimentation rate was 13 mm/hour (0–13). Abdominal imaging revealed splenomegaly—which would be expected in the setting of his MPN—and no other abnormalities.",
+        "ID: NEJMcpc2309498, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Microcytic anemia</final_result>\n\nThe patient's laboratory findings indicate a hemoglobin level of 9.2 g/dL, which is below the normal range, confirming the presence of anemia. The mean corpuscular volume (MCV) is 76 fL, which is below the normal range (normal range is approximately 80-100 fL), indicating that the patient's anemia is microcytic. Microcytic anemia is characterized by small red blood cells and is often associated with iron deficiency, thalassemia, or anemia of chronic disease. In this case, the patient's serum ferritin level is elevated at 310 ng/mL, which suggests that the anemia is not due to iron deficiency. The elevated erythrocyte sedimentation rate (ESR) and the patient's history of rheumatoid arthritis suggest that the anemia may be related to chronic inflammation. Therefore, the patient's anemia is most likely anemia of chronic disease, which is often microcytic.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "An otherwise healthy 26-year-old man comes to the physician for medication counseling after recently being diagnosed with schizophrenia. Risperidone therapy is initiated. This patient is at increased risk for which of the following adverse effects?",
+    "option": "\nA. Agranulocytosis \nB. Shortened QT interval \nC. Gynecomastia \nD. Weight loss\n",
+    "ground_truth": "C",
+    "prediction": "Tardive dyskinesia",
+    "document": [
+        "ID: pubmed23n0334, Content: Gynecomastia (breast enlargement) is a side effect of neuroleptic antipsychotic drugs, related to prolactin elevation caused by dopamine D2 receptor blockade (Richelson, 1996). The atypical antipsychotic risperidone is less likely to cause gynecomastia at low doses (Casey, 1996). It can cause a dose-dependent increase in serum prolactin concentration (Peuskens, 1995), by blocking dopamine D2 receptors (Richelson, 1996). I would like to describe a patient who did not have gynecomastia with risperidone at a dose of 3 mg/day, but had it when risperidone, at a dose of 0.5 mg/day, was combined with fluoxetine. A MEDLINE search failed to find any reports about such an interaction."
+    ],
+    "response": {
+        "content": " <final_result>Tardive dyskinesia</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

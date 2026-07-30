@@ -1,0 +1,17 @@
+{
+    "background": "A 5-year-old boy is brought to the physician because of facial swelling that started 5 days ago. Two weeks ago, he had a sore throat that resolved spontaneously. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 107/min, and blood pressure is 94/67 mm Hg. Examination shows pitting edema of the upper and lower extremities as well as periorbital edema. The abdomen is mildly distended. Laboratory studies show:\nHemoglobin 13.1 g/dL\nSerum\nAlbumin 2.1 g/dL\nTotal cholesterol 270 mg/dL\nTriglycerides 175 mg/dL\nUrine\nBlood negative\nGlucose negative\nProtein 4+\nLeukocyte esterase negative\nA renal biopsy of this patient is most likely to show which of the following findings?\"",
+    "option": "\nA. Mesangial proliferation on light microscopy \nB. Subepithelial dense deposits on electron microscopy \nC. Deposits of IgG and C3 at the glomerular basement membrane on immunofluoresence \nD. Normal light microscopy findings\n",
+    "ground_truth": "D",
+    "prediction": "A",
+    "document": [
+        "ID: PMC7871245, Content: On admission, the patient was in good general condition. Physical examination revealed a weight of 60 kg (body mass index (BMI)=20 kg/m\u00b2). Blood pressure was 11/6 mm Hg. Cardiopulmonary auscultation was normal. Cervical examination was significant for several bilateral palpable nodes. There was no lower limb oedema. Urine output was 1 L of haematic urine per day. Ultrasonography of the kidney revealed two normal size kidneys. Initial laboratory investigations showed an elevated SCr of 535 \u00b5mol/L. His blood leucocyte count was 4.8103, haemoglobin was 6.4 g/dL and platelet count was 155. 103; 24-hour urine proteinuria was 1.1 g. Hepatitis B, C and HIV serology were all negative. Anti-glomerular basement membrane antibodies were negative. ANCA type proteinase 3 (PR3) was positive at 26 IU/mL. Antinuclear antibodies were also positive at 1/200 and could not be typed. The C3, C4 and CH50 fractions of the complement were within normal limits."
+    ],
+    "response": {
+        "content": " <final_result>A. Mesangial proliferation on light microscopy</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

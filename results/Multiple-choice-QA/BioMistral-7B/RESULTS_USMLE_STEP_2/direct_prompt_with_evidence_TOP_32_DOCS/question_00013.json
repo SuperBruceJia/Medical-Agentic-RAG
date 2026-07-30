@@ -1,0 +1,17 @@
+{
+    "background": "A 42-year-old man comes to the office as a new patient. Three weeks ago, he was hospitalized for treatment of community-acquired pneumonia and diagnosed with HIV infection. He has no other history of serious illness and takes no medications. Vital signs are within normal limits. Examination shows no abnormalities. CD4+ T-lymphocyte count is 490/mm³, and plasma HIV viral load is 45,000 copies/mL. Results of other laboratory studies are within the reference ranges. Test results for syphilis and hepatitis B and C are negative. The patient agrees to begin antiretroviral therapy. He asks what his long-term prognosis will be. With adherence to the medication regimen, this patient is at greatest risk of death from which of the following?",
+    "option": "\nA. Cardiovascular disease \nB. Chronic kidney disease \nC. HIV-related malignancy \nD. Non–HIV-related malignancy \nE. Opportunistic infection\n",
+    "ground_truth": "A",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcps1414168, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>B. Chronic kidney disease</final_result>The patient has no history of diabetes or hypertension, but HIV-related nephropathy is a known complication of HIV infection. HIV-related nephropathy is a form of collapsing focal segmental glomerulosclerosis, a chronic kidney disease that is often irreversible. HIV-related nephropathy can be prevented with strict adherence to antiretroviral therapy, but it can be fatal in some cases.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

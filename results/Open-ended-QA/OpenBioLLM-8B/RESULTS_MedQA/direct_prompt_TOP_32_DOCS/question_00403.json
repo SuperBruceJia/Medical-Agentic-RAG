@@ -1,0 +1,19 @@
+{
+    "background": "A 6-year-old boy is brought to the physician by his mother because of a 6-month history of mild episodic abdominal pain. The episodes occur every 1–2 months and last for a few hours. The pain is located in the epigastrium, radiates to his back, and is occasionally associated with mild nausea. His mother is concerned that his condition might be hereditary because his older sister was diagnosed with congenital heart disease. He is otherwise healthy and has met all developmental milestones. He is at the 75th percentile for height and the 65th percentile for weight. Physical examination shows no abdominal distention, guarding, or rebound tenderness. Which of the following congenital conditions would best explain this patient's symptoms?",
+    "option": "\nA. Hypertrophic pyloric stenosis \nB. Biliary cyst \nC. Intestinal malrotation \nD. Pancreas divisum\n",
+    "ground_truth": "D",
+    "prediction": "Choledochal cyst",
+    "document": [
+        "ID: NEJMcpc1413305, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402499, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1408597, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The best answer is <final_result>Choledochal cyst</final_result>. Explanation: Choledochal cysts are congenital anomalies of the biliary tree that can present with episodic abdominal pain, which is consistent with this patient's symptoms. The pain is typically postprandial and can radiate to the back, which is also characteristic of choledochal cysts. The fact that the patient's older sister has congenital heart disease suggests a possible genetic predisposition to congenital anomalies, making choledochal cysts a likely diagnosis. The absence of abdominal distention, guarding, or rebound tenderness on physical examination does not rule out the presence of a choledochal cyst, as these symptoms are not always present. The patient's growth parameters are within normal limits, which is also consistent with a choledochal cyst, as it does not typically affect growth. Other options such as biliary atresia, pancreatic divisum, and situs inversus are less likely given the patient's specific symptoms and clinical presentation. Biliary atresia would likely present with jaundice and signs of liver dysfunction, pancreatic divisum is a rare congenital anomaly that typically does not present with episodic abdominal pain, and situs inversus would not explain the episodic nature of the pain. Therefore, a choledochal cyst is the most likely cause of this patient's symptoms.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

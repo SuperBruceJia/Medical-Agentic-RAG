@@ -1,0 +1,19 @@
+{
+    "background": "A 72-year-old man presents to his primary care physician with a 6-month history of shortness of breath. He says that he used to enjoy playing golf with his friends but now he cannot walk for long enough to play. The shortness of breath is now starting to complicate his ability to get around in daily life. His past medical history is significant for diabetes, hypertension, and early stage prostate cancer that was removed 10 years ago without recurrence. He has smoked 1 pack per day for the past 55 years and drinks about 6 drinks per week. On presentation he is found to be breathing with pursed lips. Physical exam reveals decreased breath sounds on auscultation, increased chest diameter, and hyperresonance to percussion. Which of the following findings would most likely be seen in this patient?",
+    "option": "\nA. Decreased residual volume and decreased 1 second forced expiratory volume \nB. Decreased residual volume and increased 1 second forced expiratory volume \nC. Increased residual volume and decreased 1 second forced expiratory volume \nD. Normal residual volume and decreased 1 second forced expiratory volume\n",
+    "ground_truth": "C",
+    "prediction": "The most likely finding in this patient is pulsus paradoxus.",
+    "document": [
+        "ID: StatPearls, Content: Patients will often present with a productive cough, frequently called a \"smoker's cough,\" usually worse in the morning. If a patient presents later on in the disease's progression, they may complain of dyspnea with exertion or wheezing. Physical findings will often include barrel-shaped chest and an increased anterior-posterior diameter of the chest. There is often a loud P2 heart sound which is a sign of pulmonary hypertension. Finger clubbing may also be present. Edema may be a sign of decreased right ventricular output and cor pulmonale. Pulmonary function testing is the standard for emphysema evaluation. Forced expiratory volume in one second (FEV1)/forced vital capacity FVC) ratios will typically be <0.7. FVC decreases because of loss of elastic recoil of the lung. There will be an increase in total lung capacity, residual volume, and functional residual capacity, as well as a decrease in vital capacity.",
+        "ID: NEJMcpc1909628, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300908, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>The most likely finding in this patient is pulsus paradoxus.</final_result>  Explanation: Pulsus paradoxus is a condition characterized by a drop in systolic blood pressure of 10 mmHg or more during inspiration. It is commonly seen in conditions that cause significant changes in intrathoracic pressure during the respiratory cycle, such as interstitial lung disease or obstructive lung disease. In this patient, the decreased breath sounds, increased chest diameter, and hyperresonance to percussion suggest the presence of a condition that affects the lungs, possibly interstitial lung disease. Pulsus paradoxus can be a useful clinical sign in diagnosing these conditions. Other options such as clubbing, cyanosis, and pitting edema are less likely in this case because they are not directly related to the respiratory symptoms and physical exam findings described.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

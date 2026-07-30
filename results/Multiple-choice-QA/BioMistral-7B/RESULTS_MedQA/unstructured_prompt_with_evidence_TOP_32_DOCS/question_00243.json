@@ -1,0 +1,17 @@
+{
+    "background": " A 61-year-old man was started on rosuvastatin 40 mg 8 weeks ago and presents today for a follow-up. He complains of pain in his legs and general weakness. On physical exam, he has full range of motion of his extremities but complains of pain. His blood pressure is 126/84 mm Hg and heart rate is 74/min. The decision is made to stop the statin and return to the clinic in 2 weeks to assess any changes in symptoms. After stopping the statin, his muscular symptoms resolve. What is the next best course of action to take regarding his LDL control?",
+    "option": "\nA. Restart rosuvastatin at a lower dose \nB. Initiate fenofibrate \nC. Initiate a different statin \nD. Initiate fish oils\n",
+    "ground_truth": "A",
+    "prediction": "B",
+    "document": [
+        "ID: StatPearls, Content: If two consecutive low-density lipoprotein levels are less than 40 milligrams per deciliter, the clinician should decrease the dose. The most common toxic side effect of rosuvastatin is myalgia. If the patient has mild to moderate muscle symptoms, the drug should be discontinued to evaluate other causes of myalgia. If there is a resolution of the underlying etiology, the patient can restart the original or a lower dose of rosuvastatin; however, if symptoms reoccur for a second time, then discontinue rosuvastatin indefinitely. Switching to a different statin medication at a lower dose may relieve muscle symptoms. It is clear that if severe muscle symptoms or fatigue occur, the provider should discontinue the medication and order a creatinine phosphokinase level, serum creatinine, and a urinalysis to evaluate for myoglobinuria. Rosuvastatin is a widely used medication for serum lipid-lowering."
+    ],
+    "response": {
+        "content": " <final_result>B. Initiate fenofibrate</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

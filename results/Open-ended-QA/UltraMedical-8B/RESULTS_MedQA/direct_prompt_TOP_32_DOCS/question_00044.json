@@ -1,0 +1,19 @@
+{
+    "background": "A 45-year-old G5P4105 presents to her gynecologist’s office with six months of increasingly heavy periods. She now soaks one super absorbent tampon every two hours for five days each cycle. Her cycles have also become irregular, with intermenstrual bleeding for the last two months. She now experiences significant dysmenorrhea, requiring 400 mg ibuprofen every four hours for the majority of each menses. In addition, she reports new onset mild dyspareunia with intercourse and a “heavy feeling” in her pelvis. She has also noticed increased urinary frequency but denies bowel changes. The patient has a past medical history of obesity and type II diabetes on metformin. Her last child was born four years ago, and she has had five spontaneous vaginal deliveries. At this office visit, temperature is 98.5°F (36.9°C), blood pressure is 137/84 mmHg, pulse is 87/min, and respirations are 14/min. Which of the following physical exam findings is most likely to be present in this patient?",
+    "option": "\nA. Globular 10-week sized uterus \nB. Adnexal mass \nC. Irregular 14-week sized uterus \nD. No remarkable physical exam finding\n",
+    "ground_truth": "A",
+    "prediction": "Adnexal tenderness or a palpable pelvic mass on bimanual examination",
+    "document": [
+        "ID: NEJMcpc2211422, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900593, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC6388901, Content: A 69-year-old woman developed abdominal discomfort 3 days prior to presentation, when she noticed a copious amount of bleeding in a toilet after defecation. The bleeding continued regardless of defecation and urination. She was not experiencing fever, nausea, appetite changes, hematochezia, haematuria, diarrhoea, dysuria, abdominal pain or recent medication changes. Her previous medical history included a total hysterectomy with unilateral salpingo-oophorectomy for stage 1 cervical cancer at the age of 42. Her current medications did not include anticoagulants or antiplatelets. On physical examination, she appeared comfortable and her body mass index was 26. The temperature was 35.3°C, the heart rate 87 beats per minute, the blood pressure 147/83 mm Hg and the respiratory rate 16 breaths per minute. There was no inguinal lymphadenopathy."
+    ],
+    "response": {
+        "content": "<final_result>Adnexal tenderness or a palpable pelvic mass on bimanual examination</final_result>\n\nThe patient's symptoms of heavy and irregular menstrual bleeding, intermenstrual bleeding, dysmenorrhea, dyspareunia, and a \"heavy feeling\" in the pelvis, along with the history of multiple spontaneous vaginal deliveries, raise suspicion for uterine fibroids or adenomyosis. The increased urinary frequency without bowel changes could also suggest a pelvic mass that is pressing on the bladder. Given the patient's obesity and type II diabetes, it is also important to consider other potential causes of her symptoms, such as endometrial hyperplasia or polycystic ovary syndrome (PCOS), but these are less likely given her age and the nature of her symptoms.\n\nOn physical examination, a bimanual pelvic exam would be performed to assess the uterus and adnexal structures. Given the patient's symptoms and history, adnexal tenderness or a palpable pelvic mass would be the most likely physical exam finding. Adnexal tenderness could be due to inflammation or infection, while a palpable mass could be due to fibroids, adenomyosis, or other pelvic pathology. Further imaging studies, such as ultrasound or MRI, would likely be indicated to further evaluate the cause of her symptoms.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

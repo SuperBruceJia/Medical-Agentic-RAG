@@ -1,0 +1,17 @@
+{
+    "background": "A 7-month-old male infant is brought to the pediatrician by his mother. She reports that the child develops severe sunburns every time the infant is exposed to sunlight. She has applied copious amounts of sunscreen to the infant but this has not helped the problem. On examination, there are multiple areas of reddened skin primarily in sun exposed areas. The child\u2019s corneas appear irritated and erythematous. Which of the following processes is likely impaired in this patient?",
+    "option": "\nA. Nucleotide excision repair \nB. Non-homologous end joining \nC. Homologous recombination \nD. Mismatch repair\n",
+    "ground_truth": "A",
+    "prediction": "Melanin synthesis",
+    "document": [
+        "ID: pubmed23n0022, Content: The subject under study (11961) is a child with extreme sun sensitivity. Fibroblasts derived from the child's skin, like those from patients with the disorder xeroderma pigmentosum were hypersensitive to the lethal effects of 254 nm and 310 nm UV-irradiation. Unlike xeroderma pigmentosum cells, however, fibroblasts from our subject were not hypersensitive to the chemical mutagen N-hydroxyacetylaminofluorene but they were hypersensitive to ethylmethanesulfonate. Furthermore, despite the ultra violet light sensitivity, no defects could be detected either in excision or postreplication repair of damaged DNA after UV-irradiation of 11961 cells. This again contrasts with xeroderma pigmentosum cells, which are defective in one or the other of these repair processes. On the basis of these characteristics and the clinical symptoms, we are not at present able to classify this patient as having any of the known sun-sensitive syndromes."
+    ],
+    "response": {
+        "content": " <final_result>Melanin synthesis</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

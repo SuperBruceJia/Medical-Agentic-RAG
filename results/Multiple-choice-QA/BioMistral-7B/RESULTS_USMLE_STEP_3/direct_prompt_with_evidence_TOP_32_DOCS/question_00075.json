@@ -1,0 +1,17 @@
+{
+    "background": "A 25-year-old man was admitted to the hospital yesterday with a massive hemothorax sustained as a result of a stab wound. Left lateral thoracotomy was done because more than 2 L of blood returned following chest tube placement. The thoracotomy disclosed a bleeding intercostal vessel that was repaired by suture ligation. Vital signs now are temperature 36.0°C (96.8°F), pulse 100/min, respirations 18/min, and blood pressure 120/78 mm Hg. Pulse oximetry on 5 L/min of oxygen via nasal cannula shows an oxygen saturation of 95%. Physical examination discloses a well-approximated staple line at the incision site and mild erythema. Decreased respiratory excursion is noted on the left side. The chest tube is draining a small amount of serosanguineous fluid; no air leak is noted. Which of the following is the most appropriate next step in management? Why not the other choices?",
+    "option": "\nA. Administration of broad-spectrum antibiotics \nB. Initiation of tube feedings \nC. Pain reduction \nD. Physical therapy \nE. Psychological evaluation for post-traumatic stress disorder\n",
+    "ground_truth": "C",
+    "prediction": "A",
+    "document": [
+        "ID: NEJMcpc1712225, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>A</final_result> The most appropriate next step in management is to initiate tube feedings. This is because the patient is at risk for malnutrition due to the massive hemothorax, which required a large volume of blood transfusions, and the need to limit his oral intake due to the chest tube. The patient is also at risk for malnutrition due to the presence of decreased respiratory excursion on the left side, which will likely lead to a decreased appetite.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

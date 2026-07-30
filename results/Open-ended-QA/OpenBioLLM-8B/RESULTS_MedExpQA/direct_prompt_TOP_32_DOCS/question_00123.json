@@ -1,0 +1,19 @@
+{
+    "background": "A 2-month-old infant with an upper respiratory tract cold of 3 days of evolution, who begins with moderate respiratory distress and pulmonary auscultation with expiratory wheezing. Oxygen saturation is 89 %. Respiratory syncytial virus is isolated in the nasopharyngeal exudate. Which of the following treatments do you consider more indicated for this condition?",
+    "option": "\nA. Oral rivabirin \nB. Nebulized salbutamol \nC. Supplemental oxygen \nD. Intravenous corticosteroids\n",
+    "ground_truth": "C",
+    "prediction": "Correct Answer",
+    "document": [
+        "ID: Management of Bronchiolitis in Infants and Children, Content: All these mechanisms obstruct the small airways. Clinically the disease is characterized by rhinitis, rapid breathing (tachypnea), wheezing, cough, crackles, use of accessory muscles, and/or nasal flaring. The disease can be classified as mild (managed as an outpatient), moderate (requiring hospitalization), or severe (resulting from respiratory failure requiring ventilatory support). Disease severity is directly related to an infant's age, size, the presence of other underlying diseases (e.g., prematurity, chronic lung disease [CLD] or bronchopulmonary dysplasia [BPD], congenital heart disease), multiple birth, siblings at home. Bronchiolitis is the most common lower respiratory tract infection in infants. Each year 21 percent of North American infants develop lower respiratory tract disease. Up to 3 percent of all children in their first year of life are hospitalized with bronchiolitis.",
+        "ID: StatPearls, Content: The hallmark of management for children with bronchiolitis is symptomatic care. All infants and children who are diagnosed with bronchiolitis should be carefully assessed for adequacy of hydration, respiratory distress, and presence of hypoxia. Children who present with mild to moderate symptoms can be treated with interventions like nasal saline, antipyretics, and a cool-mist humidifier. Those children with severe symptoms of acute respiratory distress, signs of hypoxia, and/or dehydration should be admitted and monitored. These children need aggressive hydration. The use of beta-adrenergic agonists like epinephrine or albuterol, or even steroids, has not been shown to be effective in children with bronchiolitis. Instead, these children should be provided with humidified oxygen and nebulized hypertonic saline. Ensuring that the infant is well hydrated is key, especially for those who cannot eat.",
+        "ID: PMC7757497, Content: Differential diagnosis Although he was treated for worsening acute viral-induced wheeze, blocked VP shunt with increasing intracranial pressure and risk of uncal herniation needed ruling out. Treatment He was treated for LRTI and acute viral-induced wheeze. He initially required high-flow nasal cannula oxygen and later continuous positive airway pressure to maintain oxygen saturation and to support his work of breathing. He was treated with regular salbutamol and ipratropium bromide nebulisation, but later required intravenous salbutamol (up to 2 \u00b5g/kg/min) and aminophylline (1 mg/kg/hour) infusions along with intravenous hydrocortisone. He fought vigorously with administration of nebulisations when awake."
+    ],
+    "response": {
+        "content": "<final_result>Correct Answer</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

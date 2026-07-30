@@ -1,0 +1,19 @@
+{
+    "background": "A 22-year-old woman comes to the emergency department because of a 5-day history of sore throat and fever. During the past 3 days, she also has noticed a change in her voice and has had increased pain with swallowing. She has been taking acetaminophen since her symptoms began. Medical history is unremarkable and she takes no routine medications. Vital signs are temperature 40.0°C (104.0°F), pulse 130/min, respirations 18/min, and blood pressure 102/66 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 97%. Examination of the oropharynx shows erythema, edema, and anterior displacement of the right side of the soft palate. The uvula is deviated to the left. There is a white exudate on the right tonsil. Trismus is noted. Palpation of the neck discloses enlarged, tender, mobile anterior cervical lymph nodes. In addition to antibiotic therapy, which of the following is the most appropriate management?",
+    "option": "\nA. Incision and drainage \nB. Intravenous methylprednisolone therapy \nC. Oral nystatin therapy \nD. Salt water gargle \nE. Tonsillectomy\n",
+    "ground_truth": "A",
+    "prediction": " Antibiotic therapy and drainage by tonsillectomy or tonsillar aspiration ",
+    "document": [
+        "ID: NEJMcps2100980, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps2100980, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps2401526, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Antibiotic therapy and drainage by tonsillectomy or tonsillar aspiration </final_result>\n\nThe patient's presentation is consistent with a peritonsillar abscess, which is a collection of pus beside the tonsil. This is suggested by the change in voice (often a muffled voice due to the abscess pushing on the soft palate and uvula), fever, sore throat, difficulty swallowing, trismus (difficulty opening the mouth), and the physical findings of erythema, edema, anterior displacement of the soft palate, uvular deviation, and a white exudate on the tonsil.\n\nManagement of a peritonsillar abscess includes both antibiotic therapy and drainage. Antibiotics alone are generally not sufficient for abscesses, which require drainage to effectively remove the pus and reduce the infection. The drainage can be done either by tonsillectomy (surgical removal of the tonsil) or by tonsillar aspiration (using a needle or small incision to drain the abscess). The choice between tonsillectomy and aspiration may depend on the size of the abscess, the patient's anatomy, and the resources available. Tonsillectomy can provide a more definitive treatment and reduce the likelihood of recurrence, but it is more invasive and may require a general anesthetic. Tonsillar aspiration is less invasive and can be done under local anesthesia, but there is a higher chance of recurrence of the abscess.\n\nGiven the patient's age and the presence of a peritonsillar abscess, it would be appropriate to proceed with drainage in addition to antibiotic therapy. The patient should be advised of the potential risks and benefits of the procedure, and informed consent should be obtained. Post-procedure, the patient should be monitored for complications such as bleeding, and pain management should be provided. Follow-up to ensure resolution of the abscess and to evaluate the need for tonsillectomy in the future is also important.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

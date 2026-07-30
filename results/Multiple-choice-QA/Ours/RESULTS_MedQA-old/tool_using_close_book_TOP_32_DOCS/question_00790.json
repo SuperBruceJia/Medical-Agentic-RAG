@@ -1,0 +1,51 @@
+{
+    "background": "A 56-year-old patient is being treated with oral amoxicillin for community-acquired pneumonia. The plasma clearance of the drug is calculated as 15.0 L/h. Oral bioavailability of the drug is 75%. Sensitivity analysis of a sputum culture shows a minimal inhibitory concentration of 1 μg/mL for the causative pathogen. The target plasma concentration is 2 mg/L. If the drug is administered twice per day, which of the following dosages should be administered at each dosing interval to maintain a steady state?",
+    "option": "\nA. 270 mg \nB. 480 mg \nC. 240 mg \nD. 540 mg\n\"\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: Amoxicillin duration and dose for community-acquired pneumonia in children the CAP-IT fact, Content: However, there are few data to inform whether or not three times daily dosing is likely to achieve pharmacokinetic/pharmacodynamic parameters better than twice-daily dosing. The available data suggest that, in the case of total amoxicillin doses of 25–50 mg/kg/day, twice-daily dosing should be sufficient to achieve adequate T > MIC and a Brazilian group recently demonstrated non-inferiority of twice-daily dosing compared with thrice-daily dosing in childhood CAP. Together with a likely improvement in adherence to less frequent administration, twice-daily dosing is, therefore, widely recommended.",
+        "ID: Amoxicillin duration and dose for community-acquired pneumonia in children the CAP-IT fact, Content: As a result, amoxicillin accounts for a very high proportion of overall oral antibiotic use among young children in many settings. Despite this, there is insufficient evidence to inform optimal treatment dose or duration. Antibiotic dose selection should be driven by pharmacokinetic/pharmacodynamic considerations. The key pharmacokinetic/pharmacodynamic parameter for beta-lactams (including amoxicillin) is time spent above the minimum inhibitory concentration (T > MIC) (mainly focused here on pneumococcus).",
+        "ID: Antibiotics for lower respiratory tract infection in children presenting in primary care A, Content: We estimated that, to achieve bacterial eradication, the blood concentration of amoxicillin needs to be above the minimal inhibitory concentration for at least 5 days. A 7-day course was chosen to allow for poor adherence and on pragmatic grounds to match current practice at the time the study commenced to achieve greater clinician and parent acceptability; similar consensus had been required for the previous trial in adults. Included were children aged between 6 months and 12 years presenting to primary care with an acute LRTI, defined in several previous cohorts and trials as an acute cough as the predominant symptom and judged by the GP to be infective in origin, lasting < 21 days, and with other symptoms or signs localising to the lower respiratory tract (e.g. shortness of breath, sputum, pain).",
+        "ID: NCT00034736, Content: The patients in Group 2 will be randomly assigned to receive levofloxacin or either ceftriaxone plus erythromycin lactobionate or clarithromycin. Safety evaluations will include laboratory tests, physical examinations, vital sign measurements, and recording of adverse events, including any adverse events affecting muscles or bones. Efficacy assessments include whether the patient was cured of pneumonia based on signs and symptoms of pneumonia reported before the start of the study. Additionally, at both the post-therapy and the post-study visits, responses will be evaluated by patients' signs and symptoms and by microscopic examination of the bacteria identified at the start of the study. The study hypothesis is that the treatment with levofloxacin will be effective in the treatment of children aged 6 months to 16 years with community acquired pneumonia and wil be well tolerated by the patients.",
+        "ID: StatPearls, Content: Clindamycin, as an empiric treatment for lung abscess, is no longer recommended given the risk of infection, but it remains an alternative for penicillin-allergic patients. For MRSA, vancomycin or linezolid are preferred. Daptomycin has no activity against pulmonary infections. For methicillin-sensitive,preferred pharmacologic treatments are cefazolin 2 g intravenously (IV) every 8 hours, nafcillin 2 gm IV every 4 hours, or oxacillin 2 gm IV every 4 hours. Dosing adjustment is considered in patients with compromised renal function. Antibiotic duration is usually around 3 weeks but varies depending on clinical response. Clinicians should consider switching to oral antibiotics once patients are afebrile, stable, and able to tolerate an oral diet. Amoxicillin-clavulanate is the drug of choice for oral antibiotics for lung abscesses.",
+        "ID: StatPearls, Content: Diagnosis of pulmonary infection is based on clinical suspicion of an active infection given active pulmonary symptoms, chest X-ray or CT findings, and growth on 2 or more sputum cultures (also accepted as tissue biopsy or lavage cultures). Recommended treatment for adults and children with MAC infections includes azithromycin, rifampin, and ethambutol. Additional drug options are available for each drug class. Three times per week dosing is used in adult nodular/bronchiectatic disease with recommended regimens of azithromycin 500 to 600 mg, or clarithromycin 1000 mg, plus ethambutol 25 mg/kg, plus rifampin 600 mg. Daily dosing is required in cavitary disease with the additional option of 3 times weekly streptomycin or amikacin. Recommended daily dosages are clarithromycin 500 to 1000 mg, azithromycin 250 to 300 mg, and rifampin 450 to 600 mg, with either amikacin or streptomycin.",
+        "ID: PMC8375718, Content: When pneumonia is documented, clinicians are encouraged to narrow the spectrum of antibiotics, based on antibiotic sensitivity test, as followed: amoxicillin for S. pneumoniae, antistaphylococcal penicillin for S. aureus, antipseudomonal β-lactam plus either antipseudomonal fluoroquinolone or amikacin for P. aeruginosa, levofloxacin plus rifampicin for L. pneumophila, macrolide for other atypical bacteria, β-lactam plus β-lactamase inhibitor for enterobacterales, β-lactam±β-lactamase inhibitor for Haemophilus influenzae. Oral therapy switch is encouraged when treatment response is favourable, according to Halm et al.43 The final decision for the management of antimicrobials (drugs, dose regimen, way of administration, duration) remains at the discretion of the clinicians.",
+        "ID: NEJMcpc2201234, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 56-year-old patient is being treated with oral amoxicillin for community-acquired pneumonia. The plasma clearance of the drug is calculated as 15.0 L/h. Oral bioavailability of the drug is 75%. Sensitivity analysis of a sputum culture shows a minimal inhibitory concentration of 1 μg/mL for the causative pathogen. The target plasma concentration is 2 mg/L. If the drug is administered twice per day, which of the following dosages should be administered at each dosing interval to maintain a steady state?\n</background>\n\nThe available answer options are:\n<option>\n\nA. 270 mg \nB. 480 mg \nC. 240 mg \nD. 540 mg\n\"\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-ccd70c73957a4a028f271ab9fef5c4fd",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. 270 mg: This dose, given the patient's clearance and dosing frequency, would not maintain the target plasma concentration of 2 mg/L. B. 480 mg: This dose, when adjusted for the patient's oral bioavailability and clearance, is likely to achieve the target plasma concentration. C. 240 mg: This dose is too low to maintain the target plasma concentration given the patient's clearance and dosing frequency. D. 540 mg: This dose, while high, might be necessary to achieve the target plasma concentration, but it should be carefully considered due to potential side effects.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the analysis, the best option is:\n\n<final_result>B. 480 mg</final_result>\n\nThis dose, when adjusted for the patient's oral bioavailability and clearance, is likely to achieve the target plasma concentration of 2 mg/L when administered twice per day.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

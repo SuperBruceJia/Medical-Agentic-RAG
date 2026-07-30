@@ -1,0 +1,17 @@
+{
+    "background": "A 75-year-old woman is brought to the emergency department by her son because of a 2-day history of fever, headache, malaise, and dry cough. The patient lives with her son and his family and her son reports that other members of the family have had similar symptoms during the past week but that he has not had any symptoms. The result of a polymerase chain reaction test confirms that the woman is infected with a virus that has a helical capsid and a segmented genome. Which of the following is the most likely explanation for the son being free of symptoms?",
+    "option": "\nA. Serum antibodies against hemagglutinin \nB. Downregulation of ICAM-1 expression \nC. Protease-resistant antibodies in nasal secretions \nD. Homozygous mutation in the CCR5 gene\n",
+    "ground_truth": "A",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: The acute symptoms persist for seven to ten days, and the disease is self-limited in most healthy individuals. The immune reaction to the viral infection and the interferon response are responsible for the viral syndrome which includes high fever, coryza, and body aches. High-risk groups who have chronic lung diseases, cardiac disease, and pregnancy are more prone to severe complications such as primary viral pneumonia, secondary bacterial pneumonia, hemorrhagic bronchitis, and death. These severe complications can develop in as little as 48 hours from the beginning of symptoms. The virus replicates in the upper and lower respiratory passages starting from the time of inoculation and peaking after 48 hours, on average. For virulence, both neuraminidase and hemagglutinin are vital as they are the key targets of the neutralizing antibodies."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result>The most likely explanation for the son being free of symptoms is homozygous mutation in the CCR5 gene.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

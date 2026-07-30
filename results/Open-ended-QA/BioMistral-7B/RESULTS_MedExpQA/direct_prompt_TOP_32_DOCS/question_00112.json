@@ -1,0 +1,17 @@
+{
+    "background": "A 52-year-old patient is admitted to the Hospital for severe pneumonia. With appropriate antibiotic treatment, the patient's respiratory symptoms improved. After 4 days of stay in the ward, his evolution is complicated by the appearance of a severe diarrhea. What is the most frequent microorganism responsible for this condition?",
+    "option": "\nA. Salmonella enterica \nB. The bacterium itself causing pneumonia that has become resistant to the antibiotic \nC. Campylobacter jejuni \nD. Clostridium difficile \nE. Yersinia enterocolitica\n",
+    "ground_truth": "D",
+    "prediction": "The most frequent microorganism responsible for this condition is Clostridium difficile. ",
+    "document": [
+        "ID: pubmed23n0866, Content: In this case report we described a Bahraini male patient of twenty years of age, a smoker and diagnosed with stage IV B Hodgkin lymphoma. He presented with fever, nonproductive cough, upper back pain and shortness of breath due to right upper lobe pneumonia with right encysted pleural effusion. Salmonella enterica serotype Enteritidis was isolated from the sputum. He was successfully treated with 2 weeks of ceftriaxone followed by 2 weeks of oral cefixime. This was the first case of encysted empyema caused by Salmonella enterica serotype Enteritidis reported in the Kingdom of Bahrain. The different aspects of pulmonary Salmonella infections were discussed and the literature was reviewed."
+    ],
+    "response": {
+        "content": " <final_result>The most frequent microorganism responsible for this condition is Clostridium difficile. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

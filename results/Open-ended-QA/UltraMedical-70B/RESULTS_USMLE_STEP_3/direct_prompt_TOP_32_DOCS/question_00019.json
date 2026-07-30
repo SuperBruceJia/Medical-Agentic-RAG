@@ -1,0 +1,24 @@
+{
+    "background": "A 23-year-old man comes to the office because of a 7-day history of fever, crampy abdominal pain, and diarrhea. He says the abdominal pain worsens with oral intake. He has been having 8 to 10 episodes of diarrhea daily. He has not traveled recently and has had no sick contacts. Medical history is unremarkable and he takes no medications. He does not smoke cigarettes, drink alcoholic beverages, or use illicit drugs. He is not sexually active. Vital signs are temperature 38.3°C (101.0°F), pulse 118/min, respirations 18/min, and blood pressure 108/58 mm Hg. Bowel sounds are hyperactive. The abdomen is diffusely tender to palpation; no masses are palpated. Neither the liver edge nor the spleen can be palpated. Digital rectal examination shows grossly bloody stool. A stool culture is obtained, and empiric pharmacotherapy is initiated. Which of the following microorganisms is the most likely cause of this patient's condition?",
+    "option": "\nA. Campylobacter jejuni \nB. Candida albicans \nC. Enterovirus \nD. Giardia lamblia\n",
+    "ground_truth": "A",
+    "prediction": "\\nEscherichia coli O157:H7\\n",
+    "document": [
+        "ID: NEJMcpc1810391, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913476, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211367, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1810391, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115850, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402499, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1810391, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913476, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>\nEscherichia coli O157:H7\n</final_result>\n\nExplanation:\nThe patient presents with fever, crampy abdominal pain, diarrhea, and grossly bloody stool. These symptoms are suggestive of an infectious colitis. The absence of recent travel or sick contacts and the presence of bloody diarrhea narrow down the differential diagnosis to certain pathogens that are known to cause bloody diarrhea without requiring person-to-person transmission.\n\nEscherichia coli O157:H7 is a well-known cause of bloody diarrhea and can be acquired through contaminated food or water. It is a strain of Shiga toxin-producing E. coli (STEC) that can lead to severe abdominal cramps, diarrhea (often bloody), and vomiting. The absence of a history of travel or sick contacts does not rule out E. coli O157:H7, as it can be contracted from contaminated food that the patient may have consumed locally.\n\nOther potential causes of bloody diarrhea include Shigella, Salmonella, Campylobacter, and Clostridioides difficile. However, the clinical presentation and the lack of specific risk factors for these other pathogens make E. coli O157:H7 the most likely cause in this case. It is important to note that a definitive diagnosis would be made based on the results of the stool culture and possibly other laboratory tests. Empiric treatment may be started based on the most likely pathogens and local resistance patterns, but it is important to adjust treatment based on culture results and sensitivities.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

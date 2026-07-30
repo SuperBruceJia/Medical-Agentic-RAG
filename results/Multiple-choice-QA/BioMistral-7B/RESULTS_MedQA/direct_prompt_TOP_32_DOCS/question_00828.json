@@ -1,0 +1,17 @@
+{
+    "background": "A 57-year-old homeless man is brought to the emergency department because of several episodes of hematemesis in the past 24 hours. His vital signs include a temperature of 37.1\u00b0C (98.8\u00b0F), pulse of 95/min, and blood pressure of 85/60 mm Hg. On physical examination, he appears confused and unable to give a complete history. He is noted to have jaundice, palpable firm liver, mild splenomegaly, and shifting dullness consistent with the presence of ascites. Liver function tests are as follows:\nSerum aspartate aminotransferase (AST)  97 U/L\nSerum alanine aminotransferase (ALT) 40 U/L\nSerum albumin 2.5 g/dL\nTotal bilirubin 3 mg/dL\nProthrombin time 20 seconds\nWhich of the following is the most likely cause of this patient's illness?",
+    "option": "\nA. Metabolic disorder \nB. Substance abuse \nC. Obesity \nD.  Hepatic venous outflow obstruction\n",
+    "ground_truth": "B",
+    "prediction": "D",
+    "document": [
+        "ID: LiverTox, Content: His weight was normal with a body mass index of 23. He had multiple serious medication problems including coronary artery disease, hypertension, congestive heart failure, emphysema, pulmonary hypertension, hypercholesterolemia, mild renal insufficiency, migraine headaches, cholelithiasis and ulcerative colitis for which he received multiple medications listed below. The dose of amiodarone had varied from 150 to 1000 mg daily, but averaged 400 mg daily for the previous several years. On presentation, his total serum bilirubin was 3.0 with direct 2.0 mg/dL, ALT 781 U/L, AST 734 U/L and alkaline phosphatase 119 U/L. The prothrombin time was initially normal but serum albumin was low at 2.9 g/dL. Tests for hepatitis A, B and C were negative; he had a high titer of antinuclear antibody (1:640) but no mitochondrial antibody. Ultrasound showed hepatosplenomegaly and a small amount of ascites."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> Hepatic venous outflow obstruction",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

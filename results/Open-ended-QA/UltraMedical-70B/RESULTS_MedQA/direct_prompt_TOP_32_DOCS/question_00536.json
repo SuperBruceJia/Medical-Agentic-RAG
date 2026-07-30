@@ -1,0 +1,24 @@
+{
+    "background": "A 63-year-old man with diverticular disease comes to the emergency department because of painless rectal bleeding, dizziness, and lightheadedness for 2 hours. His temperature is 37.6°C (99.6°F), pulse is 115/min, respirations are 24/min, and blood pressure is 86/60 mm Hg. He appears pale. Physical examination shows bright red rectal bleeding. Colonoscopy shows profuse diverticular bleeding; endoscopic hemostasis is performed. After initiating fluid resuscitation, the patient becomes hemodynamically stable. The following day, laboratory studies show:\nHemoglobin 8 g/dL\nLeukocyte count 15,500/mm3\nPlatelet count 170,000/mm3\nSerum\nUrea nitrogen 60 mg/dL\nCreatinine 2.1 mg/dL\nBilirubin\nTotal 1.2 mg/dL\nIndirect 0.3 mg/dL\nAlkaline phosphatase 96 U/L\nAlanine aminotransferase (ALT, GPT) 2,674 U/L\nAspartate aminotransferase (AST, GOT) 2,254 U/L\nWhich of the following cells in the patient's liver were most likely damaged first?\"",
+    "option": "\nA. Periportal hepatocytes \nB. Hepatic sinusoidal endothelial cells \nC. Hepatic Kupffer cells \nD. Centrilobular hepatocytes\n",
+    "ground_truth": "D",
+    "prediction": "\\nCentrilobular hepatocytes\\n",
+    "document": [
+        "ID: NEJMcpc2300903, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1610099, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300903, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211367, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211367, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616020, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900592, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201249, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>\nCentrilobular hepatocytes\n</final_result>\n\nThe patient's laboratory studies show significantly elevated levels of alanine aminotransferase (ALT) and aspartate aminotransferase (AST), which are enzymes that are primarily found in hepatocytes. ALT is more specific to the liver, while AST is found in other organs as well, such as the heart and muscles. However, the marked elevation of these enzymes suggests acute liver cell injury.\n\nThe pattern of liver injury in this case, with ALT and AST levels in the thousands, is indicative of acute hepatocellular damage. The liver has a lobular architecture, and hepatocytes are organized in zones around the central vein. Zone 3, also known as the centrilobular zone, is the area most susceptible to ischemic injury due to its location furthest from the portal triad, which supplies oxygen and nutrients. This zone is also the first to be affected by toxins and metabolic disturbances because it is the site of the highest metabolic activity, including detoxification and biotransformation processes.\n\nGiven the acute nature of the patient's presentation and the absence of other information suggesting a different etiology, such as biliary obstruction or cholestatic injury (which would be indicated by a higher elevation of alkaline phosphatase and bilirubin), it is most likely that the centrilobular hepatocytes were damaged first. This could be due to a hypoxic event, possibly related to the patient's hypotension and shock from the acute blood loss, which would preferentially affect the oxygen-poor zone 3 of the liver lobule.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

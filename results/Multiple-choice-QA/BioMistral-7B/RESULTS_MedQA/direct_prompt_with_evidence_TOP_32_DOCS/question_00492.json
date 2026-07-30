@@ -1,0 +1,17 @@
+{
+    "background": "A 38-year-old nursing home worker presents to the clinic with complaints of fever, loss of appetite, fatigue, and productive cough for the past couple of months. His fever is low-grade and sputum is often blood-tinged. He has lost 6.8 kg (15.0 lb) during this period and complains of profound night sweats. A plain radiograph of the patient\u2019s chest shows consolidation in the apical part of the right lung. Baseline investigations show the following:\nComplete blood count\nHemoglobin 11 g/dL\nWhite blood cells  \nTotal count 16,000/mm3\nDifferential count  \nNeutrophils 35%\nLymphocytes 54%\nEosinophils 11%\nErythrocyte sedimentation rate 84 mm\nThe physician suspects that the patient is suffering from a chronic lung infection. Which of the following statements best describes the type of lung inflammation in this patient?",
+    "option": "\nA. There are small granulomas with few epithelioid cells along with fibrosis. \nB. It has a granuloma with Anitchov cells around a core of fibrinoid collagen necrosis. \nC. It consists of a largely circumscribed granuloma with epithelioid cells with Langhans cells. \nD. This type of granulomatous inflammation is also seen in histoplasmosis.\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: pubmed23n1027, Content: A 21-year-old Chinese man presented with a nonproductive cough for the past 5 months. He denied fevers, chills, night sweats, chest pain, dyspnea, hemoptysis, or weight loss. He was an undergraduate with an unremarkable medical history. He denied any sick contacts and he never smoked. Laboratory tests showed a leukocyte count of 11,200/\u03bcL (normal range, 3,500-9,500/\u03bcL) with a high neutrophil count and a raised erythrocyte sedimentation rate of 81 mm/h. The purified protein derivative skin test result was positive, and a TB test (T.SPOT.TB; Oxford Immunotec) produced a positive result. The HIV test result was negative. The lung window of the patient's thoracic CT scan showed mottled, patchy opacification in the right lower lobe, and enlarged mediastinal and right hilar lymph nodes (Fig 1A). Bronchoscopy showed mucosal swelling and congestion (Fig 1B). A lymph node (station 11R) biopsy, obtained by endobronchial ultrasound-guided transbronchial needle aspiration (EBUS-TBNA) (Fig 1C), showed nonspecific necrosis. An acid-fast bacillus smear of bronchial secretion produced negative results. He was administered empiric anti-TB therapy (ethambutol, isoniazid, pyrazinamide, and rifapentine). But his cough had not improved by 4 months later. Thus he came to our hospital for a second opinion."
+    ],
+    "response": {
+        "content": " <final_result>B. It has a granuloma with Anitchov cells around a core of fibrinoid collagen necrosis. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

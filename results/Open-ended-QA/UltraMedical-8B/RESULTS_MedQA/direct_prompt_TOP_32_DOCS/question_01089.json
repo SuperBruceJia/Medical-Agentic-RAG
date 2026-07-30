@@ -1,0 +1,19 @@
+{
+    "background": "A 42-year-old man presents to your office complaining of right-sided facial swelling that has progressively worsened over the last month after returning from a trip to India. On examination, the patient has an obvious distortion of the facial features on the right without erythema or lymphadenopathy. A neurological exam reveals no deficits. His blood pressure is 115/80 mm Hg, heart rate is 65/min, and the temperature is 37.2°C (98.9°F). The patient states that he has been having trouble chewing his food, but is not experiencing any pain. The patient is up to date on all of his immunizations. Which of the following is the most likely cause of his facial swelling?",
+    "option": "\nA. Benign cystic tumor with stroma resembling lymph node tissue \nB. Benign salivary gland tumor composed of stromal and epithelial tissue \nC. An infection with paramyxovirus \nD. Malignant tumor composed of squamous and mucinous cells\n",
+    "ground_truth": "B",
+    "prediction": "Parotid gland tumor (adenoma or cystadenoma)",
+    "document": [
+        "ID: NEJMcpc2107351, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1800321, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107351, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Parotid gland tumor (adenoma or cystadenoma)</final_result>\n\nThe patient's presentation of progressive facial swelling without erythema or lymphadenopathy, along with difficulty chewing and the absence of pain, is suggestive of a parotid gland tumor. The lack of pain and the absence of systemic symptoms such as fever or significant weight loss make an infectious or inflammatory cause less likely. Additionally, the patient's recent travel to India does not directly point to a specific diagnosis, but it is important to consider endemic diseases and conditions that may present similarly.\n\nParotid gland tumors are the most common salivary gland tumors and can present with facial swelling and dysfunction. The absence of erythema or lymphadenopathy makes an acute inflammatory process, such as sialadenitis or mumps, less likely. Moreover, the patient's immunizations, including the MMR vaccine, would likely have provided protection against mumps.\n\nOther potential causes of facial swelling that could be considered include:\n\n- Sialolithiasis (salivary gland stones) could cause swelling and difficulty chewing, but typically presents with pain during meals.\n- Sjögren's syndrome could cause parotid gland swelling, but it is often associated with other systemic symptoms and would typically present with dry eyes and mouth.\n- Lymphoma or other malignancies could cause facial swelling, but these are less likely in the absence of lymphadenopathy and systemic symptoms.\n- Infections such as tuberculosis could cause parotid gland swelling, especially after travel to endemic areas like India, but the lack of systemic symptoms and the chronicity of the swelling make this less likely.\n\nGiven the clinical presentation and the commonality of parotid gland tumors, a neoplastic process is the most likely cause of the facial swelling in this patient. Further diagnostic workup, including imaging and possibly a biopsy, would be indicated to confirm the diagnosis and guide treatment.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

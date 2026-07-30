@@ -1,0 +1,51 @@
+{
+    "background": "A 28-year-old male presents with a recent onset of upsetting dreams, anxiety, and disturbing flashbacks. The patient reports that he returned from active duty in Iraq 3 months ago and was adjusting to life back at home until about 7 weeks ago when he began having intense fear of loud noises and seeing sudden flashbacks to bombing attacks he endured during his time in Iraq. He had to take a leave from his army instructor duties as he was not able to handle the familiar settings of practice shooting ranges and sudden loud explosions during battalion training. After refusing to leave his house, he was finally persuaded by his wife to visit your clinic. What is the most likely diagnosis?",
+    "option": "\nA. Acute stress disorder \nB. Performance anxiety \nC. Posttraumatic stress disorder \nD. Panic attack\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: NEJMcpc1802833, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802833, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC7845727, Content: Our patient’s history and mental state were consistent with PTSD. First, he had experienced a traumatic stressor, defined according to the International Classification of Diseases, 10th Revision (ICD-10) criteria for PTSD as a ‘a stressful event or situation of exceptionally threatening or catastrophic nature, which would be likely to cause pervasive distress in almost anyone’.6 Second, his deterioration followed a few weeks to months after the trauma, in keeping with ICD-10 criteria. Finally, the patient showed symptoms of PTSD, namely flashbacks (episodes of reliving trauma), nightmares, increased startle reaction, insomnia and avoidance of reminders of the trauma. Notably some of these symptoms, for instance startle in response to sharp objects, related to earlier traumas experienced during a civil war, rather than the attack in which he lost his family. Our patient also appeared to lack an emotional numbness or anhedonia often seen in PTSD.",
+        "ID: PMC5489308, Content: A young man was referred by his Veterans Affairs (VA) primary care provider to the out-patient mental health clinic due to concerns for posttraumatic stress disorder (PTSD) and depression. He served in the military for 4 years, including a 6-month tour in Iraq. While in Iraq he worked as an assault vehicle operator and was involved in frequent foot patrols.",
+        "ID: Acceptance and Commitment Therapy for Post-Traumatic Stress Disorder, Anxiety, and Depressi, Content: Mental health disorders commonly affect military personal and can lead to functional impairment, disability, inability to perform military duties and even release from service. Based on a systematic review of the literature, the estimated prevalence of combat-related post-traumatic stress disorder (PTSD) in military personnel and veterans is variable, occurring in 2% to 17% of those deployed. Post-traumatic stress disorder (PTSD) occurs following a traumatic event involving death or serious injury or threat of death or serious injury.",
+        "ID: NEJMcpc1802833, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802833, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: wiki20220301en002, Content: Post-traumatic stress disorder (PTSD) was once an anxiety disorder (now moved to trauma- and stressor-related disorders in DSM-V) that results from a traumatic experience. PTSD affects approximately 3.5% of U.S. adults every year, and an estimated one in eleven people will be diagnosed with PTSD in their lifetime. Post-traumatic stress can result from an extreme situation, such as combat, natural disaster, rape, hostage situations, child abuse, bullying, or even a serious accident. It can also result from long-term (chronic) exposure to a severe stressor—for example, soldiers who endure individual battles but cannot cope with continuous combat. Common symptoms include hypervigilance, flashbacks, avoidant behaviors, anxiety, anger and depression. In addition, individuals may experience sleep disturbances. People who suffer from PTSD often try to detach themselves from their friends and family, and have difficulty maintaining these close relationships."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 28-year-old male presents with a recent onset of upsetting dreams, anxiety, and disturbing flashbacks. The patient reports that he returned from active duty in Iraq 3 months ago and was adjusting to life back at home until about 7 weeks ago when he began having intense fear of loud noises and seeing sudden flashbacks to bombing attacks he endured during his time in Iraq. He had to take a leave from his army instructor duties as he was not able to handle the familiar settings of practice shooting ranges and sudden loud explosions during battalion training. After refusing to leave his house, he was finally persuaded by his wife to visit your clinic. What is the most likely diagnosis?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Acute stress disorder \nB. Performance anxiety \nC. Posttraumatic stress disorder \nD. Panic attack\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-dfd11bd0f03f456c9f2e240d557b8563",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Acute stress disorder: This condition involves symptoms similar to PTSD but is diagnosed if the duration of symptoms is less than one month. The patient's symptoms have been ongoing for about 7 weeks, which is longer than the duration for acute stress disorder.\\\\nB. Performance anxiety: This is typically related to fear or anxiety about performing a specific task, such as public speaking or sexual performance. The patient's symptoms are not task-specific and are more generalized, including flashbacks and fear of loud noises.\\\\nC. Posttraumatic stress disorder: This condition involves symptoms such as intrusive thoughts, flashbacks, avoidance, and hyperarousal following exposure to a traumatic event. The patient's symptoms align closely with PTSD, as he has experienced a traumatic event (bombing attacks) and is exhibiting symptoms of re-experiencing, avoidance, and hyperarousal.\\\\nD. Panic attack: While the patient may experience panic attacks, the overall pattern of symptoms, including flashbacks and specific triggers, is more indicative of PTSD.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the analysis, the most likely diagnosis is:\n\n<final_result>C. Posttraumatic stress disorder</final_result>\n\nThe patient's symptoms, including upsetting dreams, anxiety, disturbing flashbacks, and a specific fear of loud noises, align closely with the diagnostic criteria for PTSD. These symptoms have persisted for more than one month and are directly related to his traumatic experiences during active duty in Iraq.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

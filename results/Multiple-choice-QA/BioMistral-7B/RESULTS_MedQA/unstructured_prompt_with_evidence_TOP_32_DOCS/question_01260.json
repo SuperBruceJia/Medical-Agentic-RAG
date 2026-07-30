@@ -1,0 +1,17 @@
+{
+    "background": "A 51-year-old man is brought to the physician by his wife because of a 3-week history of abnormal behavior. His wife reports he has been preoccupied with gambling at the local casino. He becomes restless and irritable when his wife attempts to restrict his gambling. Four months ago, he was diagnosed with Parkinson disease and treatment was initiated. Which of the following best describes the mechanism of action of the drug that was most likely prescribed for this patient?",
+    "option": "\nA. Peripheral inhibition of DOPA decarboxylase \nB. Direct activation of dopamine receptors \nC. Selective inhibition of monoamine oxidase B \nD. Inhibition of catechol-O-methyl transferase\n",
+    "ground_truth": "B",
+    "prediction": "C",
+    "document": [
+        "ID: Diagnosis and Treatment of Parkinson's Disease, Content: The diagnosis is generally made clinically, although up to 25 percent of patients with clinical diagnoses of PD have received different pathological diagnoses at autopsy. L-dopa is the mainstay of pharmacological treatment for PD; however, its use is limited by the development of motor fluctuations and drug-induced dyskinesias. Dopamine agonists (DAs) are also used, either alone or in combination with L-dopa. DAs act directly on dopamine receptors, mimicking endogenous dopamine. Monoamine oxidase B (MAO-B) inhibitors act by inhibiting dopamine catabolism, increasing dopamine levels in the basal ganglia. Catechol O-methyl transferase (COMT) inhibitors act by inhibiting catabolism of dopamine, thereby extending L-dopa's peripheral half-life. Despite the large selection of medications available to treat PD, all PD patients ultimately require L-dopa. In patients with early PD, the goal of treatment is to alleviate symptoms and maintain independent function."
+    ],
+    "response": {
+        "content": " <final_result>C. Selective inhibition of monoamine oxidase B</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

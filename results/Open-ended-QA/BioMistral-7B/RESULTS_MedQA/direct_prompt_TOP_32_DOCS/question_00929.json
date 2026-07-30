@@ -1,0 +1,17 @@
+{
+    "background": "A 74-year-old man has been treated for prostate cancer for the past 6 months. He is on an experimental drug (drug X) that is used to reduce the action of testosterone by blocking the androgen receptor. Since the initiation of therapy, the growth of the cancerous tissue has slowed. This medication is known to be excreted by the kidneys at the current dose that he is taking. The patient has no significant complaints, except for excessive sweating at times. On physical examination, a small area of tissue around his nipples is enlarged bilaterally. No other abnormal findings are present. Which of the following drugs most likely belongs to be the same class as drug X?",
+    "option": "\nA. Leuprolide \nB. Finasteride \nC. Flutamide \nD. Anastrozole\n",
+    "ground_truth": "C",
+    "prediction": "Flutamide is the most likely drug that belongs to the same class as drug X. It is also used to reduce the action of testosterone by blocking the androgen receptor. It is excreted by the kidneys. Therefore, it may have the same adverse effect of excessive sweating as drug X has in this patient.",
+    "document": [
+        "ID: StatPearls, Content: Other nonsteroidal antiandrogen pharmaceuticals include nilutamide, introduced in 1989, and bicalutamide, in 1995. Flutamide is a nonsteroidal antiandrogen that competitively binds androgen receptors throughout the body. This binding inhibits cell growth in prostate cancer by inhibiting testosterone\u2019s stimulatory effects. The drug has a half-life of 6 hours, meaning dosing will have to occur a minimum of 3 times a day to maintain adequate serum levels. The liver metabolizes flutamide mainly via the CYP3A4 and other cytochrome enzymes such as CYP1A2. Flutamide is primarily excreted in the urine, with less than 5% excreted in the feces. For stage B2-C prostatic carcinoma, patients should take flutamide in combination with a gonadotropin-releasing hormone analog that is started eight weeks before the initiation of radiation therapy and continued throughout the course of radiation treatment."
+    ],
+    "response": {
+        "content": " <final_result>Flutamide is the most likely drug that belongs to the same class as drug X. It is also used to reduce the action of testosterone by blocking the androgen receptor. It is excreted by the kidneys. Therefore, it may have the same adverse effect of excessive sweating as drug X has in this patient.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

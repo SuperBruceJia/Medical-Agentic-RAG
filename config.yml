@@ -1,0 +1,47 @@
+#
+# GNU Affero General Public License v3.0 License
+#
+# Agentic Memory-augmented Retrieval and Evidence Grounding for Medical Question-answering Tasks
+# Shuyue Jia, Subhrangshu Bit, Varuna H. Jasodanand, Yi Liu, Vijaya B. Kolachalama
+# International Journal of Medical Informatics
+# Paper: https://www.sciencedirect.com/science/article/pii/S1386505626000791
+# Supplementary Material: https://ars.els-cdn.com/content/image/1-s2.0-S1386505626000791-mmc1.pdf
+# Slides: https://shuyuej.com/files/Presentation/Evidence-Retrieval-and-Grounding.pdf
+# Copyright (C) 2026 Kolachalama Laboratory at Boston University
+#
+# @article{Jia2026agenticsystem,
+#     title = {Agentic memory-augmented retrieval and evidence grounding for medical question-answering tasks},
+#     author = {Shuyue Jia and Subhrangshu Bit and Varuna H. Jasodanand and Yi Liu and Vijaya B. Kolachalama},
+#     journal = {International Journal of Medical Informatics},
+#     volume = {212},
+#     pages = {106339},
+#     year = {2026},
+#     issn = {1386-5056},
+#     doi = {https://doi.org/10.1016/j.ijmedinf.2026.106339},
+#     url = {https://www.sciencedirect.com/science/article/pii/S1386505626000791},
+# }
+
+# Retriever
+retriever: "SPECTER"
+corpus : "MedCorp"
+top_k : 32
+
+# Reranker
+reranker : "Alibaba-NLP/gte-Qwen2-7B-instruct"
+
+# AI Agent for Diagnosis
+# https://huggingface.co/Qwen/Qwen2.5-72B-Instruct/blob/main/tokenizer_config.json#L198
+# https://qwen.readthedocs.io/en/latest/framework/function_call.html
+# https://docs.vllm.ai/en/latest/features/tool_calling.html
+model_id : "Qwen/Qwen2.5-72B-Instruct"
+api_key : "token-abc123"
+api_base : "http://localhost:8000/v1"
+temperature : 0
+top_p : 1
+max_tokens : 8192
+num_gpus_vllm : 4
+gpu_utilization_vllm : 0.95
+max_model_len_vllm : 32768
+top_doc : 32
+top_doc_batch_size : 4
+result_dir : "./results"

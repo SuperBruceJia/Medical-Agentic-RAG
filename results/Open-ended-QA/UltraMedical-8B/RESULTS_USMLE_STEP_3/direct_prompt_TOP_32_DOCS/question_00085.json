@@ -1,0 +1,19 @@
+{
+    "background": "A 29-year-old woman, gravida 3, para 3, comes to the office because of a 1-year history of recurrent low back pain. Rest and analgesics typically resolve the pain within 2 weeks. However, the pain recurs every 2 to 3 months. Medical history is remarkable for gestational diabetes during her pregnancies. She takes no medications except for an oral contraceptive. She walks 3 miles daily for exercise and works as a sales representative for a computer software company. She is 165 cm (5 ft 5 in) tall and weighs 100 kg (220 lb); BMI is 37 kg/m². Vital signs are normal, and physical examination discloses no abnormalities. Which of the following is the most appropriate next step?",
+    "option": "\nA. Administer an epidural injection of methylprednisolone \nB. Order MRI of the lumbosacral spine \nC. Order x-rays of the lumbosacral spine \nD. Recommend beginning a weight loss program \nE. Recommend decreasing physical activity\n",
+    "ground_truth": "D",
+    "prediction": " Weight loss counseling and exercise prescription ",
+    "document": [
+        "ID: NEJMcpc1810387, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: Low Back Pain, Content: Avoid x-ray and CT imaging in pregnancy. Consider MRI when neurologic symptoms are concerning for cauda equina syndrome, when there are progressive neurological deficits, or if persistent radiating low back pain does not improve within four weeks. Low back pain occurs in 50-80% of pregnancies. Onset is most frequent in the second and third trimesters, approximately between weeks 18-31 of pregnancy. Most low back pain in pregnancy is caused by musculoskeletal strain that results from a combination of factors including increased lordosis, weight gain, and increased soft tissue laxity. Musculoskeletal low back pain in pregnancy is a clinical diagnosis that typically does not require additional evaluation.",
+        "ID: Low Back Pain, Content: Musculoskeletal low back pain is common in pregnancy. This diagnosis is based on clinical findings and typically does not require additional evaluation. Further evaluate any suspected urologic, neurologic, or obstetrical causes for back pain in pregnancy. Recommend exercise for all pregnant women who can safely engage in physical activity. A variety of physical activities are effective to prevent and treat musculoskeletal low back pain in pregnancy. A combination of stretching, strengthening, and aerobic exercises 2-4 times per week is reasonable. Possibly effective nonpharmacologic treatments for low back pain in pregnancy include acupuncture, osteopathic manual therapies, transcutaneous electrical nerve stimulation (TENS), and kinesio taping. Avoid x-ray and CT imaging in pregnancy."
+    ],
+    "response": {
+        "content": "<final_result> Weight loss counseling and exercise prescription </final_result>\n\nThe patient's symptoms suggest that her recurrent low back pain may be related to her obesity, as indicated by her BMI of 37 kg/m². Weight loss can lead to a reduction in the load on her spine, potentially decreasing the frequency and severity of her back pain episodes. Exercise, particularly aerobic exercise, can also help in weight loss and can strengthen the muscles that support the spine, improving back pain symptoms. Since she already walks 3 miles daily, the next step would be to encourage her to increase the intensity or frequency of her exercise, and to provide guidance on a weight loss plan that could include dietary changes and increased physical activity. It is also important to ensure that any exercise program is safe and appropriate for her condition, potentially involving a referral to a physical therapist for a tailored exercise prescription.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

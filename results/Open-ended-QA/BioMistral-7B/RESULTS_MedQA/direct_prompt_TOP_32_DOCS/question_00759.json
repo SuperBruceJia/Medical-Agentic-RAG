@@ -1,0 +1,17 @@
+{
+    "background": "A 33-year-old woman presents to the clinic for follow-up of her AIDS treatment with highly active anti-retroviral therapy (HAART). She is in good spirits and has been fully compliant with her medications and clinic visits. Other medications include prophylactic co-trimoxazole. Recent blood studies show the following:\nHemoglobin (Hb%)  11 g/dL\nMean corpuscular volume (MCV)  80 fl\nReticulocyte count 0.5%\nErythrocyte count 2 x 106/mm3\nLeucocyte count 700/mm3\nNeutrophils 40%\nPlatelet count 20,000/mm3\nAssays also show a decreased viral DNA and mRNA burden, as well as a significantly diminished viral load. To avoid modifying the effective anti-retroviral therapy, she is started on a \u2018blood improving\u2019 medication. Thirty minutes after the first dose, the patient develops difficulty breathing, severe muscle pain, and vomiting. Her pulse rate is 120/min and the blood pressure is 80/50 mm Hg. Which of the following medications was most likely administered to the patient?",
+    "option": "\nA. Interleukin 3 \nB. Platelet-derived growth factor \nC. Sargramostim \nD. Thrombopoietin\n",
+    "ground_truth": "C",
+    "prediction": "Methylene blue was most likely administered to the patient",
+    "document": [
+        "ID: pubmed23n0393, Content: A 32-year-old male presented with fever, mental status changes, renal dysfunction, cytopenias and hemolysis. His platelet count was 14,000/microL, hemoglobin 5.7 g/dL and LDH 2,636 U/L. He was diagnosed with thrombotic thrombocytopenic purpura (TTP) and also found to be HIV positive on admission. TTP was confirmed by a low von Willebrand factor-cleaving protease level, the gold standard test for TTP, which was 10-15%. No protease-specific antibody was detected. Treatment of this patient consisted of 23 plasmapheresis procedures and trials of vincristine and dextran-70. Despite therapy, the patient remained anemic and thrombocytopenic, though his mental status and renal abnormalities improved. Highly active anti-retroviral therapy (HAART) consisting of efavirenz, 3TC, and d4T was started. Only after plasma exchanges were discontinued and HAART was instituted did the cytopenias resolve. He continued to improve following discharge, and platelet count was 206,000/microL and hemoglobin, 12.5 g/dL one month after the initiation of HAART."
+    ],
+    "response": {
+        "content": " <final_result>Methylene blue was most likely administered to the patient</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

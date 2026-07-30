@@ -1,0 +1,19 @@
+{
+    "background": "A 33-year-old woman is admitted to the hospital because of visual field loss following a 48-hour history of acute eye pain. She also has a 3-week history of numbness and a feeling of \"heaviness\" in both legs. She has no history of serious illness and takes no medications. Six weeks ago, she returned from a hiking expedition in the northeastern USA; she has no recent history of international travel. Vital signs are within normal limits. Muscle strength is 5/5 in the upper extremities, 3/5 in the hip flexors and knee extensors, and 4/5 in the knee flexors and ankle dorsiflexors. Patellar and ankle reflexes are 3+ bilaterally, and there is nonsustained ankle clonus bilaterally. Sensation to pinprick is absent throughout the lower extremities. Ophthalmologic examination discloses optic neuritis and reconfirms the visual field loss. Which of the following studies is most likely to confirm the diagnosis?",
+    "option": "\nA. CT scan of the cervical spine \nB. Electromyography and nerve conduction studies \nC. Lumbar puncture for examination of cerebrospinal fluid \nD. Measurement of serum Lyme (Borrelia burgdorferi) antibody concentration \nE. MRI of the brain\n",
+    "ground_truth": "E",
+    "prediction": "MR imaging of the brain and spinal cord",
+    "document": [
+        "ID: NEJMcpc1710564, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115852, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201235, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The best answer to confirm the diagnosis is <final_result>MR imaging of the brain and spinal cord</final_result>. Explanation: The patient's presentation is highly suggestive of multiple sclerosis (MS), a chronic autoimmune disease characterized by inflammation and demyelination of the central nervous system. The recent hiking trip and acute onset of symptoms raise the suspicion for a demyelinating syndrome, which can be caused by infections, but MS is the most likely cause given the clinical presentation. MR imaging of the brain and spinal cord is the most appropriate next step in confirming the diagnosis of MS. It can reveal characteristic findings such as lesions in the white matter of the brain and spinal cord, which are diagnostic of MS. Other studies, such as lumbar puncture with cerebrospinal fluid (CSF) analysis, can provide supportive evidence but are not definitive for diagnosis. An electroretinogram (ERG) is not useful in this case as it assesses retinal function rather than central nervous system pathology.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

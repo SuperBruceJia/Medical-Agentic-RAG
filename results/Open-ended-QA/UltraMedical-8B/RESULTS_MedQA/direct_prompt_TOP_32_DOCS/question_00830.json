@@ -1,0 +1,19 @@
+{
+    "background": "A 72-year-old man in a nursing home was brought to the emergency department with right hand and leg weakness for 1 hour. There has been a gradual increase in the degree of weakness. The patient is disoriented. The medical history includes ischemic heart disease diagnosed 2 months ago, and long histories of diabetes and hypertension (30 and 25 years, respectively). On examination, the reflexes are hypertonic and the Babinski reflex is positive. The CT scan is shown. What is the most likely pathologic change?",
+    "option": "\nA. Gangrenous necrosis \nB. Liquefactive necrosis \nC. Caseous necrosis \nD. Fibrinoid necrosis\n",
+    "ground_truth": "B",
+    "prediction": " Ischemic stroke ",
+    "document": [
+        "ID: NEJMcpc1900589, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: pubmed23n0112, Content: A 79-year-old woman was admitted to hospital complaining of chest pain, increasing weakness, anorexia, hoarseness, headache and discomfort in the throat and jaws while eating. Physical examination, chest x-rays, serial electrocardiograms and cardiac enzymes were unremarkable. After admission she developed weakness and numbness in the left leg with urinary retention, decreased sensation to touch, weakness, increased tone, absent deep tendon reflexes and a positive Babinski sign on the left. Zeta sedimentation rate was markedly elevated at 0.63. Computerized tomographic head scan, myelography, echocardiography, barium swallow and meal, immunoglobulins, electrophoresis and other laboratory investigations were unremarkable. Repeat sedimentation rate was still markedly elevated three weeks later. A temporal artery biopsy confirmed the diagnosis of temporal or giant cell arteritis. Prednisone, 60 mg daily, was started.",
+        "ID: NEJMcpc1707557, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Ischemic stroke </final_result>\n\nThe patient's presentation with acute onset of right-sided weakness and disorientation, along with a history of vascular risk factors (ischemic heart disease, diabetes, and hypertension), is suggestive of a cerebrovascular event. The hypertonic reflexes and positive Babinski sign indicate an upper motor neuron lesion, which is consistent with a stroke affecting the motor pathways of the central nervous system.\n\nThe CT scan, although not provided in the text, is typically used to rule out hemorrhagic stroke and to assess for signs of ischemia such as early ischemic changes or a hypodense area in the distribution of the affected artery. Given the acute presentation and the patient's risk factors, an ischemic stroke is the most likely pathologic change.\n\nThe location of the ischemic stroke would be in the left hemisphere of the brain, given that the right side of the body is affected. This would involve the motor cortex and the pathways that carry motor signals from the brain to the spinal cord and then to the muscles on the opposite side of the body.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

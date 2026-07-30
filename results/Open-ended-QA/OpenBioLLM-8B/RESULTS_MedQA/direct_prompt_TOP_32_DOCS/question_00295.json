@@ -1,0 +1,19 @@
+{
+    "background": "A 32-year-old female complains to her gynecologist that she has had irregular periods for several years. She has severe facial acne and dense black hairs on her upper lip, beneath her hairline anterior to her ears, and the back of her neck. Ultrasound reveals bilateral enlarged ovaries with multiple cysts. Which of the following is the patient most likely increased risk of developing?",
+    "option": "\nA. Endometrial carcinoma \nB. Addison disease \nC. Wegener granulomatosus \nD. Eclampsia\n",
+    "ground_truth": "A",
+    "prediction": "{'content': 'The patient is most likely at increased risk of developing ovarian cancer.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: wiki20220301en227, Content: Symptoms: Irregular periods. Heavy bleeding during periods. Excess hair growth on face and other parts of the body like chest, back, belly. Acne. Weight gain. Darkening of skin. Headaches. Treatment: Oral contraceptives to promote regular periods Healthier lifestyle.",
+        "ID: Endotext, Content: This syndrome is discussed in detail in Chapter 6. Normal, regular menstrual cycles usually reflect ovulatory cycles. Indeed, 95% of regular menstrual cycles are ovulatory (38). If cycles are irregular, the patient is most likely not ovulating, obviously a cause of infertility. Patients who do not ovulate and have polycystic ovarian disease may also have other associated findings of the disorder including insulin resistance, androgen excess, acanthosis nigricans and obesity. Anovulation alone is not associated with any physical findings. Patients will have abundant, thin cervical mucus most of the time. This is the result of continuous, unopposed estrogen. In those whose have elevated androgens, hirsutism may be present. Acanthosis nigricans may also be found at the neckline, in the axilla, and underneath the breasts. Anovulation is diagnosed by a serum progesterone measurement less than 4 ng/ml drawn at least 4 days prior to a menstrual bleed.",
+        "ID: PMC11404140, Content: Patient\u2019s perspective Case 1 I first noticed the symptoms in my third trimester. My symptoms were not only the hair growth on the chin, inner thigh and stomach but also the deep voice and sharp pain in my lower right abdomen. I told my midwife about it and she referred me for an ultrasound which didn\u2019t show anything, so I concluded it could have been the position of the baby that was giving me the sharp pain. Little did I know that it could have been a growth on my ovary. As to how the symptoms made me feel, I was going to work and did not quite feel awkward, rather I made jokes about my facial hair."
+    ],
+    "response": {
+        "content": "The patient is most likely at increased risk of developing ovarian cancer.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 14-year-old boy is brought to the emergency department by his mother after falling from the jungle gym and developing severe left knee pain and swelling. On presentation, he is found to be in pain with a hot, swollen, erythematous left knee. His past medical history is significant for abnormal coagulation lab tests before an appendectomy, but his mother cannot recall the exact details. Coagulation tests are conducted with the following results:\n\nBleeding time: 3 minutes\nProthrombin time: 11 seconds\nPartial thromboplastin time: 53 seconds\nBradykinin formation: decreased\n\nWhich of the following factors is most likely defective in this patient?",
+    "option": "\nA. Factor VII \nB. Factor VIII \nC. Factor IX \nD. Factor XII\n",
+    "ground_truth": "D",
+    "prediction": "{'content': 'The most likely defective factor in this patient is factor XII.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc2100281, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: GeneReviews, Content: Individuals with a mild bleeding disorder usually have no outward signs except during an acute bleeding episode. Of note, petechial hemorrhages indicate severe thrombocytopenia and are not a feature of hemophilia B. (OMIM ) is associated with deficiency of prothrombin, factors VII, IX, and X, and proteins C and S. It is very rare, usually presenting in childhood with severe bleeding. Coagulation laboratory analysis shows a markedly prolonged prothrombin time (PT) and activated partial thromboplastin time (aPTT). The prolonged PT, multiple coagulation factor deficiencies, and autosomal recessive inheritance would differentiate this from hemophilia B. Pathogenic variants in and are causative. Common acquired deficiencies of vitamin K-dependent factors occur in individuals receiving or those with . Vitamin K deficiency usually presents in the setting of other illnesses, although it may be solely nutritional.",
+        "ID: StatPearls, Content: People presenting with hematemesis or melena require a detailed abdominal assessment with a digital rectal examination. Abdominal tenderness or distension may be appreciated. Patients with neurological manifestations, such as seizures, altered mental status, or focal neurological deficits, should have a detailed neurological assessment. A bulging anterior fontanelle is a sign of increased intracranial pressure in infants. Unresponsiveness, apnea, and pulselessness are signs of cardiorespiratory arrest. Resuscitation measures must be initiated immediately for patients with this presentation, regardless of the cause. Laboratory evaluation should be initiated when clinical findings suggest a bleeding disorder. Studies that may yield the appropriate diagnosis include coagulation tests, factor assays, inhibitor screening, and molecular genetics, as explained below. Factor V deficiency prolongs both PT and aPTT but leaves TT unaffected."
+    ],
+    "response": {
+        "content": "The most likely defective factor in this patient is factor XII.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

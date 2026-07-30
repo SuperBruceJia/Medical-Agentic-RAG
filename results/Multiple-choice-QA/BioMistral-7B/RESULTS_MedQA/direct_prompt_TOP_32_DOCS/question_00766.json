@@ -1,0 +1,17 @@
+{
+    "background": "A 16-year-old healthy female presents to her pediatrician concerned that she has not had a menstrual period. She has no past medical history and takes no medications. She plays volleyball and gets good grades in school. Her BMI is 22 kg/m2. Physical examination reveals normal female external genitalia and pubic hair along the mons pubis and superomedial thighs. Her breasts appear normal. Transabdominal ultrasound reveals an absent uterus. Serum testosterone levels is within the normal range for females. What is the most likely cause of this patient\u2019s condition?",
+    "option": "\nA. Pituitary tumor \nB. Absence of second X chromosome \nC. Androgen receptor mutation \nD. Failure of paramesonephric duct development\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: Endotext, Content: Screening at an age prior to 15 years should, as discussed in the previous paragraph, include screening for eating disorders and consideration of an excessive androgen disorder such as polycystic ovary disease. Exclusion of outflow tract disorders such as vaginal agenesis or imperforate hymen / transverse vaginal septum would require gentle pelvic examination. The physical exam should also be directed to identify findings that are typical of some associated endocrinopathies or syndromes such as gonadal dysgenesis. It would be better to begin a partial evaluation (i.e., FSH level and use of growth velocity curve) during earlier adolescent years at the time that abnormalities are first suspected than it would to wait until these young women are significantly different from their peers."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> The most likely cause of this patient\u2019s condition is failure of paramesonephric duct development (M\u00fcllerian duct).",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

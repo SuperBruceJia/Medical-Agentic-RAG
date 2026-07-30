@@ -1,0 +1,19 @@
+{
+    "background": "A 49-year-old man comes to the physician for a routine health maintenance examination. He feels well and has no history of serious illness. He has smoked one pack of cigarettes daily for the past 25 years and drinks two to three glasses of wine weekly. This patient should be counseled about increased risk for which of the following conditions?",
+    "option": "\nA. Pancreatic adenocarcinoma \nB. Esophageal varices \nC. Porcelain gallbladder \nD. Hepatic steatosis\n",
+    "ground_truth": "A",
+    "prediction": " Lung cancer ",
+    "document": [
+        "ID: PMC3703939, Content: A 55-year-old man presents to the primary care clinic for a routine health maintenance examination. He has hypertension, for which he takes a thiazide diuretic, and diabetes, which is well controlled with metformin therapy. He has no known allergies to medications. He does not smoke, and he drinks two to three beers each week. He works as an accountant and stays active by going to the gym five times a week. His blood pressure at this visit is 130/66 mm Hg. His glycated hemoglobin level, as measured recently, was 6.3%. His body-mass index (the weight in kilograms divided by the square of the height in meters) is 28. He has no symptoms of urinary frequency or difficulty voiding. He has never undergone prostate-specific antigen (PSA) testing, and at his most recent digital rectal examination, which was performed 5 years ago, no abnormalities were detected.",
+        "ID: PMC4424929, Content: A 57-year-old white man presents for evaluation of an asymptomatic elevation in bilirubin detected on a chemistry panel during an annual physical examination. Thirty years ago, he had abnormal liver function tests attributed to use of an unknown medication that resolved when the drug was discontinued. He reports no jaundice, pruritus, or family history of liver disease and takes no medications. He drinks 1 alcoholic beverage daily (≈100 g/week). On physical examination, blood pressure was 108/63 mm Hg, pulse rate was 61 beats per minute, and body mass index (calculated as weight in kilograms divided by height in meters squared) was 23.4. His liver was 7.0 cm by percussion and nontender, sclera were anicteric, there was no stigmata of chronic liver disease, and splenomegaly was absent. The examination was otherwise unremarkable. His laboratory values are reported in the Table.",
+        "ID: NEJMcpc1900143, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Lung cancer </final_result>\n\nThe patient's history of smoking one pack of cigarettes daily for the past 25 years significantly increases his risk for lung cancer. Smoking is the leading cause of lung cancer and is responsible for about 85% of all cases. The risk of lung cancer increases with the number of cigarettes smoked per day and the number of years of smoking. Additionally, the patient's history of alcohol use, although less significant, can also contribute to an increased risk of certain cancers, including those of the mouth, throat, esophagus, and liver. However, the most prominent risk factor in this patient's history is his long-term smoking habit, which is the most important factor to address when counseling on increased cancer risk.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,51 @@
+{
+    "background": "A 28-year-old woman presents following a suicide attempt 2 days ago. She says that her attempt was a result of a fight with her boyfriend and that she slit her wrists in an attempt to keep him from breaking up with her. In the past, she has had many turbulent relationships, both romantic and in her family life. Her family members describe her as being very impulsive and frequently acting to manipulate people’s feelings. Since she was admitted to the hospital, she has spit at several staff members and alternated between sobbing and anger. She has no significant past medical history. The patient denies any history of smoking, alcohol use, or recreational drug use. Which of the following is the most likely diagnosis in this patient?",
+    "option": "\nA. Histrionic personality disorder \nB. Borderline personality disorder \nC. Dependent personality disorder \nD. Narcissistic personality disorder\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: Nursing Mental Health and Community Concepts, Content: She acknowledges having trouble getting along with others. She has very few close friends and refers to previous friends as “losers.” She is unemployed with a history of several jobs from which she was terminated because of problems with anger control. There is evidence of scarring and recent cuts on bilateral lower arms. She related these injuries to self-cutting, which she reports “makes me feel better.” She reports attending dialectical behavior therapy (DBT) in the past but hasn’t attended therapy for over a year. She feels therapy helped her to learn how to feel more “in control of her extreme feelings.” List the symptoms Kay is experiencing that supports the diagnosis of borderline personality disorder (BPD).",
+        "ID: NEJMcpc2201237, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: 2012 National Strategy for Suicide Prevention Goals and Objectives for Action, Content: Borderline personality disorder (BPD) is an emotional disorder characterized by a pervasive pattern of instability in interpersonal relationships, self-image, and emotions. Defining features of this disorder include an unstable mood, serious problems with emotion regulation, a wide range of impulsive behaviors, unstable interpersonal relationships, suicide, and chronic suicidal ideation. It has been estimated that between 3 and 10 percent of patients with BPD die by suicide. Recurrent suicide attempts, self-injury, and impulsive aggressive acts are often associated with BPD and often result in emergency and inpatient treatment. Suicides in BPD often occur late in the course of the illness and follow long courses of unsuccessful treatment.",
+        "ID: Assessment and Treatment of Patients with Coexisting Mental Illness and Alcohol and Other Drug Abuse, Content: Acute mania with its hyperactivity, psychosis, and often aggressive and impulsive behavior is an emergency and should be referred to emergency mental health professionals. This is true whatever the causes may appear to be. Other psychiatric conditions can mimic mood disorders. The predominant condition that mimics a mood disorder is addiction, which is frequently undiagnosed or misdiagnosed. Disorders that can complicate diagnosis include schizophrenia, brief reactive psychosis, and anxiety disorders. Patients with personality disorders, especially of the borderline, narcissistic, and antisocial types, frequently manifest symptoms of mood disorders. These symptoms are often fluid and may not meet the diagnostic criterion of persistence over time. In addition, all of the psychiatric disorders noted here can coexist with AOD and mood disorders. George is a 37-year-old divorced male who was brought into the emergency room intoxicated.",
+        "ID: NEJMcpc1904043, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211365, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Patients with persistent BPD were more likely to have had inpatient treatment and had more comorbid borderline psychopathology. Patients with BPD have a higher rate of suicide (5.9%) than patients with other personality disorders (1.4%). In 1 study, more than 75% of patients with BPD had suicide attempts. Other complications of BPD include comorbid medical conditions such as obesity, diabetes, gastrointestinal disease, cardiovascular disease, hypertension, chronic pain, and sexually transmitted diseases. There is a strong association between BPD and all other personality disorders, mood disorders, eating disorders, posttraumatic stress disorder, and substance use disorders. People with BPD have a poorer life expectancy than others and struggle to negotiate the health care system. The treatment of BPD is contingent upon developing and maintaining a therapeutic alliance in the face of the impaired interpersonal relationships that complicate engagement between clinician and patient.",
+        "ID: NEJMcpc2107350, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 28-year-old woman presents following a suicide attempt 2 days ago. She says that her attempt was a result of a fight with her boyfriend and that she slit her wrists in an attempt to keep him from breaking up with her. In the past, she has had many turbulent relationships, both romantic and in her family life. Her family members describe her as being very impulsive and frequently acting to manipulate people’s feelings. Since she was admitted to the hospital, she has spit at several staff members and alternated between sobbing and anger. She has no significant past medical history. The patient denies any history of smoking, alcohol use, or recreational drug use. Which of the following is the most likely diagnosis in this patient?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Histrionic personality disorder \nB. Borderline personality disorder \nC. Dependent personality disorder \nD. Narcissistic personality disorder\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-2354f015b10c47569670f000130db920",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Histrionic personality disorder: This disorder is characterized by a pattern of excessive emotionality and attention-seeking behavior. The patient's impulsivity and manipulative behavior could fit this diagnosis, but the severity of her actions (suicide attempt) and the instability in her relationships are more characteristic of another disorder.\\nB. Borderline personality disorder: This disorder is characterized by a pattern of instability in interpersonal relationships, self-image, and affects, as well as marked impulsivity. The patient's history of turbulent relationships, impulsivity, manipulative behavior, and the suicide attempt are highly consistent with this diagnosis.\\nC. Dependent personality disorder: This disorder is characterized by a pervasive and excessive need to be taken care of, leading to submissive and clinging behavior. While the patient may have some dependent traits, the primary features of impulsivity, instability, and manipulative behavior do not align well with this diagnosis.\\nD. Narcissistic personality disorder: This disorder is characterized by a grandiose sense of self-importance, a need for admiration, and a lack of empathy. The patient's behavior does not suggest grandiosity or a need for admiration, and the emotional instability and impulsivity are more consistent with another disorder.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the comparison and analysis of the patient's symptoms and behaviors, the most likely diagnosis is:\n\n<final_result>B. Borderline personality disorder</final_result>\n\nThe patient's history of turbulent relationships, impulsivity, manipulative behavior, and the suicide attempt are highly consistent with the characteristics of borderline personality disorder.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

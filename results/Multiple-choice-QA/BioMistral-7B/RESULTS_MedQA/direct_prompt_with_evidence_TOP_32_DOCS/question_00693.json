@@ -1,0 +1,17 @@
+{
+    "background": "A 38-year-old woman presents to her physician\u2019s clinic for recurrent episodes of chest pain that wakes her from her sleep. While usually occurring late at night, she has also had similar pains during the day at random times, most recently while sitting at her desk in her office and at other times while doing the dishes at home. The pain lasts 10\u201315 minutes and resolves spontaneously. She is unable to identify any common preceding event to pain onset. The remainder of her history is unremarkable and she takes no regular medications. She works as an accountant. There is no history of smoking or drug use, however, she does consume 5 alcoholic drinks per week. Examination reveals: pulse 70/min, respirations 16/min, and blood pressure 120/70 mm Hg. A physical examination is unremarkable. Which of the following would be effective in reducing her symptoms?",
+    "option": "\nA. Aspirin \nB. Isosorbide dinitrate \nC. Heparin \nD. Propranolol\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: PMC9055568, Content: The sudden onset of chest pain with exertion arouses immediate concern about myocardial ischemia, but this condition would be unusual in a woman of this age in the absence of underlying diabetes mellitus or an acquired or a familial predisposition. Other potentially life-threatening causes of chest pain are aortic dissection and pulmonary embolism. Additional considerations that would be much more likely in a young woman include pericarditis, pleurisy, pneumothorax, and pneumonia. The patient had a history of myocardial infarction and immediately took 325 mg of aspirin and two sublingual nitroglycerin tablets when she returned home. Her chest pain persisted, and she contacted emergency medical services. During her transport by ambulance, two more nitroglycerin tablets were administered, again without benefit."
+    ],
+    "response": {
+        "content": " <final_result>B. Isosorbide dinitrate</final_result> The patient's presentation of recurrent episodes of chest pain that wakes her from her sleep and pain at random times during the day, along with the lack of preceding event, makes it less likely to be angina. This suggests the possibility of a musculoskeletal cause or a more serious condition such as aortic dissection or pulmonary embolism. The patient's history of myocardial infarction raises the possibility of recurrent ischemic episodes. However, the fact that she",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

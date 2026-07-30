@@ -1,0 +1,19 @@
+{
+    "background": "A gunshot victim is brought to the Emergency Department and appears to be in shock. You note a penetrating wound at the level of L3. Assuming the bullet remained at this level, which vascular structure might have been injured?",
+    "option": "\nA. Inferior vena cava \nB. Internal iliac vein \nC. Renal artery \nD. Portal vein\n",
+    "ground_truth": "A",
+    "prediction": "Ligamentum arteriosum, Lateral sacral artery, or Internal iliac artery",
+    "document": [
+        "ID: wiki20220301en082, Content: A life-threatening concern is hemorrhage, which may result from damage to the aorta, iliac arteries or veins in the pelvis. The majority of bleeding due to pelvic trauma is due to injury to the veins. Fluid (often blood) may be detected in the pelvis via ultrasound during the FAST scan that is often performed following traumatic accidents. Should a patient appear hemodynamically unstable in the absence of obvious blood on the FAST scan, there may be concern for bleeding into the retroperitoneal space, known as retroperitoneal hematoma. Stopping the bleeding may require endovascular intervention or surgery, depending on the location and severity.",
+        "ID: NEJMcpc1909619, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: pubmed23n0281, Content: Death from exsanguination is the immediate outcome in more than 80% of penetrating wounds of the aorta. We report a case in which a gunshot wound to the upper abdomen produced a full-thickness laceration to the diaphragmatic aorta that was missed during the initial exploratory laparotomy. Only 3 days later did the patient develop symptoms of a vascular injury and require reoperation."
+    ],
+    "response": {
+        "content": "<final_result>Ligamentum arteriosum, Lateral sacral artery, or Internal iliac artery</final_result>\n\nThe penetrating wound at the level of L3 could potentially injure several vascular structures. The ligamentum arteriosum is a remnant of the ductus arteriosus and is located at the level of the left pulmonary artery, which is above the L3 vertebra. It is unlikely to be injured by a penetrating wound at the level of L3 unless the trajectory is very unusual.\n\nThe lateral sacral artery arises from the posterior division of the internal iliac artery and supplies the sacrum and coccyx. It is a more likely candidate for injury at the level of L3, as it is in close proximity to the L3 vertebra.\n\nThe internal iliac artery is a major artery that supplies blood to the pelvis and lower limbs. It bifurcates into anterior and posterior divisions and is a significant structure that could be injured at the level of L3, especially if the bullet trajectory is towards the pelvis.\n\nConsidering the anatomy and the most likely vascular structures to be injured at the level of L3, the internal iliac artery or its branches, such as the lateral sacral artery, are the most probable candidates for injury. Further imaging, such as a CT angiogram, would be required to determine the exact vascular injury.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A randomized clinical trial is conducted to compare wound healing and cosmetic differences between two surgical procedures for closing skin wounds following cesarean delivery. A total of 1000 women undergoing cesarean delivery during a 6-month period are enrolled in the study, which was 85% of the total number of patients undergoing the procedure. The results show a wound infection rate of 12 cases per 1000 women for Procedure A and 18 cases per 1000 women for Procedure B. Which of the following is the best estimate of the absolute risk reduction for wound infection following Procedure A compared with Procedure B?",
+    "option": "\nA. (18/1000) \u2013 (12/1000) \nB. 0.85 \u00d7 (12/1000) \nC. 0.85 \u00d7 (18/1000) \nD. [0.85 \u00d7 (18/1000\u201312/1000)] \nE. [(1.2/100) \u2013 (1.8/100)]/(1.8/100)\n",
+    "ground_truth": "A",
+    "prediction": "None",
+    "document": [
+        "ID: NCT01697748, Content: Denoms includes Units is Participants. Counts includes Group id is OG000. Value is 329, Group id is OG001. Value is 328. Classes includes Categories includes Measurements includes Group id is OG000. Value is 14, Group id is OG001. Value is 15. Analyses includes Group ids includes OG000, OG001. Group description is With an SSI rate of 15% at Tampa General Hospital at the time of study design, a sample size of 600 patients was determined to provide a power of 80% to detect a 50% absolute reduction (15 vs. 7.5%) surgical site infection at a two sided alpha = 0.05. Assuming an approximate 10% dropout loss to follow up rate, the total sample size was adjusted to 660. Non inferiority type is SUPERIORITY."
+    ],
+    "response": {
+        "content": " The available answer options are:",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

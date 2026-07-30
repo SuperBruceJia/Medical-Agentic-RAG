@@ -1,0 +1,17 @@
+{
+    "background": "A 25-year-old woman who wishes to become pregnant and wants to know what treatment she should take during the eventual pregnancy, as she is a heterozygous factor V Leiden carrier. She has never had any thrombotic phenomena. The determination of this factor was performed as a family study after an episode of pulmonary embolism in a sibling. What treatment should be advised?",
+    "option": "\nA. Since pregnancy is a prothrombotic state, there would be a high risk of venous thromboembolism, so pregnancy should be discouraged \nB. Treatment with low molecular weight heparin at prophylactic doses should be carried out in the immediate puerperium, with optional follow-up during pregnancy \nC. Factor V Leiden in heterozygosis is a low-risk thrombophilia and there is no need for any treatment in pregnancy and puerperium \nD. Low-dose aspirin should be advised during pregnancy and puerperium \nE. Treatment with antivitamin K drugs (acenocoumarol) during pregnancy\n",
+    "ground_truth": "C",
+    "prediction": "In patients with factor V Leiden who wish to become pregnant, there is no evidence of the benefit of treatment. The only recommendation is to avoid situations of hypercoagulability (such as prolonged immobilization).",
+    "document": [
+        "ID: GeneReviews, Content: For pregnant women with a prior VTE, including those heterozygous for the factor V Leiden variant, who are not already receiving anticoagulation for a prior VTE: Provoked by a hormonal risk factor or unprovoked, antepartum prophylactic anticoagulation is recommended; Provoked by a transient risk factor not related either to pregnancy or to the use of estrogen, antepartum prophylactic anticoagulation is not suggested and clinical vigilance during pregnancy is suggested. In women heterozygous for the factor V Leiden variant, antepartum prophylactic anticoagulation is not suggested for first VTE prevention, regardless of family history of VTE. In women homozygous for the factor V Leiden variant, antepartum prophylactic anticoagulation is suggested to prevent a first VTE, regardless of family history of VTE."
+    ],
+    "response": {
+        "content": " <final_result>In patients with factor V Leiden who wish to become pregnant, there is no evidence of the benefit of treatment. The only recommendation is to avoid situations of hypercoagulability (such as prolonged immobilization).</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

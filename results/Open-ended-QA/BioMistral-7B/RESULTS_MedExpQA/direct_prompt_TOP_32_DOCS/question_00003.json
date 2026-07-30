@@ -1,0 +1,17 @@
+{
+    "background": "25-year-old patient, who suffers a motorcycle accident on a Friday night. He is taken to the emergency room and diagnosed with abdominal trauma (negative echo-fast), mild head trauma (Glasgow = 14) and a displaced intracapsular fracture of the right hip. Hemodynamically she is stable, what would be the treatment of choice?",
+    "option": "\nA. Reduction, open if necessary, and osteosynthesis of the fracture in the first 24-36 hours \nB. Total hip resurfacing arthroplasty on Monday on a scheduled basis \nC. Wait for improvement of the cranial trauma and schedule the following week a scheduled surgery consisting of reduction and osteosynthesis of the fracture \nD. Given the risk of non-union of these types of fracture, I would perform an emergency bipolar hip hemiarthroplasty\n",
+    "ground_truth": "A",
+    "prediction": "The treatment of choice would be non-operative with a spica cast. If the patient continues to have symptoms, then the treatment of choice would be operative with a surgical hip reduction and internal fixation of the hip fracture.",
+    "document": [
+        "ID: StatPearls, Content: Early surgery in hip fracture patients is linked with improved outcomes, and therefore operating within 48 hours of admission is recommended. Hyper-acute surgery, represented as surgery within 6 hours, does not reduce mortality or the rate of major complications but nor does it increase patient risk. Hyper-acute surgery does reduce the rate of delirium and decreases the length of hospital stay by 1 day. The blood supply to the femoral head plays an important role when deciding the management of hip fractures. The main arterial supply to the femoral head is from the medial and lateral circumflex femoral arteries. These vessels give branches that pass proximally through the joint capsule to supply the femoral head. In intracapsular fractures, these vessels can be damaged, which results in avascular necrosis of the femoral head."
+    ],
+    "response": {
+        "content": " <final_result>The treatment of choice would be non-operative with a spica cast. If the patient continues to have symptoms, then the treatment of choice would be operative with a surgical hip reduction and internal fixation of the hip fracture.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

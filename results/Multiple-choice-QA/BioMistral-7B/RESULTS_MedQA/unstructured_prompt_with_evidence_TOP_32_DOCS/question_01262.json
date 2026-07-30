@@ -1,0 +1,17 @@
+{
+    "background": "A 30-year-old man presents to the emergency room complaining of malaise. Two hours prior to presentation, he developed muscle cramps and nausea. He has had 3 episodes of non-bloody watery stools since his symptoms started. He reports that he has experienced similar symptoms multiple times over the past 5 years since he started working at his local zoo as a reptilian caretaker. His medical history is unremarkable. He takes fish oil and a multivitamin daily. His temperature is 101°F (38.3°C), blood pressure is 130/90 mmHg, pulse is 90/min, and respirations are 17/min. On exam, he demonstrates sensitivity to bright light. He is tired-appearing but alert and fully oriented. A stool sample and culture demonstrates abundant non-lactose fermenting, oxidase-negative, and H2S-producing gram-negative bacilli. The pathogen responsible for this patient’s condition relies on a virulence factor with which of the following mechanisms of action?",
+    "option": "\nA. ADP ribosylation of elongation factor 2 \nB. Blocking antibody attack on the O antigen \nC. Cleaving immunoglobulin A molecules \nD. Cleaving lecithin\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcpc1810391, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>B. Blocking antibody attack on the O antigen</final_result>The patient is experiencing symptoms of a Shigella infection, which is a type of bacteria that causes diarrhea. Shigella is a gram-negative bacterium that has a lipopolysaccharide (LPS) structure on its outer membrane. This LPS structure contains an O antigen, which is the target of the immune response to Shigella. The patient's symptoms of diarrhea are likely caused by the immune response to the O antigen of the Shigella bacteria",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 14-year-old girl is brought to the physician by her father because of fever, chills, abdominal pain, and profuse non-bloody diarrhea. Her symptoms began one week ago, when she had several days of low-grade fever and constipation. She returned from Indonesia 2 weeks ago, where she spent the summer with her grandparents. Her temperature is 39.3°C (102.8°F). Examination shows diffuse abdominal tenderness and mild hepatosplenomegaly. There is a faint salmon-colored maculopapular rash on her trunk and abdomen. Which of the following is the most likely causal organism?",
+    "option": "\nA. Giardia lamblia \nB. Schistosoma mansoni \nC. Salmonella typhi \nD. Clostridium perfringens\n",
+    "ground_truth": "C",
+    "prediction": " Salmonella typhi ",
+    "document": [
+        "ID: NEJMcpc2211367, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1704731, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Rigors are more commonly seen with malaria than with enteric fever. The use of preventive medication does not rule out the diagnosis. Amoebiasis is a less common parasitic infection in the differential. Like enteric fever, amoebiasis is transmitted via the fecal-oral route and can present with fever, bloody diarrhea, and abdominal pain. The many bacterial illnesses on the differential include leptospirosis, scrub and murine typhus, bacterial meningitis, brucellosis, and bacterial gastroenteritis. Those with leptospirosis may have a history of contact with animals or adventure sports and contact with mud. People with typhus may be found to have a bite mark initially resembling a cigarette burn but developing into black eschar. Those with bacterial gastroenteritis may be more likely to have profuse diarrhea. A wide variety of viral illnesses can also present with an undifferentiated fever."
+    ],
+    "response": {
+        "content": "<final_result> Salmonella typhi </final_result>\n\nThe clinical presentation of fever, abdominal pain, and profuse non-bloody diarrhea following a recent travel history to Indonesia, along with the presence of a salmon-colored maculopapular rash (often described as \"rose spots\"), is suggestive of typhoid fever. Typhoid fever is caused by the bacterium Salmonella typhi, which is commonly contracted through ingestion of contaminated food or water. The patient's symptoms and travel history are consistent with this diagnosis. The faint salmon-colored rash and mild hepatosplenomegaly further support the likelihood of typhoid fever.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

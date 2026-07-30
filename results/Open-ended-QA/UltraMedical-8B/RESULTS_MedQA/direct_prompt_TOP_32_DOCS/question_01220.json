@@ -1,0 +1,19 @@
+{
+    "background": "A 67-year-old woman with depression comes to the physician because of easy bruising and bleeding of her gums for the past 2 months. She has been living alone since the death of her husband 1 year ago. She appears thin and has temporal wasting bilaterally. Physical examination shows bruises on her lower legs, swollen gums, and petechiae on the hard palate. This patient's symptoms are most likely due to defective synthesis of a substance that is composed primarily of which of the following amino acids?",
+    "option": "\nA. Glycine \nB. Proline \nC. Lysine \nD. Arginine\n",
+    "ground_truth": "A",
+    "prediction": " Vitamin K ",
+    "document": [
+        "ID: StatPearls, Content: Thiamine (vitamin B1, RDA= 1.1mg/day) in the form of thiamine pyrophosphate (TPP) serves as a coenzyme in catabolic reactions of sugars and amino acids. Deficiency of vitamin B1 can cause wet beriberi, dry beriberi, and Wernicke-Korsakoff syndrome. Wernicke syndrome has distinct features of ophthalmoplegia, gait disturbances, and confusion, while Korsakoff syndrome includes confabulation and amnesia. It is a medical emergency and should be treated with intravenous thiamine and dextrose. Scurvy presents with symptoms of skin bruises, petechiae, loosening of teeth, bleeding gums, slow wound healing, and mood changes. It occurs due to deficiency of vitamin C (RDA= 90 mg/day), which acts as a cofactor for both prolyl hydroxylase and lysyl hydroxylase, which help stabilize collagen.",
+        "ID: NEJMcpc2115853, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027090, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Vitamin K </final_result>\n\nThe patient's symptoms of easy bruising, bleeding gums, and petechiae are suggestive of a bleeding disorder. Given the temporal wasting and her depression, it is possible that she has a nutritional deficiency, specifically of vitamin K, which is essential for the synthesis of clotting factors II, VII, IX, and X. These clotting factors are vitamin K-dependent and are produced in the liver. The patient's social situation, living alone since the death of her husband, may have led to poor dietary intake and thus a deficiency in vitamin K, resulting in impaired synthesis of these clotting factors and the subsequent bleeding symptoms.\n\nVitamin K is composed primarily of phylloquinone (vitamin K1), which is a fat-soluble, plant-based compound. The structure of phylloquinone includes a naphthoquinone ring with a side chain that contains four isoprene units. This side chain is responsible for the vitamin's activity in the body, particularly in the carboxylation of glutamic acid residues on the clotting factors, which is necessary for their activity.\n\nThe amino acid glutamic acid is critical in the synthesis of the vitamin K-dependent clotting factors, and the carboxylation of glutamic acid residues is facilitated by vitamin K. Therefore, defective synthesis of clotting factors due to a deficiency in vitamin K would lead to the symptoms described in the patient.\n\nIn summary, the best answer within the context of the patient's symptoms and the role of vitamin K in clotting factor synthesis is vitamin K, which is composed primarily of the amino acid glutamic acid in its active form after carboxylation.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

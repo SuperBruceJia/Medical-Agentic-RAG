@@ -1,0 +1,19 @@
+{
+    "background": "A 34-year-old patient is brought to the emergency room after a motor vehicle accident. An EKG shows sinus tachycardia and chest radiograph reveals an enlarged cardiac silhouette. While observing sinus tachycardia on the patient's telemetry, you note that the radial pulse cannot be palpated during inspiration. What should be the next step in management of this patient?",
+    "option": "\nA. Pericardiocentesis \nB. Chest CT scan \nC. Pericardial window \nD. Insert chest tube\n",
+    "ground_truth": "A",
+    "prediction": "{'content': 'The next step in management of this patient should be to perform a parasternal long axis view ultrasound. This is indicated due to the absence of a palpable radial pulse during inspiration, suggesting the possibility of cardiac tamponade. The parasternal long axis view will allow for assessment of ventricular function and the presence of pericardial effusion or other cardiac pathology.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc2002420, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC11146351, Content: Figure 1 Chest radiography on arrival showing right-sided pneumothorax with anterior first rib fracture (A) and postchest tube insertion (B). Figure 2 ECG post-CPR showing inferior leads ST elevation and widespread ST depression over precordial leads. He has no prior medical history but is an active vaper with occasional marijuana use. Investigations Bedside echocardiography revealed hypokinetic inferior segments of the left ventricle. No significant pericardial effusion was seen (figure 3, video 1). Chest radiography showed in situ chest tube with no worsening pneumothorax that might have exacerbated his condition (Figure 4). Figure 3 Still images of bedside transthoracic echocardiography post-CPR at end-systole, apical 4 chamber view (A), apical 2 chamber view (B), apical long axis view (C), and parasternal view (D). Showing normal chamber sizes, absent pericardial effusion and no obvious valvular abnormalities.",
+        "ID: NEJMcpc2300970, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The next step in management of this patient should be to perform a parasternal long axis view ultrasound. This is indicated due to the absence of a palpable radial pulse during inspiration, suggesting the possibility of cardiac tamponade. The parasternal long axis view will allow for assessment of ventricular function and the presence of pericardial effusion or other cardiac pathology.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

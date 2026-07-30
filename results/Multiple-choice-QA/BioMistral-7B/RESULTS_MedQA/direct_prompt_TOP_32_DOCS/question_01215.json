@@ -1,0 +1,17 @@
+{
+    "background": "A 58-year-old woman presents to the office for routine follow-up. She recently underwent routine screening for bone density due to a history of hypothyroidism. She also has a history of gastroesophageal reflux disease (GERD) that is being treated with a proton-pump inhibitor (PPI) and more recently with a histamine2 receptor antagonist (H2RA), hypertension being treated with a thiazide diuretic, depression being treated with lithium, and hormone replacement therapy. Her results meet the criteria for osteopenia, with a T-score of -1.6. She is concerned about progressive bone loss and the risk of fractures. Which of the following medication classes should be discontinued?",
+    "option": "\nA. Proton-pump inhibitors \nB. Thiazide diuretics \nC. Lithium \nD. Estrogen\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: PMC4308950, Content: A 54-year-old woman was incidentally noted to have hypercalcemia on routine testing. She feels well and reports no concerns. She underwent total thyroidectomy 15 years earlier for papillary thyroid cancer and is taking levothyroxine suppression therapy without evidence of recurrence. Serum calcium levels before her thyroidectomy were normal. She has well-controlled hypertension and hyperlipidemia. Her other medications include losartan, atorvastatin, and ezetimibe. She has no history of low trauma fractures (occurring from falls at standing height or less) or nephrolithiasis. She has no family history of hypercalcemia. Physical examination demonstrated no palpable thyroid tissue. Her laboratory values are reported in the Table. HOW DO YOU INTERPRET THESE TESTS RESULTS? The patient has familial hypocalciuric hypercalcemia. The patient has hypercalcemia from thyroid suppression therapy. The patient has hypercalcemia of malignancy. The patient has primary hyperparathyroidism."
+    ],
+    "response": {
+        "content": " <final_result>A. Proton-pump inhibitors</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

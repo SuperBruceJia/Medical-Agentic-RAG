@@ -1,0 +1,19 @@
+{
+    "background": "A 25-year-old man presents with painless swelling of the neck for the past week. He reports no recent fevers, night sweats, or weight loss. His past medical history is significant for human immunodeficiency virus (HIV) infection, which was diagnosed last year. He also experienced a head trauma 5 years ago, which has been complicated by residual seizures. His only medication is daily phenytoin, which was restarted after he had a seizure 3 months ago. His temperature is 36.8℃ (98.2℉). On physical examination, multiple non-tender lymph nodes, averaging 2 cm in diameter, are found to be palpable in the anterior and posterior triangles of the neck bilaterally. No other lymphadenopathy is noted. The remainder of the physical exam is unremarkable. Laboratory studies show the following:\nHemoglobin 14 g/dL\nLeukocyte count 8000/mm3 with a normal differential\nPlatelet count 250,000/mm3\nErythrocyte sedimentation rate 40 mm/h\nAn excisional biopsy of one of the cervical lymph nodes is performed. The histopathologic analysis is shown in the image. Which of the following is the most likely diagnosis in this patient?",
+    "option": "\nA. Acute lymphoid leukemia (ALL) \nB. Classical Hodgkin’s lymphoma (HL) \nC. HIV lymphadenopathy \nD. Phenytoin-induced adenopathy\n",
+    "ground_truth": "B",
+    "prediction": "Acquired Immunodeficiency Syndrome (AIDS) related lymphoma",
+    "document": [
+        "ID: NEJMcpc1810390, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2004979, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1508550, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Acquired Immunodeficiency Syndrome (AIDS) related lymphoma</final_result>\n\nThe patient's history of HIV infection, the presentation of painless lymphadenopathy, and the elevated erythrocyte sedimentation rate (ESR) are all suggestive of a lymphoproliferative disorder. Given the patient's immunocompromised state due to HIV, the risk for opportunistic infections and malignancies, including lymphomas, is increased.\n\nThe histopathologic analysis of the excisional biopsy would be critical in making the diagnosis. In the context of HIV infection, the most common type of lymphoma is diffuse large B-cell lymphoma (DLBCL), which can present as a painless lymphadenopathy as seen in this patient. The elevated ESR also supports the presence of a chronic inflammatory or neoplastic process.\n\nAIDS-related lymphomas are classified as non-Hodgkin lymphomas (NHL) and are more aggressive than their counterparts in the immunocompetent population. The patient's use of phenytoin, an antiepileptic drug, is notable because some antiepileptic drugs have been associated with an increased risk of lymphoma, although this is more commonly seen in patients with epilepsy who are not on antirepileptic drugs.\n\nThe absence of fever, night sweats, or weight loss makes an acute infection or a more aggressive lymphoma less likely, although these symptoms could still be present in the early stages of lymphoma. The painless nature of the lymphadenopathy is more characteristic of lymphoma than of infections like tuberculosis or fungal infections, which are also considerations in an HIV-positive patient but are less likely given the clinical presentation and the patient's specific risk factors.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,25 @@
+{
+    "background": "A 39-year-old woman, gravida 6, para 5, is admitted to the hospital at 39 weeks' gestation for a scheduled induction of labor for delivery of twins. Her prior pregnancies were uncomplicated. Her current pregnancy has been complicated by well- controlled gestational diabetes. Vital signs are temperature 36.7°C (98.1°F), pulse 80/min, respirations 16/min, and blood pressure 134/84 mm Hg. Uterine size is consistent with a 36-week gestation. The fetuses are estimated to weigh 1814 g (4 lb) each. The patient delivers healthy twins. After the delivery of the placenta, examination discloses decreased uterine tone, increased bleeding, and increased hypotension. Which of the following is the most appropriate initial pharmacotherapy?",
+    "option": "\nA. Ergonovine \nB. Intramuscular vitamin K \nC. 15-Methylprostaglandin F2α \nD. Misoprostol \nE. Oxytocin\n",
+    "ground_truth": "E",
+    "prediction": "E",
+    "document": [
+        "ID: NEJMcpc2211363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904046, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027086, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027086, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900596, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115855, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904046, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "\n\n<final_result>\nE\n</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning_content": "\nOkay, let's tackle this question. The patient is a 39-year-old woman who had twins delivered at 39 weeks. She had gestational diabetes, which was well-controlled. After delivery, she's experiencing decreased uterine tone, increased bleeding, and hypotension. The question is about the most appropriate initial pharmacotherapy for postpartum hemorrhage (PPH).\n\nFirst, I need to recall the standard management of PPH. The mainstay is uterotonic agents to enhance uterine contractions. The options given are Ergonovine, Vitamin K, 15-Methylprostaglandin F2α (which I think is a form of prostaglandin, maybe like Carboprost?), Misoprostol, and Oxytocin.\n\nOxytocin is the first-line treatment for PPH. It's typically administered intravenously. It's effective in stimulating uterine contractions. However, in cases where oxytocin isn't effective, other agents like ergonovine (which is a ergot alkaloid, but can cause hypertension, so maybe not first line here), prostaglandins (like Carboprost or Misoprostol), or methylergonovine. But wait, the options here include 15-Methylprostaglandin F2α, which is a prostaglandin analog, similar to Carboprost. Misoprostol is another option, but it's usually used if other agents fail, or in settings where IV access is not available.\n\nVitamin K is used for coagulopathy, but the question doesn't mention any coagulation issues. The bleeding here is likely due to uterine atony, which is the most common cause of PPH. So the initial step is to give oxytocin. If that doesn't work, then move to other agents. So the answer should be E. Oxytocin.\n"
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 32-year-old man comes to the physician because of a 2-day history of a tingling sensation in his right forearm. He reports that his symptoms started after he lifted heavy weights at the gym. Physical examination shows loss of sensation on the lateral side of the right forearm. Sensation over the thumb is intact. Range of motion of the neck is normal. His symptoms do not worsen with axial compression or distraction of the neck. Further examination of this patient is most likely to show weakness of which of the following actions?",
+    "option": "\nA. Elbow flexion \nB. Forearm pronation \nC. Index finger flexion \nD. Wrist extension\n",
+    "ground_truth": "A",
+    "prediction": "B",
+    "document": [
+        "ID: StatPearls, Content: Primary motions affected include elbow flexion and wrist extension. May also observe weakness with shoulder abduction, external rotation, and forearm supination and pronation \u2014 diminished brachioradialis reflex. \u2013 neck and shoulder pain. Paresthesia of the posterior forearm and third digit. Primary motions affected include elbow extension and wrist flexion. Diminished triceps reflex \u2013 neck and shoulder pain. Paresthesia of the medial forearm, medial hand, and medial two digits. Weakness during finger flexion, handgrip, and thumb extension. \u2013 Neck and shoulder pain. Paresthesia of the medial forearm. A weakness of finger abduction and adduction. Provocative tests include the Spurling test, Hoffman test, and Lhermitte sign. Spurling test can help diagnose acute radiculopathy. This test is performed by maximally extending the neck and rotating towards the involved side while compressing the head to load the cervical spine axially."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result> Forearm pronation is the most likely answer because it is the most relevant to the patient's symptoms of lateral forearm numbness and tingling. The patient's symptoms are most likely due to compression of the radial nerve at the spiral groove, which is more likely to occur during forearm pronation.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

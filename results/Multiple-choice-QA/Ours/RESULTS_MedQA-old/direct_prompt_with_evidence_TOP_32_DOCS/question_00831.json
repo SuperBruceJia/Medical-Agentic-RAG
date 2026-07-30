@@ -1,0 +1,24 @@
+{
+    "background": "An 11-year-old boy was brought in by his mother with red tender bumps on his legs. The patient’s mother says that his symptoms started 3 days ago with a low-grade fever, malaise, and joint pain. He began to improve over the next 2 days, but this morning, when he woke up, she noticed multiple painful red bumps on his shins. Past medical history is significant for a recent severe sore throat and fever 1 week ago which resolved without treatment. The vital signs include: temperature 38.0°C (100.4°F), blood pressure 120/70 mm Hg, pulse 85/min, and respiratory rate 15/min. Physical examination reveals multiple, firm and tender erythematous nodules with indistinct borders, averaging 4 cm in diameter. Lesions are localized to the anterior surface of the lower legs. No evidence of drainage, bleeding, abscess formation or ulceration. Which of the following is the next best diagnostic step in this patient?",
+    "option": "\nA. Throat culture \nB. Chest radiograph \nC. Bone marrow biopsy \nD. Colonoscopy\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: NEJMcpc1616397, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211421, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107357, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115850, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1916257, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107353, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312736, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMicm2404869, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The patient's presentation of red, tender bumps on the legs, along with a recent history of a sore throat and fever, suggests a possible diagnosis of erythema nodosum (EN). EN is a type of panniculitis that typically presents as tender, erythematous nodules on the shins. It is often associated with infections, particularly streptococcal infections, which align with the patient's recent history of a severe sore throat.\n\nGiven the clinical context, the next best diagnostic step is to confirm or rule out a recent streptococcal infection, as this can guide further management and treatment. A throat culture can help identify a current or recent streptococcal infection, which is a common trigger for erythema nodosum.\n\nReviewing the provided documents, none specifically mention erythema nodosum, but they do describe various skin conditions and infections. However, the clinical scenario and the patient's history strongly suggest a need to investigate a possible streptococcal infection.\n\nTherefore, the best next diagnostic step is:\n\n<final_result>A. Throat culture</final_result>\n\nThis will help confirm or rule out a recent streptococcal infection, which is a common cause of erythema nodosum in children.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

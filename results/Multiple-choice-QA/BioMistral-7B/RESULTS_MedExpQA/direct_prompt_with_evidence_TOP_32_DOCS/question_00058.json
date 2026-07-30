@@ -1,0 +1,17 @@
+{
+    "background": "A 73-year-old woman with a history of obesity, type 2 diabetes mellitus, hypertension and dyslipidemia. She consults for unbearable pain in the right knee of 5 days of evolution, without previous trauma. Examination: globular knee, moderate varus, extension and flexion limited by pain, diffuse medial pain. X-ray shows osteophytes and mild impingement of the medial interlining. What would be his initial management?",
+    "option": "\nA. Explanation of the diagnosis, relative rest, paracetamol 1g/8h plus metamizol 500 mg/ 8 h rescue naproxen \nB. Preferential referral to Traumatology outpatients for evaluation of total cemented prosthesis \nC. Preferential referral to Traumatology outpatient clinic for arthroscopic debridement \nD. Preferred MRI request for evaluation of meniscopathy, Baker's cyst and/or tendinitis\n",
+    "ground_truth": "A",
+    "prediction": "B",
+    "document": [
+        "ID: PMC8633994, Content: Radiographic evidence of predominant lateral tibiofemoral or patellofemoral disease based on the severity of joint space narrowing in each compartment. Bilateral symptomatic KOA if the patient-reported pain intensity in the contralateral knee is \u226530 on a 0\u2013100 VAS. Significant injury in the study knee that led to substantial loss of function or surgeries in the past 6 months (eg, fracture, ligament rupture, joint dislocation, trauma, laceration or nerve damage). Surgery on the study knee in the past 12 months or expected joint surgery for the study knee in the next 24 months. Prior knee joint replacement or high tibial osteotomy in the study knee. History of crystalline (eg, gout, calcium pyrophosphate deposition disease), autoimmune arthritis (eg, rheumatoid arthritis, psoriatic arthritis, systemic lupus erythematosus, ankylosing spondylitis), haemochromatosis or fibromyalgia."
+    ],
+    "response": {
+        "content": " <final_result>B. Preferential referral to Traumatology outpatients for evaluation of total cemented prosthesis</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

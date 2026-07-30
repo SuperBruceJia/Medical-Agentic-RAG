@@ -1,0 +1,17 @@
+{
+    "background": "A 28-year-old woman with no significant past medical history presents to her primary care physician with increased menstrual bleeding over the past three months. She also notes easy bruising and bleeding from her gums when brushing her teeth. She is sexually active with multiple partners and has no history of intravenous drug use. Physical exam is remarkable for petechiae and scattered ecchymoses on the patient's bilateral upper and lower extremities. Urine beta-HCG is negative. Laboratory results are as follows: Hgb 13.0 g/dL, WBCs 6,000/mL, platelets 95,000/mL, PT 13.2s, aPTT 30s. Peripheral blood smear shows normocytic, normochromic red blood cells and few platelets with no morphologic abnormalities. Which diagnostic study should be performed next?",
+    "option": "\nA. Serum factor VIII levels and von Willebrand factor activity \nB. Measurement of ADAMTS13 activity \nC. HIV and HCV testing \nD. Bone marrow aspiration\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: StatPearls, Content: At a minimum, all patients should have a blood or urine pregnancy test and complete blood count (CBC). The CBC is especially important if the patient complains of heavy menses, shortness of breath, lightheadedness, dizziness, fatigue, or pica as these symptoms could suggest anemia or thrombocytopenia. For patients with a recent pregnancy or miscarriage, a quantitative beta-hCG level can help to exclude trophoblastic disease. Once pregnancy is ruled out, and anemia is either ruled out or discovered and treated, attention can focus on the history, physical exam, and family history for clues as to the etiology of the bleeding."
+    ],
+    "response": {
+        "content": " <final_result>B. Measurement of ADAMTS13 activity</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

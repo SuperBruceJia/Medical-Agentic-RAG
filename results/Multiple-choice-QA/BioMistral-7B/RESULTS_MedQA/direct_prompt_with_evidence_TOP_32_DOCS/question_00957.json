@@ -1,0 +1,17 @@
+{
+    "background": "A 23-year-old woman, gravida 2, para 1, at 28 weeks' gestation comes to the physician for a routine prenatal examination. Her previous pregnancy was uncomplicated and she gave birth to a healthy boy. Her blood group is A, Rh-negative. The father's blood group is B, Rh-positive. Administration of which of the following is most appropriate at this time?",
+    "option": "\nA. Anti-A IgG \nB. Anti-D IgG \nC. Anti-B IgG \nD. Anti-D IgM\n",
+    "ground_truth": "B",
+    "prediction": "A",
+    "document": [
+        "ID: wiki20220301en076, Content: Because of this severe complication, the American College of Obstetricians and Gynecologists (ACOG) recommends that all RhD negative mothers, regardless of fetal blood type, receive RhIG at about 28 weeks gestation, and again shortly after delivery in the case of an RhD positive or RhD unknown baby. It should be given within 3 days of a potential exposure to Rh positive blood from the baby such as may occur during second or third trimester miscarriage, amniocentesis, cordocentesis, chorionic villus sampling, external cephalic version, trauma, or delivery. It should be considered after first trimester miscarriage. The '28 weeks' recommendation comes from the fact that 92% of women who develop an anti-D during pregnancy do so at or after 28 weeks gestation. It is given by intramuscular injection as part of modern routine antenatal care. Despite excellent results, the medication retains an FDA Pregnancy Category C."
+    ],
+    "response": {
+        "content": " <final_result>A. Anti-A IgG</final_result> The patient's blood group is A, Rh-negative, and the father's blood group is B, Rh-positive. Since the fetus is Rh-negative, there is no risk of RhD hemolytic disease of the newborn. Therefore, Anti-A IgG is the most appropriate to be administered to the patient.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

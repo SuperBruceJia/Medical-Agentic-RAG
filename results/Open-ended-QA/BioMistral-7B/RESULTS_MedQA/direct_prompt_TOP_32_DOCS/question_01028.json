@@ -1,0 +1,17 @@
+{
+    "background": "A 45-year-old man presents to a surgeon with painless swelling over his right leg. He noticed the swelling 6 months ago, but he ignored it because it was painless. However, he is now concerned as the swelling has been increasing in size over the last 6 months. He also mentions that his father and brother have lipomas over the extremities. On physical examination, the swelling is well-circumscribed and non-tender, measuring approximately 4 x 5 cm. After evaluation, the surgeon performs a surgical resection of the tumor and sends the tissue for histopathological examination. The pathologist reports the tumor to be a liposarcoma rather than a lipoma. Which of the following enzymes is most likely to show increased activity in the cells of this patient\u2019s tumor?",
+    "option": "\nA. Alkaline phosphatase \nB. RNase \nC. Superoxide dismutase \nD. Telomerase\n",
+    "ground_truth": "D",
+    "prediction": "Lipoprotein lipase (LPL)",
+    "document": [
+        "ID: Endotext, Content: Magnetic resonance imaging without contrast can be used to find lipomas, but small lipomas, lipomas without a capsule, and lipomas with minimal fibrosis or surrounding edema remain difficult to identify. Radiologists were able to render the correct diagnosis for lipoma versus liposarcoma in 69% of cases. Computed tomography (CT) scans have been used to differentiate lipomas from liposarcomas but should be used after sonography and MRI to avoid excess radiation exposure. The initial workup for people with FML includes a family history of lipomas and cancer, and any associated conditions such as nevi or neuropathy. The exam incudes assessment for multiple lipomas usually located on the trunk, lower back, arms, and thighs; rarely on the upper back or calves. Skin should be examined for nevi and cherry angiomas, the latter seen commonly with multiple lipomatosis. Due to the associated cancer risk, the exam includes examination of the thyroid and breasts for nodules."
+    ],
+    "response": {
+        "content": " <final_result>Lipoprotein lipase (LPL)</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

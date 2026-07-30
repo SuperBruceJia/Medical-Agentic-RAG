@@ -1,0 +1,17 @@
+{
+    "background": "A 9-year-old boy is brought to the office by his parents to establish care after recently moving to the area. The patient has not been evaluated by a physician in 4 years. He has been generally healthy. Medical history is significant for pneumonia at age 3 years. He takes no medications. He is at the 25th percentile for height, weight, and BMI. Vital signs are temperature 37.0\u00b0C (98.6\u00b0F), pulse 82/min, respirations 20/min, and blood pressure 112/74 mm Hg. Cardiac examination discloses a grade 3/6 systolic murmur audible along the left sternal border at the third and fourth intercostal spaces. Femoral pulses are weak and brachial pulses are strong; there is a radiofemoral delay. Chest x-ray discloses mild cardiomegaly with left ventricular prominence. ECG shows left ventricular hypertrophy. This patient is at greatest risk for which of the following complications?",
+    "option": "\nA. Atrial fibrillation \nB. Cor pulmonale \nC. Systemic hypertension \nD. Tricuspid valve regurgitation\n",
+    "ground_truth": "C",
+    "prediction": "A",
+    "document": [
+        "ID: PMC7213505, Content: On physical examination, her temperature was 37\u00b0C, blood pressure 113/69 mm Hg, pulse 108 beats per minute, respiratory rate 24 breaths per minute, oxygen saturation 88% while she was breathing ambient air, and body-mass index (the weight in kilograms divided by the square of the height in meters) 23.5. The mucous membranes were moist, and the nasopharynx and oropharynx had no ulcerations or exudates. The jugular venous pressure was estimated at 6 cm of water. Cardiac examination revealed tachycardia, prominent P2 (the pulmonic component of the second heart sound), and a regular rhythm with no appreciable murmurs. Tachypnea without the use of accessory muscles was noted. Inspiratory crackles were present in the base of both lungs. No wheezing or rhonchi were present. No clubbing, cyanosis, or edema of the arms, hands, legs, or feet was noted. Results of abdominal, neurologic, musculo-skeletal, and cutaneous examinations were normal."
+    ],
+    "response": {
+        "content": " <final_result>A</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

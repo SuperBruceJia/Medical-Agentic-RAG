@@ -1,0 +1,17 @@
+{
+    "background": "The patient is given prophylactic labetalol and magnesium sulfate. Examination shows absent deep tendon reflexes bilaterally. Which of the following is the most appropriate next step in the management of this patient?",
+    "option": "\nA. Stop magnesium sulfate and give calcium gluconate \nB. Stop labetalol \nC. Stop magnesium sulfate and give lorazepam \nD. Perform nerve conduction studies\n",
+    "ground_truth": "A",
+    "prediction": "D",
+    "document": [
+        "ID: pubmed23n0493, Content: The perinatal nurse, in collaboration with physicians, can use deep tendon reflexes as a powerful tool in determining the need to start, adjust, or stop magnesium infusion. Toxicity can be detected using physical manifestations as a guide. Clinical signs may be a better indicator than serum levels of tissue levels of magnesium. Whether magnesium is given to prevent seizures or for tocolysis, patients in both situations are at risk for developing toxicity and must be assessed regularly to ensure patient safety."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> Hypomagnesemia is a common side effect of magnesium sulfate use and can cause muscle weakness and deep tendon reflexes to be absent. Therefore, the most appropriate next step in the management of this patient is to stop magnesium sulfate and give calcium gluconate.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

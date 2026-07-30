@@ -1,0 +1,17 @@
+{
+    "background": "A 30-year-old woman presents to your office with decreased appetite, malaise, and fever. Serologic tests reveal positive Anti-HBsAg and Anti-HAV IgM antibodies. Which of the following is most likely responsible for this patient's presentation?",
+    "option": "\nA. Needlestick \nB. Unprotected sex \nC. Shellfish \nD. Acetaminophen overdose\n",
+    "ground_truth": "C",
+    "prediction": "The most likely cause of this patient's presentation is acute hepatitis A virus infection. ",
+    "document": [
+        "ID: StatPearls, Content: Some patients develop jaundice and right upper quadrant pain coupled with liver enlargement. Liver enzymes will be elevated. - Patients typically start noticing the resolution of symptoms, and laboratory studies show liver enzymes returning to normal levels. Patients who are infected with the HAV usually present with symptoms similar to gastroenteritis or a viral respiratory infection, including symptoms of fatigue, nausea, vomiting, fever, jaundice, anorexia, and dark urine. Symptoms usually start after the approximately 4-week incubation period, and they resolve spontaneously in most patients. Patients with HBV infection enter the prodromal phase after the incubation period of approximately 12 weeks and have symptoms of anorexia, malaise, and fatigue, which are the most common initial clinical symptoms. Some patients may experience right upper quadrant pain due to hepatic inflammation."
+    ],
+    "response": {
+        "content": " <final_result>The most likely cause of this patient's presentation is acute hepatitis A virus infection. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

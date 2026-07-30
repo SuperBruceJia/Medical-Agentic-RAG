@@ -1,0 +1,19 @@
+{
+    "background": "A 22-year-old man presents to a psychiatrist complaining of mood fluctuations. He is accompanied by his mother who reports that the patient recently experienced a 5-day episode of minimal sleep and unusual levels of energy. The patient admits to spending $2,000 of his parent’s money, without asking, on a down payment for a motorcycle. The episode resolved after 5 days, at which point the patient felt guilty and upset. The patient’s medical history is notable for multiple month-long episodes in the past 2 years of feeling sad, sleeping more than usual, being uninterested in his hobbies, and feeling constantly tired and guilty. The patient has a history of severe meningoencephalitis at the age of 17 requiring four days in the intensive care unit. During that episode, he reported seeing monkeys in his hospital room. On exam, he is a well-appearing, cooperative male in no acute distress. He is alert and oriented with a normal affect. He states that he feels sad and guilty about what happens. He denies suicidal ideation. Which of the following is the most likely diagnosis in this patient?",
+    "option": "\nA. Bipolar II disorder \nB. Cyclothymic disorder \nC. Persistent depressive disorder \nD. Schizoaffective disorder\n",
+    "ground_truth": "A",
+    "prediction": "Bipolar I disorder",
+    "document": [
+        "ID: NEJMcpc2027090, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1712229, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201237, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Bipolar I disorder</final_result>\n\nThe patient's presentation is indicative of a manic episode, characterized by a significantly elevated mood, increased energy, reduced need for sleep, impulsivity (e.g., spending a large sum of money on a whim), and grandiosity. These symptoms are consistent with the patient's description of a 5-day episode where he experienced unusual levels of energy. The fact that he felt guilty and upset after the episode resolved suggests that he may also experience depressive episodes, which is consistent with the patient's history of multiple month-long episodes of feeling sad, sleeping more than usual, being uninterested in his hobbies, and feeling constantly tired and guilty.\n\nThe history of severe meningoencephalitis and the reported visual hallucination (seeing monkeys in his hospital room) at the age of 17 may suggest a possible organic cause for his symptoms. However, the current presentation is more consistent with a primary psychiatric disorder rather than a post-infectious sequelae.\n\nThe patient's history and clinical presentation do not support a diagnosis of major depressive disorder (which would only account for the depressive episodes), schizophrenia (which typically includes symptoms such as delusions, hallucinations, and disorganized speech or behavior), or a primary mood disorder with atypical features (which would not typically include manic episodes).\n\nGiven the presence of both manic and depressive episodes, the most likely diagnosis is Bipolar I disorder. The diagnosis is further supported by the absence of suicidal ideation and the patient's current well-appearing and cooperative state. It is important to note that the diagnosis of bipolar disorder can be challenging, especially in young adults, and requires careful assessment over time. However, based on the information provided, Bipolar I disorder is the most likely diagnosis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

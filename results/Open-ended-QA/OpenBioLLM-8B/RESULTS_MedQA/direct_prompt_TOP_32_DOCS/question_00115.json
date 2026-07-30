@@ -1,0 +1,19 @@
+{
+    "background": "A scientist is studying the properties of myosin-actin interactions in a sample of human muscle tissue. She has identified a drug that selectively inhibits phosphate release by the myosin head. If she gives this drug to a sample of human muscle tissue under physiologic conditions, which of the following steps in cross-bridge cycling will most likely be blocked?",
+    "option": "\nA. Myosin head cocking \nB. Exposure of myosin-binding sites on actin \nC. Myosin head binding to actin \nD. Power stroke\n",
+    "ground_truth": "D",
+    "prediction": "step",
+    "document": [
+        "ID: wiki20220301en035, Content: Unblocking the rest of the actin binding sites allows the two myosin heads to close and myosin to bind strongly to actin. The myosin head then releases the inorganic phosphate and initiates a power stroke, which generates a force of 2 pN. The power stroke moves the actin filament inwards, thereby shortening the sarcomere. Myosin then releases ADP but still remains tightly bound to actin. At the end of the power stroke, ADP is released from the myosin head, leaving myosin attached to actin in a rigor state until another ATP binds to myosin. A lack of ATP would result in the rigor state characteristic of rigor mortis. Once another ATP binds to myosin, the myosin head will again detach from actin and another crossbridges cycle occurs.",
+        "ID: StatPearls, Content: Sequestration of Ca allows tropomyosin to cover the myosin-binding sites on actin, causing muscle relaxation. Cross-bridge cycling is the mechanism by which skeletal muscle contracts. At the beginning of this cycle, myosin is bound tightly to actin in a step termed rigor. In the absence of basic physiologic energy, such as in death, this is a semi-permanent state called rigor mortis. In living tissue, this is a transient state, as ATP binding by the myosin head causes a conformational change of the myosin head that causes the release of the actin-myosin cross-link. After ATP is bound and the cross-link is released, ATP is hydrolyzed to adenosine diphosphate (ADP) and inorganic phosphate, \u201cre-cocking\u201d and moving the myosin head toward the positive end of actin (closer to the ends of the sarcomere). As long as there is adequate Ca to maintain an uncovered actin-binding site, the myosin head will form a cross-bridge with actin.",
+        "ID: wiki20220301en035, Content: Cross-bridge cycling is a sequence of molecular events that underlies the sliding filament theory. A cross-bridge is a myosin projection, consisting of two myosin heads, that extends from the thick filaments. Each myosin head has two binding sites: one for ATP and another for actin. The binding of ATP to a myosin head detaches myosin from actin, thereby allowing myosin to bind to another actin molecule. Once attached, the ATP is hydrolyzed by myosin, which uses the released energy to move into the \"cocked position\" whereby it binds weakly to a part of the actin binding site. The remainder of the actin binding site is blocked by tropomyosin. With the ATP hydrolyzed, the cocked myosin head now contains ADP + Pi. Two ions bind to troponin C on the actin filaments. The troponin- complex causes tropomyosin to slide over and unblock the remainder of the actin binding site."
+    ],
+    "response": {
+        "content": "<final_result>step</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "background": "A 78-year-old woman is admitted to the intensive care unit because of diverticulitis complicated by Escherichia coli sepsis. Treatment with ciprofloxacin is started. Three days later, her serum creatinine concentration has increased from 0.7 mg/dL on admission to 1.3 mg/dL. Urinalysis shows muddy brown casts. The most likely cause of the findings in this patient is ischemia of which of the following structures?",
+    "option": "\nA. Bowman capsule \nB. Glomerulus \nC. Interstitium \nD. Proximal tubule \nE. Renal vein\n",
+    "ground_truth": "D",
+    "prediction": "\\nRenal tubules\\n",
+    "document": [
+        "ID: NEJMcpc1802829, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: Diseases of the Abdomen and Pelvis 2018-2021, Content: The excretory phase, obtained between 3 and 5 min after the administration of contrast, should be performed in suspected urinary obstruction. CT also can evaluate for additional features of renal inflammation and its complications, including inflammation of the perinephric fat, thickening of Gerota’s fascia, and abscess formation. CT is indicated when complications of renal infection are suspected. Predisposing conditions, including urinary calculi, neurogenic bladder, immune system compromise, diabetes, IV drug abuse, or chronic debilitating disease, increase the risk of complications that require intervention. Most urinary tract infections are caused by gram-negative bacilli, but the incidence of fungal and tuberculous infections is rising.",
+        "ID: NEJMcpc1802829, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027091, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802829, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC3863077, Content: Emergent arteriogram showed complete occlusion of the left renal artery, with sluggish flow in the intrarenal arteries attributed to ureteral collaterals. Two stents were placed into the left renal artery distal to the graft. Urine output improved immediately; she required no further dialysis and her creatinine trended down to 1.7 mg/dL over the ensuing days (figure 2; admission 3). At most recent follow-up her creatinine was 1.4 mg/dL and blood pressure was 120/70 mm Hg on a low dose of metoprolol. DIFFERENTIAL DIAGNOSIS Our differential diagnosis for oligoanuric AKI in the setting of recent abdominal vascular surgery included: ATN, acute renal artery occlusion or acute RAS, rhabdomyolysis, acute interstitial nephritis secondary to recent antibiotic exposure, immune complex-mediated glomerulonephritis secondary to endovascular infection and obstructive uropathy.",
+        "ID: NEJMcpc1802829, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802829, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>\nRenal tubules\n</final_result>\n\nThe patient's clinical presentation suggests acute kidney injury (AKI), which is evidenced by the increase in serum creatinine concentration and the presence of muddy brown casts in the urinalysis. Muddy brown casts are typically associated with acute tubular necrosis (ATN), which is a common cause of AKI in hospitalized patients. ATN can be caused by ischemia, which leads to damage of the renal tubules, or by nephrotoxic agents. In this case, the patient's sepsis could have led to ischemia due to decreased perfusion of the kidneys, and the use of ciprofloxacin, while not commonly nephrotoxic, could also contribute to renal injury in the setting of systemic illness. The combination of sepsis and potential nephrotoxicity from antibiotics likely resulted in ischemic injury to the renal tubules.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

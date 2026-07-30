@@ -1,0 +1,17 @@
+{
+    "background": "A 47-year-old man with a history of HIV1 infection presents to his HIV clinic to discuss his antiretroviral medications. He is interested in including maraviroc in his maintenance regimen after seeing advertisements about the medication. On exam, his temperature is 98.8\u00b0F (37.1\u00b0C), blood pressure is 116/74 mmHg, pulse is 64/min, and respirations are 12/min. His viral load is undetectable on his current regimen, and his blood count, electrolytes, and liver function tests have all been within normal limits. In order to consider maraviroc for therapy, a tropism assay needs to be performed. Which of the following receptors is affected by the use of maraviroc?",
+    "option": "\nA. gp120 \nB. gp160 \nC. p24 \nD. Reverse transcriptase\n",
+    "ground_truth": "A",
+    "prediction": "C",
+    "document": [
+        "ID: Medical Genetics Summaries, Content: In the United States, antiretroviral therapy (ART) is now recommended for all HIV-infected patients, regardless of their CD4 count or viral load, to keep viral loads at undetectable levels for as long as possible. In adults receiving optimized background treatment for infection with CCR5-tropic HIV-1, the addition of maraviroc leads to a greater increase in CD4 counts compared to the addition of placebo. HIV-1 most commonly uses either the CCR5 or CXCR4 co-receptors to enter its target cells. Maraviroc is an effective antiretroviral agent in individuals who only harbor the CCR5-tropic HIV-1 virus. It is incapable of inhibiting infection against viruses that do not use CCR5 (i.e., CXCR-using virus or dual/mixed virus). Maraviroc is metabolized by the cytochrome P450 system, mainly CYP3A, in the liver to inactive metabolites."
+    ],
+    "response": {
+        "content": " <final_result>C. p24</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 21-year-old man comes to the emergency room with swelling and severe pain in his left lower leg that started 2 hours ago. He has no history of serious illness or trauma. His father has a history of pulmonary embolism. He has smoked one pack of cigarettes daily since he started college 3 years ago. He appears very distressed. He is 173 cm (5 ft 8 in) tall and weighs 92 kg (203 lb); BMI is 30.7 kg/m2. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 94/min, respirations are 17/min, and blood pressure is 130/78 mm Hg. Physical examination shows a tender and mildly swollen left lower leg; dorsiflexion of the left foot causes severe pain in the calf. Laboratory studies show a platelet count of 184,000/mm3, a prothrombin time of 11 seconds, an activated partial thromboplastin time of 26 seconds, and positive fibrin split products. Ultrasonography of the left leg shows incompressibility of the popliteal vein with a hyperechoic mass and absent blood flow. The patient is administered a 5000 IU intravenous bolus of unfractionated heparin followed by a constant infusion. Six hours later, the activated partial thromboplastin time is 30 seconds. Which of the following is the most likely cause of this patient's symptoms?",
+    "option": "\nA. Antithrombin III deficiency \nB. Factor V Leiden \nC. Protein C deficiency \nD. Antiphospholipid syndrome\n",
+    "ground_truth": "A",
+    "prediction": "D",
+    "document": [
+        "ID: pubmed23n1068, Content: History A 26-year-old man presented with a 1-month history of chest pain, a palpable and painful right inguinal mass, and edema in the right lower extremity. One month earlier, he started to experience left chest pain with no cough. Pulmonary CT angiography (CTA) revealed a left lower lobe segmental pulmonary embolus. The local hospital made a diagnosis of pulmonary embolism (PE). He received anticoagulants, and his chest pain was gradually relieved. At the time of current presentation, the patient was experiencing right lower extremity swelling and pain. Physical examination revealed a 4 \u00d7 3 cm palpable right inguinal mass with no redness. His medical history and family history were negative. The results of laboratory work-up were normal, with a D-dimer level of 0.16 mg/L fibrinogen equivalent units (reference range, &lt;0.46 mg/L) and an international normalized ratio of 2.45 (therapeutic range, 2.0-3.0 for a patient taking warfarin), except the prothrombin time was 28.2 seconds (reference range, 9.6-12.8 seconds) and the activated partial thromboplastin time was 52.2 seconds (reference range, 24.8-33.8 seconds). Echocardiography, chest radiography, chest CT, and contrast-enhanced CT revealed no abnormalities. The patient underwent right lower extremity vascular conventional US (Philips IU22; Philips) with an L9-3 probe (3-9 MHz, venous condition) and contrast-enhanced US (1.5-2.0 mL, SonoVue; Bracco) with an intravenous bolus injection at the initial evaluation. Two days later, noncontrast and contrast-enhanced CT images of the lower abdomen (1.5 mL per kilogram of body weight, 300 mg/mL iomeprol, Iomeron; Bracco) were acquired for further evaluation (Figs 1-3)."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> The most likely cause of this patient's symptoms is deep vein thrombosis (DVT) (option D).",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

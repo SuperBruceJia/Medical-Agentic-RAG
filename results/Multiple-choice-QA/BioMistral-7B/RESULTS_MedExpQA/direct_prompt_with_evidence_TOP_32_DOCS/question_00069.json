@@ -1,0 +1,17 @@
+{
+    "background": "A 29-year-old patient comes to your office with a diagnosis of severe bone marrow aplasia. What is the treatment of choice?",
+    "option": "\nA. Periodic transfusions and antibiotics \nB. Androgens and platelet transfusions \nC. Allogeneic bone marrow transplantation if HLA identical sibling \nD. Autologous bone marrow transplantation to avoid rejection \nE. Cyclosporin A and antithymocyte globulin\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: PMC3422737, Content: National Heart, Lung, and Blood Institute : NHLBIZ99 HL999999 || HL Severe aplastic anemia is an acquired bone marrow disease characterized by tri-lineage marrow hypoplasia and a paucity of hematopoietic stem and progenitor cells due to an autoimmune attack on the bone marrow.1 The standard treatment for aplastic anemia is immunosuppressive therapy with horse antithymocyte globulin (ATG) and cyclosporine, and hematologic responses are observed in about two thirds of patients.2 Patients with disease that is refractory to immunosuppression and those who have a relapse after treatment may undergo allogeneic hematopoietic stem-cell transplantation (HSCT)."
+    ],
+    "response": {
+        "content": " <final_result>C. Allogeneic bone marrow transplantation if HLA identical sibling</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

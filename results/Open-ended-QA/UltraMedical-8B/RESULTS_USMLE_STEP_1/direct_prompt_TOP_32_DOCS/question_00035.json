@@ -1,0 +1,19 @@
+{
+    "background": "A 19-year-old man undergoes splenectomy because of crush injuries sustained in a motor vehicle collision. During the operation, two small accessory spleens are seen adjacent to the ruptured spleen. The most likely origin of this patient's congenital anomaly is thickening of an embryologic layer at which of the following sites?",
+    "option": "\nA. Adjacent to the ventral pancreas \nB. Along the lesser curvature of the stomach \nC. At the origin of the celiac vessels \nD. In a portion of the hepatic diverticulum \nE. Within the dorsal mesogastrium\n",
+    "ground_truth": "E",
+    "prediction": " Mesoderm ",
+    "document": [
+        "ID: NEJMcpc1413305, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: wiki20220301en133, Content: Causes and locations Accessory spleens may be formed during embryonic development when some of the cells from the developing spleen are deposited along the path from the midline, where the spleen forms, over to its final location on the left side of the abdomen by the 9th–11th ribs. The most common locations for accessory spleens are the hilum of the spleen and adjacent to the tail of the pancreas. They may be found anywhere along the splenic vessels, in the gastrosplenic ligament, the splenorenal ligament, the walls of the stomach or intestines, the pancreatic tail, the greater omentum, the mesentery, the renal fossa, or the gonads and their path of descent. The typical size is approximately 1 centimeter, but sizes ranging from a few millimeters up to 2–3 centimeters are not uncommon.",
+        "ID: NEJMcpc1413305, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Mesoderm </final_result>\n\nThe spleen develops from the dorsal mesogastrium, which is an outpouching of the embryonic foregut. The dorsal mesogastrium is composed of mesodermal tissue, and its thickening during embryonic development contributes to the formation of the spleen. Accessory spleens are often found near the hilum of the kidney or along the splenic ligaments because these areas are derived from the same embryologic mesodermal tissue as the spleen itself. The presence of accessory spleens in this patient suggests a congenital anomaly related to the embryologic development of the spleen from the mesoderm.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

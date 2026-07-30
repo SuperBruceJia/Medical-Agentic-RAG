@@ -1,0 +1,19 @@
+{
+    "background": "A 52-year-old man presents to the physician with a 6-month history of shortness of breath and nonproductive cough. He was recently diagnosed with stage 3 embryonal carcinoma testicular cancer. Following an orchiectomy, he was placed on chemotherapy. Cardiopulmonary examination shows fine inspiratory crackles bilaterally. There is clubbing present in the fingers bilaterally. Pulmonary function tests (PFTs) show FVC is 78% of expected and FEV1/FVC ratio is 92%. A CT scan of the chest is shown. Which of the following drugs is responsible for the patient\u2019s condition?",
+    "option": "\nA. Bleomycin \nB. Carboplatin \nC. Cisplatin \nD. Ifosfamide\n",
+    "ground_truth": "A",
+    "prediction": "Docetaxel",
+    "document": [
+        "ID: PDQ Cancer Information Summaries, Content: Although acute pulmonary toxic effects may occur with bleomycin, they are rarely fatal at total cumulative doses of less than 400 units. Because life-threatening pulmonary toxic effects can occur, the drug should be discontinued if early signs of pulmonary toxicity develop. Although decreases in pulmonary function are frequent, they are rarely symptomatic and are reversible after chemotherapy ends. Survivors of testis cancer who were treated with chemotherapy have been reported to be at increased risk of death from respiratory diseases, but it is unknown whether this finding is related to bleomycin exposure. Radiation therapy, often used in the management of pure seminomatous germ cell cancers, has been linked to the development of secondary cancers, especially solid tumors in the radiation portal, usually after a latency period of a decade or more.",
+        "ID: StatPearls, Content: If a mass is present with normal tumor markers, this is considered an indication for RPLND. In patients who developed pulmonary fibrosis or with a history of significant pre-existing pulmonary disease, bleomycin would be contraindicated. If the patient still has elevated markers, second-line chemotherapy, including vincristine, ifosfamide, and cisplatin (VIP), should be considered. Other second and third-line agents include gemcitabine, etoposide, paclitaxel, and oxaliplatin. Chemotherapy causes azoospermia in most patients for at least 2 to 3 years after treatment. Cisplatin and similar alkylating agents are the most injurious to spermatogenesis, with Sertoli cells being relatively sensitive but Leydig cells being relatively resistant. Sertoli cells are also very radiosensitive. Overall, fertility is reduced by an average of 30% after chemotherapy treatment for NSGCT.",
+        "ID: StatPearls, Content: Although childhood disease has been rarely reported as mentioned above, the most common age of presentation is 40 to 60 years. There is a male predominance in the prevalence of this disease, consistent with its correlation with exposures. Less than 10% of patients are asymptomatic at diagnosis. Symptoms are however nonspecific including dyspnea on exertion (90%), persistent cough (70%), with or without sputum production (about 40%). Hemoptysis is very rare. Clinical examination reveals clubbing in 50% of patients, along with coarse rales in bilateral bases. Pulmonary function tests show a restrictive defect, with impaired diffusion capacity unlike usual obstructive pattern in respiratory bronchiolitis. Chest x-ray may show a reticulonodular infiltrate in lower lung zones but appears fairly subtle and nonspecific. They are reported to be normal in 3% to 22% of biopsy-proven cases."
+    ],
+    "response": {
+        "content": "<final_result>Docetaxel</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

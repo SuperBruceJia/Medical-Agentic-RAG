@@ -1,0 +1,19 @@
+{
+    "background": "Public health researchers are reviewing data from an outbreak of hepatitis A that was traced to contaminated produce from a popular restaurant. A case series investigation with prospective and retrospective follow-up found that 500 individuals dined at the restaurant during the week of study. The incidence of hepatitis A infection was found to be 25%, and the total number of deaths recorded among the incident cases was 5 individuals. What was the case-fatality rate for the hepatitis A outbreak?",
+    "option": "\nA. 4% \nB. 10% \nC. 20% \nD. 25%\n",
+    "ground_truth": "A",
+    "prediction": "Case-fatality rate",
+    "document": [
+        "ID: PMC7462161, Content: Objective 4: To determine the risk of sequelae in the population attributable to foodborne infections, we will calculate population attributable fractions using standard formulae.68 We will also describe the proportion of cases of each sequela with specific foodborne infections. Here, the total number of cases of each sequela occurring in British Columbia during the study period will be the denominator (eg, total number of cases of acute kidney injury), and the numerators will be the numbers of cases of each sequela occurring in those with specific foodborne infections (eg, total number of cases of hepatitis A virus, and of STEC, with acute kidney injury). We will also describe the proportion of individuals with sequela who do not have a foodborne infection, but who do have an ICD code for prior gastroenteritis, and use this to estimate the additional proportions of sequelae that may have an unidentified foodborne infection.",
+        "ID: PMC5792826, Content: CDC and state epidemiologists conducted a matched case\u2013case analysis of the data collected with the use of the second questionnaire to identify exposures associated with illness. Cases from this outbreak were matched with cases of infection caused by non-STEC enteric pathogens, such as salmonella, that had been reported to state health departments during the outbreak period (non-outbreak cases). Outbreak case patients and patients with non-STEC illness were matched according to state of residence, sex, and age group (&lt;1 to 9 years, 10 to 19 years, 20 to 29 years, and \u226530 years). Four cases of non-STEC illness were sought for each outbreak case.",
+        "ID: PMC5792826, Content: On the basis of preliminary interview data collected by local and state officials, CDC epidemiologists created and deployed an initial questionnaire to identify common exposures. The frequencies of exposures were compared with those in the Foodborne Disease Active Surveillance Network (FoodNet) Population Survey \u2014 a survey in which data on food-consumption frequencies during the previous 7 days are collected from interviewees \u2014 with the use of a binomial probability distribution.11 After the responses to the initial questionnaire did not lead to the generation of a strong hypothesis regarding the outbreak source, a CDC epidemiologist conducted open-ended interviews with a subset of patients. Inquiries were made about all foods consumed during the week before illness onset and locations where the foods were eaten. Findings from these interviews led to the development of a second questionnaire that local and state health officials then used to interview additional case patients."
+    ],
+    "response": {
+        "content": "<final_result>Case-fatality rate</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

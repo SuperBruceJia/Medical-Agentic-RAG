@@ -1,0 +1,17 @@
+{
+    "background": "A 3466-g (7-lb, 10-oz) female newborn is delivered at 38 weeks' gestation to a 32-year-old woman, gravida 2, para 1. Apgar scores are 7 and 8, at 1 and 5 minutes, respectively. The mother has a history of schizophrenia and was treated with lithium until 5 weeks' gestation, when she found out that she was pregnant. The mother was treated for alcohol abuse disorder 2 years ago. She has been sober for 14 months now. Examination shows that the child has micrognathia, a broad nasal bridge, a short philtrum, and small, low-set ears. Examination of the mouth shows a cleft palate. A grade 3/6 systolic ejection murmur can be heard over the left sternal border. Echocardiography shows a single overriding great vessel arising from the heart. Further evaluation is most likely to show which of the following findings?",
+    "option": "\nA. Low levels of parathyroid hormone in serum \nB. Double bubble sign on abdominal x-ray \nC. Chromosome 5p deletion on FISH studies \nD. Bilateral cataracts on ocular examination\n",
+    "ground_truth": "A",
+    "prediction": "C",
+    "document": [
+        "ID: PMC9528629, Content: A woman in her late 20s was referred to our hospital in week 14 of pregnancy because of nuchal fold thickness. Chromosome analysis based on Giemsa banding and fluorescence in situ hybridisation did not detect any karyotypic abnormalities. In week 31, polyhydramnios due to fetal hydrops led to a risk of premature delivery. Fetal ultrasonography detected macrocephaly and venous defects. A male baby was born at 32 weeks and 2 days of gestation by emergency caesarean section due to endometrial infection with a 5-min Apgar score of 8. His birth weight, height and head circumference were 1793 g (0 SD), 40.1 cm (\u22120.91 SD) and 32.0 cm (+1.58 SD), respectively. Postnatal respiratory distress syndrome was treated with mechanical ventilation for 2 days followed by high-flow nasal cannula oxygen therapy for 33 days."
+    ],
+    "response": {
+        "content": " <final_result>C</final_result>The patient has CHARGE syndrome, which is caused by a chromosomal deletion.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

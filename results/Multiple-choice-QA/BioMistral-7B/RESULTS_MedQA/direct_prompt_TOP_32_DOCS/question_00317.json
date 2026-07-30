@@ -1,0 +1,17 @@
+{
+    "background": "A 52-year-old man comes to the physician for an annual physical examination. He reports that his vision has progressively improved over the past 6 months and he no longer needs the glasses he used while driving. He has hypertension and type 2 diabetes mellitus. Current medications include glyburide, hydrochlorothiazide, and enalapril. Examination shows 20/20 vision bilaterally. Fundoscopy shows a few microaneurysms of retinal vessels. Which of the following is the most likely explanation for this patient's improved vision?",
+    "option": "\nA. Denaturation of lens protein \nB. Liquefication of the vitreous body \nC. Increased ciliary muscle tone \nD. Increased lens elasticity\n",
+    "ground_truth": "A",
+    "prediction": "C",
+    "document": [
+        "ID: StatPearls, Content: Initially, the patient is asymptomatic but eventually begins to lose both peripheral and central vision. Vision loss is permanent. The incidence is highest among black Americans. Diabetic Retinopathy: Presents in patients with both type 1 and type 2 diabetes. Patients typically present complaining of fluctuating vision, floaters, photopsia, and visual loss. On exam, microaneurysms, intraretinal hemorrhages, and hard exudates in the non-proliferative type. In the proliferative type, fibrous proliferation, new blood vessels, and macular edema can be seen. Age-related Macular Degeneration (AMD): Dry AMD presents with worsening vision and more dependence on brighter lights or magnifying lenses. Scotomas, difficulty reading, or driving might be noticed. Drusen can be seen on examination."
+    ],
+    "response": {
+        "content": " <final_result>C. Increased lens elasticity</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

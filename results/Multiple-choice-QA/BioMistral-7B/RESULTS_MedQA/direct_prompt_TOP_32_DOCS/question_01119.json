@@ -1,0 +1,17 @@
+{
+    "background": "An obese 42-year-old female presents to her primary care physician with a complaint of left knee pain for the past 3 months. She describes the pain as affecting the inside part of the knee as well as the front of her knee, below the kneecap. She denies any inciting injury or trauma to the knee but reports that the pain is worse when she is climbing up stairs or rising from a chair. Physical examination is significant for localized tenderness to palpation over the left anteromedial proximal tibia, 6 cm inferior to the joint line. There is no joint effusion noted. Valgus stress testing is negative for any pain or instability of the knee joint. Radiographs of the left knee are obtained and reveal only mild arthritis, without evidence of any fractures or bony lesions. Which of the following is the most likely diagnosis in this patient?",
+    "option": "\nA. Stress fracture of proximal tibia \nB. Medial meniscus tear \nC. Medical collateral ligament (MCL) sprain \nD. Pes anserine bursitis\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: Proximal tibial stress fracture: has a similar pain location but is more often precipitated by trauma or repetitive sports activity. Saphenous nerve compression: causes pain and paresthesia radiating distally; Tinel sign may be positive on physical examination Spontaneous osteonecrosis: severe, constant medial compartment knee pain; distinguishable from pes anserine bursitis via MRI. Hamstring or semimembranosus tendinitis: characterized by swelling and tenderness on resisted flexion or valgus strain and often radiates proximally into the muscle belly or ischial insertion. L3 to L4 radiculopathy: associated with lumbar pain that radiates distally; lacks tenderness on pes anserine bursa palpation. Gout and pseudogout: inflammatory arthropathies affecting the knee, discernible via clinical presentation (ie, knee effusion, decreased ability to bear weight, and reduced knee range of motion) and lab tests."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> Pes anserine bursitis is the most likely diagnosis in this patient.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 34-year-old male suffers from inherited hemophilia A. He and his wife have three unaffected daughters. What is the probability that the second daughter is a carrier of the disease?",
+    "option": "\nA. 0% \nB. 25% \nC. 50% \nD. 100%\n",
+    "ground_truth": "D",
+    "prediction": "The probability that the second daughter is a carrier of the disease is 1/2",
+    "document": [
+        "ID: pubmed23n1063, Content: Hemophilia A affects one in every 5000 live male births. As the disorder follows a hereditary X-linked recessive pattern, women who inherit the mutation become carriers of the disease. The exact prevalence of carriers of hemophilia A or B is unknown. A search of the literature identified only one study that provides an approximation. According to its authors, for every 100 male with hemophilia there are 277 potential carriers. We will review through this supplement carrier condition from reproductive to care giver and individual point of view."
+    ],
+    "response": {
+        "content": " <final_result>The probability that the second daughter is a carrier of the disease is 1/2</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

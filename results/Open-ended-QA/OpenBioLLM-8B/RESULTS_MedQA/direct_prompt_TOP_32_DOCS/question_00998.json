@@ -1,0 +1,19 @@
+{
+    "background": "A 72-year-old woman with a 40 pack-year history of smoking presents to your office with jaundice. After a thorough workup, you determine that the patient has pancreatic cancer. Which of the following is the most appropriate initial statement to inform the patient of her condition?",
+    "option": "\nA. \"Have you ever heard of pancreatic cancer?\" \nB. \"I have bad news I need to share with you. Please sit down so we can discuss.\" \nC. \"Have you designated a healthcare proxy?\" \nD. \"Your test results are consistent with a pancreatic adenocarcinoma.\"\n",
+    "ground_truth": "B",
+    "prediction": "{'content': 'The most appropriate initial statement to inform the patient of her condition is: You have pancreatic cancer.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: PMC6358142, Content: Our study also shows that only people presenting with jaundice and decreased appetite as an initial symptom receive a diagnosis more promptly than do those presenting with other symptoms. Primary care professionals could consider concurrent rather than sequential investigation, with CT and gastroscopy, of older people who present with indigestion that is atypical or associated with systemic symptoms.35 Primary care professionals could also have an increased awareness of the risk of pancreatic cancer in people diagnosed with diabetes, particularly those with normal weight without the typical features predisposing to insulin resistance. All health-care professionals should remain alert to possible pancreatic cancer in people with back pain, and beware of misattributing potential symptoms of pancreatic cancer in those with self-reported anxiety and depression, or both.",
+        "ID: wiki20220301en015, Content: Pancreatic cancer rarely occurs before the age of 40, and more than half of cases of pancreatic adenocarcinoma occur in those over 70. Risk factors for pancreatic cancer include tobacco smoking, obesity, diabetes, and certain rare genetic conditions. About 25% of cases are linked to smoking, and 5–10% are linked to inherited genes. Pancreatic cancer is usually diagnosed by a combination of medical imaging techniques such as ultrasound or computed tomography, blood tests, and examination of tissue samples (biopsy). The disease is divided into stages, from early (stage I) to late (stage IV). Screening the general population has not been found to be effective.",
+        "ID: NEJMcpc2201231, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The most appropriate initial statement to inform the patient of her condition is: You have pancreatic cancer.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

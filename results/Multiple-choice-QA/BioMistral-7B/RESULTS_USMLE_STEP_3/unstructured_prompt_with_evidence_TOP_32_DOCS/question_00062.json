@@ -1,0 +1,17 @@
+{
+    "background": "A 35-year-old man was admitted to the hospital 3 days ago because of pneumonia, but he has shown no clinical improvement despite ceftriaxone and azithromycin therapy. Upon admission, the patient exhibited blood-streaked sputum and chest x-ray showed hilar adenopathy. Medical history is otherwise unremarkable. The patient is a construction worker and he returned home 1 week ago from the southwest United States, where he had been temporarily employed. He does not smoke cigarettes. BMI is 20 kg/m\u00b2. Vital signs today are temperature 38.5\u00b0C (101.3\u00b0F), pulse 106/min, respirations 22/min, and blood pressure 110/70 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 95%. PPD skin test is nonreactive. Acid-fast smears of three sputum samples were all negative. Complete blood count at the time of admission showed a normal leukocyte count with 15% eosinophils. Results of blood culture have been negative since admission. Which of the following is most likely to provide a diagnosis?",
+    "option": "\nA. Bacterial culture of sputum \nB. CT scan of the chest \nC. Fungal culture of the blood \nD. Serologic study for Coccidioides immitis \nE. Sputum cytologic study \nF. Urine assay for Legionella antigen\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: pubmed23n1053, Content: A previously healthy 37-year-old man initially presented to a hospital near his home with persistent cough after failing outpatient azithromycin for empiric treatment of pneumonia. He was newly employed as a bulldozer operator burying trash in a landfill in Virginia, which he continued throughout his illness. He owned two healthy dogs, had never traveled outside the state, and denied a history of cigarette smoking, alcohol, and substance use. His WBC count was 13.4 \u00d7 10<sup9</sup/L (11% eosinophils). CT scan of the chest showed ground glass opacities. Subsequent bronchoscopy with BAL of the right middle lobe showed eosinophilic predominance (46%); transbronchial biopsy of right lower lobe was performed. Infectious and autoimmune work up that was negative included blood, urine, and BAL cultures, BAL Pneumocystis pneumonia direct immunofluorescence assay, urine legionella antigen, serum HIV antibody, antinuclear antibodies, anti-neutrophil cytoplasmic antibodies, and angiotensin converting enzyme. After improvement in hypoxia with inpatient corticosteroid therapy, he was discharged home with a two week course of prednisone for a presumptive diagnosis of acute eosinophilic pneumonia. He subsequently experienced worsening fever and difficulty breathing; six weeks after his symptoms began, he was admitted to our hospital."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

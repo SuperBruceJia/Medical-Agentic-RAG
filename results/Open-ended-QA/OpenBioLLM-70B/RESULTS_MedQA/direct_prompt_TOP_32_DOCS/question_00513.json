@@ -1,0 +1,12 @@
+{
+    "background": "A 65-year-old man presents to the emergency department with back pain. The patient states that he has gradually worsening back pain that seems to have worsened after moving furniture the other day. He also states that while he walks, he feels numbness and weakness in his legs. The only time the patient states his back pain is improved is when he is riding his bike or pushing a cart at the grocery store. The patient has a past medical history of osteoporosis, dyslipidemia, and diabetes. He drinks 3 alcoholic drinks every day and has a 44 pack-year smoking history. His temperature is 99.5°F (37.5°C), blood pressure is 157/108 mmHg, pulse is 90/min, respirations are 17/min, and oxygen saturation is 98% on room air. Physical exam is notable for a non-tender spine with normal mobility in all 4 directions. Radiography of the spine and basic labs are ordered. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Compression fracture \nB. Herniated nucleus pulposus \nC. Musculoskeletal strain \nD. Spinal stenosis\n",
+    "ground_truth": "D",
+    "prediction": "Spinal stenosis",
+    "document": [
+        "ID: NEJMcpc1800334, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1813698, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1810387, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': \"<final_result>Spinal stenosis</final_result> The patient's symptoms of gradually worsening back pain with worsening numbness and weakness in the legs, along with improvement in symptoms while riding a bike or pushing a cart, are suggestive of spinal stenosis. This condition is characterized by narrowing of the spinal canal, which can lead to compression of the spinal cord or nerves. The patient's age, along with his risk factors such as osteoporosis and smoking history, further support this diagnosis. Radiography of the spine would likely show the characteristic narrowing of the spinal canal, confirming the diagnosis.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

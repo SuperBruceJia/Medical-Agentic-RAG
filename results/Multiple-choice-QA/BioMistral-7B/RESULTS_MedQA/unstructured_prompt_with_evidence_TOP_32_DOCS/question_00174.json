@@ -1,0 +1,17 @@
+{
+    "background": "An investigator conducts a study to determine whether earlier detection of glioblastoma multiforme (GBM) in patients increases survival time. One subset of study participants consists of asymptomatic individuals who were diagnosed with GBM after undergoing a screening MRI of the brain. The other subset of study participants was diagnosed with GBM only after they developed symptoms. Results from the study show that the asymptomatic patients who were diagnosed with screening MRI had an average survival time that was 6 weeks longer than that of the patients who were diagnosed after symptom onset. Which of the following statistical biases is most likely to have occurred as a result of the endpoint selected for this study?",
+    "option": "\nA. Observer-expectancy bias \nB. Length-time bias \nC. Surveillance bias \nD. Lead-time bias\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: Glioblastoma, Content: Tumor-treating fields plus TMZ represent a major advance in the field of GBM therapy, and should be considered for patients with newly diagnosed GBM with no contraindications. As a disease with such a poor prognosis, treatment of GBM should go beyond improving survival and aim at preserving and even improving the quality of life of both the patient and the caregiver. Glioblastoma (GBM) is the most common and devastating primary malignant brain tumor in adults, encompassing 16% of all primary brain and central nervous system neoplasms. Regardless of advanced diagnostic modalities and ideal multidisciplinary treatment that includes maximal surgical resection, followed by radiotherapy (RT) plus concomitant and maintenance temozolomide (TMZ) chemotherapy, almost all patients experience tumor progression with nearly universal mortality."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

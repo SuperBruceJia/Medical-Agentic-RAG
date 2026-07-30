@@ -1,0 +1,17 @@
+{
+    "background": "A 72-year-old woman is admitted to the intensive care unit for shortness of breath and palpitations. A cardiac catheterization is performed and measurements of the left ventricular volume and pressure at different points in the cardiac cycle are obtained. The patient's pressure-volume loop (gray) is shown with a normal pressure-volume loop (black) for comparison. Which of the following is the most likely underlying cause of this patient's symptoms?",
+    "option": "\nA. Mitral valve regurgitation \nB. Increased systemic vascular resistance \nC. Increased ventricular wall stiffness \nD. Impaired left ventricular contractility\n",
+    "ground_truth": "C",
+    "prediction": "The most likely underlying cause of this patient's symptoms is left ventricular diastolic dysfunction with elevated filling pressures (LVDD-EFP).",
+    "document": [
+        "ID: NEJMcpc1900598, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>The most likely underlying cause of this patient's symptoms is left ventricular diastolic dysfunction with elevated filling pressures (LVDD-EFP).</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

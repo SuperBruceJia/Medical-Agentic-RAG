@@ -1,0 +1,17 @@
+{
+    "background": "An otherwise healthy 49-year-old woman has a routine full blood count complete prior her elective cholecystectomy. The lab test results are as follows:\nLaboratory test\nHemoglobin\n12.1 g/dL\nMean corpuscular volume (MCV)\n85 \u03bcm3\nMean corpuscular hemoglobin concentration (MCHC)\n47%\nReticulocyte count\n3.4 %\nWhite blood cell count\n9700/mm3\nPlatelet count\n229,000/mm3\nA peripheral blood smear reveals spherocytes. The Coombs test is negative. The physical examination is remarkable for scleral icterus and moderate splenomegaly. Which of the following is the most appropriate diagnostic test of this patient\u2019s underlying disorder?",
+    "option": "\nA. Eosin-5-maleimide binding test \nB. Flow cytometry for CD55/CD59 \nC. Anti parvovirus B19 antibodies \nD. Liver function tests\n",
+    "ground_truth": "A",
+    "prediction": "C",
+    "document": [
+        "ID: StatPearls, Content: A decreased reticulocyte count is associated with a hypoproliferative state like aplastic anemias, kidney disease, hypothyroidism, etc. Peripheral smear - Erythrocyte morphology (shape and size; absence of schistocytes rules out microangiopathic hemolysis; microspherocytes indicate hemolysis; rouleaux formation relates to multiple myeloma."
+    ],
+    "response": {
+        "content": " <final_result>C. Anti parvovirus B19 antibodies</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

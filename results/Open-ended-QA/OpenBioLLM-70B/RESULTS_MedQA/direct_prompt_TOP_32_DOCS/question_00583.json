@@ -1,0 +1,12 @@
+{
+    "background": "A 46-year-old woman presents to her primary care physician with one week of intermittent nausea and vomiting. She does not have any sick contacts, and her medical history is significant only for diabetes well-controlled on metformin. She also complains of some weakness and back/leg pain. She says that she recently returned from traveling abroad and had been administered an antibiotic during her travels for an unknown infection. On presentation, her temperature is 98.6°F (37°C), blood pressure is 119/78 mmHg, pulse is 62/min, and respirations are 25/min. An EKG is obtained showing flattening of the T wave. After further testing, the physician prescribes a thiazide for this patient. Which of the following diseases is also associated with this patient's most likely diagnosis?",
+    "option": "\nA. Rheumatoid arthritis \nB. Sjogren syndrome \nC. Systemic lupus erythematosus \nD. Wilson disease\n",
+    "ground_truth": "D",
+    "prediction": "Diabetes Mellitus",
+    "document": [
+        "ID: NEJMcpc1913473, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211357, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616402, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': \"<final_result>Diabetes Mellitus</final_result> The patient's presentation with intermittent nausea and vomiting, weakness, back/leg pain, and a history of diabetes suggests a possible diagnosis of diabetic ketoacidosis (DKA). DKA is associated with significant metabolic disturbances, including electrolyte imbalances such as hypokalemia. Hypokalemia can lead to flattening of the T wave on an EKG. Thiazide diuretics are commonly used to manage hypertension, which can be present in patients with diabetes. Therefore, the disease associated with this patient's most likely diagnosis is Diabetes Mellitus.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 21-year-old college student comes to the physician because of daytime fatigue for 2 months. He has problems getting to sleep at night and frequently falls asleep during class. Recently he has started skipping classes altogether. He goes to bed between 11 p.m. and 1 a.m. but cannot fall asleep for 2\u20133 hours. When he wakes up at 8:30 a.m., he feels extremely drowsy, and he tries to overcome his fatigue by drinking 2\u20133 cups of coffee a day. He naps at various times during the afternoon, often for more than an hour. He stopped watching videos on his smartphone at night because of suggestions from his peers. He states that he has tried over-the-counter melatonin pills and exercising at 8 p.m. without success. He has no history of serious illness. He does not smoke. He drinks three to five beers on weekends. Physical examination shows no abnormalities. Which of the following is the most appropriate recommendation for this patient?",
+    "option": "\nA. Trial of diphenhydramine \nB. Stop evening exercise \nC. Alcoholic beverage prior to bedtime \nD. Scheduled afternoon naps\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: pubmed23n0981, Content: Maggie is a 16-year-old girl who came to see me because she wanted help with her longstanding difficulties falling asleep at night and waking up in the morning. She goes to bed between midnight and 3 am and usually lies awake worrying until falling asleep at 3 to 4 am. She often video-calls or texts her boyfriend before sleep. Her wakeup time is 8 am; she typically wakes exhausted, having slept 4 to 5 hours. Although a good student, she is often late for classes. On weekends, she wakes around noon. She is tired, anxious, and demoralized. She cannot concentrate as well as she did prior to the onset of her sleep symptoms at age 10 to 11 years. Her psychiatric history includes a diagnosis of anxiety and depression, both in remission, treated with fluoxetine 30 mg daily for several years. Difficulties falling asleep and waking in the morning are common complaints among adolescents and young adults. Before my additional year of training in sleep medicine, I would have misdiagnosed Maggie as having insomnia rather than delayed sleep phase disorder (DSPD), a circadian rhythm disorder."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result> Stop evening exercise.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

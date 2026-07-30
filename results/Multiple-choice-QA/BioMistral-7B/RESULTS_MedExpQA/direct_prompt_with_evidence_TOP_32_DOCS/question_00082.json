@@ -1,0 +1,17 @@
+{
+    "background": "An 84-year-old woman presents with loss of vision in the left eye of 4 days of evolution accompanied by metamorphopsia. The macula shows abundant hard exudates, two small deep hemorrhages and a localized neurosensory retinal detachment. In the contralateral eye there are abundant soft drusen. Which of the following diagnoses do you think is the most likely?",
+    "option": "\nA. Acute posterior vitreous detachment \nB. Exudative age-related macular degeneration (AMD) \nC. Central retinal artery obstruction \nD. Non-arteritic anterior ischemic optic neuropathy\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: StatPearls, Content: Degeneration on Funduscopy. This fundus photo of a left eye demonstrates drusen with a submacular hemorrhage, a complication of wet (exudative or neovascular) age-related macular degeneration. Contributed by SD Hobbs, MD Retinal Pigment Epithelial Detachment. This optical coherence tomography image shows neovascular age-related macular degeneration with subretinal fluid, retinal pigment epithelial detachment, and subretinal hyperreflective material. M Musa, OD Fibrovascular Retinal Pigment Epithelial Detachment. This optical coherence tomography image shows wet age-related macular degeneration with fibrovascular retinal pigment epithelial detachment and intraretinal fluid. M Musa, OD Intraocular Hemorrhage on Funduscopy. This image illustrates a hemorrhagic choroidal neovascular membrane observed on funduscopy. Contributed by U Shukla, MS, DNB, FVRS, MNAMS, PhD Peripapillary Choroidal Neovascular Membrane."
+    ],
+    "response": {
+        "content": " <final_result>B. Exudative age-related macular degeneration (AMD)</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 56-year-old woman presents to a physician with severe pain and swelling of the left inguinal area for 3 days. She has a fever and malaise. Last week she noted several painless red papules on her left thigh when she was on a summer trip to Madagascar. She has no history of serious illnesses and is on no medications. There has been no recent contact with any animals or pets. The temperature is 38.6℃ (101.5℉), the pulse is 78/min, the respiration rate is 12/min, and the blood pressure is 110/65 mm Hg. Swelling of the left inguinal area was noted; however, there were no skin changes. Several large, tense, and tender lymph nodes with a boggy consistency were palpated in the inguinal region. The right inguinal area is normal on physical exam. There was no lymphadenopathy in other areas. No abnormalities existed in the lungs, heart, and abdomen. Microscopic examination of pus from the inguinal lymph nodes revealed gram-negative Coccobacilli. Serum anti-F1 titers show a 4-fold rise. Which of the following is the most appropriate pharmacotherapy at this time?",
+    "option": "\nA. Azithromycin \nB. Imipenem \nC. Streptomycin \nD. No pharmacotherapy\n",
+    "ground_truth": "C",
+    "prediction": "",
+    "document": [
+        "ID: NEJMcpc2100273, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312736, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100273, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The best answer is: Streptomycin. Explanation: The patient's presentation is highly suggestive of bubonic plague, which is caused by the gram-negative bacterium Yersinia pestis. The history of recent travel to Madagascar, the presence of painful inguinal lymphadenopathy with a boggy consistency, and the identification of gram-negative coccobacilli on microscopic examination of lymph node pus are characteristic features of bubonic plague. The 4-fold rise in serum anti-F1 titers further supports the diagnosis. The most appropriate pharmacotherapy for bubonic plague is streptomycin, an aminoglycoside antibiotic effective against Yersinia pestis. Streptomycin is the treatment of choice for plague due to its bactericidal action against the organism, rapid achievement of high concentrations in infected tissues, and low toxicity profile. It is important to initiate treatment promptly as plague can progress rapidly and be fatal if not treated promptly. Other options, such as doxycycline, ciprofloxacin, and trimethoprim-sulfamethoxazole, may be used for other types of plague or other bacterial infections but are not the first-line treatment for bubonic plague. Directly return the best answer within the <final_result></final_result> tags, leaving the explanation outside of the <final_result> tags.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

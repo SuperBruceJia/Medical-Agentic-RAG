@@ -1,0 +1,17 @@
+{
+    "background": "In a 30-year-old female patient a calcium level of 11 mg/dl (normal less than 10.5 mg/dl) is found during a routine company examination. PTH determination was 45 pg/ml (VN 10-55 pg/ml). The history is unremarkable except for the fact that the mother and paternal grandfather were diagnosed with hyperparathyroidism and underwent surgery, although they remained hypercalcemic. Which test is most useful in confirming the diagnosis?",
+    "option": "\nA. 25-OH D \nB. 1,25-OH 2D \nC. Urine calcium/creatinine ratio \nD. Phosphate tubular reabsorption \nE. PTHrP\n",
+    "ground_truth": "C",
+    "prediction": "E",
+    "document": [
+        "ID: NEJMcpc2107351, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>E</final_result> The best option is E, PTHrP. PTHrP is a parathyroid hormone-related peptide that is secreted by tumor cells in patients with parathyroid tumors. It is the most sensitive and specific test for the diagnosis of parathyroid tumors.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

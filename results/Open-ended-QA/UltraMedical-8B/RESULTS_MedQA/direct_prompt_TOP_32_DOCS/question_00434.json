@@ -1,0 +1,19 @@
+{
+    "background": "A 70-year-old man is brought to the physician by his daughter because of increasing forgetfulness over the past 3 years. Initially, he used to forget his children's names or forget to lock the house door. During the past year, he has gotten lost twice while returning from the grocery store and was unable to tell passersby his address. One time, he went to the park with his granddaughter and returned home alone without realizing he had forgotten her. His daughter says that over the past year, he has withdrawn himself from social gatherings and avoids making conversation. He does not sleep well at night. His daughter has hired a helper to cook and clean his home. On mental status examination, he is oriented only to person. He describes his mood as fair. Short- and long-term memory deficits are present. He appears indifferent about his memory lapses and says this is normal for someone his age. The most appropriate initial pharmacotherapy for this patient is a drug that acts on which of the following neurotransmitters?",
+    "option": "\nA. γ-aminobutyric acid \nB. Acetylcholine \nC. Dopamine \nD. Glutamate\n",
+    "ground_truth": "B",
+    "prediction": "cholinesterase inhibitors",
+    "document": [
+        "ID: NEJMcpc2027090, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1916251, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402488, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>cholinesterase inhibitors</final_result>\n\nThe patient's presentation is suggestive of a progressive neurocognitive disorder, such as Alzheimer's disease, given the insidious onset and progressive nature of his memory deficits and social withdrawal. The most appropriate initial pharmacotherapy for Alzheimer's disease typically involves the use of cholinesterase inhibitors, which include drugs such as donepezil, rivastigmine, and galantamine. These medications work by inhibiting the enzyme acetylcholinesterase, thereby increasing the levels of acetylcholine in the brain, which can help to improve or stabilize cognitive function in patients with Alzheimer's disease. It is important to note that while these medications can help manage symptoms, they do not alter the disease's progression. Additionally, the patient's symptoms and the absence of significant mood disturbances suggest that a cholinesterase inhibitor would be more appropriate than an atypical antipsychotic or antidepressant, which might be considered in cases with prominent psychotic features or depression, respectively.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

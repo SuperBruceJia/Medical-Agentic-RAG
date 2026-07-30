@@ -1,0 +1,17 @@
+{
+    "background": "A 32-year-old man comes to the office because of a 2-day history of redness of the right eye. He has not had sensitivity to light or the sensation of a foreign body in the eye. He has no history of serious illness and takes no medications. Examination of the right eye shows erythema and clear discharge. Examination of the left eye shows no abnormalities. The physician prescribes ketorolac ophthalmic solution. Which of the following is the most appropriate way for the physician to write the prescription?",
+    "option": "\nA. Ketorolac 0.5% solution, 1 drop in right eye, four times daily \nB. Ketorolac .5% solution, 1 drop in right eye QID \nC. Ketorolac 0.5% solution, 1 drop OD four times daily \nD. Ketorolac 0.5% solution, 1 drop OD, QID\n",
+    "ground_truth": "A",
+    "prediction": "D",
+    "document": [
+        "ID: wiki20220301en046, Content: For systemic use, ketorolac can be administered orally, under the tongue, by intramuscular injection, intravenously, and by nasal spray. Usually, it is initially administered by intramuscular injection or intravenously, with oral therapy used as a continuation after the initial IM or IV dose. Ketorolac is also used as an eye drop. It can be given during eye surgery to help with pain, and is effective in treating ocular itching. The eye drops are associated with decreased development of macular edema after cataract surgery. Ketorolac eye drops have also been used to manage pain from corneal abrasions. During treatment with ketorolac, clinicians monitor for the manifestation of adverse effects. Lab tests, such as liver function tests, bleeding time, BUN, serum creatinine and electrolyte levels are often used and help to identify potential complications."
+    ],
+    "response": {
+        "content": " <final_result>D. Ketorolac 0.5% solution, 1 drop OD, QID</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

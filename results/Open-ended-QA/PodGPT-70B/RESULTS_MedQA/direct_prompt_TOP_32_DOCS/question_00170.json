@@ -1,0 +1,24 @@
+{
+    "background": "A 25-year-old man presents to the emergency department with altered mental status. He was found down in the middle of the street. His past medical history is unknown. His temperature is 99.0°F (37.2°C), blood pressure is 104/64 mmHg, pulse is 70/min, respirations are 5/min, and oxygen saturation is 91% on room air. The patient is being resuscitated in the trauma bay. Which of the following was most likely to be found on exam?",
+    "option": "\nA. Ataxia \nB. Conjunctival injection \nC. Miosis \nD. Nystagmus\n",
+    "ground_truth": "C",
+    "prediction": "Trauma or head injury",
+    "document": [
+        "ID: NEJMcpc1509361, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201240, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201240, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027080, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1800340, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC9809300, Content: He did not have a high fever, but our initial observation revealed a temperature of 39.1°C. Other vital signs were a blood pressure of 198/94 mm Hg, heart rate of 115 bpm, respiration rate of 22/min and oxygen saturation was 95% on room air. An ECG showed 109 bpm, unregular rhythm and atrial fibrillation. A neurological examination revealed mild disturbance of consciousness (Japan Coma Scale I-1, Glasgow Coma Scale E4V4M6), dysarthria, kinetic tremor in both hands and a gait disorder. His manner of speaking was slightly unsmooth. He demonstrated inattentiveness and was also slightly hyperactive. He was able to follow commands mostly, but delirious behaviour, such as removing his oxygen mask was observed. He did not show any response to specific stimuli.",
+        "ID: NEJMcps1714950, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616024, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Trauma or head injury</final_result>\n\nThe patient's presentation with altered mental status and being found down in the street suggests a high likelihood of trauma, particularly head injury. The low respiratory rate of 5/min and low oxygen saturation of 91% on room air also indicate potential respiratory depression, which can be associated with head trauma or other serious injuries. Given the unknown past medical history, it is crucial to consider traumatic causes first, as they require immediate attention and intervention. A thorough examination, including assessment for signs of trauma, would be essential in this scenario.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

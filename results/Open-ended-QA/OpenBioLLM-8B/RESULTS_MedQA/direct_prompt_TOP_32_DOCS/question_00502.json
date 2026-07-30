@@ -1,0 +1,19 @@
+{
+    "background": "A 45-year-old woman comes into your office with complaints of \"lump\" she found on her neck while showering. She denies any other symptoms and states that she has not gained any weight. On exam, you notice a 2 cm nodule on her anterior neck. Her TSH level is normal and radionucleotide scan reveals a cold nodule. Fine needle aspiration biopsy (FNAB) reveals follicular architecture suspicious for malignancy. What is the next best step?",
+    "option": "\nA. Punch biopsy \nB. Surgical excision \nC. Thyroxine administration \nD. Ultrasound\n",
+    "ground_truth": "B",
+    "prediction": "{'content': 'The next best step is to perform a total thyroidectomy and left central neck dissection.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: Endotext, Content: Furthermore, when performing an FNA on a suspicious lymph node in the neck, one should measure thyroglobulin in the specimen as well as perform a cytologic analysis. The presence of thyroglobulin is diagnostic of metastatic thyroid cancer even if the cytology is non-diagnostic. FNA with cytologic assessment is the most powerful tool in our armamentarium for the diagnosis of a thyroid nodule. In summary, the algorithm for the diagnosis of a thyroid nodule with isotope scintigraphy and ultrasonography as initial steps has been replaced in most hospitals by emphasizing the importance of early cytologic examination using fine needle aspirate (FNA) (Fig. 10). Far fewer isotope scans are being done because carcinomas represent only 5% to 10% of all cold nodules. This test is usually reserved for diagnosis of a \u201chot\u201d nodule.",
+        "ID: wiki20220301en184, Content: Fine needle biopsy Fine Needle Aspiration Cytology (FNAC) is a cheap, simple, and safe method in obtaining cytological specimens for diagnosis by using a needle and a syringe. The indications to do FNAC are: nodules more than 1 cm with two ultrasound criteria suggestive of malignancy, nodules of any size with extracapsular extension or lymph nodes enlargement with unknown source, any sizes of nodules with history of head and neck radiation, family history of thyroid carcinoma in two or more first degree relatives, multiple endocrine neoplasia type II, and increased calcitonin levels. However, increased calcitonin levels can also be attributable to smoking, chronic alcohol consumption, usage of proton pump inhibitors, and renal failure. The Bethesda System for Reporting Thyroid Cytopathology is the system used to report whether the thyroid cytological specimen is benign or malignant.",
+        "ID: wiki20220301en184, Content: Signs and symptoms Worrisome sign and symptoms include voice hoarseness, rapid increase in size, compressive symptoms (such as dyspnoea or dysphagia) and appearance of lymphadenopathy. Investigations TSH \u2013 A thyroid-stimulating hormone level should be obtained first. If it is suppressed, then the nodule is likely a hyperfunctioning (or \"hot\") nodule. These are rarely malignant. FNAC \u2013 fine needle aspiration cytology is the investigation of choice given a non-suppressed TSH. Imaging \u2013 Ultrasound and radioiodine scanning. Thyroid scan 85% of nodules are cold nodules, and 5\u20138% of cold and warm nodules are malignant. 5% of nodules are hot. Malignancy is virtually non-existent in hot nodules."
+    ],
+    "response": {
+        "content": "The next best step is to perform a total thyroidectomy and left central neck dissection.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

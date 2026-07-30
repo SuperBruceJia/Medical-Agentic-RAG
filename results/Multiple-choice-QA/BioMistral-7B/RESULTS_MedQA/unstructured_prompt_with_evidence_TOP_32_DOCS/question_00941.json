@@ -1,0 +1,17 @@
+{
+    "background": "A 49-year-old man comes to the physician for a routine health maintenance examination. He feels well and has no history of serious illness. He has smoked one pack of cigarettes daily for the past 25 years and drinks two to three glasses of wine weekly. This patient should be counseled about increased risk for which of the following conditions?",
+    "option": "\nA. Pancreatic adenocarcinoma \nB. Esophageal varices \nC. Porcelain gallbladder \nD. Hepatic steatosis\n",
+    "ground_truth": "A",
+    "prediction": "D",
+    "document": [
+        "ID: PMC3703939, Content: A 55-year-old man presents to the primary care clinic for a routine health maintenance examination. He has hypertension, for which he takes a thiazide diuretic, and diabetes, which is well controlled with metformin therapy. He has no known allergies to medications. He does not smoke, and he drinks two to three beers each week. He works as an accountant and stays active by going to the gym five times a week. His blood pressure at this visit is 130/66 mm Hg. His glycated hemoglobin level, as measured recently, was 6.3%. His body-mass index (the weight in kilograms divided by the square of the height in meters) is 28. He has no symptoms of urinary frequency or difficulty voiding. He has never undergone prostate-specific antigen (PSA) testing, and at his most recent digital rectal examination, which was performed 5 years ago, no abnormalities were detected."
+    ],
+    "response": {
+        "content": " <final_result>D. Hepatic steatosis</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

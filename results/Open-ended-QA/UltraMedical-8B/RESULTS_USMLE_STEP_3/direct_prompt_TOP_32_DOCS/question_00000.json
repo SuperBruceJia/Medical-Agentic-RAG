@@ -1,0 +1,19 @@
+{
+    "background": "A 30-year-old woman comes to the office because of a 3-day history of joint pain in her hands and a rash over her chest and arms that is slowly resolving. The joint pain in her hands has persisted and is exacerbated by writing or typing. She rates the pain as a 3 on a 10-point scale. The patient is a preschool teacher and reports that one of her students had a facial rash and fever 1 week prior to the development of her symptoms. The patient's medical history is unremarkable and her only medication is an oral contraceptive. She is in a monogamous relationship with her husband. She does not smoke cigarettes, drink alcoholic beverages, or use illicit drugs. BMI is 22 kg/m² . Vital signs are temperature 38.1°C (100.5°F), pulse 94/min, respirations 18/min, and blood pressure 107/58 mm Hg. Physical examination discloses a blanching, erythematous, papular rash on the anterior chest and proximal upper extremities. The first and second metacarpophalangeal joints of both hands are tender and swollen. The wrist joints also are tender to palpation but there is minimal swelling. Which of the following microorganisms is most likely to have caused this patient's symptoms?",
+    "option": "\nA. Adenovirus \nB. Borrelia burgdorferi \nC. Coxsackievirus \nD. Ehrlichia chaffeensis \nE. Parvovirus B19\n",
+    "ground_truth": "E",
+    "prediction": "Streptococcus pyogenes",
+    "document": [
+        "ID: NEJMcpc2211421, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107346, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115850, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Streptococcus pyogenes</final_result>\n\nThe patient's presentation is suggestive of acute rheumatic fever (ARF), which is a sequela of an infection with group A Streptococcus (GAS), typically Streptococcus pyogenes. The history of a facial rash and fever in a classmate, followed by the patient's symptoms, is consistent with the prodromal phase of streptococcal pharyngitis, which can precede ARF. The rash described could be a scarlatiniform rash, which is associated with streptococcal infections. The joint pain, particularly in the metacarpophalangeal joints, along with the rash and fever, fits the major criteria for ARF. The patient's elevated temperature and the absence of other more common causes of her symptoms support this diagnosis. The use of oral contraceptives is mentioned, but there is no direct link between oral contraceptives and ARF, and it is not a relevant factor in this case. The patient's monogamous relationship with her husband makes a sexually transmitted cause of her symptoms less likely.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

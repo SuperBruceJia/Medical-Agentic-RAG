@@ -1,0 +1,17 @@
+{
+    "background": "A 45-year-old mechanic presents to the emergency department complaining of acute-onset shortness of breath while repairing a plowing tractor for his neighbor. The patient denies having any history of asthma or respiratory symptoms, and does not smoke. His temperature is 99.8°F (37.7°C), pulse is 65/min, blood pressure is 126/86 mmHg, and respirations are 20/min. His oxygen saturation is 97%. On exam, he is pale and diaphoretic. His pupils are contracted. Diffuse wheezes are noted in all lung fields. What is the best treatment for his condition?",
+    "option": "\nA. Succinylcholine \nB. Inhaled ipratropium and oxygen \nC. Atropine and pralidoxime \nD. Inhaled albuterol and oxygen\n",
+    "ground_truth": "C",
+    "prediction": "The patient should be given oxygen and epinephrine. If he does not improve, he should be intubated. ",
+    "document": [
+        "ID: NEJMcpc1900598, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>The patient should be given oxygen and epinephrine. If he does not improve, he should be intubated. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

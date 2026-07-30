@@ -1,0 +1,19 @@
+{
+    "background": "A 4082-g (9-lb) male newborn is delivered in the hospital at 40 weeks' gestation to a 28-year-old primigravid woman. Pregnancy and delivery were uncomplicated. Apgar scores were 8 and 9 at 1 and 5 minutes, respectively. Examination of the newborn's tongue shows a small blind pit in the midline located near the intersection of the anterior two-thirds and the posterior one-third. Ultrasonography of the neck shows a mass attached to the hyoid bone. Cells in the mass produce a hormone that binds to which of the following?",
+    "option": "\nA. G protein-linked receptors \nB. Ligand-gated ion channels \nC. Nuclear receptors \nD. Receptor tyrosine kinases \nE. σ Receptors\n",
+    "ground_truth": "C",
+    "prediction": " Thyroid-stimulating hormone (TSH) receptor ",
+    "document": [
+        "ID: NEJMcpc2100277, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100277, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100277, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Thyroid-stimulating hormone (TSH) receptor </final_result>\n\nExplanation: The newborn's presentation suggests a diagnosis of thyroglossal duct cyst or possibly a lingual thyroid, given the location of the blind pit on the tongue. Thyroglossal duct cysts are remnants of the thyroglossal duct, an embryologic structure that forms during the descent of the thyroid gland from the base of the tongue to its normal position in the neck. If the thyroid gland does not descend properly, it can become trapped at the site of the thyroglossal duct, which can result in a cyst. The mass attached to the hyoid bone seen on ultrasonography is consistent with this diagnosis.\n\nThe hormone produced by cells in the mass would likely be thyroglobulin or thyroid hormones (T3 and T4), as these are the main products of thyroid tissue. However, the question specifically asks which hormone binds to the TSH receptor. In a thyroglossal duct cyst, the thyroid tissue may be present, and it would produce thyroid hormones, but these hormones would not bind to the TSH receptor. Instead, the TSH receptor is typically found on normal thyroid follicular cells and binds thyroid-stimulating hormone (TSH), which is secreted by the pituitary gland to stimulate thyroid hormone production.\n\nHowever, in the context of the question, if the cyst contains thyroid tissue that is capable of producing thyroid hormones, these hormones would act on the thyroid gland via the TSH receptor. In the case of a lingual thyroid, which is thyroid tissue located at the base of the tongue, the thyroid hormones would also act on the TSH receptor to stimulate the thyroid gland. Since the TSH receptor is the only one listed that would bind thyroid hormones produced by thyroid tissue, and given the context of the question, the best answer would be the TSH receptor. It's important to note that in a typical thyroglossal duct cyst, the thyroid tissue may not be functional and thus may not produce thyroid hormones that bind to the TSH receptor.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

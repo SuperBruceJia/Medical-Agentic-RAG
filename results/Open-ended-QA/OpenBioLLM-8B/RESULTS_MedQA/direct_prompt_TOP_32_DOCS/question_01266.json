@@ -1,0 +1,19 @@
+{
+    "background": "A 45-year-old male with a history of diabetes and poorly controlled hypertension presents to his primary care physician for an annual check-up. He reports that he feels well and has no complaints. He takes enalapril and metformin. His temperature is 98.8°F (37.1°C), blood pressure is 155/90 mmHg, pulse is 80/min, and respirations are 16/min. His physician adds another anti-hypertensive medication to the patient’s regimen. One month later, the patient returns to the physician complaining of new onset lower extremity swelling. Which of the following medications was likely prescribed to this patient?",
+    "option": "\nA. Metoprolol \nB. Verapamil \nC. Nifedipine \nD. Hydrochlorthiazide\n",
+    "ground_truth": "C",
+    "prediction": "ACE inhibitor",
+    "document": [
+        "ID: NEJMcpc1913477, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1800926, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC6936381, Content: He was most concerned about the general worsening of his numerous chronic medical conditions. His diabetes had been diagnosed roughly 30 years ago and he had progressed to requiring insulin about 4–5 years prior to our visit. His diabetes was only marginally controlled (haemoglobin A1c 7.3%) despite steady escalation of insulin dosing and significant diet and lifestyle efforts. He was on 12 different medications (box 1) and had experienced troublesome side effects, particularly weight gain. His ‘tipping point’ was his recent diagnosis of hyperphosphataemia (phosphorus 4.8 mg/dL) and a conversation with his nephrologist in which he was told that he might progress to the need for dialysis in as soon as 5 years. Box 1 Baseline medications Amlodipine 2.5 mg daily. Aspirin 81 mg daily. Carvedilol 25 mg two times per day. Hydrochlorothiazide 12.5 mg daily. Losartan 100 mg daily. Pravastatin 40 mg daily. Insulin glargine 140 units nightly."
+    ],
+    "response": {
+        "content": "<final_result>ACE inhibitor</final_result>Explanation: The patient's presentation of lower extremity swelling after the addition of another anti-hypertensive medication suggests the development of peripheral edema. ACE inhibitors, such as enalapril, are known to cause peripheral edema as a side effect. This is due to the inhibition of angiotensin-converting enzyme (ACE), which leads to decreased production of angiotensin II and increased levels of bradykinin. Bradykinin is a potent vasodilator, and its accumulation can cause dilation of the blood vessels in the extremities, leading to fluid leakage and swelling. Therefore, the medication likely prescribed to this patient is an ACE inhibitor, which is consistent with the development of peripheral edema as a side effect.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 45-year-old man presents to his primary care provider for two weeks of low-grade fever and sore throat. Upon further questioning, the patient is found to have unprotected sex with both men and women with 3-5 partners per month. On workup, he is found to have an HIV viral load of 15,000 copies/mL with a CD4+ of 170 cells/mm^3. He is started on medical therapy. What should be included in his medication regimen?",
+    "option": "\nA. Azithromycin \nB. Fluconazole \nC. Folinic acid \nD. Tetrahydrofolic acid\n",
+    "ground_truth": "C",
+    "prediction": "{'content': 'The patient should be started on a combination antiretroviral therapy (cART) regimen. The preferred first-line cART regimen for HIV infection consists of a two-drug combination of an integrase inhibitor and a nucleoside reverse transcriptase inhibitor (NRTI). This is because integrase inhibitors have shown better efficacy and tolerability compared to other classes of antiretroviral drugs, and they are less likely to cause adverse effects such as lipid abnormalities and insulin resistance. NRTIs are preferred because they have a long history of use, established safety profiles, and effective against HIV reverse transcriptase enzyme. Additionally, the inclusion of an NRTI helps to improve the overall effectiveness of the cART regimen. Therefore, the best therapy for this patient would be a combination of an integrase inhibitor and an NRTI.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc2211421, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107345, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211421, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The patient should be started on a combination antiretroviral therapy (cART) regimen. The preferred first-line cART regimen for HIV infection consists of a two-drug combination of an integrase inhibitor and a nucleoside reverse transcriptase inhibitor (NRTI). This is because integrase inhibitors have shown better efficacy and tolerability compared to other classes of antiretroviral drugs, and they are less likely to cause adverse effects such as lipid abnormalities and insulin resistance. NRTIs are preferred because they have a long history of use, established safety profiles, and effective against HIV reverse transcriptase enzyme. Additionally, the inclusion of an NRTI helps to improve the overall effectiveness of the cART regimen. Therefore, the best therapy for this patient would be a combination of an integrase inhibitor and an NRTI.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

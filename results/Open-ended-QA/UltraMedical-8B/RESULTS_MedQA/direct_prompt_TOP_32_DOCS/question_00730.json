@@ -1,0 +1,19 @@
+{
+    "background": "A 5-year-old Syrian immigrant and her family present for an immigration physical. Her mother describes photophobia, bilateral lacrimation, eye itching, and eyelid swelling for the last week. She is known to have an allergy to cephalosporins. She was born at 39 weeks gestation via spontaneous vaginal delivery. She has met all of her developmental milestones and most of her vaccines. Her vital signs are as follows: blood pressure 105/60 mm Hg, heart rate 98/min, respiratory rate 18/min, and temperature 37.0°C (98.6°F). The physical examination is mostly normal except for her eye exam as presented in the image below. Which of the following statements is true regarding treatment of this patient’s condition?",
+    "option": "\nA. A third-generation cephalosporin would be the best treatment option in case the child did not have an actual allergy. \nB. The child should be treated with topical bacitracin. \nC. The best treatment option is oral tetracycline. \nD. The child should be administered a single dose of oral azithromycin.\n",
+    "ground_truth": "D",
+    "prediction": "Topical antihistamines or mast cell stabilizers, such as ketotifen or olopatadine, are appropriate for treating allergic conjunctivitis in this patient. Since she is allergic to cephalosporins, systemic antibiotics should be avoided unless there is evidence of a bacterial superinfection. The management should be symptomatic and aimed at controlling the allergic response. In severe cases, oral antihistamines may be used, but given the patient's age and the allergic reaction to cephalosporins, it is important to choose medications that do not cross-react with penicillins or cephalosporins. Topical treatments are preferred to minimize systemic absorption and side effects. In cases where a bacterial infection is suspected, alternative antibiotics that the patient is not allergic to should be considered, and the use of prophylactic antibiotics is not recommended for allergic conjunctivitis. An ophthalmologist may be consulted for further management if the condition does not improve with topical treatment. ",
+    "document": [
+        "ID: NEJMcpc2211511, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2309726, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107346, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Topical antihistamines or mast cell stabilizers, such as ketotifen or olopatadine, are appropriate for treating allergic conjunctivitis in this patient. Since she is allergic to cephalosporins, systemic antibiotics should be avoided unless there is evidence of a bacterial superinfection. The management should be symptomatic and aimed at controlling the allergic response. In severe cases, oral antihistamines may be used, but given the patient's age and the allergic reaction to cephalosporins, it is important to choose medications that do not cross-react with penicillins or cephalosporins. Topical treatments are preferred to minimize systemic absorption and side effects. In cases where a bacterial infection is suspected, alternative antibiotics that the patient is not allergic to should be considered, and the use of prophylactic antibiotics is not recommended for allergic conjunctivitis. An ophthalmologist may be consulted for further management if the condition does not improve with topical treatment. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

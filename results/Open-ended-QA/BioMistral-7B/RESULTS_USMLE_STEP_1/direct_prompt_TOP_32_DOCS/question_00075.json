@@ -1,0 +1,17 @@
+{
+    "background": "A 27-year-old woman comes to the emergency department because of a 1-hour history of severe shortness of breath. She has just returned from a cross-country flight. She has a history of borderline hypertension. Her temperature is 36.9\u00b0C (98.5\u00b0F), pulse is 113/min, respirations are 28/min, and blood pressure is 138/85 mm Hg. Physical examination shows that the right calf has an increased circumference compared with the left calf, and there is tenderness behind the right knee. Which of the following is the most likely underlying cause of this patient's condition?",
+    "option": "\nA. Antithrombin III deficiency \nB. Factor V Leiden mutation \nC. Glanzmann thrombasthenia \nD. Protein C deficiency \nE. von Willebrand disease\n",
+    "ground_truth": "B",
+    "prediction": "Deep vein thrombosis",
+    "document": [
+        "ID: PMC6657803, Content: A 64-YEAR-OLD MAN PRESENTED TO THE EMERGENCY DEPARTMENT WITH a 2-week history of worsening shortness of breath. He had been in good health previously and had not undergone recent surgeries or had periods of prolonged immobilization. The oxygen saturation was 84% while he was breathing ambient air, and the blood pressure was 156/103 mm Hg. A physical examination was notable for swelling of the right calf. An electrocardiogram showed extreme right-axis deviation and T-wave inversions in the lateral leads. Computed tomography of the chest showed thrombus in both the right and left pulmonary arteries (Panel A, arrows), as well as a linear density in the right ventricle. Transthoracic echocardiography confirmed the presence of a 6-cm thrombus in the right ventricle (see video). Duplex ultrasonography showed extensive deep venous thrombosis in the right leg. The patient underwent surgical thrombectomy, which resulted in reduction of an extensive clot burden (Panel B)."
+    ],
+    "response": {
+        "content": " <final_result>Deep vein thrombosis</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

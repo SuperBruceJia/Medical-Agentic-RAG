@@ -1,0 +1,51 @@
+{
+    "background": "A 38-year-old woman presents to her primary care physician for her yearly exam. Her only complaint is difficulty losing weight. Her BMI is 34 kg/m^2. In addition to a standard physical exam, the physician orders a glucose tolerance test. The woman's fasting blood glucose level is 120 mg/dL and two-hour post 75g glucose load blood glucose level is 190 mg/dL. The physician informs the patient that she is \"pre-diabetic\" or at risk of developing diabetes and recommends lifestyle modification with follow-up in 6 months. Which of the following endogenous signaling molecules or receptors will increase insulin sensitivity in this patient?",
+    "option": "\nA. Catecholamines \nB. Glucagon \nC. Glucocorticoids \nD. Peroxisome proliferator-activated receptor gamma\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: The oral glucose suppression test involves an intake of 75 gm of glucose with measurement of growth hormone levels at 0, 60, and 120 minutes; a growth hormone level of <1 μg/L usually excludes the diagnosis of acromegaly. Around 30% of patients with acromegaly can have increased prolactin levels. Additional diagnostic studies are frequently performed in patients with acromegaly to evaluate the comorbid conditions associated with this disorder. Patients with acromegaly have an increased risk of thyroid nodules or cancer and cardiac valve abnormalities; therefore, a thyroid ultrasound and echocardiogram should performed as clinically indicated.",
+        "ID: PMC8063267, Content: Nine years before this presentation, a randomly obtained blood glucose level was 217 mg per deciliter (12.0 mmol per liter), and the patient reported polyuria. At that time, the glycated hemoglobin level was 5.8% (reference range, 4.3 to 5.6); the hemoglobin level was normal. One year later, the glycated hemoglobin level was 5.9%. The height was 165.1 cm, the weight 72.6 kg, and the body-mass index (BMI; the weight in kilograms divided by the square of the height in meters) 26.6. The patient received a diagnosis of prediabetes and was referred to a nutritionist. She made changes to her diet and lost 4.5 kg of body weight over a 6-month period; the glycated hemoglobin level was 5.5%.",
+        "ID: NCT00131378, Content: IGF-I within the lowest 2 quartiles for age and gender 3.",
+        "ID: GeneReviews, Content: Annual liver ultrasound examinations should start at age five years. Bone density exam is recommended when puberty is complete. : Excessive amounts of simple sugars; glucagon administration as a rescue therapy for hypoglycemia; growth hormone therapy for short stature; contact sports when hepatomegaly is present. : If the family-specific pathogenic variants are known, it is appropriate to offer molecular genetic testing to at-risk sibs so that early treatment and avoidance of factors that exacerbate disease can be initiated. GSD VI is inherited in an autosomal recessive manner. At conception, each sib of an affected individual has a 25% chance of being affected, a 50% chance of being an asymptomatic carrier, and a 25% chance of being unaffected and not a carrier.",
+        "ID: NEJMcpc2115848, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NCT01191268, Content: ",
+        "ID: Endotext, Content: Upon initial diagnosis of type 2 diabetes, all patients should undergo lifestyle modifications with changes in diet and exercise. When diet and exercise are no longer able to control hyperglycemia, pharmacological treatment should be initiated. There is a wide range of available pharmacologic therapy for treatment of type 2 diabetes. Choosing the right agent involves understanding the patient’s underlying pathophysiology. For example, in obese type 2 diabetic patients, insulin resistance and hyperinsulinemia are the classic abnormalities. Pharmacological treatment should focus on agents that decrease insulin resistance and suppress glucagon production. Oral anti-diabetic agents that stimulate insulin secretion may not be as effective when insulin deficiency is not the primary abnormality.",
+        "ID: NEJMcpc2115848, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 38-year-old woman presents to her primary care physician for her yearly exam. Her only complaint is difficulty losing weight. Her BMI is 34 kg/m^2. In addition to a standard physical exam, the physician orders a glucose tolerance test. The woman's fasting blood glucose level is 120 mg/dL and two-hour post 75g glucose load blood glucose level is 190 mg/dL. The physician informs the patient that she is \"pre-diabetic\" or at risk of developing diabetes and recommends lifestyle modification with follow-up in 6 months. Which of the following endogenous signaling molecules or receptors will increase insulin sensitivity in this patient?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Catecholamines \nB. Glucagon \nC. Glucocorticoids \nD. Peroxisome proliferator-activated receptor gamma\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-75f34b4cffbb4092ba265cc532a8c3a9",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Catecholamines: These are typically associated with the 'fight or flight' response and can actually decrease insulin sensitivity by promoting glycogenolysis and gluconeogenesis. B. Glucagon: This hormone increases blood glucose levels and is antagonistic to insulin, thus it would not increase insulin sensitivity. C. Glucocorticoids: These hormones have catabolic and anti-inflammatory effects but can also lead to insulin resistance, which is counterproductive in a patient at risk of developing diabetes. D. Peroxisome proliferator-activated receptor gamma (PPAR-\\u03b3): This is a nuclear receptor that plays a crucial role in adipogenesis and glucose metabolism. Activation of PPAR-\\u03b3 can increase insulin sensitivity and is a target for some antidiabetic medications.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the patient's condition and the need to increase insulin sensitivity, the best option is:\n\n<final_result>D. Peroxisome proliferator-activated receptor gamma</final_result>\n\nPeroxisome proliferator-activated receptor gamma (PPAR-γ) is a nuclear receptor that plays a crucial role in adipogenesis and glucose metabolism. Activation of PPAR-γ can increase insulin sensitivity and is a target for some antidiabetic medications, making it the most suitable choice for this patient who is at risk of developing diabetes.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

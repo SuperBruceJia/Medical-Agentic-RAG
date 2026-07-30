@@ -1,0 +1,17 @@
+{
+    "background": "A 27-year-old woman, gravida 2, para 1, at 40 weeks' gestation is admitted to the hospital in active labor. The patient reports severe pelvic pain. Pregnancy has been complicated by gestational diabetes. Pregnancy and delivery of her first child were uncomplicated. Current medications include insulin, folic acid, and a multivitamin. Vital signs are within normal limits. The cervix is 100% effaced and 10 cm dilated; the vertex is at -1 station. The fetal heart rate is reactive with no decelerations. Epidural anesthesia is performed and the patient's symptoms improve. Ten minutes later, the patient has dizziness. Her pulse is 68/min, respirations are 16/min, and blood pressure is 90/60 mm Hg. Intravenous fluid resuscitation is begun. Which of the following is the most likely underlying cause of the patient's hypotension?",
+    "option": "\nA. Sympathetic block \nB. Hypovolemia \nC. Acute pulmonary hypertension \nD. Aortocaval compression\n",
+    "ground_truth": "A",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: Patients sensitive to volume overload, such as those with mitral stenosis, can rapidly decline cardiopulmonary function from this phenomenon. After relieving the inferior vena cava obstruction from the gravid uterus in the post-partum period, cardiac output increases by 60% to 80% compared to pre-pregnancy levels, and there is a massive transfer of fluids from the extravascular space to the intravascular space. Women with cardiovascular issues are at the greatest risk of pulmonary edema in the second stage of labor and during the postpartum period. The 2 main methods of neuraxial anesthesia during labor and delivery are epidural anesthesia and combined spinal-epidural anesthesia."
+    ],
+    "response": {
+        "content": " <final_result>D. Aortocaval compression</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

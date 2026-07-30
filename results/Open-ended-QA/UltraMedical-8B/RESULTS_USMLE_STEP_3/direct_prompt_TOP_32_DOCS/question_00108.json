@@ -1,0 +1,19 @@
+{
+    "background": "A 55-year-old man is brought to the emergency department by his wife because he told her he did not want to live anymore. During the past 6 weeks, he has experienced fatigue, loss of interest in usual activities, a 7-kg (15-lb) weight loss, and insomnia. He has no history of serious medical or psychiatric illness. Vital signs are temperature 37.0°C (98.6°F), pulse 80/min, respirations 16/min, and blood pressure 140/82 mm Hg. Physical examination discloses no abnormalities. Beck Depression Inventory score is 35 (severely depressed). He says he feels guilty that his investments have not done well and that he has ruined his family finances. He reports he hears voices at night telling him he has sinned. In addition to olanzapine, which of the following is the best treatment option for this patient?",
+    "option": "\nA. Divalproex \nB. Fluoxetine \nC. Lamotrigine \nD. Lithium carbonate \nE. No other therapy is necessary\n",
+    "ground_truth": "B",
+    "prediction": "Cognitive-behavioral therapy (CBT) with pharmacotherapy",
+    "document": [
+        "ID: NEJMcpc2027090, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211356, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115857, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Cognitive-behavioral therapy (CBT) with pharmacotherapy</final_result>\n\nThis patient is presenting with symptoms consistent with major depressive disorder (MDD) and possibly a psychotic depression given the auditory hallucinations. The treatment of choice for psychotic depression includes a combination of antipsychotic medication and antidepressants. Olanzapine, an atypical antipsychotic, is already being used to manage the psychotic symptoms. In addition to olanzapine, an antidepressant should be added to the treatment regimen. A selective serotonin reuptake inhibitor (SSRI) or a serotonin-norepinephrine reuptake inhibitor (SNRI) is typically used as the first-line pharmacotherapy for MDD. However, given the severity of the depressive symptoms and the presence of psychotic features, a combination of an SSRI/SNRI and olanzapine may be considered.\n\nCBT is an evidence-based psychotherapeutic approach that is effective for treating depression. It can help the patient develop coping strategies, challenge and change negative thought patterns, and improve interpersonal functioning. When combined with pharmacotherapy, CBT can provide a more comprehensive treatment plan and potentially improve outcomes.\n\nIt is important to note that the treatment plan should be individualized, and the patient's preferences and any comorbid conditions should be taken into account. Regular follow-up and monitoring for side effects are also essential components of care.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A patient presents to the emergency department with severe pain in her head. She states that the pain started 1 hour ago after rugby practice. Typically, she takes a special medication for bad headaches, but this time she took 2 doses and noticed no improvement in her symptoms. The patient's current medications that she can recall include sumatriptan and naproxen. She has been admitted to the hospital several times recently for panic attacks and suicide attempts. Her temperature is 99.2°F (37.3°C), blood pressure is 129/65 mmHg, pulse is 90/min, respirations are 15/min, and oxygen saturation is 98% on room air. The patient is given dihydroergotamine, IV fluids, and is started on 100% oxygen. Two hours later, the patient demonstrates slurring of her speech. On physical exam there is drooping of the left side of her mouth, and her left upper extremity demonstrates 2/5 strength. A head CT is ordered. Which of the following is the most likely cause of this patient's current presentation?",
+    "option": "\nA. Hemorrhagic stroke \nB. Ischemic stroke secondary to a thrombus \nC. Medication reaction \nD. Psychogenic symptoms\n",
+    "ground_truth": "C",
+    "prediction": "Ischemic stroke",
+    "document": [
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402484, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Ischemic stroke</final_result>\n\nThe patient's presentation with severe headache following physical exertion, use of sumatriptan, and subsequent development of neurological deficits (slurred speech, facial droop, and arm weakness) raises concern for a complicated migraine or a cerebral ischemic event. The use of sumatriptan, a selective serotonin receptor agonist, can be associated with cerebrovascular events, particularly in patients with migraine history. However, the acute onset of neurological deficits in the setting of a headache, especially with the slurring of speech and unilateral weakness, is more suggestive of an ischemic stroke rather than a complicated migraine.\n\nThe head CT, which is a critical diagnostic tool in the evaluation of acute stroke, can help differentiate between ischemic and hemorrhagic stroke. Although the CT findings are not provided in the scenario, the clinical presentation is highly suggestive of an ischemic stroke, and immediate management with tissue plasminogen activator (tPA) could be considered if the CT is negative for hemorrhage and the patient presents within the therapeutic window (typically within 4.5 hours of symptom onset).\n\nThe patient's history of panic attacks and suicide attempts may be relevant to her overall health but does not directly contribute to the diagnosis of the current neurological event. The administration of dihydroergotamine, a medication used for migraine treatment, could potentially increase the risk of vasoconstriction and contribute to an ischemic event, particularly in the setting of other risk factors.\n\nIn summary, the most likely cause of this patient's current presentation is an ischemic stroke, and she should be managed accordingly with a focus on rapid assessment, imaging, and potentially thrombolytic therapy, depending on the timing and results of the head CT.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

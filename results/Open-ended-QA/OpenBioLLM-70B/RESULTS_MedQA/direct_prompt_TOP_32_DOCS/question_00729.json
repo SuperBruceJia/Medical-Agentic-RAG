@@ -1,0 +1,12 @@
+{
+    "background": "A 6-week-old male infant is brought to the physician by his mother because of a 2-day history of recurrent nonbilious vomiting. Vomiting occurs almost immediately after most feeds. Each time, he becomes irritable while feeding and refuses to finish the bottle. He was born at 37 weeks' gestation and weighed 3300 g (7 lb 4 oz); he currently weighs 4000 g (8 lb 13 oz). He has Down syndrome. His vaccinations are up-to-date. He appears agitated and cries during the examination. His temperature is 37.2°C (99°F), pulse is 156/min, respirations are 32/min, and blood pressure is 100/49 mm Hg. Examination shows upward slanting of the eyelids, a broad and flat nasal bridge, and a single transverse palmar crease on both hands. The abdomen is soft and nontender. A 2.5-cm (1-inch) epigastric mass is palpated. Cardiac examination shows no abnormalities. Arterial blood gas analysis is within normal limits. Further diagnostic evaluation of the patient is most likely to show which of the following?",
+    "option": "\nA. Dilated colon segment on abdominal x-ray \nB. Detection of rotavirus antigen on enzyme immunoassay (EIA) \nC. Elongated and thickened pylorus on abdominal ultrasound \nD. Tripple bubble sign on abdominal x-ray\n",
+    "ground_truth": "C",
+    "prediction": " Hypochloremic metabolic alkalosis ",
+    "document": [
+        "ID: NEJMcpc2309725, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904048, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904048, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': '<final_result> Hypochloremic metabolic alkalosis </final_result> This answer is based on the clinical presentation of recurrent nonbilious vomiting in a 6-week-old male infant with Down syndrome and the palpation of a 2.5-cm epigastric mass. These findings are suggestive of pyloric stenosis, which is a common cause of projectile vomiting in infants. Pyloric stenosis leads to the loss of hydrochloric acid from the stomach, resulting in hypochloremic metabolic alkalosis. The arterial blood gas analysis would show an elevated pH and decreased chloride levels, confirming this diagnosis.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

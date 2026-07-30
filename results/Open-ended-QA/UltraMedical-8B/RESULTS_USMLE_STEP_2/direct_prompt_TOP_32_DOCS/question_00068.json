@@ -1,0 +1,19 @@
+{
+    "background": "A 7-year-old girl is brought to the clinic by her father because of behavior problems at school since she started second grade 6 months ago. Her teacher is concerned because she cannot sit still or complete tasks and is not learning at the same pace as her classmates. Psychoeducational testing shows normal intelligence. The father says his daughter’s behavior problems have worsened since last year. She snores at night and wets the bed several nights weekly. She has no history of serious illness and receives no medications. She has been at the 25th percentile for height and weight for the past 3 years. Pulse is 105/min and regular, respirations are 22/min, and blood pressure is 105/65 mm Hg. The tonsils are 3+. Cardiopulmonary and abdominal examinations show no abnormalities. On neurologic examination, cranial nerves are intact. Deep tendon reflexes are 2+ in all extremities. Finger-nose testing shows no abnormalities. Romberg sign is absent. Her gait is normal. Which of the following is the most appropriate next step in diagnosis?",
+    "option": "\nA. EEG \nB. Karyotype analysis \nC. MRI of the brain \nD. Polysomnography \nE. Thyroid function tests\n",
+    "ground_truth": "D",
+    "prediction": " Polysomnography ",
+    "document": [
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2103460, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2309726, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Polysomnography </final_result>\n\nThe patient's presentation of inattention, difficulty completing tasks, and learning difficulties at school, in conjunction with behavioral problems, could suggest attention-deficit/hyperactivity disorder (ADHD). However, the additional symptoms of snoring at night and bedwetting several nights a week suggest the possibility of obstructive sleep apnea (OSA), which can also cause inattention and hyperactivity due to disrupted sleep patterns. OSA can lead to secondary ADHD-like symptoms because of the chronic sleep deprivation and intermittent hypoxia it causes.\n\nThe presence of enlarged tonsils (3+) further supports the possibility of OSA. The normal intelligence and absence of other neurological abnormalities on examination make primary neurological disorders less likely.\n\nPolysomnography (PSG) is the gold standard for diagnosing OSA. It is a comprehensive recording of the biophysiological changes that occur during sleep and is used to diagnose sleep disorders. Given the patient's symptoms and physical findings, a PSG would be the most appropriate next step to confirm the diagnosis of OSA and to guide further management, which may include interventions such as adenotonsillectomy, continuous positive airway pressure (CPAP), or behavioral modifications.\n\nAfter confirming the diagnosis of OSA, if the symptoms of ADHD persist, a trial of ADHD medication could be considered, and further evaluation for ADHD could be warranted. However, addressing the underlying sleep disorder may improve the ADHD-like symptoms. It is also important to note that the child's growth percentile has been stable, which may be a clue that the current symptoms are not due to a chronic systemic illness but rather to a sleep-related issue.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

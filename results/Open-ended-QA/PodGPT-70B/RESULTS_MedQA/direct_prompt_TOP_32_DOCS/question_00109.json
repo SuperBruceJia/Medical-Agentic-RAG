@@ -1,0 +1,24 @@
+{
+    "background": "A 28-year-old man comes to the physician because of diarrhea and crampy abdominal pain for 5 weeks. He has had up to 4 bowel movements per day. Several times he noticed mucoid strings with the stool. He has abdominal bloating. Over the past month, has had a 3.2-kg (7-lb) weight loss. He has not had fever, cough, or bloody stools. He had a painful rash on his lower extremity 3 weeks ago that resolved spontaneously. He works as a pharmacy technician. His temperature is 37.3°C (98.8°F), pulse is 85/min, and blood pressure is 115/77 mm Hg. The abdomen is soft and nontender. His hemoglobin concentration is 11.9 g/dL, MCV is 79 fL, ferritin is 106 ng/dL, and platelet count is 410,000/mm3; serum concentrations of glucose, creatinine, and electrolytes are within the reference range. This patient's condition is most likely associated with which of the following findings?",
+    "option": "\nA. Increased serum VIP \nB. Stool leukocytes \nC. Melanosis coli \nD. Normal intestinal mucosa\n",
+    "ground_truth": "B",
+    "prediction": "Peripheral eosinophilia",
+    "document": [
+        "ID: NEJMcpc2211367, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1712223, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115849, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1902741, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1902741, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107354, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115850, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402499, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Peripheral eosinophilia</final_result>\n\nThe patient's symptoms, including diarrhea, crampy abdominal pain, mucoid strings in the stool, abdominal bloating, and weight loss, are suggestive of a gastrointestinal infection or inflammatory condition. The absence of fever, cough, or bloody stools helps to narrow the differential diagnosis. The patient's occupation as a pharmacy technician and the presence of a painful rash on the lower extremity that resolved spontaneously are also important clues. The laboratory results, including a low hemoglobin concentration and elevated platelet count, suggest a chronic inflammatory or infectious process. \n\nGiven these findings, the patient's condition is most likely associated with peripheral eosinophilia, which is a characteristic feature of certain parasitic infections, such as Strongyloides stercoralis or hookworm infestation, or inflammatory conditions like eosinophilic gastroenteritis. The presence of peripheral eosinophilia would support a diagnosis of one of these conditions, which could explain the patient's gastrointestinal symptoms and laboratory abnormalities.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

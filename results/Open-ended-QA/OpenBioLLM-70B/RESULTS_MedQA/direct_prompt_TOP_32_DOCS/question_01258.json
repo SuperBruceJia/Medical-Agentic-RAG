@@ -1,0 +1,12 @@
+{
+    "background": "A 24-year-old woman comes to the emergency department with her boyfriend 2 hours after an episode of loss of consciousness. She was seated and was being tattooed on her right upper flank when she became diaphoretic, pale, and passed out. According to her boyfriend, the patient slipped to the floor and her arms and legs moved in a jerky fashion for a few seconds. She regained consciousness within half a minute and was alert and fully oriented immediately. She has no history of serious illness. She works as an event manager and has had more stress than usual due to a recent concert tour. She appears well. Her temperature is 37°C (98.4°F), pulse is 68/min, respirations are 16/min, and blood pressure is 120/72 mm Hg. Her cardiopulmonary examination shows no abnormalities. Neurologic examination shows no focal findings. An ECG shows an incomplete right bundle branch block. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Vasovagal syncope \nB. Orthostatic syncope \nC. Cardiac arrhythmia \nD. Cardiac structural abnormality\n\"\n",
+    "ground_truth": "A",
+    "prediction": "Psychogenic nonepileptic seizure",
+    "document": [
+        "ID: NEJMcpc1900142, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402505, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2002420, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': \"<final_result>Psychogenic nonepileptic seizure</final_result> This diagnosis is the most likely given the patient's symptoms and the absence of any focal neurologic findings or abnormalities on the ECG. The episode occurred in a stressful situation, and the patient has had more stress than usual recently. The presence of an incomplete right bundle branch block on the ECG is not indicative of a seizure disorder.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

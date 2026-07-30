@@ -1,0 +1,24 @@
+{
+    "background": "A 64-year-old man comes to the physician with a 1-week history of sore mouth. He says that swallowing is not painful. He has had asthma for more than 20 years. His only medication is a high-dose combination salmeterol/fluticasone inhaler. His temperature is 37.1°C (98.8°F), pulse is 74/min, respirations are 14/min, and blood pressure is 125/65 mm Hg. A photograph of his oral mucosa is shown. Indirect mirror examination of the posterior oropharynx, larynx, and hypopharynx shows no abnormalities. Which of the following is the most appropriate next step in management?",
+    "option": "\nA. Fluconazole \nB. Isotretinoin \nC. Nystatin \nD. Penicillin V\n",
+    "ground_truth": "C",
+    "prediction": "\\nPrescribe nystatin oral suspension.\\n",
+    "document": [
+        "ID: NEJMcpc2107352, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1909625, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps2100980, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps2100980, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300910, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107352, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps2100980, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: A thorough otolaryngological examination evaluates the ears, conjunctiva, and nares for associated findings or referred symptoms mimicking pharyngitis. Evaluation of the oropharynx and neck should assess for tonsilar and pharyngeal erythema, swelling, and exudates along with lymphadenopathy. Exudates or a pseudomembrane favors a bacterial etiology, as do swollen and tender anterior cervical lymph nodes. Conjunctivitis, swelling of the nasal turbinates, oral ulcers, and postnasal drip favor nonbacterial etiologies. A skin examination revealing a red rash that feels like sandpaper indicates scarlet fever and GABS infection. Other rashes may suggest viral respiratory infections or syphilis."
+    ],
+    "response": {
+        "content": "<final_result>\nPrescribe nystatin oral suspension.\n</final_result>\n\nThe patient's presentation of a sore mouth without painful swallowing, along with the use of a high-dose inhaled corticosteroid (fluticasone), suggests the possibility of oral candidiasis (thrush), which is a common side effect of inhaled corticosteroids. Oral candidiasis typically presents as white plaques on the oral mucosa that can be wiped off, leaving a red base. The absence of pain on swallowing makes esophageal candidiasis less likely, which would present with painful swallowing (odynophagia).\n\nThe patient's vital signs are within normal limits, and there is no indication of systemic infection or other acute conditions that would require immediate intervention. The lack of abnormalities on indirect mirror examination of the posterior oropharynx, larynx, and hypopharynx further supports the likelihood of a localized oral mucosal condition rather than a more extensive oropharyngeal or laryngeal pathology.\n\nGiven this clinical picture, the most appropriate next step in management is to treat for oral candidiasis. Nystatin oral suspension is an antifungal medication that is commonly used to treat oral candidiasis. It is important to counsel the patient on the proper use of the medication, which typically involves swishing the suspension in the mouth for a certain period before swallowing to ensure adequate contact with the oral mucosa.\n\nAdditionally, it would be advisable to review the patient's inhaler technique to ensure that he is using the salmeterol/fluticasone inhaler correctly and to recommend rinsing the mouth with water after each use to reduce the risk of oral candidiasis. If the patient's symptoms do not improve with nystatin treatment, or if there is any concern for a more serious underlying condition, further evaluation and possibly referral to a specialist may be warranted.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

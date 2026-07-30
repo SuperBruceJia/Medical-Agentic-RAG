@@ -1,0 +1,19 @@
+{
+    "background": "A 7-year-old boy is rushed to the emergency room after losing consciousness 30 mins ago at home. The patient’s mother says that he has had a “running nose” for the past few days However, he did not receive any treatment for it, and his condition rapidly worsened today. He does not have any significant past medical history. His vaccination records are up to date. His temperature is 38.2°C (100.7°F), blood pressure is 90/50 mm Hg, heart rate is 120/min, and respiratory rate is 22/min. On physical examination, the patient is unresponsive. There is a petechial rash present on his chest, and he has some neck rigidity. Empiric intravenous antibiotics are started, and a lumbar puncture is performed. Which of the following is the most likely cause of this patient’s low blood pressure?",
+    "option": "\nA. Human immunodeficiency virus infection \nB. Hypertrophic cardiomyopathy \nC. Adrenocortical insufficiency \nD. Pheochromocytoma\n",
+    "ground_truth": "C",
+    "prediction": "Meningococcal septicemia",
+    "document": [
+        "ID: NEJMcpc1909620, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100279, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1512458, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Meningococcal septicemia</final_result>\n\nExplanation:\nThe clinical presentation of the 7-year-old boy includes a recent history of upper respiratory symptoms progressing to altered mental status, fever, hypotension (blood pressure of 90/50 mm Hg), tachycardia (heart rate of 120/min), and a petechial rash. The presence of neck rigidity and the subsequent lumbar puncture suggest a concern for meningitis. However, the hypotension and petechial rash are more suggestive of meningococcal septicemia, which can occur concurrently with meningococcal meningitis or as a separate entity.\n\nMeningococcal septicemia is a life-threatening condition caused by the bacterium Neisseria meningitidis. It can lead to a rapid decline in blood pressure due to widespread intravascular coagulation, leading to the formation of microthrombi and subsequent hypoperfusion of vital organs. The petechial rash is a classic sign of meningococcal septicemia, resulting from the septic emboli and bleeding into the skin.\n\nIntravenous antibiotics are indicated due to the high suspicion of bacterial infection, and the lumbar puncture is necessary to confirm the diagnosis of meningitis. Immediate management should include supportive care and rapid administration of antibiotics, as well as consideration for adjunctive therapies such as corticosteroids to reduce inflammation and improve outcomes in severe cases of meningococcal infection.\n\nThe combination of symptoms and signs in this patient, particularly the petechial rash and hypotension, makes meningococcal septicemia the most likely cause of the low blood pressure. Prompt recognition and treatment are critical to improve the prognosis of this potentially fatal condition.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

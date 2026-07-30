@@ -1,0 +1,19 @@
+{
+    "background": "A 56-year-old man is brought to the emergency department with severe dyspnea and a productive cough containing streaks of blood since the day before. He had a sudden pruritic papular rash on his right thigh when he was in the southwestern USA hiking in northern Arizona and New Mexico. The next day he developed severely painful inguinal swelling on the same side; however, he did not see a physician and controlled the pain with painkillers. There is no other history of serious illness. He does not take any other medications. He appears confused. The temperature is 39.5℃ (103.1℉), the pulse is 105/min, the respiration rate is 32/min, and the blood pressure is 95/45 mm Hg. Rales are heard in the lower lobe of the left lung on auscultation. The right inguinal lymph nodes are enlarged with a spongy consistency and an underlying hard core. The surrounding area is edematous without overlying erythema or cellulitis. A computerized tomography (CT) scan is shown in the picture. Which of the following best explains these findings?",
+    "option": "\nA. Lyme disease \nB. Malaria \nC. Plague \nD. Legionnaire's disease\n",
+    "ground_truth": "C",
+    "prediction": "{'content': \"The best answer is: The patient most likely has developed a severe form of coccidioidomycosis, which is also known as Valley fever. The exposure in the southwestern USA, the rash, and the subsequent lymphadenopathy with a hard core are characteristic of this infection. The pulmonary involvement with bloody sputum and the left lower lobe infiltrate on CT scan support this diagnosis. The patient's confusion and the high fever are consistent with disseminated disease, which can occur in a small percentage of cases. The edematous area without erythema or cellulitis is indicative of the subcutaneous nature of the infection.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: PMC5878384, Content: On examination, the patient was febrile to 39.5°C, tachycardic to 110s, tachypneic with a respiratory rate of 40 beats/min, oxygen saturation 88% on room air and blood pressure 114/73 mm Hg. He had no lymph node enlargement or jugular venous distension. There was a healed ulcer at the palate (figure 1). His left eye was injected. Heart rhythm was regular; no murmurs were heard. There were decreased basilar lung sounds bilaterally. The abdomen was mildly distended, non-tender with hepatomegaly. He had two discrete areas of erythema with palpable cords on the extensor surface of the left arm. Two ulcers were noted on the scrotum (figure 2). His neurological and musculoskeletal examinations were normal. The patient was triaged to the intensive care unit given his respiratory distress and hypoxia.",
+        "ID: NEJMcpc2100273, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2004979, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The best answer is: The patient most likely has developed a severe form of coccidioidomycosis, which is also known as Valley fever. The exposure in the southwestern USA, the rash, and the subsequent lymphadenopathy with a hard core are characteristic of this infection. The pulmonary involvement with bloody sputum and the left lower lobe infiltrate on CT scan support this diagnosis. The patient's confusion and the high fever are consistent with disseminated disease, which can occur in a small percentage of cases. The edematous area without erythema or cellulitis is indicative of the subcutaneous nature of the infection.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 49-year-old man comes to the physician because he has had multiple falls and multiple episodes of dizziness over the past 6 weeks. There is no personal or family history of serious illness. He drinks one pint of rum daily. He works as a foreman in a factory that produces industrial solvents. He is alert and oriented to time, place, and person. His temperature is 36.7°C (98.1°F), pulse is 88/min, and blood pressure is 108/70 mm Hg. Examination shows a wide-based gait. The patient is unable to stand with his feet together without support. There is a coarse tremor of the hands when he is asked to grab a pen. Muscle strength and tone are normal in all extremities. Sensation to pain, vibration, and position is intact bilaterally. Rapid alternating movements of the hands is impaired. Mental status examination shows no abnormalities. Which of the following is the most likely cause of this patient's condition?",
+    "option": "\nA. Korsakoff syndrome \nB. Methanol poisoning \nC. Cerebellar degeneration \nD. Wernicke's encephalopathy\n",
+    "ground_truth": "C",
+    "prediction": "Alcoholic cerebellar degeneration",
+    "document": [
+        "ID: NEJMcpc2402492, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913474, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312733, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Alcoholic cerebellar degeneration</final_result>\n\nThe patient's history of heavy alcohol use, clinical presentation of gait ataxia (wide-based gait, inability to stand with feet together), and impaired rapid alternating movements (dysdiadochokinesia) are indicative of cerebellar dysfunction. The presence of a coarse tremor and the absence of other neurological deficits further support a diagnosis related to the cerebellum. The patient's occupational exposure to industrial solvents may also contribute to his condition, but the most likely cause, given the history of significant alcohol consumption, is alcoholic cerebellar degeneration. This condition results from the toxic effects of alcohol on the cerebellum and is characterized by atrophy of the cerebellar vermis and hemispheres, leading to the clinical manifestations observed in this patient.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

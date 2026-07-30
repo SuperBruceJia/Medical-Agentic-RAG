@@ -1,0 +1,17 @@
+{
+    "background": "A 23-year-old woman is brought to the emergency department by her friend because of headache, vomiting, and diarrhea that developed rapidly 6 hours ago. She also has had associated fever, chills, generalized muscle pain, and diffuse rash. The patient previously was healthy and has had no known exposure to anyone who has been ill. Medical history is unremarkable and her only medication is an oral contraceptive. She is currently menstruating. She does not smoke cigarettes or use illicit drugs. She drinks one to two alcoholic beverages weekly. She is disoriented to person, place, and time. Vital signs are temperature 39.2°C (102.6°F), pulse 114/min, respirations 26/min, and blood pressure 82/44 mm Hg. Pulse oximetry on oxygen at 2 L/min via nasal cannula shows an oxygen saturation of 90%. Examination of the skin shows diffuse macular erythema. Lungs are clear to auscultation. Cardiac examination discloses normal heart sounds and no murmur. Bowel sounds are hypoactive. Results of laboratory studies are shown: Serum Blood ALT: 164 U/L Hemoglobin: 16.4 g/dL AST: 130 U/L WBC 14,300/mm³ with left shift Urea nitrogen: 57 mg/dL Platelet count 52,000/mm3 Creatinine 2.2 mg/dL Can you provide me a diagnosis for this case? Given your diagnosis, a response to which of the following choices below is the most likely cause of this patient's condition?",
+    "option": "\nA. Bacterial endotoxin \nB. Bacterial exotoxin \nC. Immunoglobulin E antibody \nD. Immunoglobulin G antibody \nE. Viral capsid \nF. Viral coat\n",
+    "ground_truth": "B",
+    "prediction": "A",
+    "document": [
+        "ID: NEJMcpc2027084, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " Based on the available information, the most likely cause of this patient's condition is <final_result>A. Bacterial endotoxin</final_result> and the explanation is that this patient presents with symptoms of an acute inflammatory response, including fever, chills, generalized muscle pain, diarrhea, and rash. These symptoms are consistent with endotoxin shock, which is caused by a systemic inflammatory response to bacterial endotoxins.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

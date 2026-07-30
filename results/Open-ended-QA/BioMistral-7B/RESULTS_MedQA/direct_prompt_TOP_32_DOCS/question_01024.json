@@ -1,0 +1,17 @@
+{
+    "background": "A 64-year-old man presents with severe respiratory distress. This has onset over the past 3 weeks, progressively worsening. Past history involves congestive heart failure (CHF). Due to concerns of concurrent pneumonia, sputum studies are ordered. Microscopic examination of his sputum demonstrates heart failure cells (hemosiderin-containing macrophages). Which of the following cellular organelles is significant in the formation of these cells?",
+    "option": "\nA. Endoplasmic reticulum (ER) \nB. Ribosomes \nC. Lysosomes \nD. Mitochondria\n",
+    "ground_truth": "C",
+    "prediction": "Lysosomes",
+    "document": [
+        "ID: Cardiac Resynchronization Therapy (CRT) in Chronic Heart Failure, Content: lining the alveolar septa; however, the underlying alveolar architecture was generally maintained ( and ). The interstitium of the alveolar septa was also variably expanded by increased amounts of collagen. Alveolar proteinosis was characterized by accumulations of brightly eosinophilic, wispy to globular, homogeneous, proteinaceous material filling the alveolar spaces; this proteinaceous material frequently contained acicular cholesterol crystals or cleft-like spaces. These lesions were invariably accompanied by chronic active inflammation which consisted of complex mixtures of predominantly macrophages and lymphocytes mixed with lesser numbers of neutrophils within the alveolar spaces and septa and low numbers of multinucleated giant cells; clear cleft-like spaces (cholesterol clefts) were frequently present among the inflammatory cells."
+    ],
+    "response": {
+        "content": " <final_result>Lysosomes</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "background": "A 23-year-old woman presents to the emergency department with abdominal pain. The patient states she has pain in the right side of her abdomen which started yesterday and has been worsening. She has experienced a few episodes of vomiting and diarrhea during this time. The patient has a past medical history of constipation which is treated with fiber supplements. Her temperature is 99.5°F (37.5°C), blood pressure is 110/68 mmHg, pulse is 110/min, respirations are 17/min, and oxygen saturation is 98% on room air. On physical exam, you note a young woman who appears to be in pain. Cardiopulmonary exam is within normal limits. Abdominal exam is notable for right lower quadrant pain that is reproducible when the left lower quadrant is palpated. The patient is given morphine. Which of the following is the next best step in management?",
+    "option": "\nA. Abdominal radiograph \nB. ß-hCG \nC. CT scan \nD. Stool occult blood\n",
+    "ground_truth": "B",
+    "prediction": "\\nThe next best step in management is to obtain an abdominal CT scan with IV contrast.\\n",
+    "document": [
+        "ID: NEJMcpc1609308, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107344, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1810391, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1810391, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616020, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100273, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402499, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616393, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>\nThe next best step in management is to obtain an abdominal CT scan with IV contrast.\n</final_result>\n\nThe patient presents with symptoms and signs suggestive of appendicitis, which include right lower quadrant abdominal pain, nausea, vomiting, and a positive Rovsing's sign (pain in the right lower quadrant when the left lower quadrant is palpated). The elevated pulse rate may indicate a systemic response to inflammation or infection. The initial management with morphine is appropriate for pain control, but it is important to proceed with diagnostic imaging to confirm the diagnosis and guide further management.\n\nAn abdominal CT scan with IV contrast is the imaging modality of choice for evaluating suspected appendicitis in adults, as it has high sensitivity and specificity for this condition. It can also help to identify other potential causes of abdominal pain if appendicitis is not present. Prompt diagnosis is crucial to prevent complications such as perforation or abscess formation. If the CT scan confirms appendicitis, the patient will likely require surgical intervention.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

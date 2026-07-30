@@ -1,0 +1,51 @@
+{
+    "background": "A 41-year-old man is brought to the emergency department after a suicide attempt. His wife found him on the bathroom floor with an empty bottle of medication next to him. He has a history of major depressive disorder. His only medication is nortriptyline. His pulse is 127/min and blood pressure is 90/61 mm Hg. Examination shows dilated pupils and dry skin. The abdomen is distended and there is dullness on percussion in the suprapubic region. An ECG shows tachycardia and a QRS complex width of 130 ms. In addition to intravenous fluid resuscitation, which of the following is the most appropriate pharmacotherapy?",
+    "option": "\nA. Naloxone \nB. Cyproheptadine \nC. Ammonium chloride \nD. Sodium bicarbonate\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: Patients with diphenhydramine toxicity present with an extension of adverse effects and generally include CNS depression and anticholinergic symptoms. Patients that present with mild to moderate poisoning exhibit more anticholinergic symptoms, which include dry mucous membranes, disorientation, tachycardia, mydriasis, urinary retention, hyperthermia, and decreased bowel sounds. Patients with more severe toxicity may also have severe delirium, seizures, psychosis, hypotension, dystonic reactions, hallucinations, and cardiac arrhythmias (i.e., QT prolongation and QRS prolongation). In rare cases, there are reports of rhabdomyolysis and renal failure in patients with prolonged agitation, coma, or seizures. An assessment utilizing the ABCDE (airway, breathing, circulation, disability, exposure) approach should be performed upon initial presentation to assess the severity of intoxication/overdose quickly.",
+        "ID: NEJMcpc1600838, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC4577656, Content: On the day of admission, the patient had a witnessed collapse outside his residence in Vancouver. Within 3 min, cardiopulmonary resuscitation was initiated by a bystander and was continued for a total of 10 min until emergency health service providers arrived. The patient's initial cardiac rhythm strip prior to hospitalisation revealed ventricular fibrillation (figure 1) with conversion to a normal sinus rhythm after the administration of a 200 J defibrillation. He was sedated, intubated and subsequently transferred to St Paul's Hospital. On arrival in the emergency department, the patient's ECG revealed sinus bradycardia with a rate of 45 bpm and his QTc was elevated at 589 ms shortly after presentation. He was transferred to the intensive care unit. All of his regular home medications, including quetiapine and rabeprazole, were discontinued and he received 12.5 mg total of intravenous haloperidol in the ensuing 24 h.",
+        "ID: StatPearls, Content: His wife found him and called EMS. He had several witnessed tonic-clonic seizures and also vomited en route to the emergency department (ED). He was endotracheally intubated. Despite standard treatment with benzodiazepines and a propofol infusion, he continued to seize and was transitioned to a midazolam infusion. His seizures ceased. He also required dexmedetomidine for additional sedation and persistent tachycardia. Per the patient's wife, the patient was not taking any prescribed medications and did not have any recent injuries or infections. Laboratory studies demonstrated hypokalemia (2.5 mmol/L), hypocalcemia (7.7 mg/dL), hyperglycemia (285 mg/dL) and an anion gap metabolic acidosis, gap 20 mmol/L, pH 7.24, lactate 9.2 mmol/L, and bicarbonate 16.7 mmol/L.",
+        "ID: NEJMcpc1802830, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: This medication can treat and help prevent seizures and calm the agitated patient; therefore it helps in the prevention of excited delirium. Other adjuncts would be intravenous fluids to promote hydration and renal excretion of any metabolic breakdown products and passive cooling to maintain a normal body temperature. Patients with aggressive and agitated behavior may require the use of antipsychotics, and patients who experience seizure may require anticonvulsants. Rhabdomyolysis can occur which requires aggressive hydration and diuresis to protect the kidneys. Because of development of cardiac arrhythmias, close monitoring is essential. Prior to discharge, some of these patients may benefit from psychiatric evaluation. Prolonged sympathomimetic drug use can induce hypertension, hyperthermia, myocardial infarction, cardiac arrhythmias, strokes and even dissections of thoracic and mesenteric blood vessels.",
+        "ID: StatPearls, Content: A physical exam reveals a somnolent female that arouses to a painful stimulus. The heart, lung, and extremity exam is normal. There are no focal neurologic deficits. Laboratory studies, including a CBC, chemistry, and urinalysis, are normal except for a moderate elevation of the blood urea nitrogen and creatinine. A chest x-ray and pelvic film are negative for fracture. The ECG was normal. The drug screen is positive for opioids and cannabinoids. The patient is given naloxone and becomes awake and conversant. She admits that she was sitting on the toilet urinating; the last thing she remembers is feeling faint. She indicates that she has difficulty sleeping and walking due to chronic hip pain, and she experiences severe pain with exercise in their home pool. She denies suicidal ideation. She admits to taking an extra pain pill and \"smoking a joint\" prior to the episode.",
+        "ID: StatPearls, Content: The risk is higher with certain antidepressants, antibiotics, migraine medications, antiemetics, and analgesics. Idiopathic drug-induced liver injury may result from trazodone administration. The timeframe typically is 3 months, but reported cases require liver transplantation. Trazodone overdose can precipitate arrhythmias, respiratory arrest, coma, and priapism. A fatal overdose has been reported after ingesting 6.45 g of trazodone. Cerebral edema, seizures, and hyponatremia were the presenting clinical features. Treatment is usually symptomatic and supportive in the case of hypotension and excessive sedation. If priapism occurs, it requires urgent urologist interventuon. Intracavernosal injection (phenylephrine injection) is indicated in patients with ischemic priapism. Monitoring serum sodium levels and correction is necessary."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 41-year-old man is brought to the emergency department after a suicide attempt. His wife found him on the bathroom floor with an empty bottle of medication next to him. He has a history of major depressive disorder. His only medication is nortriptyline. His pulse is 127/min and blood pressure is 90/61 mm Hg. Examination shows dilated pupils and dry skin. The abdomen is distended and there is dullness on percussion in the suprapubic region. An ECG shows tachycardia and a QRS complex width of 130 ms. In addition to intravenous fluid resuscitation, which of the following is the most appropriate pharmacotherapy?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Naloxone \nB. Cyproheptadine \nC. Ammonium chloride \nD. Sodium bicarbonate\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-210d59a1d8814640b932673325c4de30",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Naloxone: Typically used for opioid overdose, not relevant here. B. Cyproheptadine: An antihistamine and serotonin antagonist, may be useful in tricyclic antidepressant overdose but not the first-line treatment. C. Ammonium chloride: Not typically used in tricyclic antidepressant overdose. D. Sodium bicarbonate: Used to treat wide QRS complex and arrhythmias associated with tricyclic antidepressant overdose, making it the most appropriate choice.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "<final_result>D. Sodium bicarbonate</final_result>\n\nSodium bicarbonate is the most appropriate pharmacotherapy in this case. The patient presents with signs and symptoms consistent with a tricyclic antidepressant (TCA) overdose, including tachycardia, hypotension, dilated pupils, dry skin, and a widened QRS complex on ECG. Sodium bicarbonate is indicated to treat the sodium channel blockade effects of TCA overdose, which can lead to arrhythmias and widened QRS complex. It helps to alkalinize the blood, which can improve cardiac conduction and stabilize the myocardium.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 36-year-old man undergoes open reduction and internal fixation of a left femur fracture sustained after a motor vehicle collision. Three days after the surgery, he develops fever and redness around the surgical site. His temperature is 39.5\u00b0C (103.1\u00b0F). Physical examination shows purulent discharge from the wound with erythema of the surrounding skin. Wound culture of the purulent discharge shows gram-positive cocci in clusters. Treatment with oral dicloxacillin is initiated. Four days later, the patient continues to have high-grade fever, pain, and purulent discharge. Which of the following characteristics of the infecting organism best explains the failure to improve with antibiotic therapy?",
+    "option": "\nA. Presence of an impenetrable outer membrane \nB. Ability to cleave \u03b2-lactam rings \nC. Development of efflux pumps \nD. Adaptation in binding proteins\n",
+    "ground_truth": "D",
+    "prediction": "The infecting organism is resistant to dicloxacillin",
+    "document": [
+        "ID: StatPearls, Content: Treatment for GA type III fractures typically involves a cephalosporin (such as cefazolin) or ceftriaxone and an aminoglycoside (such as gentamycin). Surgical infections predominantly stem from bacterial sources, with fungal, parasitic, or viral etiologies being rare occurrences. Bacteria are classified as either gram-positive or gram-negative, with few exceptions. Antibiotic selection for postoperative infection prevention should be guided by the likely pathogens, primarily targeting gram-positive skin flora such as s . In shoulder surgery, consideration should also be given to the coverage of (formerly known as ) should be considered. The most common antibiotics used perioperatively in orthopedic and podiatric surgery are cefazolin, ceftriaxone, vancomycin, clindamycin, penicillin, and ciprofloxacin. In arthroplastic surgery, the combination of cefazolin and vancomycin is controversial."
+    ],
+    "response": {
+        "content": " <final_result>The infecting organism is resistant to dicloxacillin</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

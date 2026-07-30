@@ -1,0 +1,17 @@
+{
+    "background": "A clinical trial is conducted to test the efficacy of a new drug, A, to treat tinea versicolor. A total of 500 participants are recruited for the study and are randomized into 2 groups in equal numbers. Group 1, the study treatment group, is given drug A, while group 2, the control group, is given the current standard antifungal therapy. After the completion of therapy, 190 participants from the study treatment group and 165 participants from the control group are cured. Which calculation below represents the number needed to treat for the new drug?",
+    "option": "\nA. 25/250 \nB. 250/25 \nC. 190/250 \nD. 355/500\n",
+    "ground_truth": "B",
+    "prediction": "C",
+    "document": [
+        "ID: Clinical Review Report Efinaconazole (Jublia), Content: English-language studies that examined oral or topical treatments (as monotherapy) for toenail onychomycosis caused by dermatophytes and that reported mycological cure rates (defined as negative potassium hydroxide mount and culture) were eligible for inclusion. The studies had to be phase III or IV randomized controlled trials with a parallel-group design and a minimum of 48 weeks in duration. Dosages of fluconazole of 150 mg, 300 mg or 450 mg administered weekly for six or nine months were combined into one treatment group based on data from a prior study that found these dosages were equivalent. For all other treatments, different dosages were analyzed separately. For multi-arm trials, only treatment groups that reported standard dosages were included. Terbinafine groups with treatment duration of more than 12 weeks were therefore excluded. The authors excluded phase II data due to their narrow inclusion criteria."
+    ],
+    "response": {
+        "content": " <final_result>C. 190/250</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

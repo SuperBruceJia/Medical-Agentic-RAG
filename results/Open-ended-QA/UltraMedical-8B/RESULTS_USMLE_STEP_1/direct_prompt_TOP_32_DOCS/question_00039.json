@@ -1,0 +1,19 @@
+{
+    "background": "A 38-year-old woman who is a veteran comes to the emergency department because of a 4-hour history of a sensation of tightness in her throat and swelling of her face, lips, and tongue. She has not had itching. During the past 3 weeks, she has had two similar, milder episodes that resolved without treatment within 24 to 72 hours. Six weeks ago, she began treatment with an ACE inhibitor for hypertension. She has seasonal allergies. Her temperature is 37.1°C (98.8°F), pulse is 80/min, respirations are 20/min, and blood pressure is 138/81 mm Hg. Physical examination shows angioedema of the lips and tongue. There is no evidence of urticaria. Which of the following is the most likely cause of the angioedema in this patient?",
+    "option": "\nA. Bradykinin \nB. Histamine \nC. Leukotriene B₄ \nD. Nitric oxide \nE. Prostaglandin E₂\n",
+    "ground_truth": "A",
+    "prediction": "Angiotensin-converting enzyme (ACE) inhibitor",
+    "document": [
+        "ID: NEJMcps1509470, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312734, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1509470, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Angiotensin-converting enzyme (ACE) inhibitor</final_result>\n\nThe patient's presentation of angioedema without urticaria, particularly after starting an ACE inhibitor, is highly suggestive of ACE inhibitor-induced angioedema. ACE inhibitors can cause angioedema due to the accumulation of bradykinin, a peptide that causes vasodilation and increased vascular permeability. This side effect can occur at any time during treatment, although it is more common within the first few weeks. The absence of itching and the presence of angioedema episodes that resolved without treatment also support this diagnosis over an allergic reaction, which would typically include urticaria and pruritus. The patient's seasonal allergies do not typically cause angioedema, and the timing of the onset of symptoms with the initiation of an ACE inhibitor points towards a drug reaction. It is important to note that ACE inhibitor-induced angioedema can be life-threatening and requires immediate attention. The patient's blood pressure is also elevated, which is a concern in the context of ACE inhibitor-induced angioedema, as it may indicate ongoing uncontrolled hypertension. Discontinuation of the ACE inhibitor and supportive care are indicated, and in some cases, an angiotensin receptor blocker (ARB) may be used as an alternative.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

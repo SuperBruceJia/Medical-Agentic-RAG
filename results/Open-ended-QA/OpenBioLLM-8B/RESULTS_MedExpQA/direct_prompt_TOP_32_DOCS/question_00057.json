@@ -1,0 +1,19 @@
+{
+    "background": "20-year-old patient who comes to the emergency department after suffering a bicycle accident with facial trauma. A cranial CT scan was performed showing a fracture of the middle third of the face involving the orbito-malar region. One of the most frequent complications of this type of fracture is:",
+    "option": "\nA. Temporomandibular ankylosis \nB. Dental malocclusion \nC. Naso-ethmoidal pseudoarthrosis \nD. Enophthalmos\n",
+    "ground_truth": "D",
+    "prediction": "{'content': 'The most frequent complication of a fracture of the middle third of the face involving the orbito-malar region is infection.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: wiki20220301en480, Content: There is an association of ZMC fractures with naso-orbito-ethmoidal fractures (NOE) on the same side as the injury. Concomitant NOE fractures predict a higher incidence of post operative deformity. Treatment Non-displaced or minimally displaced fractures may be treated conservatively. Open reduction and internal fixation is reserved for cases that are severely angulated or comminuted. The purpose of fixation is to restore the normal appearance of the face. Specific attention is given to the position of the malar eminence and reduction of orbital volume by realigning the zygoma and sphenoid. Failure to correct can result in rotational deformity and increase the volume of the orbit, causing the eye to sink inwards.",
+        "ID: StatPearls, Content: Nasal bone fractures may extend posteriorly into the ethmoid air cells and involve the medial canthus of one or both orbits. The hallmark of this condition is traumatic telecanthus (see Naso-Orbito-Ethmoid Fracture). These fractures are also commonly observed in all Le Fort type III midface fractures. Periorbital edema or ecchymosis often suggests an orbital fracture. An orbital floor fracture may result in hypesthesia of the cheek due to injury to the infraorbital nerve or cause limitations in ocular movements from the entrapment of an extraocular muscle, typically the inferior rectus (see Orbital Wall Fracture). High-energy impacts can result in skull base fractures alongside fractures of the maxillofacial skeleton.",
+        "ID: NCT04214405, Content: The zygomatic complex is responsible for the protection of the orbital contents and the mid-facial contour. Fracture of the zygomatic complex is one of the most common facial injuries in maxillofacial trauma and predominately appears in young adult males. The etiology of zygomatic complex fractures primarily includes road traffic accidents, violent assaults, falls and sports injuries. The main clinical features of zygomatic complex fractures include diplopia, enophthalmos, subconjunctival ecchymosis, extraocular muscle entrapment, cosmetic deformity with depression of the malar eminence, malocclusion and neurosensory disturbances of the infraorbital nerve. Diagnosis of zygomatic complex fractures is usually clinical with confirmation by computed tomography (CT) scan. Zygomatic complex fractures with no or minimal displacement are often treated without surgical intervention, whereas fractures with functional or esthetic impairments often necessitate surgical intervention."
+    ],
+    "response": {
+        "content": "The most frequent complication of a fracture of the middle third of the face involving the orbito-malar region is infection.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

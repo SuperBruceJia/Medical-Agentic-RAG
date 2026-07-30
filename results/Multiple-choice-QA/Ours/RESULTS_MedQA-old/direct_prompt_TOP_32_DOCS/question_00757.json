@@ -1,0 +1,24 @@
+{
+    "background": "An 18-year-old woman is brought to the emergency department because of lightheadedness and a feeling of dizziness. She has had nausea, occasional episodes of vomiting, myalgia, and a generalized rash for the past week. She also reports feeling lethargic. She has no shortness of breath. There is no family history of serious illness. She appears ill. Her temperature is 39.1°C (102.3°F), pulse is 118/min, and blood pressure is 94/60 mm Hg. Cardiac examination shows no abnormalities. There is a widespread erythematous rash on the trunk and extremities with skin peeling on the palms and soles. Laboratory studies show:\nHemoglobin 13.6 g/dL\nLeukocyte count 19,300/mm3\nPlatelet count 98,000/mm3\nSerum\nUrea nitrogen 47 mg/dL\nGlucose 88 mg/dL\nCreatinine 1.8 mg/dL\nTotal bilirubin 2.1 mg/dL\nAST 190 U/L\nALT 175 U/L\nUrinalysis shows no abnormalities. Further evaluation of this patient's history is most likely to reveal which of the following?\"",
+    "option": "\nA. Recent hiking trip \nB. Intravenous heroin abuse \nC. Exposure to a patient with mengingococcemia \nD. Currently menstruating\n",
+    "ground_truth": "D",
+    "prediction": "C",
+    "document": [
+        "ID: NEJMcps1902835, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1802664, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC4735427, Content: A 58-year-old Ethiopian man with no significant medical history presented to a university-affiliated county hospital emergency department (ED), with myalgias and fever for 2 days. He had not travelled recently and had lived in the USA for many years; he had no known recent infectious exposures. He had not been seen by a medical provider in over a decade. He presented to triage ambulatory and alert. His temperature was 38.9°C, heart rate 114 bpm and blood pressure 205/118 mm Hg. He was mildly tachypnoeic and his peripheral oxygen saturation (SpO2) was 99% on ambient air. General physical examination revealed mild abdominal tenderness on palpation of the bilateral upper quadrants. Initial venous lactate was 4.9 mmol/L (normal range 1.0 −1.8 mmol/L), white cell count (WCC) 14.2×109/L (normal range 4.5–10.0×109/L), haemoglobin (Hgb) 124 g/L (normal range 135–175 g/L), and haematocrit (Hct) 37% (normal range 38–50%).",
+        "ID: NEJMcpc2027094, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1816408, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2004979, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100279, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115850, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>C</final_result>\n\nThe patient's presentation, including high fever, rash, hypotension, and laboratory findings such as leukocytosis, thrombocytopenia, and elevated liver enzymes, is highly suggestive of a severe systemic infection. Meningococcemia, caused by Neisseria meningitidis, can present with a similar clinical picture, including a petechial or purpuric rash, which can evolve to involve the palms and soles. The exposure to a patient with meningococcemia is a critical piece of history that would be relevant in this context, as it would significantly increase the likelihood of this diagnosis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 16-month-old girl is brought to the emergency department by emergency medical technicians because of a generalized tonic-clonic seizure that began 25 minutes ago and has continued despite administration of 0.5 mg/kg rectal diazepam 10 minutes ago. The patient was at home at the time of the seizure. In the emergency department, she is given an additional 0.5 mg/kg dose of diazepam intravenously and the convulsion terminates. Within 2 minutes, her oxygen saturation drops to 75% and she appears cyanotic. Respirations are 10/min and shallow. She receives bag-valve-mask ventilation, followed by intubation and mechanical ventilation. Medical history is unremarkable. She takes no medications. Temperature is 39.1°C (102.5°F). Which of the following is the most likely underlying cause of the patient's respiratory insufficiency?",
+    "option": "\nA. Airway occlusion \nB. Encephalitis \nC. Medication-induced suppression of central respiratory drive \nD. Meningitis \nE. Ongoing nonconvulsive seizure activity\n",
+    "ground_truth": "C",
+    "prediction": "Hydrogen ion (acidosis) due to increased lactate production from seizures",
+    "document": [
+        "ID: NEJMcpc1913471, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913471, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802824, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Hydrogen ion (acidosis) due to increased lactate production from seizures</final_result>\n\nThe patient's presentation with a generalized tonic-clonic seizure followed by respiratory insufficiency and hypoxemia is suggestive of a postictal state. In the postictal state, there is often a transient respiratory alkalosis due to hyperventilation as the patient attempts to compensate for the metabolic demands of the seizure. However, as the seizure continues and becomes more intense, the body's metabolic demands increase, leading to anaerobic metabolism and the production of lactate. This can result in metabolic acidosis, which can cause respiratory insufficiency as the body attempts to compensate by hyperventilating, leading to a decrease in oxygen saturation and potentially causing cyanosis.\n\nThe high temperature (39.1°C or 102.5°F) and the history of a seizure suggest that the patient may have had a febrile seizure, which can be associated with metabolic disturbances. The hypoxemia and respiratory insufficiency in this case are most likely due to the metabolic acidosis from increased lactate production, which is a common complication of prolonged seizures.\n\nImmediate management of the respiratory insufficiency includes providing oxygen, as well as mechanical ventilation to ensure adequate oxygenation and ventilation. It is also important to address the underlying cause of the seizure, which in this case may include fever, electrolyte imbalances, or other precipitating factors that need to be identified and treated.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

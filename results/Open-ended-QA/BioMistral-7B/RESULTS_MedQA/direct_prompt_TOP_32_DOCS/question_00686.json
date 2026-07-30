@@ -1,0 +1,17 @@
+{
+    "background": "A 3-day-old boy is brought to the emergency department because of a 4-hour history of somnolence, poor feeding, and one episode of vomiting. He is exclusively breastfed. His serum glucose concentration is 88 mg/dL and his serum ammonia concentration is 850 \u03bcmol/L (N<90). Urinalysis shows an increased orotic acid to creatinine ratio. Urinary ketones are absent. This patient is most likely deficient in an enzyme that catalyzes which of the following reactions?",
+    "option": "\nA. Ornithine and carbamoyl phosphate to citrulline \nB. Orotic acid to uridine monophosphate \nC. Pyruvate to acetyl-coenzyme A \nD. Glutamate and acetyl-coenzyme A to N-acetylglutamate\n",
+    "ground_truth": "A",
+    "prediction": "Tyrosine metabolism",
+    "document": [
+        "ID: StatPearls, Content: Hyperammonemia is mild in arginase deficiency, and the associated neuronal damage is due to elevated levels of arginine. Other enzymatic defects causing hyperammonemia are associated with additional metabolic abnormalities. Ketosis and acidosis are associated with organic acidemias such as isovaleric acidemia. Elevated pyruvate and lactate levels in congenital lactic acidosis and severe hypoglycemia in acyl CoA dehydrogenase deficiency are seen along with hyperammonemia. Transient hyperammonemia of infancy is possibly due to the slow maturation of the urea cycle function seen in premature infants. It usually presents with signs and symptoms of hypoxic-ischemic encephalopathy and intracranial hypertension within the first 24 to 48 hours of life. Severe perinatal asphyxia or neonatal HSV infection may also result in elevated ammonia levels."
+    ],
+    "response": {
+        "content": " <final_result>Tyrosine metabolism</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

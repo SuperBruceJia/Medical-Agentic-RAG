@@ -1,0 +1,17 @@
+{
+    "background": "A 34-year-old woman comes to the office because of a 3- to 4-week history of swelling of her legs and a 9-kg (20-lb) weight gain. Medical history is significant for sickle cell trait and mild anemia. She has been taking 800 mg of ibuprofen three times daily for Achilles tendinitis diagnosed 1 month ago. She has smoked five cigarettes daily for the past 15 years, and she drinks one to five beers on weekends. She experimented with cocaine briefly 16 years ago, but she has never used intravenous drugs. She has been in a monogamous sexual relationship for the past 12 years. Today, vital signs are temperature 37.2°C (99.0°F), pulse 88/min, respirations 16/min, and blood pressure 145/95 mm Hg. Physical examination discloses periorbital edema but no jugular venous distention. Lungs are clear to auscultation. Cardiac examination discloses an S1 and S2 without murmurs or gallops. Abdominal examination discloses bulging flanks and shifting dullness to percussion. Examination of the lower extremities shows pitting edema from the mid thigh to the ankles bilaterally. Results of which of the following studies are most likely to be abnormal in this patient?",
+    "option": "\nA. Echocardiography \nB. HIV antibody study \nC. Serum B-type natriuretic peptide concentration \nD. Toxicology screening of the urine \nE. Urine protein concentration\n",
+    "ground_truth": "E",
+    "prediction": "C",
+    "document": [
+        "ID: NEJMcpc2027077, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>C</final_result>The patient's history of swelling in her legs and weight gain, as well as her physical examination findings of edema in her lower extremities, are suggestive of congestive heart failure. Echocardiography is the gold standard for diagnosing congestive heart failure, and it is likely to be abnormal in this patient.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

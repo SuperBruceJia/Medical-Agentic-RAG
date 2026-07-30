@@ -1,0 +1,17 @@
+{
+    "background": "If in a patient with chronic heart failure we detect prominent v waves in the jugular venous pulse and on cardiac auscultation a holosystolic murmur is auscultated in the area of the xiphoid appendage that is accentuated with deep inspiration. What is the valvulopathy responsible for this physical examination?",
+    "option": "\nA. Mitral insufficiency \nB. Pulmonary insufficiency \nC. Tricuspid insufficiency \nD. Aortic insufficiency \nE. Aortic stenosis\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: wiki20220301en063, Content: Tricuspid regurgitation Patients with tricuspid regurgitation may experience symptoms of right-sided heart failure, such as ascites, hepatomegaly, edema and jugular venous distension. Signs of tricuspid regurgitation include pulsatile liver, prominent V waves and rapid y descents in jugular venous pressure. Auscultatory findings include inspiratory third heart sound at left lower sternal border (LLSB) and a blowing holosystolic murmur at LLSB, intensifying with inspiration, and decreasing with expiration and Valsalva maneuver. Patients may have a parasternal heave along LLSB."
+    ],
+    "response": {
+        "content": " <final_result>C. Tricuspid insufficiency</final_result>Tricuspid insufficiency is the most common valvular heart disease, with an estimated prevalence of 2.5% in the general population, increasing to 10% in individuals over 75 years of age. It can be congenital or acquired, the latter being the most common.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

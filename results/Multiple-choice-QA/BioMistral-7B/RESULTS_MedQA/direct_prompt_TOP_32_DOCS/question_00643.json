@@ -1,0 +1,17 @@
+{
+    "background": "A 74-year-old woman is brought to her primary care doctor by her adult son. The son says she has been very difficult at home and is \"losing it\". He seems very frustrated about her diminishing ability to take care of herself the way she used to and no longer thinks he can trust her watching his children. At her last visit you noted mild cognitive impairment. Today, she appears withdrawn and hesitates to make eye-contact with you. She lets her son do most of the talking. Which of the following is the most appropriate next step?",
+    "option": "\nA. Discuss with the son the challenges of having a parent with dementia \nB. Complete a mini-mental exam \nC. Assess the patient's risk for depression \nD. Ask the son to step out so you can speak with the patient alone\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: Recognition and Initial Assessment of Alzheimer's Disease and Related Dementias, Content: Concern should be given to preserving a good doctor-patient relationship and for safeguarding the dignity of the patient. Patients should be informed that others may be interviewed. It is best to interview family members and other informants separately from the patient; family members are often very aware of deficits but may not be willing to discuss them in the presence of the patient for fear of upsetting him or her. Butler, Finkel, Lewis, et al. describe practical approaches to the initial office visit for a person suspected of having dementia who is accompanied by friends or family members. They emphasize the need to examine the patient alone and before the informant is interviewed to maintain the patient's dignity. Examining the patient alone also has implications for the development of a trusting physician-patient relationship."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> Assess the patient's risk for depression",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "Two hours following an elective cholecystectomy, a 43-year-old woman has fever and chills. The patient received cephalexin for antibiotic prophylaxis and one unit of packed red blood cells during the procedure. She underwent a hysterectomy 9 years ago for leiomyomata uteri. She has a 5-year history of hypertension treated with lisinopril. Her temperature is 39.5°C (102.3°F), pulse is 90/min, respirations are 18/min, and blood pressure is 125/90 mm Hg. Examination shows a mildly tender abdominal wound without erythema. The lungs are clear to auscultation. Cardiac examination shows no abnormalities. She had a Foley catheter and peripheral line access placed at the time of the procedure. Which of the following is the most likely cause of this patient's symptoms?",
+    "option": "\nA. Adverse effect of medication \nB. Malignant hyperthermia \nC. Urinary tract infection \nD. Transfusion reaction\n",
+    "ground_truth": "D",
+    "prediction": "Line infection",
+    "document": [
+        "ID: NEJMcpc1501306, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1609308, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802829, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Line infection</final_result>\n\nThe patient presents with fever and chills two hours after an elective cholecystectomy, despite receiving antibiotic prophylaxis with cephalexin. The fact that the patient's temperature is elevated, and she is experiencing chills, suggests an infectious process. The absence of wound erythema and tenderness makes a surgical site infection less likely, although it cannot be completely ruled out.\n\nGiven the patient's recent invasive procedures, which included Foley catheter and peripheral line access, a line infection is a plausible cause of her symptoms. Line infections can occur even in the absence of local signs of inflammation and can lead to systemic infection, manifesting as fever and chills. The fact that she received a unit of packed red blood cells during the procedure increases the risk of line infection due to the potential for bacteremia from the transfusion.\n\nOther potential causes of fever postoperatively, such as pneumonia or urinary tract infection, are less likely given the clear lung auscultation and the absence of urinary symptoms, respectively. The patient's history of a hysterectomy for leiomyomata uteri is not directly relevant to her current symptoms. Hypertension and the use of lisinopril are also not typically associated with postoperative fever unless there is an associated complication, which is not suggested by the information provided.\n\nTherefore, the most likely cause of this patient's symptoms is a line infection, possibly from the Foley catheter or peripheral line, which can cause systemic infection without local signs of inflammation. This would warrant immediate attention to remove or replace the lines and initiate appropriate antibiotic therapy.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

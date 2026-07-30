@@ -1,0 +1,17 @@
+{
+    "background": "A previously healthy 52-year-old woman comes to the physician because of a 2-month history of fatigue, constipation, and frequent urination. Her temperature is 37.1\u00b0C (98.8\u00b0F), pulse is 80/min, respirations are 14/min, and blood pressure is 140/90 mm Hg. Diffuse crackles are heard bilaterally. Her serum calcium concentration is 11.1 mg/dL, and serum parathyroid hormone concentration is decreased. A chest x-ray shows bilateral hilar lymphadenopathy and interstitial infiltrates. Which of the following is the most likely cause of this patient's hypercalcemia?",
+    "option": "\nA. Calcitriol production by activated macrophages \nB. Local resorption of bone by metastases \nC. Parathyroid hormone-related peptide secretion \nD. Secretion of parathyroid hormone \nE. Secretion of thyroid-stimulating hormone\n",
+    "ground_truth": "A",
+    "prediction": "The most likely cause of this patient's hypercalcemia is parathyroid cancer. ",
+    "document": [
+        "ID: PMC9088239, Content: A 70-year-old Black woman with a history of hypertension and previously normal serum calcium levels, who had been referred to the National Institutes of Health at 60 years of age with new-onset hypocalcemia, presented with muscle cramps in her legs, a tingling sensation in her hands and feet, numbness around her mouth, irritability, and impaired memory. She reported no family history of calcium or parathyroid abnormalities but two sisters had both end-stage kidney disease of unknown cause and autoimmune thyroid disease. The patient did not have any physical features of Albright hereditary osteo-dystrophy, such as short stature, brachydactyly, subcutaneous ossifications, or obesity."
+    ],
+    "response": {
+        "content": " <final_result>The most likely cause of this patient's hypercalcemia is parathyroid cancer. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "An experimental new drug in the treatment of diabetes mellitus type 2 was found to increase the levels of incretins by preventing their degradation at the endothelium. This further increased glucose-dependent insulin production. Which of the following drugs has a mechanism of action most similar to this new experimental drug?",
+    "option": "\nA. Sitagliptin \nB. Glimepiride \nC. Canagliflozin \nD. Pioglitazone\n",
+    "ground_truth": "A",
+    "prediction": "Metformin",
+    "document": [
+        "ID: PMC7039575, Content: We therefore investigated the efficacy and safety of initial triple combination therapy with oral agents: metformin, sitagliptin (a DPP4 inhibitor), and lobeglitazone (a TZD). Sitagliptin increases GLP1 levels by inhibiting DPP4 enzyme activity, potentiates glucose-dependent insulin secretion, and lowers glucagon secretion.18 Lobeglitazone is a new TZD and has similar glucose-lowering efficacy to pioglitazone.19 We believe that the mechanism of action of these drugs is complementary to that of metformin and to each other, and all involve a low risk of hypoglycemia, suggesting an additive effect in glucose control and safety."
+    ],
+    "response": {
+        "content": " <final_result>Metformin</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 4-month-old boy is brought to the pediatrician by his parents. He presents to the pediatric ward with fever, dyspnea, and cough, which he developed 3 days ago. His mother also reports he had poor weight gain despite a good appetite during the past 2 months as well as frequent stools with an unpleasant smell. He was born at 29 weeks via spontaneous vaginal delivery. He is meeting all of his milestones and is up to date with all vaccines. The child is breastfed exclusively. His blood pressure is 80/50 mm Hg, the heart rate is 109/min, the respiratory rate is 29/min, and the temperature is 39.1°C (102.4°F). The patient’s weight is between the 5th and 10th percentile. His length is between the 50th and 75th percentile. The patient is sluggish and reacts torpidly to examination. His skin is pale and dry with decreased turgor and elasticity. On auscultation, there are diminished vesicular sounds and disseminated moist rales at the bases of both lungs. Heart sounds are normal. The abdomen is distended without palpable masses. The patient’s blood analysis shows the following findings:\nComplete blood count \n Erythrocytes  3.3 x 106/mm3\n Hb  12 g/dL\n Total leukocyte count  17,500/mm3\n Neutrophils\n 59%\n Lymphocytes\n 32%\n Eosinophils\n 3%\n Monocytes\n 6%\n Basophils\n 0\nPlatelet count\n232,000/mm3\nSputum culture grows Pseudomonas aeruginosa. A sweat test shows chloride concentration of 85 mEq/L (elevated). Which of the following is involved in the pathogenesis of this patient’s symptoms?",
+    "option": "\nA. Neutrophil elastase damages lung tissue due to lack of alpha-1-antitrypsin. \nB. Abnormal CFTR protein \nC. Electron transport chain in mitochondria is disrupted due to lack of glycerol-3-phosphate dehydrogenase. \nD. Due to mutations in dynein, the ciliary epithelium fails to provide appropriate mucociliary clearance.\n",
+    "ground_truth": "B",
+    "prediction": "D",
+    "document": [
+        "ID: NEJMcpc2309725, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>D. Due to mutations in dynein, the ciliary epithelium fails to provide appropriate mucociliary clearage.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

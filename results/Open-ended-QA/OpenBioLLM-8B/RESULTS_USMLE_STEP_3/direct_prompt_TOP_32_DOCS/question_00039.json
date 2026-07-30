@@ -1,0 +1,19 @@
+{
+    "background": "A 60-year-old man comes to the office because of a 1-year history of progressive left groin pain. The pain is worse with exercise and is relieved with rest. He says the pain is beginning to affect his ability to carry out his daily activities. He says, \"It even hurts when I'm turning over in bed.\" He does not recall any trauma to the area. He also has had generalized mild stiffness of his joints during the past 3 years. He takes atorvastatin for hyperlipidemia and lisinopril for hypertension. Medical history is otherwise unremarkable. He does not smoke cigarettes. He drinks one alcoholic cocktail daily. He is 178 cm (5 ft 10 in) tall and weighs 68 kg (150 lb); BMI is 22 kg/m². Vital signs are temperature 37.4°C (99.3°F), pulse 82/min, respirations 18/min, and blood pressure 120/78 mm Hg. The patient walks with a slight limp and has difficulty changing position. Abduction of the left hip elicits pain. Physical examination of the patient's other joints discloses no abnormalities. Which of the following is the most appropriate imaging study at this time?",
+    "option": "\nA. CT scan of the hips \nB. MRI of the hips \nC. Radionuclide bone scan \nD. Plain x-ray of the left hip \nE. Skeletal survey\n",
+    "ground_truth": "D",
+    "prediction": "{'content': \"The most appropriate imaging study at this time is an MRI. The patient's symptoms of progressive hip pain, especially with exercise and turning over in bed, along with stiffness of other joints, suggest a possible inflammatory or arthritic process. An MRI can provide detailed images of soft tissues, including cartilage, tendons, and muscles, and can help identify the cause of the hip pain. Additionally, the absence of trauma and the patient's age and risk factors for atherosclerosis make a vascular cause less likely.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: PMC3740370, Content: Mr Y’s blood pressure was 148/61 mm Hg without orthostatic changes. He weighed 158 lb. A grade 3/6 systolic ejection murmur was present without signs of heart failure. Mr Y’s strength and sensation were normal except for left hip and knee weakness. There was tenderness to palpation over the left greater trochanteric region; the hardware from his hip surgery was palpable. The Romberg test result was negative. A mobility screen (with Mr Y’s results) is shown in the Box.7 Results of urinalysis, complete blood cell count, and routine serum chemistries were normal. A left hip radiograph revealed nonunion and bony collapse. A magnetic resonance imaging scan of the brain revealed multiple infarcts. Dr C changed Mr Y’s acetaminophen/hydrocodone to round-the-clock dosing, not to exceed 8 tablets daily, and prescribed vitamin D, 400 IU daily. In September 2007, an orthopedist injected corticosteroids in the area of the left greater trochanteric bursa.",
+        "ID: NEJMcpc2412513, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900419, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The most appropriate imaging study at this time is an MRI. The patient's symptoms of progressive hip pain, especially with exercise and turning over in bed, along with stiffness of other joints, suggest a possible inflammatory or arthritic process. An MRI can provide detailed images of soft tissues, including cartilage, tendons, and muscles, and can help identify the cause of the hip pain. Additionally, the absence of trauma and the patient's age and risk factors for atherosclerosis make a vascular cause less likely.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

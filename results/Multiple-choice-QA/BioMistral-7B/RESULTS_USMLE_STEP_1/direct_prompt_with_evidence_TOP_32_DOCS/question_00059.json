@@ -1,0 +1,17 @@
+{
+    "background": "An investigator is studying how mice respond to filarial parasitic infections. Mice deficient in a specific protein found in eosinophils (Group X) are compared with wild-type mice (Group Y). Biopsies of lymph nodes from Group X mice show more adult worms than lymph nodes from Group Y mice. Group X mice most likely lack which of the following?",
+    "option": "\nA. Cathelicidin-related antimicrobial peptide \nB. Lysozyme \nC. Major basic protein \nD. Myeloperoxidase \nE. \u03b1-Defensin\n",
+    "ground_truth": "C",
+    "prediction": "E",
+    "document": [
+        "ID: pubmed23n0530, Content: The attenuation of eosinophilia by the administration of monoclonal antibodies to CCR3 consistently correlates with impairment in worm elimination following primary intraperitoneal Brugia pahangi infections in mice. Host protection was unimpaired in mice deficient in eosinophil peroxidase (EPO) or major basic protein 1 (MBP-1), suggesting that eosinophils are essential in host protection but that neither EPO nor MBP-1 alone is."
+    ],
+    "response": {
+        "content": " <final_result>E</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

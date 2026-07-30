@@ -1,0 +1,51 @@
+{
+    "background": "A 54-year-old woman, gravida 2, para 2, comes to the office because of a 4-month history of hot flushes that awaken her from sleep on most nights. She also reports increased irritability during this time. She has not had fever, shortness of breath, or cough. She says her appetite has been good and her weight has been stable. Medical history is remarkable for hysterectomy done 5 years ago for symptomatic leiomyomata uteri. The patient takes calcium and vitamin D supplements. She has never smoked cigarettes. She drinks one glass of wine 1 night weekly. She is 165 cm (5 ft 5 in) tall and weighs 48 kg (106 lb); BMI is 18 kg/m². Vital signs are temperature 37.0°C (98.6°F), pulse 66/min, respirations 12/min, and blood pressure 108/64 mm Hg. Physical examination discloses no abnormalities. Screening PPD skin test shows 15 mm of induration. Chest x-ray shows densities consistent with granulomata. Which of the following pharmacotherapies is most likely to alleviate this patient's symptoms?",
+    "option": "\nA. Clonidine \nB. Conjugated estrogen \nC. Fluoxetine \nD. Isoniazid and rifampin \nE. Raloxifene\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcpc1613461, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Past surgical history is significant for an appendectomy, cardiac catheterization with stent placement, hysterectomy, and nephrectomy. Her current medications include fluticasone-vilanterol 100-25 mcg inhaled daily, hydralazine 50 mg by mouth, 3 times per day, hydrochlorothiazide 25 mg by mouth daily, albuterol-ipratropium inhaled every 4 hours PRN, levothyroxine 175 mcg by mouth daily, metformin 500 mg by mouth twice per day, nebivolol 5 mg by mouth daily, aspirin 81 mg by mouth daily, vitamin D3 1000 units by mouth daily, clopidogrel 75 mg by mouth daily, isosorbide mononitrate 60 mg by mouth daily, and rosuvastatin 40 mg by mouth daily. Initial physical exam reveals temperature 97.3 F, heart rate 74 bpm, respiratory rate 24, BP 104/54, HT 160 cm, WT 100 kg, BMI 39.1, and O2 saturation 90% on room air. Extremely obese, acutely ill-appearing female. Well-developed and well-nourished with BiPAP in place. Lying on a hospital stretcher under 3 blankets.",
+        "ID: NEJMcpc1816408, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913472, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1900774, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1609109, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC3684238, Content: On physical examination, the patient appeared to be well. Her weight was 55 kg, body-mass index (the weight in kilograms divided by the square of the height in meters) 22.3, temperature 36.7°C, blood pressure 104/74 mm Hg, pulse 95 beats per minute, respiratory rate 16 breaths per minute, and oxygen saturation 100% while she was breathing ambient air. There was no adenopathy or thyromegaly, and there were no thyroid nodules. There was no galactorrhea. The results of respiratory, cardiac, and musculoskeletal examinations were normal. There was no abdominal tenderness or hepatosplenomegaly. External genital examination showed a normal-appearing clitoris and labia. Bimanual pelvic examination revealed no adnexal or uterine masses or tenderness. Speculum examination of the vaginal vault and cervix revealed no discharge or ulceration, and there was no cervical motion tenderness.",
+        "ID: NEJMcpc2115849, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 54-year-old woman, gravida 2, para 2, comes to the office because of a 4-month history of hot flushes that awaken her from sleep on most nights. She also reports increased irritability during this time. She has not had fever, shortness of breath, or cough. She says her appetite has been good and her weight has been stable. Medical history is remarkable for hysterectomy done 5 years ago for symptomatic leiomyomata uteri. The patient takes calcium and vitamin D supplements. She has never smoked cigarettes. She drinks one glass of wine 1 night weekly. She is 165 cm (5 ft 5 in) tall and weighs 48 kg (106 lb); BMI is 18 kg/m². Vital signs are temperature 37.0°C (98.6°F), pulse 66/min, respirations 12/min, and blood pressure 108/64 mm Hg. Physical examination discloses no abnormalities. Screening PPD skin test shows 15 mm of induration. Chest x-ray shows densities consistent with granulomata. Which of the following pharmacotherapies is most likely to alleviate this patient's symptoms?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Clonidine \nB. Conjugated estrogen \nC. Fluoxetine \nD. Isoniazid and rifampin \nE. Raloxifene\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-9fe67570ed0c4e6ab642a46eac53fe67",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Clonidine: Clonidine is a centrally acting alpha-2 adrenergic agonist that can reduce hot flushes. However, it is not the first-line treatment for menopausal symptoms and has side effects like sedation and hypotension which might not be ideal for this patient.\\nB. Conjugated estrogen: This is a common and effective treatment for menopausal symptoms such as hot flushes and irritability. Given the patient's history of hysterectomy, estrogen therapy without progestin is appropriate and would likely provide significant relief.\\nC. Fluoxetine: An SSRI, fluoxetine, can be used to manage hot flushes, especially in patients who cannot use estrogen therapy. However, it is generally considered a second-line option and may have side effects such as nausea, insomnia, and sexual dysfunction.\\nD. Isoniazid and rifampin: These are antibiotics used to treat tuberculosis. The patient\\u2019s positive PPD and chest x-ray findings suggest latent tuberculosis, but these medications are not indicated for the treatment of hot flushes.\\nE. Raloxifene: This is a selective estrogen receptor modulator (SERM) used primarily for osteoporosis prevention and treatment. While it may have some effect on hot flushes, it is less effective than estrogen therapy and not typically used as a first-line treatment for menopausal symptoms.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the comparison and analysis of the available options, the best choice for alleviating the patient's symptoms of hot flushes and irritability is:\n\n<final_result>B. Conjugated estrogen</final_result>\n\nConjugated estrogen is a common and effective treatment for menopausal symptoms such as hot flushes and irritability. Given the patient's history of hysterectomy, estrogen therapy without progestin is appropriate and would likely provide significant relief.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

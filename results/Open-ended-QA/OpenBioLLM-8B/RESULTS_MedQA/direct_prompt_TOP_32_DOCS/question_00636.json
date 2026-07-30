@@ -1,0 +1,19 @@
+{
+    "background": "A 2-day-old boy delivered at 34 weeks gestation is found to have a murmur on routine exam. He is lying supine and is not cyanotic. He has a pulse of 195/min, and respirations of 59/min. He is found to have a nonradiating continuous machine-like murmur at the left upper sternal border. S1 and S2 are normal. The peripheral pulses are bounding. Assuming this patient has no other cardiovascular defects, what is the most appropriate treatment?",
+    "option": "\nA. Indomethacin \nB. Thiazide diuretic \nC. Aspirin \nD. Penicillin\n",
+    "ground_truth": "A",
+    "prediction": "Return the best answer directly within these tags.",
+    "document": [
+        "ID: StatPearls, Content: The next step would be cardiac auscultation, making a note of the rate, rhythm, and quality of sounds. Heart sounds should have a single first heart sound and a second split heart sound. Neonatal murmurs on the first day of life are common and are usually transient. All infants with a murmur should have blood pressure taken in the upper and lower extremities to assess for coarctation of the aorta. If there is an upper and lower pressure gradient difference greater than 20 mm Hg or abnormal femoral pulses, transthoracic echocardiography should be done to evaluate for coarctation of the aorta. Congenital heart disease is screened with pulse oximetry prior to discharge. During respiratory auscultation, breath sounds should be clear and equal bilaterally. Diminished breath sounds on one side can signify pneumothorax, pleural effusion, or diaphragmatic hernia and should prompt for imaging with chest ultrasound.",
+        "ID: NEJMcpc2402487, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: wiki20220301en011, Content: Harsh holosystolic (pansystolic) murmur at the left lower sternal border Classic for a ventricular septal defect. It is in these children that the delayed-onset cyanotic heart disease occurs known as Eisenmenger syndrome, which is a reversal of the left-to-right heart shunt as the right ventricle hypertrophies, causing a right-to-left shunt and resulting cyanosis. Widely split fixed S2 and systolic ejection murmur at the left upper sternal border Classically due to a patent foramen ovale or atrial septal defect, which is lack of closure of the foramen ovale. This produces a left-to-right shunt initially, thus does not produce cyanosis, but causes pulmonary hypertension. Longstanding uncorrected atrial septal defects can also result in Eisenmenger's syndrome with resultant cyanosis."
+    ],
+    "response": {
+        "content": "<final_result>Return the best answer directly within these tags.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

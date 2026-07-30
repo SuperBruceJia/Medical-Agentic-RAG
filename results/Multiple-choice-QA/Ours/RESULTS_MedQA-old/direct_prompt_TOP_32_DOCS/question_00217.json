@@ -1,0 +1,24 @@
+{
+    "background": "A 37-year-old primigravid woman at 12 weeks' gestation comes to the emergency department because of vaginal bleeding and dull suprapubic pain for 3 hours. She has had spotting during the last 3 days. Her medications include folic acid and a multivitamin. She has smoked one pack of cigarettes daily for 15 years. Her temperature is 37°C (98.6°F), pulse is 110/min, and blood pressure is 89/65 mm Hg. Pelvic examination shows a dilated cervical os and a uterus consistent in size with an 11-week gestation. Ultrasonography shows an embryo of 4 cm in crown-rump length and no fetal cardiac activity. Which of the following is the most appropriate next step in management?",
+    "option": "\nA. Misoprostol therapy \nB. Methotrexate therapy \nC. Dilation and curettage \nD. Complete bed rest\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: NEJMcpc1900593, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900596, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900596, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Rupture of the amniotic sac should be suspected when there is cloudy, white, or green discharge, which leads to an increased risk of infection. A ruptured amniotic sac may also lead to umbilical cord prolapse, which itself is an obstetric emergency requiring immediate cesarean section. If hemodynamically able, the pelvic examination should, therefore, include a speculum exam. In addition, the abdomen should be palpated to determine the level of uterine height. Measurement of fundal height allows gestational age estimation, which may be the only insight into gestational age in a patient who is unresponsive. Between 8 to 12 weeks, the uterus begins to enter the abdominal cavity, arising above the pubic symphysis. At 20 weeks, the uterus should grow at approximately 1 finger’s breadth until 40 weeks of gestation.",
+        "ID: NEJMcpc2211363, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Approximately 80% of women achieve complete passage of intrauterine contents within 8 weeks. Medical management can be used in the absence of contraindications, including severe anemia, bleeding disorders, or infection. Misoprostol, a prostaglandin analog, is given in 1 or 2 doses to achieve induced passage of intrauterine contents. Misoprostol can be taken in the oral form, sublingual, or as a vaginal suppository. Most women will achieve complete expulsion within 3 days, and very few need subsequent uterine curettage. Surgical evacuation is another option in the treatment of early pregnancy loss and is achieved either with sharp curettage or suction curettage. Surgical evacuation is preferred in women who present with hemorrhage, hemodynamic instability, or signs of infection because these conditions require urgent treatment.",
+        "ID: NEJMcpc1900596, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>C</final_result>\n\nThe most appropriate next step in management for this patient is dilation and curettage (D&C). The patient presents with symptoms and findings consistent with a missed abortion, where the fetus has died but has not been expelled from the uterus. The lack of fetal cardiac activity on ultrasonography and the presence of a dilated cervical os with vaginal bleeding and suprapubic pain support this diagnosis. Dilation and curettage is the recommended procedure to remove the nonviable pregnancy tissue, which can help prevent complications such as hemorrhage and infection.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

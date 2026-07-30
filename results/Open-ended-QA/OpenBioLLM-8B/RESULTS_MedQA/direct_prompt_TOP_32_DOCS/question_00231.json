@@ -1,0 +1,19 @@
+{
+    "background": "A 59-year-old man comes to the emergency department because of excruciating left knee pain for 4 days. He underwent a total knee arthroplasty of his left knee joint 4 months ago. He has hypertension and osteoarthritis. Current medications include glucosamine, amlodipine, and meloxicam. His temperature is 38.1°C (100.6°F), pulse is 97/min, and blood pressure is 118/71 mm Hg. Examination shows a tender, swollen left knee joint; range of motion is limited by pain. Analysis of the synovial fluid confirms septic arthritis, and the prosthesis is removed. Which of the following is the most likely causal organism?",
+    "option": "\nA. Staphylococcus epidermidis \nB. Escherichia coli \nC. Staphylococcus aureus \nD. Pseudomonas aeruginosa\n",
+    "ground_truth": "A",
+    "prediction": "Staphylococcus epidermidis",
+    "document": [
+        "ID: PMC2850113, Content: A 62-year-old woman with osteoarthritis presents with a 7-month history of progressively worsening left hip pain radiating to the groin, 8 months after undergoing total left-hip arthroplasty. The pain has not responded to nonsteroidal antiinflammatory drugs. Physical examination reveals a sinus tract overlying her left hip. Her leukocyte count is 8000 per cubic millimeter, and the C-reactive protein (CRP) level is 15.5 mg per liter. A radiograph shows loosening of the prosthesis at the bone–cement interface. Synovial-fluid aspirate shows 15×103 cells per cubic millimeter (89% neutrophils); cultures of an aspirate from the hip grow Staphylococcus epidermidis. How should her case be managed?",
+        "ID: NEJMcps2402893, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: If suspecting an infection, the fluid sample should be obtained, tested, and cultured before starting antibiotics. Intraarticular steroids should be avoided until infection or other contraindications are first ruled out. Intravenous antibiotics should be initiated for suspected infection after sending joint fluid specimens for analysis. The most common bacterial agents causing septic arthritis include staphylococci (40%), streptococci (28%), gram-negative bacilli (19%), mycobacteria (8%), gram-negative cocci (3%), gram-positive bacilli (1%), and anaerobes (1%). An orthopedic consult may be necessary. Joint drainage is associated with rapid recovery and low morbidity. Arthroscopy allows internal joint visualization, adhesiolysis, purulent pocket drainage, and necrotic material debridement. A knee brace may be placed on the affected knee as initial treatment."
+    ],
+    "response": {
+        "content": "<final_result>Staphylococcus epidermidis</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 3-month-old infant is brought to her pediatrician because she coughs and seems to have difficulty breathing while feeding. In addition, she seems to have less energy compared to other babies and appears listless throughout the day. She was born by cesarean section to a G1P1 woman with no prior medical history and had a normal APGAR score at birth. Her parents say that she has never been observed to turn blue. Physical exam reveals a high-pitched holosystolic murmur that is best heard at the lower left sternal border. The most likely cause of this patient's symptoms is associated with which of the following abnormalities?",
+    "option": "\nA. 22q11 deletion \nB. Deletion of genes on chromosome 7 \nC. Lithium exposure in utero \nD. Maternal alcohol consumption\n",
+    "ground_truth": "A",
+    "prediction": "Tricuspid atresia",
+    "document": [
+        "ID: GeneReviews, Content: Pregnant women must be monitored medically, taking into account any preexisting conditions including congenital heart disease, scoliosis, and reactive airway disease. Additional surveillance should include calcium, thyroid, and platelet levels. In addition, individuals with changes in mental status/behavior should be referred for immediate evaluation by a mental health care provider.",
+        "ID: NEJMcpc2100277, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1613465, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The best answer is <final_result>Tricuspid atresia</final_result>. Explanation: The clinical presentation of a 3-month-old infant with difficulty breathing during feeding, listlessness, and a high-pitched holosystolic murmur heard best at the lower left sternal border is highly suggestive of a congenital heart defect. Tricuspid atresia is a form of congenital heart disease where the tricuspid valve, which separates the right atrium from the right ventricle, fails to develop. This results in a blockage of blood flow from the right atrium to the right ventricle, leading to a lack of oxygenated blood being pumped to the rest of the body. The symptoms described, such as difficulty breathing during feeding and listlessness, can be attributed to inadequate oxygenation of tissues. The holosystolic murmur is a characteristic finding in tricuspid atresia and is caused by the absence of the tricuspid valve, leading to turbulent blood flow across the right ventricular outflow tract. Other potential causes of these symptoms, such as pulmonary stenosis, total anomalous pulmonary venous return, and transposition of the great arteries, are less likely given the specific findings of a holosystolic murmur and the absence of cyanosis (turning blue) in this patient. Pulmonary stenosis would typically present with cyanosis and a systolic ejection murmur, while total anomalous pulmonary venous return would present with cyanosis and a harsh systolic murmur heard best at the left lower sternal border. Transposition of the great arteries would also present with cyanosis, but the murmur would be heard best at the left upper sternal border. Therefore, the most likely cause of this patient's symptoms is tricuspid atresia.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

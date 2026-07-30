@@ -1,0 +1,19 @@
+{
+    "background": "A 22-year-old man from Nepal presents to the emergency department complaining of swelling and pain in his right testicle. The patient states that he just arrived in the United States to live with his wife, with whom he is monogamous. The patient denies painful urination or urethral discharge, but admits that 10 days ago he “felt like he had a fever” and the right side of his face was swollen and painful. Which of the following is characteristic of the most likely diagnosis?",
+    "option": "\nA. Preventable by a live attenuated vaccine \nB. Original presentation in the form of a painless chancre \nC. Cause buboes in the inguinal lymph nodes \nD. Is a common cause of septic arthritis in this patient’s age group\n",
+    "ground_truth": "A",
+    "prediction": "Yersinia pestis",
+    "document": [
+        "ID: NEJMcpc2100273, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1800334, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201244, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Yersinia pestis</final_result>\n\nThe patient's history of facial swelling and pain, which could be indicative of bubo formation, along with a recent fever, suggests a diagnosis of plague, which is caused by the bacterium Yersinia pestis. The fact that the patient has a swollen and painful testicle (which could be a bubo) and a history of fever, but denies painful urination or urethral discharge, is characteristic of this diagnosis. Plague can be transmitted by flea bites, which is a consideration in the patient's recent travel history from Nepal, where the disease is endemic. The patient's presentation is not typical of sexually transmitted infections, which would more commonly present with painful urination or urethral discharge. Additionally, the acute onset of symptoms and the travel history to a region where Yersinia pestis is endemic support this diagnosis over others such as testicular torsion, which typically presents with sudden, severe pain and is a surgical emergency.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

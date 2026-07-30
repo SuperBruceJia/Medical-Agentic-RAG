@@ -1,0 +1,17 @@
+{
+    "background": "During a colonoscopy, a 5-cm tumor located in the right colon is detected in a 48-year-old man. No other lesions were found. His maternal grandmother also suffered from colon cancer. The biopsies are superficial and show a poorly differentiated tumor with abundant inflammatory cells in the stroma that is diagnosed as a medullary type carcinoma.",
+    "option": "\nA. Chemotherapy is the treatment of choice \nB. Since the biopsy is superficial, it should be repeated before proceeding with treatment \nC. The prognosis of the tumor depends mainly on its high degree of anaplasia \nD. It is unlikely that this tumor has developed over a previous adenoma \nE. Microsatellite instability and DNA error repair genes should be studied\n",
+    "ground_truth": "E",
+    "prediction": "E",
+    "document": [
+        "ID: NEJMcpc1408597, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>E</final_result> Microsatellite instability and DNA error repair genes should be studied.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

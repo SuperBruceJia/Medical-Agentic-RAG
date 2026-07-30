@@ -1,0 +1,17 @@
+{
+    "background": "A 56-year-old female patient consulted for dorso-lumbar spine pain and progressive difficulty in performing usual tasks. In the last 5 years she gained weight, she has ecchymosis easily and arterial hypertension was detected. Physical examination: Obesity of central predominance, rounded facies, increased supraclavicular fat, decreased proximal muscle strength and some reddish striae in the abdomen. She has a blood glucose of 136 mg/dL and the radiological study showed osteoporosis and vertebral crushing. What do you think is the most coherent interpretation and attitude?",
+    "option": "\nA. Postmenopausal osteoporosis, type 2 diabetes mellitus and essential hypertension, with decreased strength due to diabetic polyneuropathy \nB. It is necessary to rule out Cushing's disease by dexamethasone suppression test and perform a cranial CT scan \nC. Suggest Cushing's. Determine urinary free cortisol and basal ACTH, which serves to orient its etiology and select the most appropriate imaging technique \nD. It looks like Cushing's. If basal ACTH is high, it may be due to corticosteroid use or an adrenal tumor, and an MRI should be performed \nE. Probably has Cushing's. If the basal ACTH is low, he probably has a pituitary micro-adenoma, and a cranial CT scan should be performed\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: pubmed23n0478, Content: The present study reports a rare case of full-blown Cushing's disease several years after an episode of pituitary apoplexy. A 60 year-old woman complained of muscular weakness and generalized malaise. Ten years ago she had an episode of pituitary apoplexy. Diabetes mellitus was diagnosed at age 56, and thereafter she had been controlled her plasma glucose with diet therapy and oral hypoglycemic agents. She exhibited cushingoid feature of moon face and central obesity. Both plasma ACTH and serum cortisol levels were elevated to 170 pg/ml and 19.6 microg/dl, respectively. Dexamethasone suppression test showed that a large dose of 8 mg dexamethasone, but not a small dose of 2 mg, suppressed the pituitary-adrenocortical axis. CRH and methyrapone caused increases in plasma ACTH and serum cortisol levels. Brain T(1)-weighted magnetic resonance imaging depicted a low signal of pituitary tumor, which was not enhanced by gadolinium. The pituitary tumor was removed by transsphenoidal adenomectomy, and immunohistochemistry revealed an ACTH-producing adenoma. The evidence suggested the possibility that the two pituitary tumors with dormant period of several years were a recurrence of ACTH-producing tumors in the present patient."
+    ],
+    "response": {
+        "content": " <final_result>C</final_result> The patient presents risk factors for metabolic syndrome and it is necessary to perform a metabolic profile, in addition to evaluating the diet and physical activity.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

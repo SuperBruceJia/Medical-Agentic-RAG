@@ -1,0 +1,19 @@
+{
+    "background": "A 72-year-old woman is admitted to the hospital for treatment of unstable angina. Cardiac catheterization shows occlusion that has caused a 50% reduction in the diameter of the left circumflex artery. Resistance to blood flow in this vessel has increased by what factor relative to a vessel with no occlusion?",
+    "option": "\nA. 64 \nB. 16 \nC. 8 \nD. 4\n",
+    "ground_truth": "B",
+    "prediction": "answer",
+    "document": [
+        "ID: Unstable Angina Diagnosis and Management, Content: The IABP produces a significant reduction in afterload with a consequent reduction in myocardial work and oxygen demand. It also increases the cardiac output by a modest amount (usually 10 to 20%, depending on the extent of LV dysfunction). Finally, the IABP increases thoracic aortic diastolic pressure with a consequent increase in coronary perfusion pressure. Whether this latter effect increases coronary blood flow distal to a critical coronary stenosis or decreases the likelihood of early progression to complete coronary occlusion remains controversial. Consecutive series of patients admitted to the hospital for unstable angina show the IABP to be required for symptom control in only about 1 percent of cases.",
+        "ID: PMC9055568, Content: Percutaneous coronary intervention was attempted but was ultimately aborted when the guidewire could not be advanced across the left anterior descending artery occlusion. Echocardiography showed borderline normal left ventricular wall thickness and cavity size. The mid-to-distal anterior wall, apex, and mid-to-distal inferior and septal walls were severely hypokinetic to akinetic; the estimated left ventricular ejection fraction was 25 to 30% (Video 4, available at NEJM.org). A second troponin I level, which was measured 4 hours after her arrival, was 3.5 ng per milliliter. Given the patient\u2019s persistent chest pain, and to serve as a bridge to coronary-artery bypass grafting (CABG), an intraaortic balloon pump was placed, and the chest pain resolved.",
+        "ID: Unstable Angina Diagnosis and Management, Content: The goal of cardiac catheterization in patients with unstable angina is to provide detailed structural information necessary to assess prognosis and select an appropriate long-term management strategy. The procedure is usually helpful in choosing between medical therapy, percutaneous transluminal coronary angioplasty (PTCA), or coronary artery bypass graft (CABG) surgery in patients with unstable angina who remain at significant risk for future cardiac events. Patients with extensive comorbidity felt not to be suitable for revascularization and patients who do not wish to consider interventional therapy should not undergo diagnostic catheterization. Patients found at catheterization to have significant left main disease (>=50%) or significant (>=70%) three-vessel disease with depressed LV function (EF <=0.50) should undergo CABG to improve survival as well as relieve symptoms."
+    ],
+    "response": {
+        "content": "<final_result>answer</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

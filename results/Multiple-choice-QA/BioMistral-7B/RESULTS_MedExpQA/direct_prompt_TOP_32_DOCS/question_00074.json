@@ -1,0 +1,17 @@
+{
+    "background": "A 56-year-old woman with a history of well-controlled schizophrenia and no toxic habits. Admitted for middle lobe pneumonia with a small associated metaneumonic pleural effusion and on treatment with levofloxacin 500 mg/24h . She presented good clinical evolution except for persistent febrile fever and leukocytosis on the sixth day of treatment. Microbiological studies are not available. The most appropriate course of action is:",
+    "option": "\nA. The evolution is normal, treatment should be maintained until completing 10 days \nB. It is considered a therapeutic failure and antibiotic treatment should be modified \nC. Perform thoracentesis to rule out empyema \nD. Add corticosteroids at a dose of 0.5 mg/Kg/day to antibiotic treatment \nE. Bronchoscopy with biopsy, aspiration and bronchoalveolar lavage\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: If the total is 4 or more than 4, it indicates ICU admission. For patients with no comorbid conditions, we can use \"macrolide\" or \"doxycycline\" empirically. Testing is usually not performed as the empiric regimen is almost always successful. After getting a culture-positive lab result, therapies should be directed to the culture-specific pathogen. The patient also can benefit from smoking cessation counseling and influenza and pneumococcal vaccination. All patients treated at home should be scheduled for a follow-up visit within 2 days to assess any complication of pneumonia. The management of a pneumonia is multidisciplinary."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> The best option is to add corticosteroids at a dose of 0.5 mg/kg/day to antibiotic treatment, since there is a possibility of the patient having developed an immunocomplex mediated disease such as drug reaction with eosinophilia and systemic symptoms (DRESS).",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

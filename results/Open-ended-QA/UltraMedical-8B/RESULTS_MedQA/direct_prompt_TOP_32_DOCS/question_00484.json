@@ -1,0 +1,19 @@
+{
+    "background": "A previously healthy 4-month-old girl is brought to the emergency department by her parents because she has not stopped crying for the past 5 hours. Her parents report that she has not eaten anything during this period and that they were unable to calm her down. She has not had any trauma. She was born at term via vaginal delivery and her delivery was uncomplicated. Her vital signs are within normal limits. Examination shows a reddened and swollen 2nd toe of the left foot. A photograph of the left foot is shown. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Raynaud phenomenon \nB. Ingrown toe nail \nC. Hair tourniquet syndrome \nD. Herpetic whitlow\n",
+    "ground_truth": "C",
+    "prediction": "Septic arthritis of the toe",
+    "document": [
+        "ID: StatPearls, Content: During episodes, facial flushing, increased muscle tone, a tense or distended abdomen, and back arching may occur. After obtaining information regarding the frequency, circumstances, duration, and intensity of crying, the nurse should ask about fever, feeding patterns, weight gain, the presence of bilious emesis, constipation or diarrhea, bloody stools, lethargy, cough, wheezing, rash, loss of willingness to move one or more extremities, and breastfeeding difficulties. The physical examination should then look for signs of failure to thrive or severe illness. Findings such as poor weight gain, abdominal distension and tenderness, scrotal or inguinal swelling, suspicious bruises or burns, and evidence of dehydration should prompt further evaluation. Subtle findings such as hair wrapped around a digit or penis should not be overlooked.",
+        "ID: StatPearls, Content: Cephalohematoma increases the risk of jaundice and sepsis. Therefore, identification and monitoring are important. It is most commonly seen in deliveries with forceps or vacuum extractor. Deliveries with vacuum extraction also have the potential to cause subgaleal hemorrhage, which is blood between the epicranial aponeurosis and periosteum. A subgaleal hemorrhage crosses suture lines, but it differs clinically from the others in that it is typically more diffuse, can enlarge, and may shift with movement. This requires close monitoring and following serial hematocrit and occipital-frontal circumference as it can quickly lead to hemorrhagic shock. A thorough eye exam is next on the newborn screen. Edema of eyelids can be a normal finding and typically resolves after a couple of days. It is imperative to examine the eyes for a pupillary response to light.",
+        "ID: NEJMcpc2309725, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Septic arthritis of the toe</final_result>\n\nSeptic arthritis is a joint infection that can occur in children and is characterized by a sudden onset of fever, irritability, refusal to bear weight on the affected limb, and swelling of the affected joint. In infants, it can also present with a preference for lying in the fetal position to avoid pain, and a red, warm, and swollen joint. The reddened and swollen 2nd toe of the left foot in this otherwise healthy infant, along with the prolonged crying and refusal to eat, suggests septic arthritis until proven otherwise. Prompt diagnosis and treatment are crucial to prevent joint damage and systemic complications.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

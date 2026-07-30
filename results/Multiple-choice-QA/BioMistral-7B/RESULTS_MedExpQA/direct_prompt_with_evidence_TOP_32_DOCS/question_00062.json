@@ -1,0 +1,17 @@
+{
+    "background": "A 73-year-old woman is admitted with progressive dyspnea until she becomes at rest, orthopnea and weight gain of 4 kg. Physical examination showed blood pressure of 150/84 mm Hg, heart rate 100 beats/minute, increased jugular venous pressure, crepitant in both bases and malleolar edema. Usual treatment: enalapril 5 mg every 12 hours, furosemide 80 mg per day. What is the most appropriate treatment at this time?",
+    "option": "\nA. Administer fiirosemide intravenously \nB. Increase enalapril dose according to tolerance and administer intravenous furosemide \nC. Start a beta-blocker \nD. Add treatment with amlodipine\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: Heart Failure Evaluation and Care of Patients with Left-Ventricular Systolic Dysfunction, Content: In general, patients should be reevaluated no later than 1 week after changing diuretics. Development of hyponatremia may require institution of fluid restriction. Potassium-sparing agents or supplemental potassium should be administered as needed to maintain serum potassium above approximately 4.0 mEq/L. If patients previously had their daily sodium intake restricted to 3 grams, the daily sodium intake should be decreased to 2 grams or less. Hydralazine may be particularly useful in patients with persistent relative hypertension (i.e., diastolic blood pressure >110 mmHg) and in patients with evidence of severe mitral regurgitation. Alternatively, if a patient primarily has symptoms of pulmonary congestion or has a low systolic blood pressure, nitrates are preferred, such as isosorbide dinitrate, 40 mg TID."
+    ],
+    "response": {
+        "content": " <final_result>B. Increase enalapril dose according to tolerance and administer intravenous furosemide</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

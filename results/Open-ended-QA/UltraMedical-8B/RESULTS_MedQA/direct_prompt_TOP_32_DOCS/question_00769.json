@@ -1,0 +1,19 @@
+{
+    "background": "A 51-year-old man presents to his primary care provider for intermittent shaking of his hands. He reports that for the last several years he has noticed this \"shaking\" when he brushes his teeth and prepares a cup of coffee in the morning. The shaking then gradually improves over the course of the day. His past medical history is otherwise notable for hypertension and hyperlipidemia. His only home medication is pravastatin. The patient smokes half a pack per day of cigarettes and drinks 2-3 beers throughout the day. His family history is significant for Parkinson disease in his father. On physical exam, his blood pressure is 159/84, pulse is 74/min, and respirations are 12/min. He has a high frequency bilateral hand tremor elicited on finger-to-nose testing. His neurological exam is otherwise unremarkable. This patient should be started on which of the following medications?",
+    "option": "\nA. Alprazolam \nB. Primidone \nC. Propranolol \nD. Trihexyphenidyl\n",
+    "ground_truth": "C",
+    "prediction": "Propranolol",
+    "document": [
+        "ID: NEJMcpc1913477, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115844, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300973, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Propranolol</final_result>\n\nExplanation:\nThe patient's presentation is consistent with an essential tremor, which is characterized by an action tremor that typically improves with alcohol intake and worsens with muscle fatigue. The fact that the tremor improves over the course of the day and is exacerbated by fine motor activities such as brushing teeth and preparing coffee supports this diagnosis. Essential tremor is often treated with beta-blockers such as propranolol, which can reduce the amplitude of the tremor.\n\nIn this case, the patient's hypertension is being managed with pravastatin, which is used to treat hyperlipidemia, and his blood pressure is elevated. Although beta-blockers like propranolol can also be used to treat hypertension, the patient's blood pressure is not so high as to require immediate treatment with a beta-blocker for this indication. Therefore, the primary indication for starting propranolol would be to address the essential tremor.\n\nThe patient's family history of Parkinson's disease does not contraindicate the use of propranolol; however, it is important to monitor the patient for any changes in symptoms that might suggest the development of Parkinson's disease.\n\nIn addition to starting propranolol, lifestyle modifications such as smoking cessation and moderation of alcohol intake could also help to reduce the tremor and improve overall health. The patient's elevated blood pressure should also be addressed, possibly with lifestyle changes and/or the addition of antihypertensive medication if necessary.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

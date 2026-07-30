@@ -1,0 +1,19 @@
+{
+    "background": "Three days after undergoing an open cholecystectomy, an obese 57-year-old woman has fever, chills, and a headache. She has right-sided chest pain that increases on inspiration and has had a productive cough for the last 12 hours. She had an episode of hypotension after the operation that resolved with intravenous fluid therapy. She underwent an abdominal hysterectomy 16 years ago for multiple fibroids of the uterus. She has smoked one pack of cigarettes daily for 17 years. She appears uncomfortable. Her temperature is 39°C (102.2°F), pulse is 98/min, respirations are 18/min, and blood pressure is 128/82 mm Hg. Inspiratory crackles are heard at the right lung base. The abdomen is soft and nontender. There is a healing surgical incision below the right ribcage. The remainder of the examination shows no abnormalities. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Pulmonary embolism \nB. Subphrenic abscess \nC. Pneumonia \nD. Pneumothorax\n",
+    "ground_truth": "C",
+    "prediction": "Postoperative pneumonia",
+    "document": [
+        "ID: NEJMicm1814551, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1600612, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2309500, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Postoperative pneumonia</final_result>\n\nThe patient's presentation of fever, chills, headache, and right-sided chest pain that increases on inspiration, along with a productive cough and inspiratory crackles at the right lung base, are suggestive of a pulmonary infection. The recent surgery and the episode of hypotension post-operation that resolved with intravenous fluids may have predisposed her to aspiration, which is a common cause of postoperative pneumonia. Additionally, her obesity and smoking history are risk factors for pneumonia. The absence of abdominal tenderness and the presence of a healing surgical incision below the right ribcage further support a pulmonary rather than abdominal source of infection.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 56-year-old man is brought to the emergency department. He was found unconscious on the street. The staff recognizes him as a local homeless man with a long history of alcoholism. At the hospital, his pulse is 95/min, the blood pressure is 110/70 mm Hg, the respirations are 20/min, and the oxygen saturation is 98% on room air. On physical exam, the unconscious man is covered in bloody vomit with small clots and food particles. He smells of alcohol. A digital exam reveals black tarry stool in the rectal vault. The patient is given oxygen, IV fluids, and an NG-tube is placed and set to intermittent suction. Labs are sent and the patient is prepared for a procedure. Which of the following is the most appropriate next step in his management?",
+    "option": "\nA. Undergo colonoscopy \nB. Undergo upper GI endoscopy \nC. Proton pump inhibitors with anti-H.pylori regimen \nD. Surgery for peptic ulcer disease\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcpc1616020, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>B. Undergo upper GI endoscopy</final_result> The patient's history of alcoholism and black tarry stool in the rectal vault are suggestive of upper GI bleeding. The upper GI endoscopy is the most appropriate next step in his management.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

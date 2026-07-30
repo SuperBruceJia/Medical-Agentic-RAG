@@ -1,0 +1,24 @@
+{
+    "background": "A 51-year-old woman presents to her primary care physician complaining of months of dry mouth and dry eyes. She says the dryness has become so severe that she has difficulty swallowing food. She has a history of hypertension, for which she takes hydrochlorothiazide (HCTZ), but she has no other medical problems. Family history is significant for her grandmother having systemic lupus erythematosus. The vital signs include: blood pressure 118/76 mm Hg, heart rate 78/min, and respiratory rate 15/min. On physical exam, she has tender parotid glands bilaterally and dries mucous membranes. The presence of serum anti-Ro and anti-La autoantibodies is confirmed at high titers. In addition to her primary diagnosis, which of the following is this patient most at risk for developing in the future?",
+    "option": "\nA. Gastric carcinoma \nB. Non-Hodgkin lymphoma \nC. Invasive ductal carcinoma of the breast \nD. Adenocarcinoma of the lung\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcps1404086, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1909623, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: A Schirmer test will also help confirm ocular dryness. The mouth may appear parched, with a smooth tongue, and thin mucosae. Approximately 50% demonstrate enlarged parotid, and/or submandibular glands at some point. Extraglandular involvement often manifests in polyarthritis, lower extremity purpura, and/or evidence of peripheral neuropathy. Evaluation of a patient with suspected Sjogren syndrome should include an evaluation of oral and ocular dryness and function. In addition to the history, this may include the performance of a Schirmer test, slit-lamp exam with vital dye staining, salivary flow rate, and/or nuclear scintigraphic evaluation of the salivary glandular function. Assessment of autoantibodies (ANA, RF, SS-A, and SS-B) should also be performed.",
+        "ID: NEJMcpc1909623, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1404086, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1703513, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1810395, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107353, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The patient's presentation, including dry mouth and dry eyes, tender parotid glands, and the presence of serum anti-Ro and anti-La autoantibodies, strongly suggests a diagnosis of Sjögren's syndrome. Sjögren's syndrome is an autoimmune disorder characterized by dryness of the eyes and mouth due to lymphocytic infiltration and destruction of the exocrine glands, particularly the salivary and lacrimal glands.\n\nAmong the provided options, the risk of developing non-Hodgkin lymphoma (NHL) is notably increased in patients with Sjögren's syndrome. This is a well-documented complication, with studies showing a significantly higher risk of NHL in patients with Sjögren's syndrome compared to the general population. The chronic immune stimulation and inflammation in Sjögren's syndrome are thought to contribute to the development of lymphoma.\n\nThe other options—gastric carcinoma, invasive ductal carcinoma of the breast, and adenocarcinoma of the lung—are not specifically associated with Sjögren's syndrome and do not have a known increased risk in these patients.\n\nTherefore, the best answer is:\n\n<final_result>B. Non-Hodgkin lymphoma</final_result>\n\nThis patient, diagnosed with Sjögren's syndrome, is at an increased risk for developing non-Hodgkin lymphoma due to the chronic immune activation and inflammation characteristic of the disease.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

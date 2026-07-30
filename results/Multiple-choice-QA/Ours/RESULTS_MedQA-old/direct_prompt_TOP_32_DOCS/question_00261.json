@@ -1,0 +1,24 @@
+{
+    "background": "A 30-year-old male presents to the emergency department with a complaint of abdominal pain. The patient states he was at a barbecue around noon. Lunch was arranged as a buffet without refrigeration. Within 2 to 3 hours, he had abdominal pain with 3 episodes of watery diarrhea. On exam, vital signs are T 99.1, HR 103, BP 110/55, RR 14. Abdominal exam is significant for pain to deep palpation without any rebounding or guarding. There is no blood on fecal occult testing (FOBT). What is the most likely cause of this patient's presentation?",
+    "option": "\nA. Salmonella enteritidis \nB. Listeria monocytogenes \nC. Staphylococcus aureus \nD. Vibrio cholerae\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: NEJMcpc1609308, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: As a result of nausea, vomiting, and profuse diarrhea, patients will often note dehydration, asthenia, and decreased urine output. Patient history should include assessment of risk factors including (1) consumption of raw or undercooked meats or dairy products, especially unpasteurized milk, (2) exposure to ruminant animals or petting zoos, and (3) exposure to other farm scenarios. Abdominal tenderness on physical examination reflects 0157: H7 Shiga toxin-induced intestinal vasculitis and inflammation. The abdominal discomfort from enterohemorrhagic generally manifests more severely than other forms of enteritis as a result of the hemorrhagic vasculitis. Systemic signs of dehydration such as dry mucous membranes, tachycardia, decreased skin turgor, slow capillary refill, cold extremities, and delirium, presage worsened morbidity, particularly in children.",
+        "ID: NEJMcpc2211367, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1810391, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1810391, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1810391, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1810391, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2412516, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>C. Staphylococcus aureus</final_result>\n\nThe patient's presentation is consistent with a foodborne illness, specifically one that has a rapid onset after ingestion of contaminated food, which is typical of Staphylococcus aureus. This bacterium produces toxins that can cause symptoms such as nausea, vomiting, and diarrhea within 2 to 6 hours after consumption of contaminated food, often from improperly refrigerated dairy products, meats, and salads. The absence of fever, the nature of the abdominal pain, and the lack of blood in the stool further support this diagnosis over other options like Salmonella or Vibrio cholerae, which typically present with more severe symptoms and a different timeline. Listeria monocytogenes is less likely given its longer incubation period and the patient's relatively mild symptoms.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

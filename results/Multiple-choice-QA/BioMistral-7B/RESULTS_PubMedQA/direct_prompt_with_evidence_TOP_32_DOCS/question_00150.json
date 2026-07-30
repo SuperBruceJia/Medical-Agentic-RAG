@@ -1,0 +1,17 @@
+{
+    "background": "CONTEXTS: Patient data were retrospectively collected from a database for gynaecological cancer procedures carried out between January 2013 and July 2015. All patients who underwent a colorectal resection during cytoreduction were included in the study. The primary outcome was anastomotic leakage in the presence or absence of a diverting stoma. Secondary outcome parameters were complications and reoperations. In the period of study, 43 major colorectal procedures were performed on 37 women. The most common colorectal procedure was low rectal resection (n\u00a0=\u00a022; 59%) followed by anterior rectal resection (n\u00a0=\u00a07; 19%) and sigmoid resection (n\u00a0=\u00a04; 11%). Five (14%) patients underwent Hartmann's procedure. In three (8%) patients, a diverting loop ileostomy was created. QUESTION: Is it safe to perform rectal anastomosis in gynaecological debulking surgery without a diverting stoma?",
+    "option": "\nA. Yes \nB. No \nC. Maybe\n",
+    "ground_truth": "A",
+    "prediction": "B",
+    "document": [
+        "ID: pubmed23n0866, Content: Colorectal resection is frequently performed during cytoreductive surgery for gynaecological malignancy. The aim of this study was to assess the safety of colorectal anastomosis, and especially low rectal anastomosis, in the absence of a protective stoma in patients with gynaecological cancer and peritoneal metastasis. Patient data were retrospectively collected from a database for gynaecological cancer procedures carried out between January 2013 and July 2015. All patients who underwent a colorectal resection during cytoreduction were included in the study. The primary outcome was anastomotic leakage in the presence or absence of a diverting stoma. Secondary outcome parameters were complications and reoperations. In the period of study, 43 major colorectal procedures were performed on 37 women. The most common colorectal procedure was low rectal resection (n = 22; 59%) followed by anterior rectal resection (n = 7; 19%) and sigmoid resection (n = 4; 11%). Five (14%) patients underwent Hartmann's procedure. In three (8%) patients, a diverting loop ileostomy was created. Low rectal resection during debulking procedures for gynaecological cancers with peritoneal carcinomatosis can safely be performed by an experienced surgeon without a diverting stoma."
+    ],
+    "response": {
+        "content": " The best option term with the option capital within <final_result> tags is \"No\" and the explanation outside of the <final_result> tags is: \"The study found that colorectal anastomosis, and especially low rectal anastomosis, in the absence of a protective stoma is safe in patients with gynaecological cancer and peritoneal metastasis. The primary outcome was anastomotic leakage, and the secondary outcome parameters were complications and reoperations. In the period of study, 43 major colorectal procedures were performed on 37",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

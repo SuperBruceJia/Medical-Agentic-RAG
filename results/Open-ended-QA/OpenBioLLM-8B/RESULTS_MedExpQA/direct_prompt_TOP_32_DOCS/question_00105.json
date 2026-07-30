@@ -1,0 +1,19 @@
+{
+    "background": "In a 30-year-old female patient a calcium level of 11 mg/dl (normal less than 10.5 mg/dl) is found during a routine company examination. PTH determination was 45 pg/ml (VN 10-55 pg/ml). The history is unremarkable except for the fact that the mother and paternal grandfather were diagnosed with hyperparathyroidism and underwent surgery, although they remained hypercalcemic. Which test is most useful in confirming the diagnosis?",
+    "option": "\nA. 25-OH D \nB. 1,25-OH 2D \nC. Urine calcium/creatinine ratio \nD. Phosphate tubular reabsorption \nE. PTHrP\n",
+    "ground_truth": "C",
+    "prediction": "{'content': 'The most useful test to confirm the diagnosis of hyperparathyroidism in this patient is the measurement of urinary calcium excretion.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc2107351, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC4308950, Content: In FHH, there is often a positive family history and patients may present with hypercalcemia at birth, with almost all patients developing hypercalcemia by their third decade. In primary hyperparathyroidism, urinary calcium can be low, normal, or elevated. PTH increases renal tubular calcium reabsorption and urine calcium can be low in individuals with low dietary calcium intake or low 25-hydroxyvitamin D levels. CASR gene analysis for known mutations can be considered when the urine calcium level is low and the CCCR is less than 0.020.1 FHH would be a more serious consideration in this patient if she were younger, had a personal or family history of hypercalcemia, or if both variables were present.",
+        "ID: Endotext, Content: PTH levels are elevated in approximately 80% of patients, although temporal trends suggest lower levels compared with past decades. Normocalcemic PHPT may be diagnosed if normal corrected total calcium and normal ionized calcium concentrations occur in association with an elevated intact serum PTH on at least two occasions over 3–6 months, and all causes of secondary hyperparathyroidism have been excluded. FHH, should also be considered in the presence of hypercalcemia and normal or elevated PTH however FHH patients generally exhibit a urinary calcium /creatinine clearance ratio <0.01 if testing serum and urine calcium in three relatives discloses hypercalcemia and relative hypocalciuria, then this diagnosis is likely and parathyroid surgery is to be avoided."
+    ],
+    "response": {
+        "content": "The most useful test to confirm the diagnosis of hyperparathyroidism in this patient is the measurement of urinary calcium excretion.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

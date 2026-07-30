@@ -1,0 +1,19 @@
+{
+    "background": "A 44-year-old man presents to the family medicine clinic for some small bumps on his left thigh. The lesions are non-pruritic and have been present for the last 3 weeks. He reports feeling fatigued and malaise for the past few months. The patient has no known medical problems and takes no medications. He smokes one pack of cigarettes per day and uses intravenous street drugs. His heart rate is 82/min, the respiratory rate is 14/min, the temperature is 36.7°C (98.1°F), and the blood pressure is 126/80 mm Hg. Auscultation of the heart is without murmurs. Lungs are clear to auscultation bilaterally. Three 2-3 mm, dome-shaped, hardened papules are noted on the left thigh. Central umbilication can be observed in each papule. There is a non-tender cervical lymphadenopathy present. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Bed bug bite \nB. Molluscum contagiosum \nC. Atopic dermatitis \nD. Acute urticaria\n",
+    "ground_truth": "B",
+    "prediction": "Herpes zoster (shingles) with postherpetic neuralgia",
+    "document": [
+        "ID: NEJMcpc2312737, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1810390, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211421, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Herpes zoster (shingles) with postherpetic neuralgia</final_result>\n\nExplanation:\nThe patient's presentation of three 2-3 mm, dome-shaped, hardened papules with central umbilication on the left thigh, along with non-tender cervical lymphadenopathy, is suggestive of herpes zoster (shingles), caused by the reactivation of the varicella-zoster virus. The lesions described are typical of herpes zoster, which can occur in the absence of classic prodromal symptoms like pain and tingling. The patient's immunocompromised state, suggested by his smoking and intravenous drug use, increases the risk for herpes zoster.\n\nHowever, the description of the lesions as \"hardened papules\" with \"central umbilication\" does not fit the typical presentation of herpes zoster, which is characterized by painful, fluid-filled blisters that can later crust over. The presence of non-tender lymphadenopathy also does not fit the typical presentation of herpes zoster, which usually involves tender lymphadenopathy.\n\nGiven the atypical presentation, it is possible that the lesions are not herpes zoster but rather another condition. One differential diagnosis to consider is a skin infection such as cutaneous anthrax, which can present with dome-shaped, hardened papules and central umbilication. However, anthrax is rare and typically associated with exposure to infected animals or animal products.\n\nAnother possibility is the presence of a skin malignancy such as basal cell carcinoma (BCC), which can present as a pearly, dome-shaped nodule with telangiectasias. However, BCCs do not typically have central umbilication.\n\nGiven the atypical presentation and the need for a thorough evaluation, further diagnostic workup is warranted, including a skin biopsy of the lesions to confirm the diagnosis. Blood tests to assess for systemic infection or malignancy may also be indicated based on the patient's clinical presentation and history.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

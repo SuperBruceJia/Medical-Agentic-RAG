@@ -1,0 +1,17 @@
+{
+    "background": "A 37-year-old woman comes to the office for a routine health maintenance examination. For the past 6 years, she has worked in a paper mill factory that uses liquid chlorine to bleach the paper. The patient is concerned about her exposure to toxic substances. Vital signs are within normal limits. Examination shows no abnormalities. Which of the following is the most appropriate recommendation to address this patient's concerns?",
+    "option": "\nA. Corticosteroid therapy \nB. Taking frequent breaks from the paper-bleaching area \nC. Undergoing monthly pulmonary function testing \nD. Using a respirator at work \nE. Washing daily after work with a chlorhexidine-based solution\n",
+    "ground_truth": "D",
+    "prediction": "E",
+    "document": [
+        "ID: StatPearls, Content: In industries that handle beryllium, the public health nurse should create awareness of the disorder and how to prevent it. Workers should be told to wear a mask and appropriate long-sleeved garments. Some industries also refer the workers for annual chest exams. Patients should be told to quit smoking and change occupation if the exposure is high. The pharmacist should discuss the potential side effects of steroids, and monitor the patient for complications, reporting to the healthcare team. [Level V] In the USA, berylliosis is declining, but outside North America, it is still a problem because of unregulated textile industries. A detailed work exposure, history, physical examination, radiography, pulmonary function test, selected lab studies, and bronchoalveolar lavage fluid can be used to identify early stages of disease."
+    ],
+    "response": {
+        "content": " <final_result>E</final_result> The most appropriate recommendation to address this patient's concerns is E. Washing daily after work with a chlorhexidine-based solution.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

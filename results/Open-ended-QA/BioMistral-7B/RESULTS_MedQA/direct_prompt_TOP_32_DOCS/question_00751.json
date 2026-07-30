@@ -1,0 +1,17 @@
+{
+    "background": "A 1-day-old infant is in the neonatal intensive care unit due to respiratory failure from pulmonary hypoplasia. The mother is a healthy 32-year-old woman who did not have regular prenatal exams. On physical examination, you notice low-set ears and retrognathia with abnormal extremity development. Which of the following abnormalities is associated with the most likely cause of this patient's symptoms?",
+    "option": "\nA. Hepatosplenomegaly \nB. Posterior urethral valves \nC. Rocker bottom feet \nD. Duodenal atresia\n",
+    "ground_truth": "B",
+    "prediction": "Chromosomal abnormality",
+    "document": [
+        "ID: StatPearls, Content: The presence of associated posterior valves decreases the urinary stream force. Positive family history is present in around 35% of cases with bilateral renal agenesis. On physical examination, infants have characteristics facies, defects in lower extremities, and genital tracts. Potter facies is characterized by prominent epicanthic folds, low set ears, flattened nose due to uterine pressure, and recessed chin. Limb anomalies (abnormal positioning, hip dislocation, short lower limb, clubbed feet), absent anal opening, hemivertebrae, and sacral agenesis are the common skeletal deformities. Stage of lung development, degree, and duration of oligohydramnios determine the extent of pulmonary hypoplasia. Color changes, nose flaring, grunting, chest retractions, and wheezing is the usual findings of respiratory distress syndrome."
+    ],
+    "response": {
+        "content": " <final_result>Chromosomal abnormality</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

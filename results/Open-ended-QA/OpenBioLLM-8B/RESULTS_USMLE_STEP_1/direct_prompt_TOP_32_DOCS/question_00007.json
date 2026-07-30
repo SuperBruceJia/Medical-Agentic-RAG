@@ -1,0 +1,19 @@
+{
+    "background": "In screening for prostate cancer, the current serum prostate-specific antigen concentration at which biopsy is recommended is 4.1 ng/mL. If the threshold for recommending a biopsy procedure were lowered to 2.0 ng/mL, which of the following changes would occur to the positive and negative predictive values of the test?",
+    "option": "\nA. Positive Predictive Value and Negative Predictive Value increase \nB. Positive Predictive Value increase and Negative Predictive Value no change \nC. Positive Predictive Value increase and Negative Predictive Value decrease \nD. Positive Predictive Value no change and Negative Predictive Value increase \nE. Positive Predictive Value and Negative Predictive Value no change \nF. Positive Predictive Value no change and Negative Predictive Value decrease \nG. Positive Predictive Value decrease and Negative Predictive Value increase \nH. Positive Predictive Value decrease and Negative Predictive Value no change \nI. Positive Predictive Value and Negative Predictive Value decrease\n",
+    "ground_truth": "G",
+    "prediction": "best answer",
+    "document": [
+        "ID: PMC2751815, Content: \u00b6Calculated as (1\u2212sensitivity)/specificity. **Probability of prostate cancer diagnosis during follow-up given PSA concentrations below cut-off. Using the positive and negative likelihood ratio estimates, assuming a baseline risk of 10% of diagnosis of prostate cancer during the follow-up, we estimated the probability of diagnosis of prostate cancer (post-test P) for a man with a prostate specific antigen concentration above 4.0 ng/ml to be 0.38 and that for a man with a concentration below 4.0 ng/ml to be 0.06. The corresponding post-test probability for prostate cancer with a prostate specific antigen concentration above 1.0 ng/ml was 0.16, and that for a concentration below 1.0 ng/ml was 0.01.",
+        "ID: PMC2751815, Content: Estimates of sensitivity are necessary for calculation of likelihood ratios,13 which describe the likelihood that a given test result would be expected in a person with a disease compared with the likelihood that the same result would be expected in a person without the disease. A positive likelihood ratio above 10 for a diagnostic test is considered to be a strong evidence to \u201crule in\u201d disease, whereas a negative likelihood ratio below 0.1 is considered sufficient evidence to \u201crule out\u201d disease.14 Importantly, likelihood ratios are not affected by the prevalence of the disease13; likelihood ratios are, therefore, powerful tools for evaluating biomarkers.",
+        "ID: PMC2751815, Content: Table 3 shows estimates of sensitivity, specificity, likelihood ratio, and post-test probability. The sensitivity was 44% and the specificity 92% when we used a prostate specific antigen cut-off of 4.0 ng/ml in the full study group. When we decreased the cut-off to 3.0 ng/ml, the sensitivity increased to 59% and the specificity decreased to 87%. With a prostate specific antigen cut-off of 4.0 ng/ml, the positive and negative likelihood ratios were 5.45 and 0.61; with a prostate specific antigen cut-off of 3.0 ng/ml the positive and negative likelihood ratios were 4.51 and 0.47. Among 483 men with prostate specific antigen concentrations below 1.0 ng/ml, 19 (3.9%) were diagnosed as having prostate cancer. The negative likelihood ratio for a prostate specific antigen cut-off of 1.0 ng/ml was 0.08."
+    ],
+    "response": {
+        "content": "<final_result>best answer</final_result>Explanation",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

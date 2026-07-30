@@ -1,0 +1,17 @@
+{
+    "background": "A 10-year-old boy is brought to his pediatrician after discovering a painless mass in the left testicle. Results from tumor markers and a biopsy are as follows:\nAFP 350 ng/mL (normal value < 10 ng/mL)\nhCG 0.4 IU/L (normal value < 0.5 IU/L)\nBiopsy: Presence of glomeruli-like structures with a central capillary within a mesodermal core, lined by flattened layers of germ cells.\nWhat is the most likely diagnosis in this patient?",
+    "option": "\nA. Classic seminoma \nB. Choriocarcinoma \nC. Teratoma \nD. Yolk sac tumor\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: Patients with high levels of \u03b2-hCG should undergo cross-sectional CT imaging of the brain to identify possible metastatic lesions. Post-orchiectomy levels of serum tumor markers are necessary to help check the response to initial treatment and surveillance. Higher LDH levels can suggest a greater tumor burden. AFP and \u03b2-hCG evaluations are seen in many germ cell tumors. \u03b2-hCG is produced by the syncytiotrophoblast component within germ cell tumors and is most closely associated with seminomas, although it can present in both seminomatous and non-seminomatous malignancies. \u03b2-hCG is commonly expressed by the syncytiotrophoblasts found in choriocarcinoma and approximately 15% of seminomas. Yolk sac tumors, embryonal cell carcinomas, and some teratomas secrete alpha-fetoprotein (AFP)."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

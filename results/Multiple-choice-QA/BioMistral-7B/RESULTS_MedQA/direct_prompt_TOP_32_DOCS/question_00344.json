@@ -1,0 +1,17 @@
+{
+    "background": "A 47-year-old woman comes to the physician for a follow-up examination. She has noticed trembling of her hands for the past 5 months. These movements are only present when she reaches to pick up an object or answer the phone. She has a history of major depressive disorder but has been off medications for the past 3 years. Her father had Parkinson's disease and died 6 months ago. She drinks a glass of wine daily. She appears anxious. Her temperature is 37\u00b0C (98.6\u00b0F), pulse is 80/min, and blood pressure is 118/74 mm Hg. A low-frequency tremor is present that worsens as she reaches out for an object. She consistently overshoots her target. There is no tremor present when her arms are held outstretched. There is increased tone in the lower extremities and Babinski's sign is positive bilaterally. Which of the following is the most likely cause of this patient's symptoms?",
+    "option": "\nA. Cerebellar demyelination \nB. Degenerated substantia nigra \nC. Degenerated caudate nucleus \nD. Subthalamic nucleus stroke\n\"\n",
+    "ground_truth": "A",
+    "prediction": "B",
+    "document": [
+        "ID: PMC4051831, Content: When first seen at our medical center, the patient was a 65-year old woman with a 2-year history of progressive gait ataxia, frequent falling, poor handwriting, cognitive complaints, urinary incontinence, Raynaud 's phenomenon in her toes, orthostatic hypotension, and constipation. She did not take any medications. On examination, her sitting blood pressure was 100/80 mmHg, and her standing blood pressure was 90/60 mmHg. She scored 25/30 on the Montreal Cognitive Assessment, losing 2 points in the visuospatial domain (copying the cube and drawing the clock), 1 for language (fluency), 1 for abstraction, and 1 for delayed recall. Her muscle strength was 5/5 throughout without fasciculations. Her reflexes were normal except for absent ankle jerks. Her facial expression was hypomimic and she had 1+ bradykinesia in bilateral hand open-close and finger taps in the Unified Parkinson's disease rating scale (UPDRS). She did not have any rigidity, rest tremor, or spasticity."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result> Degenerated substantia nigra",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

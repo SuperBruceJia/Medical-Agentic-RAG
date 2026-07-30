@@ -1,0 +1,19 @@
+{
+    "background": "A 69-year-old right-handed man comes to the physician for a routine health maintenance examination. On questioning, he has had some difficulty speaking for 3 months. During a conversation, he often has difficulty repeating what his interlocutor has said. He has hypertension and takes hydrochlorothiazide. His vital signs are within normal limits. The patient speaks fluently in full sentences and demonstrates normal comprehension. When asked to say the word “kindergarten,” he replies with, “Sintelmarvin… no, that's wrong…kinterflargin, no that isn't it either...kantolargen...no? How about, kindergarten?” The most likely cause of the patient's symptoms is occlusion of a branch of which of the following arteries?",
+    "option": "\nA. Left middle cerebral \nB. Right vertebral \nC. Left posterior inferior cerebellar \nD. Left penetrating\n",
+    "ground_truth": "A",
+    "prediction": "Left middle cerebral artery",
+    "document": [
+        "ID: NEJMcpc2211368, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300973, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC9165433, Content: On examination, the patient appeared thin and agitated. The temperature was 35.8°C, the pulse 71 beats per minute, the blood pressure 120/62 mm Hg, the respiratory rate 16 breaths per minute, and the oxygen saturation 99% while he was breathing ambient air. He was alert and oriented to which city he was in and to the year but not the month. When he was asked why he was in the emergency department, his response revealed anosognosia and confabulation. He had nonfluent aphasia and perseverated when speaking, but he had no dysarthria and was able to repeat words, name objects and the current president, and pantomime brushing his hair and teeth. He performed simple calculations accurately but was unable to perform two-part commands; he was slow when he spelled “table” and “world” backward and when he counted down from 100 in increments of 7. He could not provide abstract explanations for proverbs."
+    ],
+    "response": {
+        "content": "<final_result>Left middle cerebral artery</final_result>Explanation: The patient's symptoms of nonfluent aphasia, particularly the inability to repeat words (conduction aphasia), and the inconsistent pronunciation of the word kindergarten (word-finding difficulty), suggest a neurologic deficit involving language processing. The left middle cerebral artery (MCA) is the most likely cause of these symptoms. The left MCA supplies blood to the posterior part of the frontal lobe and the anterior part of the temporal lobe, areas critical for language processing. Occlusion of a branch of the left MCA can result in aphasia due to damage to the language-dominant hemisphere. The patient's normal vital signs and lack of other neurologic deficits make a cerebrovascular accident (stroke) the most likely cause. Other branches of the left MCA, such as the anterior cerebral artery and posterior cerebral artery, are less likely to be responsible for these specific symptoms.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

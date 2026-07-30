@@ -1,0 +1,19 @@
+{
+    "background": "An 18-year-old male is brought in by fire rescue. The patient was an unrestrained passenger in a motor vehicle crash and was ejected from the vehicle after collision. Upon arrival to the trauma bay, the patient has a Glasgow coma scale (GCS) of 6. He is rapidly intubated, and vitals are a temperature of 99.5°F (37.5°C), pulse of 130 bpm, and blood pressure of 83/64 mmHg. He is noted to have multiple ecchymoses over his body, as well as petechiae and purpura. He has a laceration over his clavicle that continues to bleed despite a pressure bandage. Radiographs of his lower extremity show multiple long bone fractures. Two large bore IV lines are placed, and the patient oozes from around the sites of venepuncture. Labs are notable for a WBC of 20,000/mm^3, Hb of 10.1g/dL, platelets of 48,000/mm^3, and prolongation of the PT and aPTT. This patient's presentation can best be explained by which of the following diagnoses?",
+    "option": "\nA. Air embolization \nB. Tension pneumothorax \nC. Disseminated intravascular coagulation \nD. Coagulopathy of trauma\n",
+    "ground_truth": "C",
+    "prediction": "Dissseminated Intravascular Coagulation (DIC)",
+    "document": [
+        "ID: NEJMcpc1909619, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1712225, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1909619, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Dissseminated Intravascular Coagulation (DIC)</final_result>\n\nExplanation:\nThe patient's presentation is consistent with traumatic brain injury (indicated by the low Glasgow coma scale) and multiple long bone fractures. The clinical signs of multiple ecchymoses, petechiae, purpura, and ongoing bleeding from a laceration despite pressure bandage application suggest widespread coagulation and bleeding. The laboratory findings of thrombocytopenia (platelets of 48,000/mm^3), elevated white blood cell count (20,000/mm^3), anemia (Hb of 10.1 g/dL), and prolongation of both PT and aPTT further support the diagnosis of a coagulopathy.\n\nDIC is a condition characterized by systemic activation of blood coagulation, which results in the generation and deposition of fibrin, leading to microvascular thrombi in various organs and contributing to multiple organ dysfunction syndrome. In the setting of trauma, especially with massive tissue injury and bone fractures, DIC can be triggered by the release of tissue factor and other procoagulant substances into the circulation, as well as by the release of inflammatory cytokines.\n\nDIC can be diagnosed when there is evidence of both thrombotic and hemorrhagic tendencies, such as elevated D-dimer, reduced platelets, and prolonged coagulation times (PT and aPTT), as seen in this patient. The patient's oozing from IV sites and the rapid development of petechiae and purpura also point towards a consumptive coagulopathy, which is in line with DIC.\n\nManagement of DIC involves treating the underlying cause, supporting organ function, and replacing coagulation factors and platelets as necessary. In this case, the underlying cause is the traumatic injury, and the patient would require intensive resuscitation, blood product transfusion, and possibly anticoagulant therapy once the risk of thrombosis is balanced against the risk of bleeding.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

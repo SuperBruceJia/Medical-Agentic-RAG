@@ -1,0 +1,24 @@
+{
+    "background": "A 29-year-old man presents to the emergency department due to central chest pain over the past 3 days which is constant and unrelated to exertion. The pain is sharp, severe, increases when lying down, and improves with leaning forward. The pain also radiates to his shoulders and neck. The patient has no past medical history. He has smoked 10 cigarettes per day for the past 7 years and occasionally drinks alcohol. He presents with vital signs: blood pressure 110/70 mm Hg, regular radial pulse of 95/min, and temperature 37.3°C (99.1°F). On physical exam, a scratching sound of to-and-from character is audible over the left sternal border at end-expiration with the patient leaning forward. His chest X-ray is normal and ECG is shown in the picture. Which of the following is the optimal therapy for this patient?",
+    "option": "\nA. Indomethacin +/- omeprazole \nB. Ibuprofen + colchicine +/- omeprazole \nC. Pericardiocentesis \nD. Pericardiectomy\n",
+    "ground_truth": "B",
+    "prediction": "\\nHigh-dose aspirin\\n",
+    "document": [
+        "ID: NEJMcpc1512452, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900423, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900419, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300906, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1800926, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1601838, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115845, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115845, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>\nHigh-dose aspirin\n</final_result>\n\nThe patient's presentation is suggestive of acute pericarditis, which is characterized by central chest pain that is sharp, severe, increases when lying down, and improves with leaning forward. The pain can also radiate to the shoulders and neck. The presence of a pericardial friction rub, which is described as a scratching sound over the left sternal border, further supports this diagnosis. The normal chest X-ray and the ECG findings, which are not specified in the question but may show diffuse ST elevation or PR depression, are also consistent with pericarditis.\n\nThe optimal therapy for acute pericarditis is anti-inflammatory treatment. High-dose aspirin is commonly used for its anti-inflammatory properties and is effective in reducing the symptoms of pericarditis. Other nonsteroidal anti-inflammatory drugs (NSAIDs) like ibuprofen or naproxen can also be used, as well as colchicine for its ability to reduce inflammation and prevent recurrences. Glucocorticoids are generally reserved for cases that are refractory to NSAIDs and colchicine or for specific indications such as connective tissue disease-associated pericarditis.\n\nGiven the information provided and the typical management of acute pericarditis, high-dose aspirin would be the best initial choice for this patient.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

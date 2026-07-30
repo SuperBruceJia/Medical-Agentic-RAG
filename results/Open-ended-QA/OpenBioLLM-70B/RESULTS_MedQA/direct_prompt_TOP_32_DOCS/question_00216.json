@@ -1,0 +1,12 @@
+{
+    "background": "A 48-year-old woman with chronic tension headaches comes to the physician because of several episodes of bilateral flank pain and reddish urine within the past month. Current medications include aspirin, which she takes almost daily for headaches. Her temperature is 37.4°C (99.3°F) and her blood pressure is 150/90 mm Hg. Physical examination shows costovertebral tenderness to percussion bilaterally. Laboratory studies show a hemoglobin concentration of 10.2 g/dL and serum creatinine concentration of 2.4 mg/dL. Urine studies show:\nUrine\nProtein\n3+\nRBC > 16/hpf\nWBC 2/hpf\nThere are no casts or dysmorphic RBCs visualized on microscopic analysis of the urine. Which of the following is the most likely underlying cause of this patient's hematuria?\"",
+    "option": "\nA. Tubular lumen obstruction by protein casts \nB. Necrotizing inflammation of the renal glomeruli \nC. Bacterial infection of the renal parenchyma \nD. Vasoconstriction of the medullary vessels\n",
+    "ground_truth": "D",
+    "prediction": "Vasoconstriction of the afferent arteriole",
+    "document": [
+        "ID: NEJMcpc2100271, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402498, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': \"<final_result>Vasoconstriction of the afferent arteriole</final_result> This is the most likely underlying cause of the patient's hematuria. The use of aspirin, a nonsteroidal anti-inflammatory drug (NSAID), can lead to vasoconstriction of the afferent arterioles in the kidneys, reducing renal blood flow and potentially causing damage to the kidneys. This vasoconstriction can result in ischemia and subsequently lead to hematuria.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

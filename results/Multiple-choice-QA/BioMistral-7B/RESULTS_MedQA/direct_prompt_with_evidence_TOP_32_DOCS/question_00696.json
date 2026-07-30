@@ -1,0 +1,17 @@
+{
+    "background": "A 38-year-old woman presents to her primary care physician for her yearly exam. Her only complaint is difficulty losing weight. Her BMI is 34 kg/m^2. In addition to a standard physical exam, the physician orders a glucose tolerance test. The woman's fasting blood glucose level is 120 mg/dL and two-hour post 75g glucose load blood glucose level is 190 mg/dL. The physician informs the patient that she is \"pre-diabetic\" or at risk of developing diabetes and recommends lifestyle modification with follow-up in 6 months. Which of the following endogenous signaling molecules or receptors will increase insulin sensitivity in this patient?",
+    "option": "\nA. Catecholamines \nB. Glucagon \nC. Glucocorticoids \nD. Peroxisome proliferator-activated receptor gamma\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: The oral glucose suppression test involves an intake of 75 gm of glucose with measurement of growth hormone levels at 0, 60, and 120 minutes; a growth hormone level of <1 \u03bcg/L usually excludes the diagnosis of acromegaly. Around 30% of patients with acromegaly can have increased prolactin levels. Additional diagnostic studies are frequently performed in patients with acromegaly to evaluate the comorbid conditions associated with this disorder. Patients with acromegaly have an increased risk of thyroid nodules or cancer and cardiac valve abnormalities; therefore, a thyroid ultrasound and echocardiogram should performed as clinically indicated."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> The patient's symptoms of difficulty losing weight and high BMI are consistent with insulin resistance. The physician's diagnosis of pre-diabetes is correct, and the patient would benefit from lifestyle modifications to increase insulin sensitivity. The best option term to explain this is Peroxisome proliferator-activated receptor gamma (PPAR\u03b3).",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

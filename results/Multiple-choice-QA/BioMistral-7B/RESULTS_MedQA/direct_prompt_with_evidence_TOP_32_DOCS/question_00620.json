@@ -1,0 +1,17 @@
+{
+    "background": "A 70-year-old man with chronic heart failure presents to the emergency department due to difficulty in breathing. The patient is a known hypertensive for 20 years maintained on amlodipine and telmisartan. The physician notes that he is also being given a diuretic that blocks the Na+ channels in the cortical collecting tubule. Which drug is being referred to in this case?",
+    "option": "\nA. Furosemide \nB. Hydrochlorothiazide \nC. Triamterene \nD. Acetazolamide\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: Heart Failure Evaluation and Care of Patients with Left-Ventricular Systolic Dysfunction, Content: Treatment of mild heart failure with ACE inhibitors alone is discussed in the next section. Diuretic dosing is summarized in . Proper dosing depends on the patient's size, age, renal function, compliance with dietary sodium restriction, and the amount of edema. Hydrochlorothiazide should generally be given in doses of 25-50 mg per day. Patients who have persistent volume overload on 50 mg of hydrochlorothiazide per day or the equivalent should be changed to a loop diuretic. Furosemide should be started at 20-40 mg once daily. Elderly patients may be started on 10 mg per day initially. In elderly patients with urinary incontinence or urgency, guidance should be provided concerning the timing of diuretic administration (especially loop diuretics) in relation to the patient's activities to minimize noncompliance and prevent patients from isolating themselves from society."
+    ],
+    "response": {
+        "content": " 3. <final_result>B. Hydrochlorothiazide</final_result> is the best option term for the patient's case. The patient is a known hypertensive who has been on amlodipine and telmisartan for 20 years. The patient's hypertension is being treated with a diuretic that blocks the Na+ channels in the cortical collecting tubule. Hydrochlorothiazide is the diuretic that blocks the Na+ channels in the cortical collecting tubule.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

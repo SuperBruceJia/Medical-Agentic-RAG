@@ -1,0 +1,51 @@
+{
+    "background": "A 32-year-old woman presents to the emergency department with complaints of a headache. The last menstrual period was 4 months ago. She also reports having a mild headache for 1 month. There has been a grape-like mass protruding from her vagina for the last 15 days. On examination, the fundus of the uterus is at the level of the umbilicus and no fetal heart sounds are heard. The vital signs are as follows: blood pressure 160/100 mm Hg, pulse rate 108/min. On USG examination, no fetal parts are seen. What will be the genotype of the substance which will be aspirated by dilation and evacuation?",
+    "option": "\nA. 69XXY \nB. 23XX \nC. 47XYY \nD. 46XX\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: NEJMcpc1904046, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1710566, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900596, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900596, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC9853125, Content: Case presentation A postmenopausal woman in her 70s, with past history of hypertension and type 2 diabetes, presented with pain in the suprapubic and left iliac regions with minimal white discharge per vaginum for 6 weeks. She didn’t reveal any significant previous gynaecological history. On examination, the patient was afebrile and vitals were stable. General physical examination was normal and systemic examination revealed the scar of previous sterilisation. On abdominal examination she had mild tenderness in the suprapubic region but no mass was palpable. On speculum examination, parous external os with purulent yellowish discharge was noted which was non-foul smelling. Erosion was noted in the posterior lip of the cervix. On bimanual examination the uterus was retroverted, enlarged to 8–10 weeks size, and bilateral forniceal tenderness was present.",
+        "ID: NEJMcpc1904046, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC8359498, Content: A 27-year-old gravida 3 para 0 at 34 weeks and 4 days of gestation presented at the emergency obstetrical department with a sudden onset headache and visual disturbances. She described a pulsating pain starting with an occipital headache, which spread to the forehead. The visual disturbances were described as repetitive flashes of light. Her medical history reported two miscarriages, laparoscopic ovarian cyst removal and a laparoscopic appendectomy. Besides insulin-dependent gestational diabetes, the pregnancy was unremarkable. First-trimester screening for thyroid abnormalities was normal. At the time of counselling, the gestational diabetes was treated with a dose of 22IE long-acting insulin (Lantus) and the patient showed a fasting blood sugar level of 6.2 mmol/L and a postprandial level of 14.6 mmol/L. On examination, the patient had an elevated blood pressure, but the rest of her neurological examination was normal. Cardiotocography indicated fetal well-being.",
+        "ID: NEJMcpc1904046, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 32-year-old woman presents to the emergency department with complaints of a headache. The last menstrual period was 4 months ago. She also reports having a mild headache for 1 month. There has been a grape-like mass protruding from her vagina for the last 15 days. On examination, the fundus of the uterus is at the level of the umbilicus and no fetal heart sounds are heard. The vital signs are as follows: blood pressure 160/100 mm Hg, pulse rate 108/min. On USG examination, no fetal parts are seen. What will be the genotype of the substance which will be aspirated by dilation and evacuation?\n</background>\n\nThe available answer options are:\n<option>\n\nA. 69XXY \nB. 23XX \nC. 47XYY \nD. 46XX\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-8a5eccfbc822480bba8a74d10c16c2e5",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. 69XXY - This is a triploid karyotype, which can occur in some cases of molar pregnancy, but it is not the most common. B. 23XX - This represents a single set of chromosomes, which is not possible in a human cell. C. 47XYY - This is a trisomy of the Y chromosome, which is not typically associated with molar pregnancies. D. 46XX - This is the most common karyotype found in complete molar pregnancies, where the sperm fertilizes an empty egg, resulting in a diploid set of chromosomes, all derived from the father.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the clinical presentation and the ultrasound findings, the patient is likely to have a complete molar pregnancy. The key clues include the absence of fetal parts, the presence of a grape-like mass, and the elevated blood pressure and pulse rate, which can be associated with the hyperdynamic state seen in molar pregnancies.\n\nThe genotype of the substance aspirated by dilation and evacuation in a complete molar pregnancy is typically 46XX, where all the chromosomes are derived from the father.\n\n<final_result>D. 46XX</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 66-year-old man is brought to the emergency room by his wife due to abdominal distension and persistent somnolence for the past 2 weeks. The patient\u2019s wife says that he has been sleeping much more than usual for the past 5 days. His bowel and bladder habit have not changed. His past medical history is significant for alcoholic liver cirrhosis. His vital signs include: pulse 76/min, respiratory rate 15/min, temperature 38.0\u00b0C (100.4\u00b0F) and blood pressure 122/75 mm Hg. On physical examination, the patient is altered and not responsive to commands. Oriented x 0. The abdomen is significantly distended. Shifting dullness is present and a positive fluid wave can be elicited. Hyperreflexia and asterixis are noted. Laboratory findings are significant for the following:\nLaboratory test\nSodium 140 mEq/L\nPotassium 3.5 mEq/L\nChloride 97 mEq/L\nGlucose 90 mg/dL\nAmmonia 100 \u00b5g/dL (ref: 19-60 \u00b5g/dL)\nArterial blood gas\npH 7.4\npCO2 40 mm Hg\npO2 90 mm Hg\nHCO3 26 mEq/L\nAn abdominal ultrasound shows surface nodularity compatible with cirrhosis but no other changes aside from ascites. An upper GI endoscopy is performed which shows gastric varices with no signs of active bleeding. An MRI of the brain is insignificant. What is the most likely precipitating factor that led to this patient\u2019s condition?",
+    "option": "\nA. Spontaneous bacterial peritonitis \nB. Metabolic alkalosis \nC. Portal vein thrombosis \nD. Hypoglycemia\n",
+    "ground_truth": "A",
+    "prediction": "D",
+    "document": [
+        "ID: pubmed23n0801, Content: A 74-year-old woman with a past medical history of diabetes, hypertension, and alcohol abuse was brought to the emergency department and subsequently admitted to the intensive care unit with an altered mental status and weakness. Laboratories revealed acute renal failure (BUN 15 mg/dL, creatinine 2.5 mg/dL), elevated serum transaminase (AST of 83 IU/L), hyperammonemia (187 ug/dL), and marked normocytic anemia requiring transfusion of three units of packed red cells (hemoglobin 4.3 g/dL; hematocrit 13.1%). Blood ethanol level at the time of admission was less than 5 mg/dL, and full urine toxicology was negative. Her hospital course was nine days and included complete inotropic blood pressure support and intubation. On the ninth day, she was declared dead, and authorization for an unrestricted autopsy was granted by the coroner. At autopsy, two liters of serous ascitic fluid was drained from the peritoneal cavity, and non-ruptured, distended varices were identified at the gastroesophageal junction. Additional findings included changes compatible with hypertensive cardiovascular disease, including hypertrophy of the interventricular cardiac septum and glomerulosclerosis along with renal atrophy. The liver weighed 1,300 grams (normal 1,475 gm\u00b1362) and was markedly discolored yellow-tan. Its parenchyma was more firm than usual. Representative microscopic sections from the decedent's liver are shown in the image below."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> The most likely precipitating factor that led to this patient's condition is spontaneous bacterial peritonitis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

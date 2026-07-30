@@ -1,0 +1,19 @@
+{
+    "background": "An 18-year-old woman makes an appointment with a gynecologist for her first gynecologic examination. She did not disclose her past medical history, but her sexual debut occurred with her boyfriend 3 weeks ago. She is now complaining of a yellow-green, diffuse, malodorous vaginal discharge that she noticed 1 week ago for the first time. She also reported mild pelvic and abdominal pain. cervical motion tenderness was noted during the pelvic examination. The gynecologist also noticed a pink and inflamed nulliparous cervix with a preponderance of small red punctate spots. There was a frothy white discharge with a malodorous odor in the vaginal vault. A wet mount was prepared for a light microscopic examination, which revealed numerous squamous cells and motile organisms. The gynecologist concluded that this was a sexually-transmitted infection. What is the causative organism?",
+    "option": "\nA. Chlamydia trachomatis \nB. Ureaplasma urealyticum \nC. Trichomonas vaginalis \nD. Enterobius vermicularis\n",
+    "ground_truth": "C",
+    "prediction": "{'content': \"The causative organism of the patient's symptoms is Trichomonas vaginalis.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc2100273, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: Screening for Gynecologic Conditions With Pelvic Examination, Content: At least half of the patients had vaginal symptoms: yellow discharge (23%), abnormal vaginal odor (36%), and vulvar itching (51%). The index test was a standardized pelvic examination that included colposcopy. For the purposes of this report, we did not consider any findings from colposcopic examination. The definition of an abnormal finding was reported as increased vaginal fluid, and reported if the clinician noted moderate to markedly increased discharge compared with that seen in patients without genital infections. Saline preparation as well as Gram stain of vaginal samples were examined under a microscope at 100× and 400× magnification. All patients were specifically evaluated for colpitis macularis (“strawberry cervix,” defined as diffuse or patchy maculoerythematous lesions of the ectocervical epithelium). The reference test for identifying trichomoniasis was culture. The prevalence of culture-confirmed trichomoniasis was 15 percent.",
+        "ID: StatPearls, Content: Men may be asymptomatic, or on occasion, they may present with symptoms including penile discharge, testicular pain, dysuria, urinary frequency, or cloudy urine. Trichomoniasis can cause urethritis in men and occasionally epididymitis or prostatitis. Critical questions to ask when gathering a history include past treatment for STIs, condom use with intercourse, and the presence of foul-smelling discharge. A vaginal discharge is common in women; the discharge is thin, frothy, and has an abnormal odor. The genitals are often red and edematous. A strawberry cervix is seen in about 40% of patients. Palpation of the pelvis may reveal mild tenderness. The most common diagnostic testing performed is wet prep microscopy."
+    ],
+    "response": {
+        "content": "The causative organism of the patient's symptoms is Trichomonas vaginalis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

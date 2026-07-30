@@ -1,0 +1,17 @@
+{
+    "background": "A 47-year-old man presents to the emergency department with fever, fatigue, and loss of appetite for 1 week, followed by right shoulder pain, generalized abdominal pain, and paroxysmal cough. He has had diabetes mellitus for 15 years, for which he takes metformin and gliclazide. His vital signs include a temperature of 38.3\u00b0C (101.0\u00b0F), pulse of 85/min, and blood pressure of 110/70 mm Hg. On examination, he is ill-appearing, and he has a tender liver edge that is palpable approx. 2 cm below the right costal margin. Percussion and movement worsens the pain. Abdominal ultrasonography is shown. Stool is negative for Entamoeba histolytica antigen. Which of the following is the best initial step in management of this patient condition?",
+    "option": "\nA. Metronidazole and paromomycin \nB. Cholecystectomy \nC. Antibiotics and drainage \nD. Endoscopic retrograde cholangiopancreatography (ERCP)\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: PMC6536245, Content: Six months previously, he had developed non-febrile bloody diarrhoea (5\u201315 stools per day). He consulted his general practitioner only 3 months after the start of symptoms. The bacterial stool culture was negative at this time. Ciprofloxacin 500 mg two times per day for 7 days was not effective. Three months later, he presented to the emergency room for right upper quadrant pain, associated with fever for the past 48 hours. He had a low-grade fever (38.5\u00b0C), blood pressure was 120/60 mm Hg and his pulse was 110 bpm and regular. He reported losing 5 kg over the past 6 months. His right upper abdominal quadrant was hypersensitive, but there was no clinical hepatomegaly or jaundice. No other abnormality was detected."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> The best initial step in management of this patient condition is cholecystectomy.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

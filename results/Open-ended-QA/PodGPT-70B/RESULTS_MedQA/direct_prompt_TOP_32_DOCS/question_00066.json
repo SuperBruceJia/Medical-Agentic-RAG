@@ -1,0 +1,24 @@
+{
+    "background": "A 4-year-old boy is brought to the emergency department because of severe abdominal pain and bilious vomiting for 6 hours. He has not had bowel movements in the past 24 hours. He appears ill. His temperature is 37.8°C (100°F) and pulse is 122/min. Examination shows a distended abdomen. There is tenderness to palpation in the lower abdomen; guarding and rebound tenderness are present. Bowel sounds are decreased. An x-ray of the abdomen shows dilated loops of bowel. He has been accompanied by his 14-year-old brother. The surgeon recommends an emergency laparotomy. The parents are away visiting friends and cannot be reached. Which of the following is the most appropriate next best step in management?",
+    "option": "\nA. Get consent from the patient's brother \nB. Get consent from the patient \nC. Perform emergency laparotomy \nD. Delay surgery until parental consent\n",
+    "ground_truth": "C",
+    "prediction": "Obtain consent from the 14-year-old brother or another available family member, or proceed with the emergency laparotomy without consent if the patient's life is at risk and no one is available to give consent.",
+    "document": [
+        "ID: NEJMcpc1616020, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616020, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC8094322, Content: Differential diagnosis The initial presentation and the persistent severe pain with the clinical findings of a tense abdomen with palpable bowel loops and worsening vital signs suggested bowel strangulation or acute ischaemia. There was no external hernia visible and the possibilities included internal hernias, midgut volvulus, superior mesenteric arterial occlusion, intussusception and entrapment in bands and adhesions. Since the hospital had no access to CT or MRI scans, the diagnosis could only be confirmed through an exploratory laparotomy. Treatment The patient was kept fasting, a nasogastric tube was inserted and aspirated, he was started on antibiotics and intravenous fluids, and he was being prepared for surgery after consent, about 4 hours after admission he suddenly became restless and tachypnoeic, and he had an unrecordable blood pressure. He was given 3 L of fluids and started on norepinephrine and taken for emergency surgery with a pulse rate of 160/min.",
+        "ID: NEJMcpc1616393, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616393, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616393, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402499, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1408597, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Obtain consent from the 14-year-old brother or another available family member, or proceed with the emergency laparotomy without consent if the patient's life is at risk and no one is available to give consent.</final_result>\n\nIn emergency situations where a patient's life or health is at risk, and the patient is unable to give consent themselves (as in the case of a 4-year-old child), consent can sometimes be obtained from another available family member or guardian. However, if no one is available to give consent and the situation is life-threatening, medical professionals are generally authorized to proceed with emergency treatment, including surgery, based on the doctrine of implied consent. This doctrine assumes that any reasonable person would want to receive life-saving treatment in an emergency situation. Given the severe symptoms and the recommendation for an emergency laparotomy by the surgeon, suggesting a potential intestinal obstruction or another serious condition, proceeding with the surgery might be necessary to save the child's life or prevent significant harm, even if the parents cannot be reached.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

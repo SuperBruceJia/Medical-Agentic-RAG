@@ -1,0 +1,19 @@
+{
+    "background": "A 45-year-old woman comes to the physician because of a 2-week history of painful ulcers in her mouth. Over the past 2 months, she has had increasing fatigue and difficulties concentrating. She has a history of rheumatoid arthritis and was started on a new medication 4 months ago. Examination shows pallor of the mucosal membranes and three tender ulcerative lesions in her mouth. Her hemoglobin concentration is 8.7 g/dL and mean corpuscular volume is 109 μm3. A blood smear shows hypersegmented neutrophils. Which of the following is the most likely cause of this patient's findings?",
+    "option": "\nA. Deficient heme synthesis \nB. Deficient erythropoietin secretion \nC. Deficient nitrogenous base production \nD. Deficient β-globin chains\n",
+    "ground_truth": "C",
+    "prediction": "{'content': \"The most likely cause of this patient's findings is folic acid deficiency. The patient has symptoms of anemia (low hemoglobin concentration and macrocytosis, indicated by an elevated mean corpuscular volume) and a blood smear showing hypersegmented neutrophils, which are characteristic of megaloblastic anemia. Folic acid deficiency can lead to megaloblastic anemia because it is necessary for DNA synthesis, and without sufficient folic acid, cells cannot divide properly. The patient's history of rheumatoid arthritis and the use of a new medication suggest that a drug may be causing the folic acid deficiency.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc1810395, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Physical examination may reveal conjunctival pallor, pale skin, and tachycardia. Some affected individuals may have bronze-colored skin due to iron overload. In some cases, especially with severe chronic forms or in associated MDS, mild hepatosplenomegaly may be present due to extramedullary hematopoiesis. Patients with syndromic hereditary sideroblastic anemia may present with uncontrolled diabetes and deafness, such as the thiamine-responsive megaloblastic anemia type. Hereditary types will be seen in younger patients with a family history, while acquired sideroblastic anemia typically occurs in older patients with possible myelodysplastic syndrome. Sideroblastic anemia is primarily a laboratory diagnosis.",
+        "ID: NEJMcpc2309498, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The most likely cause of this patient's findings is folic acid deficiency. The patient has symptoms of anemia (low hemoglobin concentration and macrocytosis, indicated by an elevated mean corpuscular volume) and a blood smear showing hypersegmented neutrophils, which are characteristic of megaloblastic anemia. Folic acid deficiency can lead to megaloblastic anemia because it is necessary for DNA synthesis, and without sufficient folic acid, cells cannot divide properly. The patient's history of rheumatoid arthritis and the use of a new medication suggest that a drug may be causing the folic acid deficiency.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

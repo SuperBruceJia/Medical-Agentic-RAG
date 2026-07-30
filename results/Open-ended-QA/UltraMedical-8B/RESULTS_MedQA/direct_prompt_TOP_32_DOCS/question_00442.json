@@ -1,0 +1,19 @@
+{
+    "background": "A 24-year-old man is brought to the emergency room by the police after a fall. The patient smells of alcohol and is slurring his words. You find out that he has recently been fired from his job as a salesperson for months of tardiness and poor performance. The police tell you that his girlfriend, who was there at the time of the fall, mentioned that the patient has been struggling with alcohol for at least a year. Upon physical examination, the patient becomes agitated and starts yelling. He accuses his ex-boss of being a cocaine addict and says he couldn’t keep up sales percentages compared to someone using cocaine. Which of the following psychiatric defense mechanisms is the patient demonstrating?",
+    "option": "\nA. Denial \nB. Displacement \nC. Projection \nD. Regression\n",
+    "ground_truth": "C",
+    "prediction": "Projection",
+    "document": [
+        "ID: NEJMcpc2100272, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2004981, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402500, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Projection</final_result>\n\nThe patient is attributing his own unacceptable feelings or behaviors to another person. In this case, he is projecting his own alcohol struggles onto his ex-boss by accusing him of being a cocaine addict. This is a defense mechanism where the individual shifts the responsibility for their own faults onto someone else, often someone they perceive as having qualities they themselves lack or fear they might have. Projection is a common defense mechanism in individuals with substance abuse issues, as they may deny their own dependency and instead accuse others of similar behaviors.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

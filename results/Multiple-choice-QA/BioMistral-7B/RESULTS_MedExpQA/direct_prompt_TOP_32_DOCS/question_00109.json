@@ -1,0 +1,17 @@
+{
+    "background": "In a patient with known advanced chronic kidney disease (CKD G4, eGFR 20 ml/min) who comes to the emergency department for general weakness and is found to have severe hyperkalemia (K 7 mEq/l) with electrocardiographic abnormalities. What would be the first measure to take?",
+    "option": "\nA. Administration of cation exchange resins \nB. Placement of a catheter to initiate dialysis \nC. Administration of intravenous calcium gluconate \nD. Administration of oral furosemide\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: StatPearls, Content: Exogenous sources of potassium should be immediately discontinued. Calcium therapy will stabilize the cardiac response to hyperkalemia and should be initiated first in the setting of cardiac toxicity. Calcium does not alter the serum concentration of potassium but is a first-line therapy in hyperkalemia-related arrhythmias and ECG changes. Calcium chloride contains three times more elemental calcium than calcium gluconate but is more irritating to peripheral vessels and more likely to cause tissue necrosis with extravasation, so it is usually only given through central venous lines or peripherally in cardiac arrest. Thus, calcium gluconate is the usual initial drug of choice in patients with evidence of cardiac toxicity. Insulin and glucose, or insulin alone in hyperglycemic patients, will drive the potassium back into the cells, effectively lowering serum potassium."
+    ],
+    "response": {
+        "content": " <final_result>B. Placement of a catheter to initiate dialysis</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

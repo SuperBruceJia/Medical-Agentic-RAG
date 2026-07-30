@@ -1,0 +1,25 @@
+{
+    "background": "A man is brought into the emergency department by the police department. The officer state that the man has been arrested multiple times for public alcohol intoxication, but recently became homeless. On exam, the man is behaving erratically. His vitals are all within normal limits. He appears confused and has a slurred speech. On gait exam, the patient is ataxic and cannot stand without support for more than a few seconds. Labs return with the following values: Na 140, K 4, Cl 106, BUN 8, Cr 2. His ABG has pH 7.3, PaCO2 13mm, PaO2 130mm, HCO3 7. His urinalysis is shown in Figure 1. Blood salicylate levels return as normal. While you await other diagnostic tests, which of the following should be administered next to treat this patient?",
+    "option": "\nA. Ethanol \nB. Naltrexone \nC. Naloxone \nD. Fomepizole\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: NEJMcpc1900591, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: His wife found him and called EMS. He had several witnessed tonic-clonic seizures and also vomited en route to the emergency department (ED). He was endotracheally intubated. Despite standard treatment with benzodiazepines and a propofol infusion, he continued to seize and was transitioned to a midazolam infusion. His seizures ceased. He also required dexmedetomidine for additional sedation and persistent tachycardia. Per the patient's wife, the patient was not taking any prescribed medications and did not have any recent injuries or infections. Laboratory studies demonstrated hypokalemia (2.5 mmol/L), hypocalcemia (7.7 mg/dL), hyperglycemia (285 mg/dL) and an anion gap metabolic acidosis, gap 20 mmol/L, pH 7.24, lactate 9.2 mmol/L, and bicarbonate 16.7 mmol/L.",
+        "ID: NEJMcpc1600838, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900591, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900591, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201240, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1509361, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "\n\n<final_result>D</final_result>  \nThe patient presents with high anion gap metabolic acidosis (HAGMA) and normal salicylate levels. The ABG findings (pH 7.3, PaCO2 13, HCO3 7) suggest a primary metabolic acidosis with respiratory compensation. The anion gap is elevated (140 - (106 + 7) = 27), pointing to toxic alcohols (e.g., ethylene glycol, methanol) as likely causes. Fomepizole is the first-line antidote for ethylene glycol or methanol poisoning, inhibiting alcohol dehydrogenase to prevent toxic metabolite formation. Ethanol (A) is an alternative but less preferred. Naloxone (C) is for opioids, and naltrexone (B) is for alcohol dependence.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning_content": "\nOkay, let's try to figure this out. The patient is a man who's been arrested multiple times for public intoxication and is now homeless. He's acting erratically, confused, slurred speech, and ataxic. His vitals are normal, but the ABG shows a pH of 7.3, which is acidic. The PaCO2 is 13 mmHg, which is low, and HCO3 is 7, also low. So that's a metabolic acidosis with respiratory compensation. The anion gap would be calculated as Na - (Cl + HCO3) = 140 - (106 +7) = 27. The normal anion gap is around 12, so this is a high anion gap metabolic acidosis (HAGMA). \n\nPossible causes of HAGMA include methanol, ethylene glycol, salicylates, and others. But the blood salicylate levels are normal, so that's out. The urinalysis might show something like oxalate crystals if it's ethylene glycol, but I don't have the figure. However, the options given are Ethanol, Naltrexone, Naloxone, Fomepizole. \n\nFomepizole is used for ethylene glycol or methanol poisoning. Naloxone is for opioid overdose. Naltrexone is for alcohol dependence. Ethanol is sometimes used as an antidote for methanol poisoning, but fomepizole is preferred now. \n\nThe patient's presentation with HAGMA and normal salicylate suggests ethylene glycol or methanol. Since he's homeless and might have access to antifreeze (ethylene glycol), fomepizole would be the antidote. So the answer is D.\n"
+    }
+}

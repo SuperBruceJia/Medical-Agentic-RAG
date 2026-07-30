@@ -1,0 +1,17 @@
+{
+    "background": "A 3-year-old boy is brought to the clinic by his parents because he \u2018hasn\u2019t been himself lately\u2019 and reportedly gets tired very easily from his swimming classes in comparison to the other kids. He also \u2018can\u2019t catch his breath\u2019 at times. The mother also reports that he seems to be slightly shorter than other children his age. His temperature is 36.6\u00b0C (97.9\u00b0F), blood pressure is 110/70 mm Hg, and respiratory rate is 14/min. On auscultation, a localized harsh pansystolic murmur is heard over the left sternal border at the level of the 2nd\u20133rd intercostal space. The murmur becomes louder when the patient is asked to squat. An echocardiogram is performed. Which of the structures below gives rise to the defective structure that is causing this patient\u2019s symptoms?",
+    "option": "\nA. Endocardial cushion \nB. Infundibular septum \nC. 3rd pharyngeal arch \nD. Rathke\u2019s pouch\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: StatPearls, Content: The average age of development of cyanosis is 2 days. Measured oxygen (O ) saturation can be variable. A small number of patients (16%) can show low O saturation at rest and a modest drop in levels with crying; this can be moderately improved with oxygenation. A precordial bulge can be present on physical examination, though it is not a reliable indicator. However, over 50% of patients have a pulmonary systolic ejection murmur, the intensity of which can vary from grade 1 to grade 3. The murmurs can be heard clearest along the left sternal border. The second heart sound at the cardiac base is single mainly, though sometimes it can have a very close split and rarely have an ejection click."
+    ],
+    "response": {
+        "content": " <final_result>A. Endocardial cushion</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

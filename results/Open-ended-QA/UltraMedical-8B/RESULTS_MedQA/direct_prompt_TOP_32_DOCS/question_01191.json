@@ -1,0 +1,19 @@
+{
+    "background": "A 54-year-old man comes to the physician for a routine health maintenance examination. He was diagnosed with type 2 diabetes mellitus 1 year ago. His only medication is metformin. His serum glucose is 186 mg/dL and his hemoglobin A1c is 7.6%. The physician prescribes an additional antidiabetic drug and counsels the patient on its delayed onset of action. At a follow-up appointment 4 weeks later, the patient reports that his home blood glucose readings have improved. He also mentions that he has had a weight gain of 4 kg (8.8 lb). The patient has most likely been treated with which of the following drugs?",
+    "option": "\nA. Empagliflozin \nB. Liraglutide \nC. Rosiglitazone \nD. Glyburide\n",
+    "ground_truth": "C",
+    "prediction": "Thiazolidinedione (TZD) or Glucagon-like peptide-1 (GLP-1) agonist",
+    "document": [
+        "ID: NEJMcpc2312729, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NCT00194896, Content: For glyburide, therapy was initiated with 2.5 mg in the morning or the patient was maintained on the dose they had been receiving prior to starting the study. The starting dose was raised by 2.5 mg in the evening and further up to a maximum of 10 mg twice a day if necessary to achieve desired glycemic control. If adequate control, HbA1c less than 7%, was not achieved on glyburide or rosiglitazone monotherapy, metformin was added and the dose gradually increased as needed and tolerated to a maximum of 1000 mg twice daily. If necessary, acarbose was also used up to a maximum dose of 100 mg thrice daily as needed and tolerated. After initiation of the study, patients were seen at 1 month and then every 3 months for up to 3 years. Those patients randomized to rosiglitazone had the liver enzyme alanine transaminase (ALT) monitored every 2 months.",
+        "ID: NEJMcpc2312729, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Thiazolidinedione (TZD) or Glucagon-like peptide-1 (GLP-1) agonist</final_result>\n\nExplanation:\nThe patient was prescribed an additional antidiabetic drug with a delayed onset of action. Thiazolidinediones (TZDs) like pioglitazone or rosiglitazone have a delayed onset of action, typically taking several weeks to show their full effect on glycemic control. However, TZDs are known for causing weight gain, which aligns with the patient's report of a 4 kg weight gain over 4 weeks.\n\nOn the other hand, GLP-1 agonists also have a delayed onset of action, but they are more commonly associated with weight loss or weight neutrality rather than weight gain. However, since the patient reported weight gain, it is less likely that he was prescribed a GLP-1 agonist.\n\nGiven the delayed onset of action and the weight gain reported by the patient, the most likely drug prescribed is a thiazolidinedione (TZD). It's important to note that newer GLP-1 agonists and SGLT2 inhibitors are more commonly associated with weight loss, and the patient's weight gain is atypical for these classes of drugs. However, some patients may experience weight gain on these medications as well. The improvement in home blood glucose readings is consistent with the addition of a more potent antidiabetic agent, such as a TZD, to the patient's regimen of metformin.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

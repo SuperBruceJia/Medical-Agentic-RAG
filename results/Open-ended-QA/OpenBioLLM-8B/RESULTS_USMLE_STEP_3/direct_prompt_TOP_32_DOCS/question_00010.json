@@ -1,0 +1,19 @@
+{
+    "background": "A 32-year-old man comes to the office because of a 10-day history of a red rash that has spread over his entire torso. He says the rash is not itchy or painful. He reports having a flu-like illness nearly 5 weeks ago, with associated headache, neck stiffness, muffled hearing, and a canker sore on his tongue. All of these symptoms have resolved without treatment. Additional medical history is unremarkable and he takes no medications. BMI is 18 kg/m². Vital signs are normal. Specific additional history should be obtained to determine whether which of the following has occurred during the past 6 months?",
+    "option": "\nA. Blood transfusions \nB. Exposure to toxic chemicals \nC. International travel \nD. Tobacco use \nE. Unprotected sexual intercourse\n",
+    "ground_truth": "E",
+    "prediction": "{'content': \"The patient's history of a flu-like illness with symptoms such as headache, neck stiffness, and muffled hearing, followed by a rash without pain or itching, is suggestive of a viral infection. Given the normal vital signs and recent illness, the most likely cause of the rash is a viral exanthem, which is a non-specific rash associated with viral infections. The patient's low BMI (18 kg/m²) is also a risk factor for infectious diseases.  To determine whether the patient has had a recent significant infection, further history should be obtained regarding fever, chills, night sweats, weight loss, and symptoms of systemic infection such as malaise, fatigue, or anorexia. These symptoms could indicate a systemic infection, which may be the cause of the rash.  Therefore, the best answer is: The patient has had a recent significant infection.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcps2400493, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1710565, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1807494, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The patient's history of a flu-like illness with symptoms such as headache, neck stiffness, and muffled hearing, followed by a rash without pain or itching, is suggestive of a viral infection. Given the normal vital signs and recent illness, the most likely cause of the rash is a viral exanthem, which is a non-specific rash associated with viral infections. The patient's low BMI (18 kg/m²) is also a risk factor for infectious diseases.  To determine whether the patient has had a recent significant infection, further history should be obtained regarding fever, chills, night sweats, weight loss, and symptoms of systemic infection such as malaise, fatigue, or anorexia. These symptoms could indicate a systemic infection, which may be the cause of the rash.  Therefore, the best answer is: The patient has had a recent significant infection.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

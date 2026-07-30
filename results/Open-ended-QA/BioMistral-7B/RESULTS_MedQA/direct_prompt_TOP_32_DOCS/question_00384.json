@@ -1,0 +1,17 @@
+{
+    "background": "Six days after undergoing an aortic valve replacement surgery, a 68-year-old woman has bluish discolorations around the peripheral intravenous catheters and severe right leg pain. She has a history of hypertension and major depressive disorder. She drinks 3 beers daily. Current medications include hydrochlorothiazide, aspirin, prophylactic unfractionated heparin, and fluoxetine. Her temperature is 37.3°C (99.1°F), pulse is 90/min, and blood pressure is 118/92 mm Hg. Examination shows multiple hematomas on the upper extremities around the peripheral intravenous access sites. There is a healing sternal incision. The lungs are clear to auscultation. Cardiac examination shows an aortic click. The right calf is tender, erythematous and swollen. Laboratory studies show:\nHemoglobin 13.1 g/dL\nLeukocyte count 9,900/mm3\nPlatelet count 48,000/mm3\nProthrombin time 15 seconds\nActivated partial thromboplastin time 40 seconds\nSerum\nUrea nitrogen 19 mg/dL\nCreatinine 1.1 mg/dL\nAlkaline phosphatase 33 U/L\nAST 26 U/L\nALT 33 U/L\nγ-Glutamyl transferase 45 U/L (N=5–50 U/L)\nWhich of the following is the most likely underlying mechanism of this patient's symptoms?\"",
+    "option": "\nA. Deficiency of vitamin K-dependent clotting factors \nB. Phagocytosis of autoantibody-opsonized platelets \nC. Excess circulating thrombin \nD. Autoantibody-mediated platelet activation\n",
+    "ground_truth": "D",
+    "prediction": "The most likely underlying mechanism of this patient's symptoms is a hematoma formation due to a coagulopathy caused by aspirin and fluoxetine.",
+    "document": [
+        "ID: NEJMcpc1616023, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>The most likely underlying mechanism of this patient's symptoms is a hematoma formation due to a coagulopathy caused by aspirin and fluoxetine.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

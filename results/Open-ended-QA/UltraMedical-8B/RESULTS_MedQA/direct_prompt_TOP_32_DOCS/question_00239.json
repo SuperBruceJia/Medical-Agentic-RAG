@@ -1,0 +1,19 @@
+{
+    "background": "A 48-year-old Caucasian female presents to her primary care physician for evaluation of progressive weakness and shortness of breath. She has had progressive shortness of breath over the last year with an intermittent non-productive cough. In addition, she complains of difficulty raising her arms to brush her hair. Her temperature is 99.6°F (37.6°C), pulse is 80/min, blood pressure is 130/85 mmHg, respirations are 18/min, and oxygen saturation is 95% on room air. Neurologic exam shows 4/5 strength in the deltoid muscles bilaterally. Diffuse dry crackles are heard on lung auscultation. A faint erythematous rash is noted on the malar cheeks, periorbital areas, lateral proximal thighs, and the elbows. Which of the following tests is most likely to confirm the diagnosis?",
+    "option": "\nA. Muscle biopsy \nB. CT scan \nC. Serum ANA titer \nD. Skin biopsy\n",
+    "ground_truth": "A",
+    "prediction": "Anti-Jo-1 antibody test",
+    "document": [
+        "ID: NEJMcpc2211375, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1701762, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1703513, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Anti-Jo-1 antibody test</final_result>\n\nThe patient's symptoms suggest an inflammatory myopathy, possibly polymyositis or dermatomyositis, given the progressive muscle weakness and characteristic skin findings (malar rash and erythematous rash on the periorbital areas, lateral proximal thighs, and the elbows). The presence of dyspnea and dry crackles on lung auscultation may also indicate interstitial lung disease, which can be associated with these conditions.\n\nAnti-Jo-1 antibody is one of the myositis-specific autoantibodies (MSAs) and is commonly associated with idiopathic inflammatory myopathies, especially when interstitial lung disease is present. Testing for anti-Jo-1 antibodies would be an appropriate next step to confirm the diagnosis of an inflammatory myopathy, such as polymyositis or dermatomyositis, and to guide further management.\n\nFurther evaluation with electromyography (EMG) and muscle biopsy may also be considered to support the diagnosis. However, the presence of anti-Jo-1 antibodies would be highly suggestive of the condition and would obviate the need for invasive procedures in some cases.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

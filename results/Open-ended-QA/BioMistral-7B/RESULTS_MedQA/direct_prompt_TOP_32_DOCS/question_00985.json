@@ -1,0 +1,17 @@
+{
+    "background": "A 75-year-old man presents to the physician for his annual blood pressure visit and blood work. He has no complaints other than occasional knee pain. The past medical history includes hypertension. He has had knee osteoarthritis for several years and takes occasional acetaminophen for pain control. His diet is full of vegetables. He exercises every day. He has no history of smoking. He had a brother who died at the age of 84 due to hematologic malignancy. The temperature is 36.8\u2103 (98.2\u2109), and the blood pressure is 125/85 mm Hg. The physical examination shows no abnormalities other than a reduced range of motion and crepitus in both knees. The laboratory test results are as follows:\nHemoglobin 15 g/dL\nLeukocyte count 58,000/mm3\nPlatelet count 250,000/mm3\nFlow cytometry on the peripheral blood reveals an absolute lymphocyte count of 50,000/mm3. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Chronic lymphocytic leukemia (CLL) \nB. Monoclonal B cell lymphocytosis (MBL) \nC. Monoclonal gammopathy of undetermined significance (MGUS) \nD. Multiple myeloma (MM)\n",
+    "ground_truth": "A",
+    "prediction": "The most likely diagnosis is B-cell lymphoma. ",
+    "document": [
+        "ID: PMC10773325, Content: At presentation, his serum electrolyte panel (mmol/L) revealed sodium of 131, potassium 5.3, chloride 98, bicarbonate 30, magnesium 0.71 and phosphate 1.29. His urine studies showed protein: creatinine ratio (UPCR) of 857 mg/mmol and albumin: creatine (UACR) of 251.16 mg/mmol and there were no monoclonal proteins on serum or urine protein electrophoresis. Complement proteins C3 and C4 were normal and serum albumin was 34 g/L. His peripheral blood count revealed anaemia with a haemoglobin of 96 g/L but normal platelets (328\u00d7109/L) and white blood cell count (5.4\u00d7109/L). Peripheral blood smear noted polychromasia with occasional schistocyte. Total bilirubin at the time of referral was 6 \u03bcmol/L (normal<20) and the most recent lactate dehydrogenase (5 months before referral) was slightly elevated at 382 U/L (upper limit of normal=225). In the 3 months prior to referral, his platelet count (\u00d7109/L) ranged from 278 to 305. One year before referral, his platelet count was 329 (normal>150)."
+    ],
+    "response": {
+        "content": " <final_result>The most likely diagnosis is B-cell lymphoma. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

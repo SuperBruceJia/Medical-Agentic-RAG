@@ -1,0 +1,17 @@
+{
+    "background": "A 37-year-old woman with an HIV infection comes to the physician for a follow-up examination. Six months ago, combined antiretroviral therapy consisting of dolutegravir, tenofovir, and emtricitabine was initiated. Laboratory studies show a decrease in the CD4 count and an increase in the viral load despite ongoing treatment. The patient is switched to a new treatment regimen, including a drug that acts by preventing viral DNA synthesis without undergoing intracellular phosphorylation. Which of the following is the most likely drug?",
+    "option": "\nA. Efavirenz \nB. Ritonavir \nC. Raltegravir \nD. Lamivudine\n\"\n",
+    "ground_truth": "A",
+    "prediction": "The most likely drug is tenofovir. ",
+    "document": [
+        "ID: StatPearls, Content: Begin ART as soon as possible after an accurate diagnosis of HIV infection but within the first 14 days. The World Health Organization recommends initiating ART within seven days after diagnosis to decrease viral load. A three-drug regimen is a typical regimen for the initial treatment of HIV consisting of two nucleoside reverse transcriptase inhibitors (NRTIs) and an integrase inhibitor. The recommended initial regimens include combinations such as tenofovir, emtricitabine, and bictegravir or tenofovir, emtricitabine, and dolutegravir. In the setting of opportunistic infections, ART should commence within the first two weeks. The finding of malignancy in HIV patients constitutes immediate ART therapy. Emtricitabine has been studied at doses of 25 mg twice per day, 100 mg once daily, 100 mg twice daily, 200 mg once daily, and 200 mg twice per day."
+    ],
+    "response": {
+        "content": " <final_result>The most likely drug is tenofovir. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

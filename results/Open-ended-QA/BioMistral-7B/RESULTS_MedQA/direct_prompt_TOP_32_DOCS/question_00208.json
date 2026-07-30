@@ -1,0 +1,17 @@
+{
+    "background": "A clinical researcher is interested in creating a new drug for HIV patients. Darunavir has been particularly efficacious in recent patients; however, some have experienced an increased incidence of hyperglycemia. A new drug called DN501 is developed with the same mechanism of action as darunavir but fewer side effects. Which of the following is the mechanism of action of DN501?",
+    "option": "\nA. Prevents viral transcription \nB. Inhibits viral assembly \nC. Inhibits viral entry \nD. Prevents T-cell binding\n",
+    "ground_truth": "B",
+    "prediction": "The mechanism of action of DN501 is inhibition of HIV-1 protease. It has the same mechanism of action as darunavir but fewer side effects. Therefore, the best answer is HIV-1 protease inhibitor.",
+    "document": [
+        "ID: pubmed23n0636, Content: Darunavir is currently the most recently approved HIV-1 protease inhibitor. It is approved for twice-daily dosing with ritonavir in treatment-experienced patients as young as 6 years of age and is available in numerous pill strengths. Emergence of darunavir-specific mutations is generally slow; therefore it can retain activity against viral strains that are resistant to other protease inhibitors, including tipranavir. Darunavir pharmacokinetics, clinical efficacy, resistance mutations and pharmacodynamics, and adverse effects are reviewed here. Substantial data support its use as a potent, well-tolerated option for salvage therapy in highly treatment-experienced children and adolescents."
+    ],
+    "response": {
+        "content": " <final_result>The mechanism of action of DN501 is inhibition of HIV-1 protease. It has the same mechanism of action as darunavir but fewer side effects. Therefore, the best answer is HIV-1 protease inhibitor.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

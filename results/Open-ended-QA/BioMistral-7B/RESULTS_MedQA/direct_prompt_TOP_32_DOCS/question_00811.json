@@ -1,0 +1,17 @@
+{
+    "background": "A 39-year-old man is brought to the physician by his wife because of personality changes over the past year. He has become increasingly irritable, loud, aggressive, and impulsive. His wife also reports jerky movements of his limbs and trunk for the past few months. His father had dementia in his mid-40s, but the details of his condition are unclear. The patient appears restless. Examination shows irregular movements of the extremities and twitching of the face and tongue. Mental status examination shows impaired memory. This patient's condition is most likely associated with which of the following changes on MRI?",
+    "option": "\nA. Reduced hippocampal volume \nB. Multiple cortical and subcortical infarctions \nC. Degeneration of the frontal and temporal lobes \nD. Atrophy of the striatum\n",
+    "ground_truth": "D",
+    "prediction": "Atrophy and increased signal intensity of the basal ganglia on T2-weighted MRI",
+    "document": [
+        "ID: PMC4204151, Content: The proband (patient 007, Figure 1) was a 48-year-old woman who presented with a 1-year history of behavioral symptoms and cognitive impairment. She had become apathetic and disinhibited, with inappropriate laughing and emotional lability. She had also been laid off from her work because of repeated errors. On examination, frontal release signs were present, micrographia was noted, and in the limbs, there was bradykinesia and rigidity. Reflexes were brisk throughout with an extensor plantar on the right. She had abnormal speech consisting of dysarthria, stuttering, and hypophonia. Her Mini-Mental State Examination score was 18 of 30 and detailed neuropsychological evaluation showed severe executive dysfunction, episodic memory impairment, and limb apraxia. The initial diagnosis was of an atypical frontotemporal dementia. At 4 years from symptom onset, speech output had become severely reduced, limited to verbal stereotypies and echolalic productions."
+    ],
+    "response": {
+        "content": " <final_result>Atrophy and increased signal intensity of the basal ganglia on T2-weighted MRI</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

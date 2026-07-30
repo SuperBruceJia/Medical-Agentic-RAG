@@ -1,0 +1,51 @@
+{
+    "background": "A 32-year-old male presents to the ED with acute-onset chest pain. His blood pressure is 157/90 mmHg and his his pulse is 116/min. He appears anxious and agitated and a careful exam reveals dilated pupils and a perforated nasal septum. An EKG reveals ST segment elevation so he is urgently taken for cardiac intervention. Upon review, this patient reveals that he has not had care from a physician since he graduated from college. In the interim he has been largely unemployed and admits that he has recently been homeless. When asked directly, the patient admits to alcohol and marijuana use but denies illicit drug use. Which of the following best describes the mechanism of action of the agent most likely responsible for this patient's presentation?",
+    "option": "\nA. Blocking reuptake of dopamine and norepinephrine \nB. Inhibiting breakdown of biogenic amines \nC. Antagonizing the NMDA receptor \nD. Inhibiting the GABA receptor\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: PMC5665273, Content: CASE PRESENTATION A 34 year old male presented to the Emergency Department (ED) of an urban hospital located in downtown Vancouver, Canada with new, sudden onset severe central chest pain radiating to the mid lower back, accompanied by shortness of breath and diaphoresis. The onset of symptoms occurred at rest, 30 minutes prior to presenting for assessment. The patient’s past medical history was significant for hypertension, for which he had been non-compliant with his medication for an unknown period of time. His substance use history revealed he was an ex-cigarette smoker (having quit one year prior), a heavy alcohol consumer drinking approximately 4 beers 5 times per week and an occasional cocaine user (approximately twice per month mainly via nasal inhalation, but occasionally also smoking cocaine). His reported last use of cocaine was 1 gram of powder, 3 days prior to presentation in the ED. He denied the use of any injection drugs or any other illicit substances.",
+        "ID: StatPearls, Content: The potential use of other substances, such as ethanol, cocaine, or opioids, should also be questioned. Medication lists, medication reconciliation via the electronic medical record, or direct contact with a pharmacy can help facilitate the process. A thorough physical exam is indicated. Specific exam findings may identify a toxidrome, such as anticholinergic, and help determine the extent of toxicity or identify potential drugs involved in the overdose. This includes evaluation for: Patients presenting with TCA or antihistamine toxicity are lethargic, confused, or potentially agitated on physical exam. They are usually tachycardic and have other symptoms of anticholinergic toxicity, such as mydriatic pupils, decreased perspiration, and elevated core temperature.",
+        "ID: NEJMcpc1601838, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1600838, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: CNS: Headache, nausea, mydriasis, vertigo, twitching, pseudohallucinations, and preconvulsive movements Depending on the patient's presentation, laboratory testing for suspected cocaine toxicity can include a complete blood count, comprehensive chemistry panel, troponin, B-type natriuretic peptide, creatinine kinase, urinalysis, urine toxicology screen, and electrocardiogram. Imaging may also include chest x-ray, abdominal x-ray for suspected body packers or stuffers, and head CT if altered mental status suggests intracranial hemorrhage. Creatine kinase may be useful for the detection of rhabdomyolysis. Urinalysis may detect myoglobinuria. A urine drug screen is a must to detect other illicit substances. Most cocaine disappears from the body within 24 hours, but the metabolite, benzoylecgonine, may persist for weeks. This metabolite can also cause neurotoxicity. A myocardial infarction should be ruled out with troponin, and if meningitis is suspected, a lumbar puncture should be done.",
+        "ID: StatPearls, Content: However, the overdose manifestations were more suggestive of pramipexole toxicity than that of other drugs. A 59-year-old male was brought to the hospital 5 hours after ingesting 3 mg pramipexole, 2250 mg venlafaxine SR, and 360 mg mirtazapine. His vitals were stable, and his neurological examination, including muscle tone and power, was normal. He was mildly agitated and had visual hallucinations. Nine hours later, he developed severe myoclonus to the extent he feared falling from bed. He consistently reported spiders crawling in the room and an alien man sitting on a chair next to him. He had some degree of urinary retention, was jittery and hypervigilant, and could not move due to postural dizziness. His routine blood reports were normal, with mild elevation in lactate.",
+        "ID: NEJMcpc2201237, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900140, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 32-year-old male presents to the ED with acute-onset chest pain. His blood pressure is 157/90 mmHg and his his pulse is 116/min. He appears anxious and agitated and a careful exam reveals dilated pupils and a perforated nasal septum. An EKG reveals ST segment elevation so he is urgently taken for cardiac intervention. Upon review, this patient reveals that he has not had care from a physician since he graduated from college. In the interim he has been largely unemployed and admits that he has recently been homeless. When asked directly, the patient admits to alcohol and marijuana use but denies illicit drug use. Which of the following best describes the mechanism of action of the agent most likely responsible for this patient's presentation?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Blocking reuptake of dopamine and norepinephrine \nB. Inhibiting breakdown of biogenic amines \nC. Antagonizing the NMDA receptor \nD. Inhibiting the GABA receptor\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-bc9220e9a4734b97b9886aa62e3973e3",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A: Blocking reuptake of dopamine and norepinephrine - This mechanism is typical of stimulants like amphetamines and cocaine, which can cause hypertension, tachycardia, and anxiety. The patient's dilated pupils and perforated nasal septum suggest possible cocaine use. B: Inhibiting breakdown of biogenic amines - This mechanism is associated with monoamine oxidase inhibitors (MAOIs), which are not typically associated with the acute presentation described. C: Antagonizing the NMDA receptor - This mechanism is characteristic of drugs like ketamine and PCP, which can cause agitation and hypertension but are less commonly associated with the specific signs seen here. D: Inhibiting the GABA receptor - This mechanism is typical of drugs like benzodiazepines, which generally have a sedative effect and would not explain the patient's agitation and hypertension.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the patient's presentation, the most likely mechanism of action is:\n\n<final_result>A. Blocking reuptake of dopamine and norepinephrine</final_result>\n\nThis mechanism is typical of stimulants like amphetamines and cocaine, which can cause hypertension, tachycardia, and anxiety. The patient's dilated pupils and perforated nasal septum are strong indicators of cocaine use, which fits the clinical picture of the patient's symptoms and history.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

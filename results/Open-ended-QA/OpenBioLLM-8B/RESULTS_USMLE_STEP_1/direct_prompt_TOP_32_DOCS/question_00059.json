@@ -1,0 +1,19 @@
+{
+    "background": "An investigator is studying how mice respond to filarial parasitic infections. Mice deficient in a specific protein found in eosinophils (Group X) are compared with wild-type mice (Group Y). Biopsies of lymph nodes from Group X mice show more adult worms than lymph nodes from Group Y mice. Group X mice most likely lack which of the following?",
+    "option": "\nA. Cathelicidin-related antimicrobial peptide \nB. Lysozyme \nC. Major basic protein \nD. Myeloperoxidase \nE. \u03b1-Defensin\n",
+    "ground_truth": "C",
+    "prediction": "{'content': 'The best answer is Group X mice most likely lack eosinophil granule protein major basic (EBM).', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: pubmed23n0530, Content: The attenuation of eosinophilia by the administration of monoclonal antibodies to CCR3 consistently correlates with impairment in worm elimination following primary intraperitoneal Brugia pahangi infections in mice. Host protection was unimpaired in mice deficient in eosinophil peroxidase (EPO) or major basic protein 1 (MBP-1), suggesting that eosinophils are essential in host protection but that neither EPO nor MBP-1 alone is.",
+        "ID: pubmed23n0290, Content: Mice inoculated with microfilariae of the filarial nematode Onchocerca lienalis clear their parasites over a period of 3-4 months and are highly resistant to re-infection. We have investigated the comparative roles of the eosinophil, macrophage and neutrophil in effecting this parasite clearance, employing agents specifically to perturb cell function in vivo. Using the anti-IL-5 monoclonal antibody TRFK-5, we show that eosinophils are of primary importance in effecting resistance to re-infection. Ablation of macrophages (with carbon) and neutrophils (with the monoclonal antibody NIMP-R14) had no effect on parasite clearance following re-infection. Neutralization of these 3 cell types during a primary infection showed that while the removal of both eosinophils and macrophages caused a small but significant delay in parasite clearance, the depletion of neutrophils had no effect. This report describes the first direct evidence for eosinophil-mediated killing of microfilariae in vivo, and is consistent with Th-2 cell responses previously described in this model.",
+        "ID: StatPearls, Content: IL-4 primes and activates eosinophils, while IL-13 promotes the upregulation of eosinophil adhesion molecules on endothelial cells. Bm22-25, a major antigen of the infective L3 stage larvae of Brugia malayi, has been shown to induce IgE production in patients with tropical pulmonary eosinophilia. The gamma-glutamyl transpeptidase present on the surface of human pulmonary epithelium is similar to that found in the infective L3 stage larvae. Therefore, studies suggest that filarial gamma-glutamyl transpeptidase plays an important role in the pathogenesis of tropical pulmonary eosinophilia. Laboratory research has identified an acidic, calcium-independent phospholipase A2 (aiPLA2) as a master lysosomal regulator of the tropical pulmonary eosinophilia pathway. Treatment with diethylcarbamazine can suppress the intense eosinophilic alveolitis observed in patients with this condition."
+    ],
+    "response": {
+        "content": "The best answer is Group X mice most likely lack eosinophil granule protein major basic (EBM).",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

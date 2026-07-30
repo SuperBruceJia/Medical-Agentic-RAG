@@ -1,0 +1,17 @@
+{
+    "background": "A 17-year-old woman presents to your office concerned that she has not had her menstrual period in 4 months. She states that menses began at age of 13 and has been regular until two months ago. She denies sexual activity, and urine pregnancy test is negative. On exam, she appears well-nourished with a BMI of 21 kg/m^2, but you note that she has enlarged cheeks bilaterally and has calluses on the dorsum of her hands. She says that she has been very stressed with school and has recently been binge eating. What other finding do you expect to see in this patient?",
+    "option": "\nA. Malar rash \nB. Increased blood glucose level \nC. Erosion of tooth enamel \nD. Elevated estrogen levels\n",
+    "ground_truth": "C",
+    "prediction": "The patient may have hyperandrogenism, acne, or hirsutism.",
+    "document": [
+        "ID: Endotext, Content: A detailed interview may identify a stressful event or emotional crisis (divorce, relation breakup, death of a friend or relative) preceding the amenorrhea. Other interpersonal and environmental stressors may also be present such as academic pressures, job stresses, or psychosexual problems. A careful review of the patient's current lifestyle including exercise intensity, dietary choices, and the use of sedatives or hypnotics may be helpful in characterizing the psychogenic stress components. The patient may have features of the female athlete triad, which consist of amenorrhea, insufficient caloric intake with or without an eating disorder, and low bone density or osteoporosis. The physical examination should focus on identifying galactorrhea, thyroid dysfunction, and evidence of hyperandrogenemia (i.e., acne, hirsutism)."
+    ],
+    "response": {
+        "content": " <final_result>The patient may have hyperandrogenism, acne, or hirsutism.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

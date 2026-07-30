@@ -1,0 +1,17 @@
+{
+    "background": "A previously healthy 52-year-old woman is brought to the emergency department after sustaining burns over 45% of her body in a house fire. On arrival, she is in acute distress but is fully oriented. Aggressive intravenous fluid resuscitation is begun and the patient is transferred to the intensive care unit of a burn center. 20 hours later, she has several large, tarry black stools and develops hypotension and tachycardia. Despite appropriate lifesaving measures, she dies. Which of the following is the most likely underlying cause of the patient's tarry black stools?",
+    "option": "\nA. Decreased prostaglandin synthesis \nB. Erosion of tortuous submucosal arteriole \nC. Bacterial colonization of the gastric antrum \nD. Decreased gastric blood flow\n",
+    "ground_truth": "D",
+    "prediction": "B",
+    "document": [
+        "ID: StatPearls, Content: As a result of decreased vascular resistance, blood flow subsequently improves to all organs. Arteriovenous shunting may occur, resulting in increased venous oxygen saturation. Resorption of edema may result in pulmonary edema, further compounding the damage from inhalation injuries from smoke. If excessive fluid resuscitation is given during the burn shock phase, the consequences of such actions would be observed during the hypermetabolic phase as fluid is resorbed, potentially making weaning from the ventilator intraoperatively troublesome. The release of catabolic hormones and insulin resistance generally characterizes the hypermetabolic phase. This results in protein catabolism (ie, muscle wasting) and hyperglycemia. Glucocorticoid and inflammatory cytokines increase during this phase, thus increasing the caloric needs of a severely burned patient. The hypermetabolic phase can last up to 2 years."
+    ],
+    "response": {
+        "content": " <final_result>B. Erosion of tortuous submucosal arteriole</final_result>The patient\u2019s tarry stools are likely caused by erosion of tortuous submucosal arteriole. The patient\u2019s tarry stools and hypotension are caused by gastric mucosal damage and bleeding.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 61-year-old man with schizophrenia in a locked inpatient psychiatry unit was observed making an unusual smacking motion with his lips, pursing his mouth, and blinking excessively. These symptoms started slowly about 2 weeks ago and have become more pronounced, but they do not seem to bother the patient. He resides in an inpatient psychiatric facility where he has been successfully treated with haloperidol for the past several months. His physical exam and vitals are within normal limits. Which of the following accurately describes his symptoms?",
+    "option": "\nA. Tardive dyskinesia \nB. Acute dystonia \nC. Pseudoparkinsonism \nD. Palsy\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: StatPearls, Content: Alternatively, akathisia may result from antipsychotic medication side effects. Other movement-related indicators of extrapyramidal side effects from antipsychotics include rigidity, tremors, and tics such as teeth grinding, lip-smacking, or tongue protrusions. Severe sudden rigidity observed after antipsychotic administration is considered an acute dystonic reaction. Although rare, in the most extreme form, this can be life-threatening if laryngeal muscles are involved and require immediate treatment. Tardive dyskinesia is a neurological condition that arises from long-term antipsychotic administration that sustains these extrapyramidal side effects. The Abnormal Involuntary Movement Scale (AIMS) monitors these symptoms and their severity more extensively. Speech is evaluated passively throughout the psychiatric interview."
+    ],
+    "response": {
+        "content": " <final_result>A</final_result> The patient is exhibiting symptoms of tardive dyskinesia, which is caused by long-term antipsychotic medication. The patient's physical exam and vitals are within normal limits. The movement disorder is irreversible and can cause involuntary repetitive movements.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

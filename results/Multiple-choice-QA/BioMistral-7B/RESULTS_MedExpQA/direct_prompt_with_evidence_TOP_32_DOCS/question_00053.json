@@ -1,0 +1,17 @@
+{
+    "background": "A 70-year-old woman, diabetic and hypertensive, who suffers a fall at home, presenting a 9 cm wound communicating with a fracture site of the right tibia. Radiographically, a short oblique fracture of the mid-distal third of the tibia was observed. An emergency operation was performed by cleaning (Friederich) and placement of an endomedullary steel-plated nail. At 11 months he presents with atrophic pseudarthrosis of the tibia with suppuration in the wound area. What will be his best immediate therapeutic option?",
+    "option": "\nA. Triple antibiotherapy (gram-positive, gram-negative and anaerobic) and cleaning of the surgical wound, removing the distal locks to promote bone consolidation \nB. Expectant attitude and antibiotic treatment with quinolones \nC. Autologous graft and growth factors (BMP 2 and 7) to stimulate the bone consolidation process, which is slowing \nD. Removal of the nail, debridement, placement of external fixator and antibiotherapy adjusted to culture results\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: PMC11481155, Content: A woman in her 50s presented to us in the outpatient department with a right distal femur fracture non-union with implant failure. Index surgery was done 1 year ago. CT scan was done to assess fracture healing (non-union) and bone loss pattern. Infection was ruled out through clinical examination and blood workup. We treated the patient surgically by implant removal, fracture reduction, and lateral plate fixation with a locking compression plate. Additionally, anterior locking plate fixation was done. A cancellous bone graft from the proximal tibia was harvested and applied at the fracture site along with Chronos granules (bone graft substitute) (Synthes Corp) (figure 1). Postoperatively the patient was advised to follow non-weight bearing mobilisation until signs of callus formation were seen on the radiograph at 2 months follow-up. Protected weight bearing started after that. Union time for radiological healing was 4 months."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> The best immediate therapeutic option for this patient is D. Removal of the nail, debridement, placement of external fixator and antibiotherapy adjusted to culture results.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

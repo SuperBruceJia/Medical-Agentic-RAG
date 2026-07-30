@@ -1,0 +1,19 @@
+{
+    "background": "A 4-year-old girl is brought to the physician because of pallor and rash for 2 days. She had a 4-day history of diarrhea and vomiting that subsided two days ago. One month ago, she had a 3-day episode of high fever, followed by a rash with bright red discoloration over her cheeks for two days before subsiding without treatment. Her vaccinations are up-to-date. She appears pale and irritable. Her vital signs are within normal limits. Examination shows petechiae on her trunk and extremities. Abdominal examination shows diffuse abdominal tenderness with hyperactive bowel sounds. The remainder of the exam shows no abnormalities. Laboratory studies show:\nHemoglobin 8 g/dL\nMean corpuscular volume 82 fL\nLeukocyte count 17,000/mm3\nPlatelet count 49,000/mm3\nProthrombin time 12 seconds\nPartial thromboplastin time 34 seconds\nSerum\nUrea nitrogen 42 mg/dL\nCreatinine 1.4 mg/dL\nBilirubin\nTotal 3 mg/dL\nIndirect 2.8 mg/dL\nLactate dehydrogenase 300 U/L\nUrine\nBlood 2+\nProtein 2+\nA peripheral blood smear shows schistocytes. Which of the following is the most likely underlying cause of these findings?\"",
+    "option": "\nA. Escherichia coli infection \nB. Disseminated intravascular coagulation \nC. Immune thrombocytopenic purpura \nD. Thrombotic thrombocytopenic purpura\n",
+    "ground_truth": "A",
+    "prediction": "Thrombotic thrombocytopenic purpura (TTP) with atypical presentation in a child",
+    "document": [
+        "ID: NEJMicm1813768, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1807494, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115850, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Thrombotic thrombocytopenic purpura (TTP) with atypical presentation in a child</final_result>\n\nThe clinical presentation and laboratory findings are suggestive of a thrombotic microangiopathy (TMA). The presence of schistocytes on the peripheral blood smear, thrombocytopenia (platelet count of 49,000/mm3), anemia (hemoglobin of 8 g/dL), elevated lactate dehydrogenase, and renal impairment (elevated urea nitrogen and creatinine) are all consistent with TMA.\n\nTTP is characterized by the pentad of microangiopathic hemolytic anemia, thrombocytopenia, renal dysfunction, fever, and neurological abnormalities. However, in children, fever is often absent, and the presentation may be atypical, as seen in this case. The previous episode of high fever followed by a rash could represent a preceding infection, which is sometimes seen in TTP.\n\nThe differential diagnosis for TMA includes hemolytic uremic syndrome (HUS), which is often associated with a history of diarrheal illness caused by Shiga toxin-producing bacteria (such as E. coli O157:H7). However, HUS typically presents with a more pronounced renal involvement and is more common in younger children following a diarrheal illness.\n\nThe elevated partial thromboplastin time (PTT) could be due to the consumption of clotting factors in the context of disseminated intravascular coagulation (DIC), which can be seen in severe cases of TMA, but the normal prothrombin time (PT) and the absence of other laboratory findings suggestive of DIC make this less likely.\n\nGiven the atypical presentation in a child and the laboratory findings, TTP is the most likely underlying cause of these findings. Further evaluation with ADAMTS13 activity assay would be helpful to confirm the diagnosis and guide treatment.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

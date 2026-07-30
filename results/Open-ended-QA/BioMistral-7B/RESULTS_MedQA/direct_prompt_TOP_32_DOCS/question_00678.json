@@ -1,0 +1,17 @@
+{
+    "background": "A researcher is interested in identifying the most effective treatment for uncomplicated urinary tract infections (UTI) in women between the ages of 18 and 50. Of 200 consecutive women who present to the emergency room for such a UTI, 50 are randomized to each of the following: nitrofurantoin 100 mg every 12 hours for 5 days, nitrofurantoin 100 mg every 12 hours for 7 days, cefpodoxime 100 mg every 12 hours for 5 days, and cefpodoxime 100 mg every 12 hours for 7 days. The measured outcomes include progression to pyelonephritis, positive urine culture on day 7 after initiation of treatment, and likelihood of re-presenting to the emergency room for another UTI within 90 days. Which of the following best describes this type of study?",
+    "option": "\nA. Parallel study \nB. Factorial design study \nC. Between patient study \nD. Cluster randomized trial\n",
+    "ground_truth": "B",
+    "prediction": "Randomized controlled trial (RCT)",
+    "document": [
+        "ID: Continuous low-dose antibiotic prophylaxis to prevent urinary tract infection in adults who, Content: Randomisation was administered centrally by the NCTU secure web-based system. Permuted random blocks of variable length were used to allocate participants 1 : 1 to the control and experimental groups. A statistician not otherwise involved with the trial produced the final randomisation schedule. Stratification by three variables [(1) prior frequency of UTI (fewer than four episodes per year and four or more episodes per year), (2) diagnosis of neurological lower urinary tract dysfunction (yes or no) and (3) sex (female or male)] was performed to ensure a balanced allocation within these known UTI risk factors. For those allocated to prophylaxis, an appointment was arranged with the prescribing clinician to commence an individually suitable trial drug: 50 mg of nitrofurantoin (or 100 mg according to clinician preference and local guidance), 100 mg of trimethoprim or 250 mg of cefalexin."
+    ],
+    "response": {
+        "content": " <final_result>Randomized controlled trial (RCT)</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

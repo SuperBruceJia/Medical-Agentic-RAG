@@ -1,0 +1,17 @@
+{
+    "background": "A 52-year-old woman presents to the emergency department due to severe pain of her first metatarsophalangeal (MTP) joint. This pain started acutely, and she describes the pain as sharp. Her medical history is significant for obesity, hypertension, inflammatory bowel disease, and extensive alcohol use. She takes a number of medications but does not remember what they are. On physical exam, her right first MTP joint appears warm, swollen, erythematous, and exquisitely painful to the touch. After resolution of this acute episode, the patient is started on a drug to prevent recurrence of the symptoms. One month later on follow-up, she is found to have pancytopenia. Which of the following describes the mechanism of the drug most likely prescribed in this case?",
+    "option": "\nA. Antibody to soluble factor \nB. Inhibitor of microtubule polymerization \nC. Inhibitor of proximal tubule reabsorption \nD. Inhibitor of xanthine oxidase\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: Treatment for acute episodes is rest with intraarticular injection of cortisone, oral nonsteroidal anti-inflammatory medications, glucocorticoids, or colchicine. Allopurinol or other xanthine oxidase inhibitors are used to prevent future occurrences. Additionally, conservative treatments such as weight loss and avoiding purine-rich food and alcoholic beverages are adjunctive measures to help alleviate symptoms. Hallux rigidus is a degenerative joint disease of the MPJ joint of the great toe. Patients typically present with a painful, stiff toe with tenderness to palpation of the MPJ joint dorsally. Osteophytes may be palpable dorsally on the physical exam. The most common physical exam finding is usually a decrease in active and passive range of motion, most notably dorsiflexion."
+    ],
+    "response": {
+        "content": " <final_result>D. Inhibitor of xanthine oxidase</final_result>The patient\u2019s presentation is consistent with acute gout. The treatment for acute gout includes rest with intraarticular injection of cortisone, oral nonsteroidal anti-inflammatory medications, glucocorticoids, or colchicine. Allopurinol or other xanthine oxidase inhibitors are used to prevent future occurrences.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

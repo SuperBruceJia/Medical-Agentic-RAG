@@ -1,0 +1,19 @@
+{
+    "background": "A 23-year-old man comes to the clinic for yellowing of his eyes. The patient has been relatively healthy and just recently started “intermittent fasting” to try to lose weight. He recalls a similar episode 4 years ago when he was recovering from an emergency appendectomy. The patient denies smoking but endorses an episode of binge drinking 2 days ago. He is sexually active with both men and women. His physical examination is unremarkable besides scleral icterus. What is the most likely explanation for this patient’s symptoms?",
+    "option": "\nA. Autoimmune-mediated fibrosis of biliary tract \nB. Chronic viral infection of the liver \nC. Decreased activity of UDP-glucuronosyltransferase \nD. Defective bilirubin excretion\n",
+    "ground_truth": "C",
+    "prediction": " Gilbert's syndrome ",
+    "document": [
+        "ID: NEJMcps1701742, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC5129143, Content: Case presentation A previously healthy man aged 50 years presented to the emergency department with a 2-week history of malaise, anorexia and worsening abdominal pain, which progressed to nausea, vomiting and scleral icterus. He initially attributed his symptoms to an influenza-like syndrome; however, he became alarmed when he developed dark urine and generalised jaundice. The patient had no known personal or family history of liver disease. He had not seen a primary care provider in years and was on no medications (prescription or over-the-counter) prior to admission. He denied any changes in his diet or use of alcohol, tobacco or illicit drugs, but endorsed drinking 4–5 energy drinks daily for 3 weeks prior to presentation. As a construction worker, he used the supplemental energy drinks to help get through his labour-intensive workday. He did get a tattoo in his 20s, but denied any transfusions of blood products or high-risk sexual behaviour.",
+        "ID: NEJMcpc2201231, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Gilbert's syndrome </final_result>\n\nGilbert's syndrome is a common, mild liver disorder in which the liver doesn't properly process bilirubin. It is a hereditary condition characterized by an increase in unconjugated bilirubin in the bloodstream, leading to intermittent episodes of jaundice. The episodes can be triggered by factors such as fasting, illness, stress, or dehydration, all of which can increase the breakdown of red blood cells or decrease the liver's ability to process bilirubin.\n\nThe patient's history of a similar episode after an emergency appendectomy suggests that stress and illness can precipitate jaundice in individuals with Gilbert's syndrome. The recent binge drinking could have also contributed to his symptoms by causing liver stress or increasing the breakdown of red blood cells. The patient's sexual activity does not directly relate to his current symptoms but is important to consider in the context of his overall health and any potential exposure to sexually transmitted infections that could affect his liver.\n\nGiven the patient's history and presentation, Gilbert's syndrome is the most likely explanation for his symptoms. However, it is important to rule out other causes of jaundice, such as viral hepatitis, hemolytic anemia, or biliary obstruction, through appropriate laboratory tests and imaging studies.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

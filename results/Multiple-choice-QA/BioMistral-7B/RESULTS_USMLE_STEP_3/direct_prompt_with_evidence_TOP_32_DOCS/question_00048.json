@@ -1,0 +1,17 @@
+{
+    "background": "A 45-year-old man comes to the community health center because of a 1-week history of fever, chills, sweating, mild shortness of breath, and nonproductive cough. Medical history is remarkable for AIDS and pneumonia 3 years ago that required hospitalization. Today, he says that he lost his job 6 months ago and cannot afford to buy his antiretroviral medications. Vital signs are temperature 38.6\u00b0C (101.5\u00b0F), pulse 82/min, respirations 20/min, and blood pressure 116/72 mmHg. Pulse oximetry on room air shows an oxygen saturation of 97%. The health center is very busy with several patients waiting to be evaluated. Which of the following is the most appropriate next step?",
+    "option": "\nA. Arrange a direct admission to the hospital for this patient \nB. Continue with obtaining a thorough history and examining this patient \nC. Place masks on the patient and yourself and then continue to evaluate him \nD. Send this patient for chest x-rays, and while they are being obtained examine the next patient\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: StatPearls, Content: At that time, she was diagnosed with acute bronchitis and treated with bronchodilators, empiric antibiotics, and a short course oral steroid taper. This management did not improve her symptoms, and she has gradually worsened over six months. She reports a 20-pound (9 kg) intentional weight loss over the past year. She denies camping, spelunking, or hunting activities. She denies any sick contacts. A brief review of systems is negative for fever, night sweats, palpitations, chest pain, nausea, vomiting, diarrhea, constipation, abdominal pain, neural sensation changes, muscular changes, and increased bruising or bleeding. She admits a cough, shortness of breath, and shortness of breath on exertion. Her tobacco use is 33 pack-years; however, she quit smoking shortly prior to the onset of symptoms, six months ago. She denies alcohol and illicit drug use."
+    ],
+    "response": {
+        "content": " <final_result>B. Continue with obtaining a thorough history and examining this patient</final_result> The patient's medical history is significant for AIDS and pneumonia 3 years ago that required hospitalization. His current symptoms of fever, chills, sweating, shortness of breath, and cough are suggestive of a pulmonary infection. Therefore, it is most appropriate to obtain a thorough history and examine the patient to determine the cause of the infection.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

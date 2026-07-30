@@ -1,0 +1,17 @@
+{
+    "background": "A 40-year-old woman presents to her family physician with a 3-week history of swollen neck. The small, round, and painless swelling, which was detected 3 weeks ago in the middle of her neck, has now increased in size. The swelling is associated with sweaty palms and soles, insomnia, irritability, nervousness, and fatigue; however, the patient does not complain of fever, cervical lymphadenopathy, weight loss, vision problems, or body swelling. The patient\u2019s medical history is negative for similar symptoms or a thyroid disorder. The vital signs are within normal limits. Local examination reveals a 3 x 3 cm round, non-tender, non-fluctuant, and non-pulsatile swelling in the anterior triangle of her neck. The patient carries a total white blood cell count of 10,200/mm3, including 70% neutrophils, 30% lymphocytes, and zero eosinophils.The erythrocyte sedimentation rate is 20 mm/hr (normal, 0\u201329 mm/hr). What is the most likely diagnosis?",
+    "option": "\nA. Graves' disease \nB. De Quervain\u2019s thyroiditis \nC. Silent thyroiditis \nD. Hashimoto\u2019s thyroiditis\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: Endotext, Content: A family history of thyroid disease was not elicited. She has been taking Naproxen 200 mg four times a day and a full dose aspirin with minimal relief. On physical examination she appeared to be in pain, BP was 144/88, and pulse 108/min and regular. Clinically, she appeared euthyroid. The thyroid gland was estimated to be 40 grams in weight and was tender, firm, and slightly irregular. The remainder of the examination was non-contributory. Laboratory data included an erythrocyte sedimentation rate of 58 mm/min, FT4 of 2.7 ng/dl (reference range 0.76 to 1.46 ng/dl), FT3 5.8 pg/ml (2.3 to 4.2 pg/mL) and a negative thyroid stimulating immunoglobulin. CRP was 31.3 mg/L (reference range 0.0-8.0 mg/L). RAI uptake was 1%. Subacute thyroiditis (SAT) sometimes referred to as granulomatous or De Quervain's thyroiditis is a spontaneously remitting inflammatory condition of the thyroid gland that may last for weeks to several months. It has a tendency to recur."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result> De Quervain\u2019s thyroiditis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

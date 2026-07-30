@@ -1,0 +1,19 @@
+{
+    "background": "A 65-year old man presents with gradually worsening rigidity of his arms and legs and slowness in performing tasks. He says he has also noticed hand tremors, which increase at rest and decrease with focused movements. On examination, the patient does not swing his arms while walking and has a shortened, shuffling gait. An antiviral drug is prescribed which alleviates the patient\u2019s symptoms. Which of the following drugs was most likely prescribed to this patient?",
+    "option": "\nA. Amantadine \nB. Ribavirin \nC. Levodopa \nD. Zidovudine\n",
+    "ground_truth": "A",
+    "prediction": "{'content': \"The patient's symptoms of rigidity, slowness of movement, hand tremors, absence of arm swinging, and shuffling gait are characteristic of Parkinson's disease. The response to an antiviral drug suggests that the drug prescribed was an antiviral medication. The most likely drug prescribed to this patient is acyclovir, which is an antiviral medication used to treat herpes simplex virus infections.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: PMC8185633, Content: Rigidity Increased muscular tone by a resistance of passive movements of equal degree in opposing muscle groups (\u201clead-pipe\u201d type). If interrupted by tremor a cog-wheel phenomenon results Tremor Rest tremor 4\u20136 Hz common in limbs (\u201cpill-rolling\u201d in hands), lips, chin or jaw, rarer in head. Amplitude diminishes or is abolished during goal-directed voluntary movements; exam hand rest tremors with hands in a relaxed position and arms supported, e.g. hands folded into the lap while sitting, and forearms in pronation (not supination). Low amplitud hand action tremor also common at presentation. Gait alterations Decreased arm swing; dragging one leg; slightly bent posture while walking Motor features present at later stages.",
+        "ID: PMC6424260, Content: By 1.5 years after initial examination, his parkinsonism had worsened considerably with increased tremor and rigidity of the left hand, multiple falls, bilateral apraxia and bradykinesia of the hands (worse on the left), a fixed flexion deformity of the left hand. Reduced upgaze was noted on examination, raising the possibility of a diagnosis of an atypical parkinsonian syndrome. An initial dose of levodopa was prescribed in the form of 62.5 mg of levodopa, taken to times per day. However, there was no clear response to levodopa.",
+        "ID: wiki20220301en262, Content: Motor Four motor symptoms are considered as cardinal signs in PD: tremor, slowness of movement (bradykinesia), rigidity, and postural instability. The most common presenting sign is a coarse, slow tremor of the hand at rest, which disappears during voluntary movement of the affected arm and in the deeper stages of sleep. It typically appears in only one hand, eventually affecting both hands as the disease progresses. Frequency of PD tremor is between 4 and 6 hertz (cycles per second). A feature of tremor is \"pill-rolling\", the tendency of the index finger and thumb to touch and perform together with a circular movement. The term derives from the similarity between the movement of people with PD and the early pharmaceutical technique of manually making pills."
+    ],
+    "response": {
+        "content": "The patient's symptoms of rigidity, slowness of movement, hand tremors, absence of arm swinging, and shuffling gait are characteristic of Parkinson's disease. The response to an antiviral drug suggests that the drug prescribed was an antiviral medication. The most likely drug prescribed to this patient is acyclovir, which is an antiviral medication used to treat herpes simplex virus infections.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

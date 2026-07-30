@@ -1,0 +1,19 @@
+{
+    "background": "A 32-year-old woman comes to the emergency department because a 5-week history of abdominal pain and bloody diarrhea that has worsened in the past 24 hours. She was diagnosed with ulcerative colitis 1 year ago but has had difficulty complying with her drug regimen. Her temperature is 38.2°C (100.8°F), pulse is 120/min, and blood pressure is 92/56 mm Hg. Examination shows a distended, rigid abdomen and hypoactive bowel sounds. Fluid resuscitation is initiated. In addition to complete bowel rest, which of the following is the most appropriate next step in management of this patient?",
+    "option": "\nA. Abdominal CT scan with contrast \nB. CT angiography \nC. Abdominal x-ray \nD. Colonoscopy\n",
+    "ground_truth": "C",
+    "prediction": "IV steroids.",
+    "document": [
+        "ID: NEJMcpc1810391, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913476, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900594, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The most appropriate next step in management of this patient is <final_result>IV steroids.</final_result> Explanation: In the management of acute exacerbations of inflammatory bowel disease (IBD), such as ulcerative colitis, IV steroids are the cornerstone of therapy. The patient's presentation with fever, increased bowel frequency, bloody diarrhea, and a distended, rigid abdomen suggests an acute flare of IBD. The use of IV steroids in this setting is based on their potent anti-inflammatory effects, which can rapidly decrease inflammation and alleviate symptoms. This intervention is particularly indicated in patients with evidence of systemic inflammation, as suggested by the patient's fever and signs of dehydration. While IV steroids are effective in inducing remission in acute exacerbations of IBD, they do come with potential side effects, including infection, hyperglycemia, and adrenal suppression. However, in the acute setting, the benefits of IV steroids in controlling the inflammatory process and improving patient symptoms outweigh these risks. Other options, such as oral prednisone, mesalamine enemas, and infliximab, may be considered in different contexts but are not the most appropriate next step in this acute scenario. Oral prednisone may be used in milder cases or as maintenance therapy after achieving remission with IV steroids. Mesalamine enemas are typically used for mild to moderate left-sided ulcerative colitis and are not suitable for this patient's current presentation. Infliximab is a biologic agent that targets tumor necrosis factor alpha and is reserved for patients with moderate to severe disease who have not responded to other treatments. Therefore, given the patient's acute presentation with signs of systemic inflammation and the need for rapid symptom control, IV steroids are the most appropriate next step in management.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

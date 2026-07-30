@@ -1,0 +1,17 @@
+{
+    "background": "A 49-year-old man comes to the physician because he has had multiple falls and multiple episodes of dizziness over the past 6 weeks. There is no personal or family history of serious illness. He drinks one pint of rum daily. He works as a foreman in a factory that produces industrial solvents. He is alert and oriented to time, place, and person. His temperature is 36.7°C (98.1°F), pulse is 88/min, and blood pressure is 108/70 mm Hg. Examination shows a wide-based gait. The patient is unable to stand with his feet together without support. There is a coarse tremor of the hands when he is asked to grab a pen. Muscle strength and tone are normal in all extremities. Sensation to pain, vibration, and position is intact bilaterally. Rapid alternating movements of the hands is impaired. Mental status examination shows no abnormalities. Which of the following is the most likely cause of this patient's condition?",
+    "option": "\nA. Korsakoff syndrome \nB. Methanol poisoning \nC. Cerebellar degeneration \nD. Wernicke's encephalopathy\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcpc2402492, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result>Methanol poisoning is the most likely cause of this patient's condition. The patient's history of consuming industrial solvents such as methanol makes him more susceptible to methanol poisoning. The clinical presentation of methanol poisoning includes dizziness, tremor, and impaired rapid alternating movements. Methanol is a central nervous system depressant and can cause blindness, coma, and even death. The patient's symptoms are consistent with those of methanol poisoning, and his history of consum",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

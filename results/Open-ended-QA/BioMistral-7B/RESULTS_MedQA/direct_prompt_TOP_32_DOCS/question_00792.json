@@ -1,0 +1,17 @@
+{
+    "background": "A 46-year-old woman presents with difficulty initiating sleep, as well as frequent nighttime awakenings. She reports making multiple mistakes at her office job, has an inability to concentrate, and feels sleepy throughout the day. She is worried that her sleeping troubles will cause her to get fired. Which of the following would best treat this patient\u2019s insomnia pharmacologically?",
+    "option": "\nA. Chlordiazepoxide \nB. Triazolam \nC. Diazepam \nD. Modafinil\n",
+    "ground_truth": "B",
+    "prediction": "The best pharmacological treatment for this patient\u2019s insomnia is a sedating antidepressant, such as trazodone or mirtazapine, followed by a non-benzodiazepine hypnotic if the sedating antidepressant is not effective. ",
+    "document": [
+        "ID: pubmed23n0218, Content: The symptom of insomnia concerns not only psychiatrists, but other physicians as well. Most cases of insomnia resolve with the passage of time or when the underlying medical or psychiatric condition is treated. For situational insomnias or psychophysiologic insomnias, consider nonpharmacologic interventions before prescribing a sedative-hypnotic. When a sedative-hypnotic is indicated, the BZs are the drugs of choice because of their better margin of safety and lower potential for abuse. In most cases, limit the use of a sedative-hypnotic to several days to a few weeks."
+    ],
+    "response": {
+        "content": " <final_result>The best pharmacological treatment for this patient\u2019s insomnia is a sedating antidepressant, such as trazodone or mirtazapine, followed by a non-benzodiazepine hypnotic if the sedating antidepressant is not effective. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

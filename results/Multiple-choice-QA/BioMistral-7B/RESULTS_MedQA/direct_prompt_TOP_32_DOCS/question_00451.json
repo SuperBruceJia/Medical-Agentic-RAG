@@ -1,0 +1,17 @@
+{
+    "background": "A 63-year-old man is aiming to improve his health by eating a well balanced diet, walking daily, and quitting smoking following a 45-year smoking history. While on his daily walks he notices a strong cramping pain in his calves that consistently appears after a mile of walking. He sees his physician and a diagnosis of peripheral artery disease with intermittent claudication is made. To improve his symptoms, cilostazol is prescribed. What is the mechanism of action of this medication?",
+    "option": "\nA. Irreversible cyclooxygenase inhibitor \nB. Thromboxane synthase inhibitor \nC. Adenosine diphosphate receptor inhibitor \nD. Phosphodiesterase inhibitor\n",
+    "ground_truth": "D",
+    "prediction": "C",
+    "document": [
+        "ID: StatPearls, Content: Intermittent claudication is caused by the narrowing of arteries that supply the legs with oxygenated blood. Patients with intermittent claudication develop pain when walking due to a lack of oxygen-containing blood reaching the operating leg muscles. Cilostazol decreases the pain of intermittent claudication by dilating these arteries, which improves blood flow and oxygen to the legs. Cilostazol is an effective therapy for improving walking distances in patients with intermittent claudication, and the artery disease guidelines of the American College of Cardiology/American Heart Association reference a therapeutic trial of cilostazol. [Level I] Cilostazol has also been used off-labeled for the long-term prevention of severe vascular events in patients with a history of transient ischemic attack or non-cardioembolic ischemic stroke. Cilostazol is also used off-labeled for percutaneous coronary intervention (PCI, following elective stent placement)."
+    ],
+    "response": {
+        "content": " <final_result>C. Adenosine diphosphate receptor inhibitor</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "The only immunoglobulin found as a dimer has what primary function?",
+    "option": "\nA. Protect against invasive helminth infection \nB. Protect against viral infections \nC. Inhibiting bacterial adherance and colonization of mucous membranes \nD. Provides the most specific recognition to circulating antigens in the bloodstream\n",
+    "ground_truth": "C",
+    "prediction": " IgA ",
+    "document": [
+        "ID: wiki20220301en224, Content: Immunoglobulin A IgA prevents entry and colonization of pathogenic bacteria in the gut. It can be found as a monomer, dimer, or tetramer, allowing it to bind multiple antigens simultaneously. IgA coats pathogenic bacterial and viral surfaces (immune exclusion), preventing colonization by blocking their attachment to mucosal cells, and can also neutralize PAMPs. IgA promotes the development of TH17 and FOXP3+ regulatory T cells. Given its critical function in the GI tract, the number of IgA-secreting plasma cells in the jejunum is greater than the total plasma cell population of the bone marrow, lymph, and spleen combined.",
+        "ID: PMC9923280, Content: Igs are glycoprotein molecules produced by B cells and are an essential component of the immune response to infection.13 There are five main Ig isotypes: IgG, IgA, IgM, IgE and IgD. IgG is the predominant isotype found in the body and can be further categorised into IgG1, IgG2, IgG3 and IgG4 subclasses. IgG functions primarily by opsonising bacterial and viral antigens and has also been shown to have an immunosuppressive effect when administered therapeutically for certain diseases.14\u201317 IgA serves a protective role in mucosal secretions in its dimeric form (sIgA), but is also found in the circulation (IgA1 and IgA2).14 IgM is present in the serum and functions by activating the complement component of the immune system and opsonising antigens for destruction. Relatively low-affinity IgM antibodies, called natural antibodies, have an important role in immunoregulation.14 18 IgE is present at the lowest concentration in the serum and is associated with hypersensitivity reactions.",
+        "ID: wiki20220301en019, Content: Immunoglobulin G (IgG) is a type of antibody. Representing approximately 75% of serum antibodies in humans, IgG is the most common type of antibody found in blood circulation. IgG molecules are created and released by plasma B cells. Each IgG antibody has two paratopes. Function Antibodies are major components of humoral immunity. IgG is the main type of antibody found in blood and extracellular fluid, allowing it to control infection of body tissues. By binding many kinds of pathogens such as viruses, bacteria, and fungi, IgG protects the body from infection."
+    ],
+    "response": {
+        "content": "<final_result> IgA </final_result>\n\nIgA is the only immunoglobulin that is typically found as a dimer, with two IgA monomers linked together by a joining (J) chain. This dimeric form is particularly important in mucosal immunity, as it is found in high concentrations in mucosal areas such as the gut, respiratory tract, and urogenital tract. The primary function of dimeric IgA is to neutralize pathogens and prevent their attachment to mucosal surfaces, thereby protecting these areas from infection. IgA can also function as an anti-inflammatory agent by inhibiting the release of pro-inflammatory cytokines from mast cells and basophils. The dimeric form of IgA is also resistant to proteolytic enzymes, which makes it well-suited for its role in mucosal immunity.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

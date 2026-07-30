@@ -1,0 +1,17 @@
+{
+    "background": "2-year-old boy. His personal history includes 3 episodes of acute otitis media, 1 meningococcal meningitis and 2 pneumonias (one middle lobe and one left upper lobe). She has been admitted on 3 occasions for thrombopenic purpura (on three occasions antiplatelet antibodies were negative and bone marrow showed normal megakaryocytes). Several males of the maternal family had died in childhood due to infectious processes. Physical examination showed lesions typical of atopic dermatitis. The immunological study showed a slight decrease in T-lymphocyte subpopulations; elevated IgA and IgE; decreased IgM and IgG at the lower limit of normal. What is the most likely diagnosis?",
+    "option": "\nA. Wiskott-Aldrich syndrome \nB. Hyper IgE syndrome \nC. Transient hypogammaglobulinemia of childhood \nD. X-linked severe combined immunodeficiency \nE. Common variable immunodeficiency\n",
+    "ground_truth": "D",
+    "prediction": "The most likely diagnosis is X-linked agammaglobulinemia (XLA).",
+    "document": [
+        "ID: StatPearls, Content: They start in early childhood and include X-linked agammaglobulinemia, IgG selective deficiencies, transient hypogammaglobulinemia of infancy, common variable immunodeficiency, hyper-IgM syndrome and certain types of SCID. They can be ruled out as follow: X-linked agammaglobulinemia is seen in male babies around 5-6 months of age, when maternal IgG disappears. There is a low level of all immunoglobulins (IgG, IgA, IgM, IgD, and IgE) and DNA studies show Bruton's tyrosine kinase (BTK) mutations that cause B lymphocyte precursors in the bone marrow fail to develop into mature B lymphocytes. This mutation is a distinctive trait of this immunodeficiency, and therefore others immunodeficiencies can be ruled out."
+    ],
+    "response": {
+        "content": " <final_result>The most likely diagnosis is X-linked agammaglobulinemia (XLA).</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 9-year-old male visited his primary care physician for a check-up three months after a throat infection. Upon examination, the patient exhibits painless subcutaneous nodules on the back of the wrist, the outside elbow, and the front of the knees, as well as inflammation in the joints of the lower extremities. Which of the following symptoms is most likely to also be present in this patient?",
+    "option": "\nA. Renal failure \nB. Hepatomegaly \nC. Chorea \nD. Pleural effusion\n",
+    "ground_truth": "C",
+    "prediction": " The patient is most likely to also present with fever. ",
+    "document": [
+        "ID: wiki20220301en017, Content: Subcutaneous nodules: Painless, firm collections of collagen fibers over bones or tendons. They commonly appear on the back of the wrist, the outside elbow, and the front of the knees. Erythema marginatum: A long-lasting reddish rash that begins on the trunk or arms as macules, which spread outward and clear in the middle to form rings, which continue to spread and coalesce with other rings, ultimately taking on a snake-like appearance. This rash typically spares the face and is made worse with heat. Sydenham's chorea (St. Vitus' dance): A characteristic series of involuntary rapid movements of the face and arms. This can occur very late in the disease for at least three months from onset of infection.",
+        "ID: NEJMcpc2115850, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201249, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> The patient is most likely to also present with fever. </final_result> The presence of painless subcutaneous nodules and joint inflammation suggests a diagnosis of Lyme disease, which is transmitted by the bite of infected black-legged ticks. One of the hallmark signs of Lyme disease is erythema migrans, a characteristic skin rash that may be accompanied by systemic symptoms such as fever.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

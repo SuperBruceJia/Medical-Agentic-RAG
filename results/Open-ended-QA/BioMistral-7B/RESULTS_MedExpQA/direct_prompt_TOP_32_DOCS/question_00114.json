@@ -1,0 +1,17 @@
+{
+    "background": "A 30-year-old woman comes to the clinic reporting anxiety, weight loss of about 6 kg and a feeling of \"nervousness\" in the last three months. In the physical examination she has tachycardia, hyperreflexia and absence of goiter. In the blood test TSH values are < 0.01 microU/mL, T4 is elevated and thyroglobulin levels are low. A scintigraphy shows an absence of uptake in the thyroid region. What seems to you the most likely diagnosis?",
+    "option": "\nA. Factitious thyrotoxicosis \nB. Hyperthyroidism due to Graves' disease \nC. Ovarian teratoma (ovarian stromal tumor) \nD. Subacute thyroiditis\n",
+    "ground_truth": "A",
+    "prediction": "Thyroid cancer",
+    "document": [
+        "ID: PMC3268376, Content: The laboratory-test results are consistent with thyrotoxicosis. The most common cause of this condition in a woman of this age is Graves\u2019 disease. Although Graves\u2019 disease commonly presents with an increased ratio of T3 to T4 and in some cases is associated with ophthalmopathy and, less frequently, dermopathy, the absence of these findings does not rule out the diagnosis. Measurement of anti\u2013thyroid peroxidase antibodies may be helpful, because they are usually present in Graves\u2019 disease; they are also common in silent lymphocytic thyroiditis, but the 6-month duration of symptoms is longer than is consistent with this diagnosis. Toxic multinodular goiter and a toxic adenoma remain part of the differential diagnosis."
+    ],
+    "response": {
+        "content": " <final_result>Thyroid cancer</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

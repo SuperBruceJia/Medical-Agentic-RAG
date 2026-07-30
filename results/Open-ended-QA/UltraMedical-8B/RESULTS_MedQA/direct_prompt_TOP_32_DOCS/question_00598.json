@@ -1,0 +1,19 @@
+{
+    "background": "A 34-year-old woman comes to the physician requesting prenatal care. For the past 2 months, she has had increasing breast tenderness, nausea, 3-kg (6.6-lb) weight gain, and urinary frequency. She is not sure about the date of her last menstrual period. She has been trying to conceive with her husband since she stopped taking oral contraceptives 6 months ago; she was happy to tell him last week that she is pregnant. Her temperature is 37.2°C (99°F), pulse is 100/min, and blood pressure is 110/60 mm Hg. Physical examination shows mild, nontender abdominal enlargement. The cervical os is closed. Urine β-hCG is negative. Transvaginal ultrasonography shows no abnormalities. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Delusion of pregnancy \nB. Pseudocyesis \nC. Pregnancy \nD. Incomplete abortion\n",
+    "ground_truth": "B",
+    "prediction": "Early pregnancy failure or blighted ovum",
+    "document": [
+        "ID: NEJMcpc2211422, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC7934718, Content: On clinical examination, her heart rate was 84 beats/min, blood pressure was 100/55 mm Hg with a temperature of 37.3°C. The abdominal wall was tender without guarding nor rebound. On pelvic examination, there was a small quantity of blood in the vagina, and no adnexal mass was palpable on bimanual examination. The uterus was measured at 17 cm, as expected for the gestational age. Investigations In order to exclude a urinary tract infection, we performed a blood analysis and a urine dipstick/culture. Both examinations were normal (red blood cell count of 114 g/L, white cell count of 6.6×109/L, C reactive protein 12.7 mg/L, creatinine 47 µmol/L). Nephrolithiasis and appendicitis were ruled out by an abdominal ultrasonography. Obstetrical ultrasonography showed a viable fetus corresponding to the weeks of amenorrhoea. However, the adnexa were not described initially. The patient left our emergency unit with laxatives for suspected constipation.",
+        "ID: NEJMcpc2201250, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Early pregnancy failure or blighted ovum</final_result>\n\nExplanation:\nThe patient presents with symptoms suggestive of early pregnancy, such as breast tenderness, nausea, weight gain, and urinary frequency. However, the urine β-hCG test is negative, which makes a normal early pregnancy unlikely. Transvaginal ultrasonography shows no abnormalities, which would typically show a gestational sac or embryo in a normal early pregnancy. The absence of a gestational sac despite a positive clinical picture for pregnancy suggests an early pregnancy failure or blighted ovum, where the embryo does not develop properly and is reabsorbed or expelled. The closed cervical os and mild, nontender abdominal enlargement are consistent with early pregnancy, but the negative urine β-hCG test and the absence of a gestational sac on ultrasonography lead to this diagnosis. It is important to note that a single negative urine β-hCG test is sufficient to rule out pregnancy, as the test is highly sensitive. The patient should be counseled on the situation and given appropriate follow-up and support.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

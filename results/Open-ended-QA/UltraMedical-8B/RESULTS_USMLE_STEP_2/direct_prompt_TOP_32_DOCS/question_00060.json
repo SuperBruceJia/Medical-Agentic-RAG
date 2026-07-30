@@ -1,0 +1,19 @@
+{
+    "background": "A 25-year-old woman is brought to the emergency department by paramedics because of a seizure that began 45 minutes ago at home. Intravenous antiepileptic therapy begun en route to the hospital has not stopped her seizure. Her parents report that she initially began crying, then fell to the floor and exhibited asymmetric kicking and thrashing of all extremities. Fifteen years ago, she was diagnosed with a seizure disorder. Her seizures had been well controlled with oral antiepileptic therapy until this morning. Today, while the physician is in the patient’s room, the movements of her extremities gradually subside. The patient then sits up and asks the physician what happened. She is fully oriented. Vital signs are within normal limits. Examination shows no evidence of tongue biting, urinary incontinence, or other abnormalities. Which of the following is most likely to confirm this patient’s diagnosis?",
+    "option": "\nA. Interview following amobarbital administration \nB. Measurement of serum antiepileptic concentration \nC. Measurement of serum creatine kinase activity \nD. Neuropsychological testing \nE. Video EEG monitoring\n",
+    "ground_truth": "E",
+    "prediction": "Electroencephalogram (EEG) and serum electrolytes, with particular attention to serum sodium levels and osmolality",
+    "document": [
+        "ID: NEJMcpc2211365, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802824, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913471, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Electroencephalogram (EEG) and serum electrolytes, with particular attention to serum sodium levels and osmolality</final_result>\n\nThe patient's presentation is suggestive of a complex partial seizure with secondary generalization, given the initial crying and subsequent asymmetric thrashing that progressed to a generalized seizure. The fact that her seizures were previously well controlled with oral antiepileptic therapy and that this episode occurred abruptly suggests a possible acute change in her metabolic or electrolyte status, which can precipitate seizure activity in individuals with a history of epilepsy.\n\nThe postictal state, in which the patient is fully oriented and without evidence of tongue biting or urinary incontinence, further supports the diagnosis of a seizure. To confirm the diagnosis and to identify potential underlying causes, it would be important to perform an EEG to look for epileptiform activity, as well as to measure serum electrolytes, with a focus on sodium levels and osmolality, as hyponatremia or other electrolyte imbalances can precipitate seizures.\n\nOther potential causes for acute seizure exacerbation that should be considered include drug levels (if the patient is on antiepileptic drugs), glucose levels, renal function, liver function, and possible toxic exposures. However, given the acute presentation and the history of a well-controlled seizure disorder, electrolyte disturbances are a common and reversible cause that should be addressed promptly.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

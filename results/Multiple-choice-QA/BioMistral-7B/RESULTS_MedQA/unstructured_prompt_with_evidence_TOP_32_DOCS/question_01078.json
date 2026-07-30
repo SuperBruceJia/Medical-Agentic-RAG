@@ -1,0 +1,17 @@
+{
+    "background": "A 75-year-old man becomes pulseless in the cardiac intensive care unit 48 hours after admission for ST-elevation myocardial infarction. His blood pressure is 50/20 mm Hg. The ECG monitor shows a tachycardic irregular rhythm with erratic undulations, but no discernible P waves or QRS complexes. During immediate advanced cardiac life support, two attempts at defibrillation are made, after which the patient is given 1 mg of IV epinephrine. After another attempt at defibrillation, the patient remains pulseless and his blood pressure is 60/35 mm Hg. The ECG monitor shows no changes. Administration of which of the following is the most appropriate next step in management?",
+    "option": "\nA. Amiodarone \nB. Epinephrine \nC. Dopamine \nD. Atropine\n",
+    "ground_truth": "A",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: After the conversion to sinus rhythm, the patient should be monitored continuously. Metabolic acidosis quickly follows cardiovascular collapse. If the arrhythmia is terminated within 30 to 60 seconds, significant acidosis does not occur. If a patient is unresponsive after return to a normal rhythm or the event happened out-of-hospital, hypothermia cooling to 32-34 degrees Celcius for 24 hours should be initiated for possible neurologic recovery. In every case of pulseless VT acute myocardial infarction should be suspected and urgent coronary angiography and PCI should be considered if feasible. Fibrinolytic therapy during CPR for pulseless VT is not recommended. Medical treatment of pulseless VT usually is carried out along with defibrillation and includes intravenous vasopressors and antiarrhythmic drugs. 1 mg of epinephrine IV should be given every 3 to 5 minutes."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

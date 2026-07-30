@@ -1,0 +1,24 @@
+{
+    "background": "A 15-year-old girl is brought to the rehabilitation facility for physical therapy. Two months ago, she was involved in a motor vehicle collision in which she sustained a crush injury to the ulnar nerve at the right elbow. Neurologic examination shows severe weakness and atrophy of the intrinsic muscles of the right hand. When the patient is asked to grasp the therapist’s fingers, right handgrip is noticeably weaker than left handgrip. Sensation to pinprick and fine touch is decreased at the palmar aspect of the ring and small fingers of the right hand. No other deficits are noted. Which of the following cell types is critical for recovery of neurologic function in this patient?",
+    "option": "\nA. Astrocytes \nB. Oligodendrocytes \nC. Satellite cells \nD. Schwann cells \nE. Tanycytes\n",
+    "ground_truth": "D",
+    "prediction": "Schwann cells",
+    "document": [
+        "ID: StatPearls, Content: It is reversible and heals without any complications. Axonometric lesions involve disruption of axon and myelin sheath. Recovery of axonometric lesions depends on the level of the lesion, and it may take months to heal with proper treatment, including physiotherapy. Neurometric has the worst prognosis, with avulsion of the roots from the spinal cord causing irreversible damage affecting the axon, myelin sheath, and supporting structures through the nerve. The proximal end of the nerve tries to regenerate by forming a neuroma. Erb palsy most commonly presents with a history of birth injury. The signs of Erb's palsy include loss of sensation in the arm and paralysis and atrophy of the deltoid, biceps, and brachialis muscles.",
+        "ID: NEJMcpc2300895, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115852, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115844, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1701762, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312725, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115852, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC7597510, Content: Within the next week, she began to develop weakness in the extremities. Neurological examination revealed no findings suggestive of abnormalities in the central nervous system. Tendon reflexes in the upper extremities were normal, although they were absent in the lower extremities. The Medical Research Council Scale grade for muscle strength was 4/4 for proximal and 5/5 for distal muscles of the lower extremities, and 4/4 for proximal and 4/4 for distal muscles of the upper extremities; she was able to walk. Her modified Erasmus GBS Outcome Score (mEGOS) was 3/9, while her Hughes’ functional grade was 2. Superficial sensation was mildly impaired in the distal extremities, deep sensation was normal and she had no ataxia."
+    ],
+    "response": {
+        "content": "<final_result>Schwann cells</final_result>\n\nSchwann cells are the principal glia of the peripheral nervous system (PNS) and are essential for the repair and regeneration of peripheral nerves following injury. In the case of a crush injury to the ulnar nerve, the recovery of neurologic function depends on the ability of the nerve to regenerate and reinnervate the affected muscles and sensory receptors. Schwann cells play a critical role in this process by providing a supportive environment for axonal growth, secreting neurotrophic factors, and forming myelin sheaths around regenerating axons. They also help to clear debris and create a regeneration tube that guides the growing axons to their targets. Without the activity of Schwann cells, the recovery of neurologic function after peripheral nerve injury would be significantly impaired.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

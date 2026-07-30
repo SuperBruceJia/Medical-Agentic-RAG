@@ -1,0 +1,17 @@
+{
+    "background": "A 15-year-old girl is brought to the office because she has never had a menstrual period. She has no history of serious illness and receives no medications. Growth and development are appropriate for age. Breast development began at the age of 10 years. She has never been sexually active. She is at the 90th percentile for height, 75th percentile for weight, and 69th percentile for BMI. Sexual maturity rating is 4 for breast development. Pelvic examination shows a normal-appearing vagina; the cervix and uterus cannot be palpated. Her serum testosterone concentration is 340 ng/dL (N=5\u201340). Serum concentrations of luteinizing hormone, follicle-stimulating hormone, thyroid-stimulating hormone, 17\u03b1-hydroxyprogesterone, and prolactin are within the reference ranges. Serum \u03b2-hCG testing is negative. Pelvic ultrasonography shows no uterus. Her karyotype is 46,XY. Which of the following is the most appropriate next step in management?",
+    "option": "\nA. Estrogen and progestin therapy \nB. Gonadectomy \nC. Gonadotropin-releasing hormone agonist therapy \nD. Progestin therapy only \nE. No further management is indicated\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: PMC6230262, Content: Two sisters, 20 and 15 years of age, from a nonconsanguineous family of Ethiopian ancestry presented with short stature, primary amenorrhea, and absence of spontaneous pubertal development (Fig. 1A). Both sisters had a normal female karyo-type (46,XX) and hypergonadotrophic hypogonadism (luteinizing hormone levels of &gt;25 IU per liter and follicle-stimulating hormone levels of &gt;85 IU per liter) and had no detectable uterus or ovaries on initial imaging studies \u2014 findings that are consistent with complete XX ovarian dysgenesis. Thyroid, adrenal, and ovarian antibodies and serum antim\u00fcllerian hormone were undetectable. Cortisol levels and findings from adrenal imaging were normal."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result>The most appropriate next step in management for a 15-year-old girl with no uterus is gonadectomy because the karyotype is 46,XY. The patient has no uterus and testosterone levels are elevated. This condition is known as XY female gonadal dysgenesis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

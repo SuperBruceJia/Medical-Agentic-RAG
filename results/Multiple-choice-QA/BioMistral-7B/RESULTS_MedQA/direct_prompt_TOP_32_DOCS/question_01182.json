@@ -1,0 +1,17 @@
+{
+    "background": "A 64-year-old man with coronary artery disease and hypertension comes to the physician for a follow-up examination. His blood pressure ranged from 160/100 mm Hg to 150/94 mm Hg on his previous 3 visits over the past 4 months. Current medications include aspirin, atorvastatin, hydrochlorothiazide, and metoprolol. Three weeks ago, he was also started on amlodipine. His blood pressure today is 158/98 mm Hg. Physical examination shows no other abnormalities. Renal duplex ultrasonography shows 90% occlusion of the right renal artery. Decreased renal blood flow is most likely to cause which of the following?",
+    "option": "\nA. Hyperplasia of juxtaglomerular cells \nB. Dilation of efferent arteriole \nC. Decreased prostaglandin synthesis by macula densa \nD. Decreased reabsorption of bicarbonate at proximal tubule\n",
+    "ground_truth": "A",
+    "prediction": "D",
+    "document": [
+        "ID: NEJMcpc1802825, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> Renal artery stenosis can cause hypertension and left ventricular hypertrophy. Decreased renal blood flow causes a decrease in the filtration rate, which in turn causes an increase in renal resistance. This causes the renin-angiotensin-aldosterone system to be activated, resulting in sodium and water retention and an increase in blood pressure.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

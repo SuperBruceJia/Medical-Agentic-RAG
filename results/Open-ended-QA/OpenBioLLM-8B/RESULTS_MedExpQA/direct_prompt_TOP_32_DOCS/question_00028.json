@@ -1,0 +1,19 @@
+{
+    "background": "75-year-old woman diagnosed 3 years ago with soft drusen in the fundus. She reports presenting, since 2 weeks ago, metamorphopsia and significant visual loss in her right eye that prevents her from reading. Indicate the most probable diagnosis:",
+    "option": "\nA. Macular epiretinal membrane \nB. Macular hole \nC. Thrombosis of the central retinal vein \nD. Senile macular degeneration \nE. Central serous chorioretinopathy\n",
+    "ground_truth": "D",
+    "prediction": "{'content': 'The most probable diagnosis for the 75-year-old woman with soft drusen, metamorphopsia, and significant visual loss in her right eye is age-related macular degeneration (ARMD).', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: PMC2603424, Content: Figures Figure 1 Left eye of a patient with intermediate age-related macular degeneration with large drusen Figure 2 Geographic atrophy involving the centre of the fovea, with sharply demarcated loss of normal retinal pigment epithelial cells and evidence of deeper larger choroidal vessels Figure 3 Neovascular age-related macular degeneration, with retinal haemorrhage, lipids, or retinal hard exudate and subretinal fluid Figure 4 A typical large drusen (arrow) composed of hyaline deposits with granular ground substance from the inner aspect of Bruch\u2019s membrane The underlying retinal pigment epithelium cells are thin and compressed. Photoreceptors appear to be mildly atrophied in an age-related macular degeneration eye.",
+        "ID: StatPearls, Content: Degeneration on Funduscopy. This fundus photo of a left eye demonstrates drusen with a submacular hemorrhage, a complication of wet (exudative or neovascular) age-related macular degeneration. Contributed by SD Hobbs, MD Retinal Pigment Epithelial Detachment. This optical coherence tomography image shows neovascular age-related macular degeneration with subretinal fluid, retinal pigment epithelial detachment, and subretinal hyperreflective material. M Musa, OD Fibrovascular Retinal Pigment Epithelial Detachment. This optical coherence tomography image shows wet age-related macular degeneration with fibrovascular retinal pigment epithelial detachment and intraretinal fluid. M Musa, OD Intraocular Hemorrhage on Funduscopy. This image illustrates a hemorrhagic choroidal neovascular membrane observed on funduscopy. Contributed by U Shukla, MS, DNB, FVRS, MNAMS, PhD Peripapillary Choroidal Neovascular Membrane.",
+        "ID: PMC6516461, Content: Inpatients with the rare variant, drusen deposition was typically characterized by voluminous accumulation of confluent soft drusen in the entire macula, sometimes associated with drusenoid retinal pigment epithelial detachment (Figure 1). Extensive extramacular drusen deposition throughout the fundus was also observed in association with the variant (Figure 2 and Figure 3). A representative pedigree shown in Figure 4 depicts 4 siblings among whom 3 carry the rare variant. Each sibling with advanced AMD has GA in 1 eye and CNV in the other. The one unaffected sibling does not have the variant. The macular phenotype of the proband at age 52 years is shown in Figure 3; numerous drusen are present throughout the macula and nasal to the optic disc."
+    ],
+    "response": {
+        "content": "The most probable diagnosis for the 75-year-old woman with soft drusen, metamorphopsia, and significant visual loss in her right eye is age-related macular degeneration (ARMD).",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

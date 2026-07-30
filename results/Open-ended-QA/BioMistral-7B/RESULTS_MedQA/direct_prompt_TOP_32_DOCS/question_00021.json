@@ -1,0 +1,17 @@
+{
+    "background": "A 3-month-old infant is brought to her pediatrician because she coughs and seems to have difficulty breathing while feeding. In addition, she seems to have less energy compared to other babies and appears listless throughout the day. She was born by cesarean section to a G1P1 woman with no prior medical history and had a normal APGAR score at birth. Her parents say that she has never been observed to turn blue. Physical exam reveals a high-pitched holosystolic murmur that is best heard at the lower left sternal border. The most likely cause of this patient's symptoms is associated with which of the following abnormalities?",
+    "option": "\nA. 22q11 deletion \nB. Deletion of genes on chromosome 7 \nC. Lithium exposure in utero \nD. Maternal alcohol consumption\n",
+    "ground_truth": "A",
+    "prediction": "PDA",
+    "document": [
+        "ID: GeneReviews, Content: Pregnant women must be monitored medically, taking into account any preexisting conditions including congenital heart disease, scoliosis, and reactive airway disease. Additional surveillance should include calcium, thyroid, and platelet levels. In addition, individuals with changes in mental status/behavior should be referred for immediate evaluation by a mental health care provider."
+    ],
+    "response": {
+        "content": " <final_result>PDA</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

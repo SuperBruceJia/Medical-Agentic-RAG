@@ -1,0 +1,19 @@
+{
+    "background": "A 19-year-old woman comes to her university's health center because of a 1-week history of nasal stuffiness, occasional clear rhinorrhea, and a mild sore throat. Two days ago, she began to feel hot, but she has not taken her temperature. Medical history is unremarkable and her only medication is an oral contraceptive. She has no history of allergies. She does not smoke cigarettes. BMI is 22 kg/m². Vital signs are temperature 38.1°C (100.6°F), pulse 88/min, respirations 16/min, and blood pressure 116/74 mm Hg. Physical examination discloses tenderness over the left maxillary sinus without purulent drainage. There is clear fluid behind the left tympanic membrane, enlarged tonsils bilaterally, and pain with tapping of the left upper incisors. The left frontal sinus does not transilluminate. Cardiopulmonary examination discloses no abnormalities. Which of the following is the most likely underlying mechanism of this patient's sinusitis?",
+    "option": "\nA. Eustachian tube dysfunction \nB. Mucosal edema \nC. Nasal polyps \nD. Oral contraceptive use \nE. Tonsillar hyperplasia\n",
+    "ground_truth": "B",
+    "prediction": "Acute bacterial sinusitis",
+    "document": [
+        "ID: NEJMcpc1900595, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2004975, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900598, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Acute bacterial sinusitis</final_result>\n\nExplanation:\nThe patient presents with symptoms consistent with acute sinusitis, including nasal stuffiness, clear rhinorrhea, sore throat, and fever. The tenderness over the left maxillary sinus, enlarged tonsils, and pain with tapping of the left upper incisors (positive percussion test) suggest involvement of the maxillary sinus. The lack of purulent nasal discharge does not rule out bacterial sinusitis, as it can be present in both bacterial and viral causes. The presence of clear fluid behind the left tympanic membrane may indicate a concurrent or secondary otitis media, which can occur with sinusitis. The non-transillumination of the left frontal sinus is another sign of sinusitis, although it can also be seen in cases of chronic sinusitis or when the sinus is filled with a material denser than fluid, such as pus.\n\nThe most likely underlying mechanism of this patient's sinusitis is acute bacterial sinusitis, given the presence of fever, localized tenderness, and pain on percussion, which are more suggestive of a bacterial etiology rather than a simple viral upper respiratory infection. However, it is important to note that initial episodes of sinusitis are often viral, and it is only after a few weeks that a bacterial infection becomes more likely if symptoms persist or worsen. In this case, the patient's symptoms have been present for 1 week, and the presence of fever and localized tenderness increases the likelihood of a bacterial infection. Antibiotic therapy may be considered if symptoms persist beyond 10 days, or if they worsen or do not improve within 5-10 days, especially with the presence of systemic symptoms like fever.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

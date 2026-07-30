@@ -1,0 +1,24 @@
+{
+    "background": "A 16-year-old boy is brought to the emergency department because of a 2-day history of fever, nausea, vomiting, headache, chills, and fatigue. He has not had any sick contacts. He underwent splenectomy for traumatic injury at the age of 13 years. He has no other history of serious illness and takes no medications. He appears ill. His temperature is 39.2°C (102.5°F), pulse is 130/min, respirations are 14/min, and blood pressure is 110/60 mm Hg. On pulmonary examination, scattered crackles are heard bilaterally. Abdominal examination shows a well-healed midline scar and mild, diffuse tenderness to palpation. Which of the following is the most appropriate next step in management?",
+    "option": "\nA. Antibiotic therapy \nB. Antiemetic therapy \nC. CT scan of the chest \nD. X-ray of the abdomen \nE. Reassurance\n",
+    "ground_truth": "A",
+    "prediction": "\\nBlood cultures and empiric antibiotic therapy\\n",
+    "document": [
+        "ID: PMC7944982, Content: In the emergency department, her initial vital signs were: temperature 39.2°C, heart rate of 140 beats/min, respiratory rate of 18 breaths/min, blood pressure of 115/61 mm Hg, oxygen saturation of 94% on room air and weight 54.6 kg. On examination, she was tired and chronically ill-appearing, but non-toxic. Her physical examination was remarkable for tachycardia without murmur, bounding radial pulses and mild respiratory distress with asymmetrically (right>left) diminished basilar aeration. She does not have lymphadenopathy, hepatosplenomegaly, ascites or peripheral oedema. The remainder of her examination was normal. Laboratory studies were remarkable for normocytic anaemia, lymphopenia, hypoalbuminemia, elevated prothrombin time and elevated inflammatory markers. Electrolytes, transaminases, thyroid profile and urine pregnancy test were normal. HIV antibody and viral load were negative.",
+        "ID: NEJMcpc1810391, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1616020, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1512458, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100279, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1512458, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1501306, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1810391, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>\nBlood cultures and empiric antibiotic therapy\n</final_result>\n\nThis patient presents with signs and symptoms consistent with a systemic infection, including fever, nausea, vomiting, headache, chills, and fatigue. The presence of scattered crackles on pulmonary examination may suggest a respiratory source for the infection, such as pneumonia. The history of splenectomy is particularly concerning because asplenic patients are at increased risk for severe infections, especially with encapsulated organisms such as Streptococcus pneumoniae, Haemophilus influenzae type b, and Neisseria meningitidis.\n\nGiven the patient's age, clinical presentation, and asplenic status, it is crucial to promptly obtain blood cultures to identify the causative organism. However, because the patient appears ill and asplenic patients can deteriorate rapidly, it is also essential to start empiric antibiotic therapy immediately after obtaining the blood cultures, without waiting for the results. The choice of antibiotics should cover the most likely pathogens, including the encapsulated organisms mentioned above.\n\nDelaying antibiotic therapy in a potentially septic patient, especially one who is asplenic, could lead to rapid clinical deterioration and is associated with a higher risk of mortality. Therefore, the most appropriate next step in management is to obtain blood cultures and initiate empiric antibiotic therapy.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

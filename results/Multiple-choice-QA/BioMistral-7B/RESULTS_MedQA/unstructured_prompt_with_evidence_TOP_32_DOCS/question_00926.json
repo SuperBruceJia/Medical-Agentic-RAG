@@ -1,0 +1,17 @@
+{
+    "background": "A 48-year-old man with type II diabetes mellitus complicated by peripheral neuropathy presents to the emergency department for a foot wound that he noticed. He denies any pain, fevers, or chills. His temperature is 101\u00b0F (38.3\u00b0C), blood pressure is 150/80 mmHg, pulse is 80/min, and respirations are 22/min. An ulcer with associated erythema and purulence is noted on his foot. Based on his radiography, he is diagnosed with osteomyelitis and admitted to the hospital for partial amputation of his right foot. He is given appropriate prophylaxis for tetanus and discharged 5 hospital days later on antibiotics. He returns to the emergency department one week later with difficulty breathing. His temperature is 98\u00b0F (37\u00b0C), blood pressure is 100/70 mmHg, pulse is 130/min, respirations are 27/min, and oxygen saturation is 92% on room air. His amputated foot stump is erythematous and edematous but not tender to palpation. An electrocardiogram reveals sinus tachycardia. He requests something to help calm his breathing down. What is the next best step in management?",
+    "option": "\nA. Complete blood count, type and screen, and order 1 unit of blood \nB. CT angiography of the chest and give oxygen \nC. Deep wound culture and start piperacillin-tazobactam \nD. Erythrocyte sedimentation rate and give oxycodone\n",
+    "ground_truth": "B",
+    "prediction": "D",
+    "document": [
+        "ID: pubmed23n0051, Content: A 56-year-old woman presented with a chronic infection of her right first toe. The woman had a 15-year history of diabetes mellitus and had been insulin dependent for the past five years. Her toe had been injured one month earlier when hit by a frozen chicken that fell out of the freezer. The accident caused a bruise and a small cut. Serous to purulent drainage then developed. When she presented, the toe was reddened and draining. Physical examination showed a nonobese woman with no fever or other evidence of systemic infection. The wound showed no evidence of necrotizing fasciitis. Peripheral pulses were 2+ and capillary refill was slow. Sensation in both feet was decreased. The transcutaneous oxygen tension in the feet was reduced at 20 mm Hg. Relevant laboratory findings included a serum glucose of 250 and creatinine of 1.5. X-rays of the foot were compatible with diffuse osteomyelitis of the distal phalanx of the great toe. Technetium and indium scans were positive, with increased uptake localized to the area of x-ray changes (Figure 1). The patient was admitted to the hospital."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result>The best option is B. The patient's symptoms and the presence of an ulcer with purulence and erythema are indicative of osteomyelitis. The patient has diabetes mellitus, which is a known risk factor for osteomyelitis. The patient's radiography shows osteopenia and cortical erosions, further confirming the diagnosis. The patient's fever and tachycardia are likely due to the infection. The patient's CT angiography of the chest and oxygen should be obtained",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

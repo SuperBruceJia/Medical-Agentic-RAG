@@ -1,0 +1,17 @@
+{
+    "background": "A 67-year-old man is hospitalized after several days of fever and increasing shortness of breath. Respiratory viral panel returns positive for influenza A and the patient is started on a standard five day course of oseltamivir. Despite therapy, his shortness of breath continues to worsen and his oxygen saturation decreases to the point where ICU transfer and intubation are required. Chest radiograph shows bilateral infiltrates. Clinical criteria are consistent with development of Acute Respiratory Distress Syndrome (ARDS). After several weeks of supportive therapy, the patient improves with lung function returning to near normal. Which of the following processes is involved in the regeneration of alveolar lining after damage to alveoli occurs?",
+    "option": "\nA. Sweeping of debris out of the alveoli by ciliated cells \nB. Excess mucus production by goblet cells \nC. Proliferation of surfactant-secreting cells \nD. Proliferation of club cells\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: Acute interstitial pneumonia (AIP) has the histopathological pattern of diffuse alveolar damage (DAD) that is indistinguishable from the histologic pattern found in ARDS. The histologic discerption depends on the timing of the biopsy. The early phase (within a week of the initial tissue injury) is exudative, characterized by edema in the interstitium and alveolus. After that, a late phase, which is also called the organizing phase, shows fibroblastic proliferation and type 2 cell hyperplasia. Symptoms usually start as viral-like prodrome followed with shortness of breath with cough, and fever, progress rapidly to acute respiratory distress. The physical exam is nonspecific with hypoxia, tachypnea, and bilateral diffuse crackles. Many of those patients are severely hypoxemic and require mechanical ventilation."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

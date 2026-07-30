@@ -1,0 +1,19 @@
+{
+    "background": "A 65-year-old previously healthy man presents to the primary care physician with the chief complaint of red colored urine over the past month. He states that he does not experience dysuria. On physical exam there is no costovertebral angle tenderness. With this presentation which is the most likely cause of this patient's hematuria?",
+    "option": "\nA. Bladder tumor \nB. Renal cell carcinoma \nC. Beeturia \nD. Urinary tract infection\n",
+    "ground_truth": "A",
+    "prediction": "Most Likely Cause",
+    "document": [
+        "ID: StatPearls, Content: The urinalysis will often show crystals, but this alone is not diagnostic. Some patients may be asymptomatic, but others will have a history of chronic infection or develop symptoms of acute renal colic with severe abdominal or flank pain, nausea, and vomiting. Imaging studies, including a renal ultrasound with a kidney, ureter, bladder x-ray, or a computed tomography scan of the abdomen, are required for proper diagnosis and to demonstrate the urinary calculi. : In older male patients with known or suspected BPH, hematuria due to a prostatic etiology should be suspected. Unfortunately, there is no way to reliably determine this without completing a full workup, which generally consists of appropriate genitourinary imaging and a cystoscopy. See StatPearls companion article on \"Benign Prostatic Hyperplasia\" for additional information.",
+        "ID: wiki20220301en022, Content: Polycystic kidney disease Idiopathic hematuria Non-glomerular hematuria Visible blood clots in the urine indicate a non-glomerular cause. Non-glomerular causes include: Urinary tract infections, such as pyelonephritis, cystitis, prostatitis, and urethritis Kidney stones Cancers, such as renal cell carcinoma and bladder cancer, and in men, prostate cancer Urinary tract strictures Benign prostatic hyperplasia Renal papillary necrosis Trauma or damage to the lining of the urinary tract Intense exercise Increased tendency to bleed due to acquired or genetic conditions (e.g. sickle cell disease or vitamin K deficiency bleeding) or certain medications (e.g. blood thinners) Mimickers of hematuria Pigmenturia Not all red or brown urine is caused by hematuria. Other substances such as certain medications and certain foods can cause urine to appear red.",
+        "ID: NEJMcpc2312731, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Most Likely Cause</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

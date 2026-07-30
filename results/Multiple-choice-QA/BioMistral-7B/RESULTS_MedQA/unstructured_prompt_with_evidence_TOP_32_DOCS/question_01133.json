@@ -1,0 +1,17 @@
+{
+    "background": "A 31-year-old male comes to your office for his annual exam. He states that he received all of his recommended vaccinations prior to beginning college, but has not had any vaccines in the past 13 years. His medical history is significant for intermittent, exercise-induced asthma. He has been sexually active in the past with multiple female partners. In addition to an influenza vaccine, which vaccine should be administered to this patient during this visit?",
+    "option": "\nA. Pneumococcal vaccine \nB. Tetanus, diphtheria, and acellular pertussis booster (Tdap) vaccine \nC. Haemophilus influenza B (HIB) vaccine \nD. Human papillomavirus (HPV) vaccine\n",
+    "ground_truth": "B",
+    "prediction": "D",
+    "document": [
+        "ID: pubmed23n0556, Content: All early adolescents should visit a physician at age 11 or 12 years to receive a set of recommended vaccines. Two vaccines are recommended for boys in this age group-quadrivalent meningococcal conjugate vaccine (MCV4) and tetanus toxoid, reduced diphtheria, and acellular pertussis vaccine (Tdap). Three vaccines are recommended for girls--MCV4, Tdap, and human papilloma virus (HPV) vaccine. In addition, 2 doses of varicella vaccine are now recommended before age 5 years; both boys and girls at age 11 or 12 who have received only 1 dose should be given a second."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

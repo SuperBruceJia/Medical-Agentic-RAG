@@ -1,0 +1,17 @@
+{
+    "background": "A 29-year-old man diagnosed with schizophrenia 4 years ago presents for follow-up to discuss his medication. The patient was diagnosed with schizophrenia 4 years ago and has since tried several antipsychotic medications, none of which have been able to treat his negative symptoms. He has changed to clozapine 2 weeks ago and says that he does feel better. His physical exam is unremarkable, and he is responding appropriately to questioning. If this patient\u2019s current medication is to be continued, which of the following laboratory tests should be ordered at this time?\n ",
+    "option": "\nA. Slit-lamp examination \nB. Electrocardiogram \nC. Prolactin level \nD. Complete blood count\n",
+    "ground_truth": "D",
+    "prediction": "The following laboratory tests should be ordered at this time: complete blood count, liver function tests, fasting blood glucose, and lipid panel. ",
+    "document": [
+        "ID: PMC4394629, Content: Subjects were outpatients with schizophrenia who were psychiatrically stable but displayed persistent symptoms despite antipsychotic treatment. Eligible patients were 18-68 years old, treated with an antipsychotic agent for \u22656 months at a stable dose for \u22656 weeks, and scored \u226560 on the Positive and Negative Syndrome Scale (PANSS). Schizophrenia diagnosis was confirmed by a research psychiatrist using a structured clinical diagnostic interview using DSM IV-TR criteria and all available clinical records. Patients were excluded if they exhibited parkinsonism (score of \u226512 on the Simpson Angus Scale), which can mimic negative symptoms. Patients were also excluded if they were taking supplemental folate or B12, were medically unstable, had a history of significant neurological illness, reported abuse of alcohol or illicit substances within 3 months, were pregnant or nursing, tested positive on a baseline urine toxicology screen, or had abnormal serum creatinine."
+    ],
+    "response": {
+        "content": " <final_result>The following laboratory tests should be ordered at this time: complete blood count, liver function tests, fasting blood glucose, and lipid panel. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

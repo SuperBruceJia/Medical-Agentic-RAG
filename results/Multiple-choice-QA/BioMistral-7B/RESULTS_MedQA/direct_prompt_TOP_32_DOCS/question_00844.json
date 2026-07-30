@@ -1,0 +1,17 @@
+{
+    "background": "A 14-year-old girl comes to the physician because she has not yet had her period. She is at the 10th percentile for height and 25th percentile for weight. Examination shows a broad chest with widely spaced nipples, a low posterior hairline, forearms angled 20\u00b0 away from the body when fully extended, and shortened fourth metacarpals bilaterally. Sexual development is Tanner stage 1. Which of the following statements about this patient's fertility is most accurate?",
+    "option": "\nA. Pregnancy success rate with donor oocytes is similar to patients with primary ovarian failure \nB. Administration of gonadotropins will increase the chances of conceiving \nC. Impaired tubal ciliary function will prevent natural fertilization \nD. The majority of patients become pregnant without medical assistance\n",
+    "ground_truth": "A",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: This condition is usually seen in girls younger than 6 to 8 years. Breast development in premature thelarche often does not progress beyond tanner stage 3. The presence of normal height velocity, normal bone age, and absence of other secondary sexual characteristics differentiate this condition from peripheral precocious puberty. is the isolated development of pubic and axillary hair before the age of 8 years in girls and 9 years in boys. This condition may be associated with a mild elevation in dehydroepiandrosterone sulfate and mild advancement in bone age. Patients with premature pubarche require close monitoring as it may be the initial sign of peripheral precocious puberty. Signs of virilization, growth acceleration, and significant advancement in bone age in these patients should prompt a workup for congenital adrenal hyperplasia or virilizing adrenal tumors."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> The patient likely has Turner syndrome, which is characterized by a karyotype with one X chromosome and complete or partial loss of the second X chromosome. Turner syndrome is one of the most common causes of primary ovarian failure in women. The majority of women with Turner syndrome will not menstruate spontaneously and will require hormone replacement therapy. Some women with Turner syndrome may be able to conceive naturally, but most will require donor oocytes to achieve pregnancy. Pregnancy success rates with donor oocytes are similar to patients",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

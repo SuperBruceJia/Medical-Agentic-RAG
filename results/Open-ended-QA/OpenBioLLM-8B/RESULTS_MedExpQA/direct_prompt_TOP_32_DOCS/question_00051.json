@@ -1,0 +1,19 @@
+{
+    "background": "An immunodeficient patient who presents a pneumonia with meniscus halo sign or crescentic contour on chest X-ray/CT suggests infection by a microorganism:",
+    "option": "\nA. Staphylococcus aureus \nB. Streptococcus pneumoniae \nC. Candida albicans \nD. Pseudomonas aeruginosa \nE. Aspergillus fumigatus\n",
+    "ground_truth": "E",
+    "prediction": "{'content': 'The best answer is: Aspergillus.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: NEJMcpc2201234, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: wiki20220301en061, Content: Organisms In the post-antibiotic era pattern of frequency is changing. In older studies anaerobes were found in up to 90% cases but they are much less frequent now. Anaerobic bacteria: Actinomyces, Peptostreptococcus, Bacteroides, Fusobacterium species, Microaerophilic streptococcus : Streptococcus milleri Aerobic bacteria: Staphylococcus, Klebsiella, Haemophilus, Pseudomonas, Nocardia, Escherichia coli, Streptococcus, Mycobacterium Fungi: Candida, Aspergillus Parasites: Entamoeba histolytica Diagnosis Imaging studies Lung abscesses are often on one side and single involving posterior segments of the upper lobes and the apical segments of the lower lobes as these areas are gravity dependent when lying down. Presence of air-fluid levels implies rupture into the bronchial tree or rarely growth of gas forming organism.",
+        "ID: pubmed23n0712, Content: Immunosuppression occurs as a result of neutropenia (neutrophil count &lt; 500/mm3), cellular immunodeficiency (CD4 lymphocyte count &lt; 200/mm3) and humoral immunodeficiency (hypogamma- or dysglobulinemia), Immunocompromised patients are susceptible to infection and the lung is one of the most commonly affected organs. Bacterial pathogens are seen in the three types of immunodeficiency. Prolonged neutropenia of more than 7 days is associated with fungal infection and particularly with invasive aspergillosis. Cellular immunodeficiency is associated more frequently with tuberculosis and Pneumocysti jiroveci pneumonia. Diagnosis approach begins with looking for historical clues (immunodeficiency type, exposure...). Computed tomography features are often useful with some suggestive abnormalities (i.e. halo sign and invasive aspergillosis). Bronchoalveolar lavage is the key to microbiologic diagnosis. Hospitalization is required in most cases. Antimicrobial therapy must be introduced quickly because delayed therapy is responsible for increased mortality. Empirical treatment is used initially until specific microbiological data are available."
+    ],
+    "response": {
+        "content": "The best answer is: Aspergillus.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "An 80-year-old patient with a history of hypertension and on treatment with enalapril and spironolactone comes to the hospital with asthenia and severe muscle weakness. Blood pressure is 110/70 mmHg. In the ECG, there are sharp and elevated T waves, ventricular extrasystoles and short QT. What is the most likely diagnosis?",
+    "option": "\nA. Hypercalcemia \nB. Hyperkalemia \nC. Hypomagnesemia \nD. Hypocalcemia \nE. Hypernatremia\n",
+    "ground_truth": "B",
+    "prediction": "Hypertensive iatrogenic hypokalemia with ECG changes and ventricular extrasystoles.",
+    "document": [
+        "ID: wiki20220301en292, Content: A common presentation of hyperkalemia is in the patient with end-stage renal disease who has missed a dialysis appointment and presents with weakness, nausea, and broad QRS complexes on the electrocardiogram. Several medications, for example the antibiotic trimethoprim/sulfamethoxazole or an ACE inhibitor, can also lead to the development of significant hyperkalemia. The electrocardiogram will show tall, peaked T waves (often larger than the R wave) or can degenerate into a sine wave as the QRS complex widens. Immediate initial therapy is the administration of calcium, either as calcium gluconate or calcium chloride. This stabilizes the electrochemical potential of cardiac myocytes, thereby preventing the development of fatal arrhythmias. This is, however, only a temporizing measure."
+    ],
+    "response": {
+        "content": " <final_result>Hypertensive iatrogenic hypokalemia with ECG changes and ventricular extrasystoles.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

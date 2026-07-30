@@ -1,0 +1,17 @@
+{
+    "background": "A 67-year-old man with chronic kidney disease comes to the physician because of worsening fatigue and shortness of breath on exertion for 6 months. He has a 20-year history of poorly-controlled type 2 diabetes mellitus. Current medications include metformin and insulin. His pulse is 105/min. Examination shows conjunctival pallor and bounding pulses. Laboratory studies show:\nHemoglobin 8.6 g/dL\nMean corpuscular volume 90 \u03bcm3\nReticulocyte count 0.5%\nSerum\nFerritin 325 ng/mL\nUrea nitrogen 45 mg/dL\nCreatinine 2.2 mg/dL\nThe patient is prescribed a drug to treat the cause of his current symptoms. The drug's mechanism of action directly involves which of the following signaling pathways?\"",
+    "option": "\nA. PI3K/Akt/mTOR \nB. MAP kinase \nC. JAK/STAT \nD. IP3\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: PMC6229221, Content: Chest X-ray was notable for central vascular congestion. A renal ultrasound showed smaller sized kidneys with no hydronephrosis, calculi, with mild to moderate diffuse parenchymal thinning. Her home medications included atorvastatin, bupropion, aspirin, calcitriol, furosemide, hydralazine, Insulin glargine, levothyroxine, mirtazapine, pantoprazole and metoprolol. She was not a smoker with no history of alcohol use. Denied family history of renal disease."
+    ],
+    "response": {
+        "content": " <final_result>C. JAK/STAT</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

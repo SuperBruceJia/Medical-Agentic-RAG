@@ -1,0 +1,19 @@
+{
+    "background": "A 45-year-old woman presents with sudden-onset dyspnea. Her past medical history is significant for varicose veins in her lower extremities, well-controlled diabetes mellitus type 2, and a 25 pack-year smoking history. The patient currently takes metformin and pioglitazone. Family history is significant for her sister who died at the age of 35 because of a pulmonary embolism. Her temperature is 37.8°C (100.0°F), the pulse is 111/min, the respirations are 18/min, and the blood pressure is 130/60 mm Hg. On physical examination, the patient is pale and diaphoretic. Cardiac exam is significant for an S3 gallop. There is erythema and swelling over multiple varicose veins in her left leg. Ultrasound of her left leg is positive for a deep vein thrombosis. The patient is admitted, and anticoagulation is started with a vitamin K inhibitor. However, despite these interventions, she dies shortly after admission. Which of the following was the most likely etiology of this patient’s condition?",
+    "option": "\nA. Distal peripheral microembolism \nB. Necrotizing fasciitis \nC. Protein S deficiency \nD. Waldenström macroglobulinemia\n",
+    "ground_truth": "C",
+    "prediction": " Pulmonary embolism (PE) ",
+    "document": [
+        "ID: NEJMcpc1904040, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904040, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100281, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Pulmonary embolism (PE) </final_result>\n\nThe patient's clinical presentation, history, and ultrasound findings are highly suggestive of a pulmonary embolism (PE). The sudden onset of dyspnea, her significant smoking history, family history of PE, presence of varicose veins and a positive ultrasound for deep vein thrombosis (DVT) in her left leg, all point towards a PE, which is a common and potentially fatal complication of DVT. The fact that anticoagulation was initiated but the patient died shortly after admission suggests that the PE was massive or there were additional complications, such as right heart strain or failure.\n\nThe S3 gallop heard on cardiac examination may indicate an acute increase in left ventricular end-diastolic pressure, which can occur in the setting of a significant PE due to acute right heart strain and subsequent left heart overload. The patient's fever could be a result of the inflammatory response to the PE or DVT. The tachycardia (pulse of 111/min) and hypotension (blood pressure of 130/60 mm Hg) are signs of hemodynamic instability, which can occur in severe PE.\n\nDespite the initiation of anticoagulation with a vitamin K inhibitor, the patient's death shortly after admission suggests that the PE was large and/or there were additional complications that were not amenable to medical therapy alone. This could include significant right heart strain leading to cardiogenic shock or massive PE causing obstruction of pulmonary arteries and subsequent respiratory and cardiac failure.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

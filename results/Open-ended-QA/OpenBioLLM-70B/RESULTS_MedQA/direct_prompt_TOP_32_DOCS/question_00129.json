@@ -1,0 +1,12 @@
+{
+    "background": "A 41-year-old man presents to the emergency room with sudden onset of blurry vision one hour ago. He states that he was resting at home when he noticed he had difficulty reading. Currently, he is also starting to see double, and is seeing two images on top of each other. Earlier today, he felt ill with nausea, vomiting, and watery diarrhea, which he attributed to food he had eaten at a picnic the day before. When asked which foods he ate, he lists potato salad, a hamburger, deviled eggs, and pickles made by his neighbor. He also heard that his friend who went to the picnic with him has developed similar symptoms and was seen in another hospital earlier. While in the emergency room, the patient’s temperature is 98.4°F (36.9°C), pulse is 75/min, blood pressure is 122/84 mmHg, and respirations are 13/min. Cranial nerve exam is notable for fixed pupillary dilation, and difficulty depressing both eyes. The remainder of his exam is normal. Which of the following is the pathogenesis of this patient’s presentation?",
+    "option": "\nA. Decreased acetylcholine release \nB. Overactivation of adenylate cyclase \nC. Release of interferon-gamma \nD. Inhibition of GABA release\n",
+    "ground_truth": "A",
+    "prediction": "Autoantibodies directed against the acetylcholine receptor",
+    "document": [
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027084, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': \"<final_result>Autoantibodies directed against the acetylcholine receptor</final_result> The patient's presentation is consistent with botulism, which is caused by a toxin produced by Clostridium botulinum. This toxin acts by binding to and blocking the acetylcholine receptors at the neuromuscular junction, leading to muscle weakness and paralysis. The fixed pupillary dilation and difficulty depressing both eyes are indicative of cranial nerve involvement, which is characteristic of botulism.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

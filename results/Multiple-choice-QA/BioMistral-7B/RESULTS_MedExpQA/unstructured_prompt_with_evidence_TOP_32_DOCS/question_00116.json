@@ -1,0 +1,17 @@
+{
+    "background": "65-year-old man with a history of pancreatic neoplasm undergoing chemotherapy. What diagnostic test is more cost-effective to confirm the diagnostic suspicion?",
+    "option": "\nA. D-dimer \nB. Magnetic resonance imaging \nC. Phlebography \nD. Venous Doppler ultrasound \nE. Helical CT\n",
+    "ground_truth": "D",
+    "prediction": "B",
+    "document": [
+        "ID: Imaging Tests for the Diagnosis and Staging of Pancreatic Adenocarcinoma, Content: A comparative effectiveness review (CER) on this topic can assist medical decisions in several ways: What is the comparative effectiveness of imaging techniques (e.g., MDCT, MDCT angiography, EUS-FNA, PET/CT, MRI) for of pancreatic adenocarcinoma in adults with suspicious symptoms? What is the comparative effectiveness of imaging techniques (e.g., MDCT, MDCT angiography, EUS-FNA, PET/CT, MRI) for of pancreatic adenocarcinoma among adults with a diagnosis of pancreatic adenocarcinoma? What are the rates of harms of imaging techniques (e.g., MDCT, MDCT angiography, EUS-FNA, PET/CT, MRI) when used to diagnose and/or stage pancreatic adenocarcinoma?"
+    ],
+    "response": {
+        "content": " <final_result>B. Magnetic resonance imaging</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

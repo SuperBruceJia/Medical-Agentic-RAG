@@ -1,0 +1,17 @@
+{
+    "background": "A 42-year-old woman comes to the physician because of a 1-month history of moderate constant abdominal pain. She was evaluated in the emergency department 6 weeks ago for renal calculi and was told that her serum calcium concentration was increased. She has labile hypertension treated with hydrochlorothiazide and enalapril. Two brothers have hyperparathyroidism, and one sister has an adrenal tumor. The patient's temperature is 37.0\u00b0C (98.6\u00b0F), pulse is 80/min, respirations are 12/min, and blood pressure is 182/98 mm Hg. Funduscopic examination shows arteriovenous nicking. There is mild, diffuse tenderness to palpation of the abdomen. The remainder of the examination shows no abnormalities. Serum calcium concentration is 13.2 mg/dL. Urine metanephrine concentration is 4000 \u03bcg/24 h (N=140\u2013785). This patient is most likely at risk for which of the following conditions?",
+    "option": "\nA. Carcinoid syndrome \nB. Chronic autoimmune (Hashimoto) thyroiditis \nC. Familial hypocalciuric hypercalcemia \nD. Medullary thyroid carcinoma \nE. Parathyroid carcinoma\n",
+    "ground_truth": "D",
+    "prediction": "E",
+    "document": [
+        "ID: pubmed23n0659, Content: To describe a rare manifestation of parathyroid carcinoma in association with papillary thyroid carcinoma. We describe the clinical history, findings on physical examination, results of laboratory studies, imaging findings, and histopathologic features of a woman with 2 previously palpable thyroid nodules and mild hypercalcemia. A 79-year-old woman presented to our endocrinology clinic for reevaluation of 2 thyroid nodules and long-standing hyperparathyroidism. She initially had undergone assessment 6 years previously, at which time an intact parathyroid hormone level was 89 pg/mL (reference range, 10 to 69) and the serum calcium concentration was 10.4 mg/dL (reference range, 8.2 to 10.2) in conjunction with normal alkaline phosphatase, creatinine, and 25-hydroxyvitamin D levels. Subsequently, she was found to have multifocal papillary thyroid cancer in the right thyroid lobe and a 5-cm parathyroid carcinoma in the left side. Synchronous parathyroid and thyroid carcinomas are extremely rare. To our knowledge, our current case is the first documented patient with parathyroid carcinoma who had a clinical presentation consistent with longstanding mild adenoma in addition to synchronous papillary thyroid carcinoma."
+    ],
+    "response": {
+        "content": " <final_result>E</final_result> Parathyroid carcinoma",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

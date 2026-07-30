@@ -1,0 +1,17 @@
+{
+    "background": "A 28-year-old female visits her physician for workup of a new onset diastolic murmur found on physical examination. Past medical history is insignificant. Her temperature is 37.0 degrees C, blood pressure is 115/75 mm Hg, pulse is 76/min, and respiratory rate is 16/min. The patient denies dyspnea, fatigue, and syncope. Transthoracic echocardiography reveals a large, pedunculated tumor in the left atrium. This patient is most at risk for:",
+    "option": "\nA. Abrupt hypotension \nB. Sudden cardiac death \nC. Acute arterial occlusion \nD. Septic embolism\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: wiki20220301en133, Content: Diagnosis A doctor will listen to the heart with stethoscope. A \"tumor plop\" (a sound related to movement of the tumor), abnormal heart sounds, or a murmur similar to the mid-diastolic rumble of mitral stenosis may be heard. These sounds may change when the patient changes position. Right atrial myxomata rarely produce symptoms until they have grown to be at least 13 cm (about 5 inches) wide. Tests may include: Echocardiogram and Doppler study Chest x-ray CT scan of chest Heart MRI Left heart angiography Right heart angiography ECG\u2014may show atrial fibrillation Blood tests: Blood tests: A FBC may show anemia and increased WBCs (white blood cells). The erythrocyte sedimentation rate (ESR) is usually increased. Blood tests: A FBC may show anemia and increased WBCs (white blood cells). The erythrocyte sedimentation rate (ESR) is usually increased."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> Septic embolism is most at risk for the patient. <explanation>The patient's past medical history is insignificant, and the transthoracic echocardiography reveals a large, pedunculated tumor in the left atrium. The available answer options are: A. Abrupt hypotension B. Sudden cardiac death C. Acute arterial occlusion D. Septic embolism. Sudden cardiac death, acute arterial occlusion, and abrupt hypotension are not",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "background": "A previously healthy 45-year-old woman who works as a park ranger comes to the physician because of a 1-week history of shortness of breath, even at rest. She has lived in the mountains at 10,000 feet above sea level for 2 years; the physician’s office is located at sea level. Her pulse is 85/min, respirations are 18/min, and blood pressure is 125/90 mm Hg. Physical examination while sitting upright shows jugular venous distention and 2+ pedal edema. During the past 2 years, which of the following has most likely decreased in this patient?",
+    "option": "\nA. Height of P waves in lead I of the patient's ECG \nB. Height of R waves in lead V₁ of the patient's ECG \nC. Hematocrit \nD. Pulmonary vascular resistance \nE. Right ventricular diastolic compliance \nF. Right ventricular wall thickness\n",
+    "ground_truth": "E",
+    "prediction": "Residual volume",
+    "document": [
+        "ID: NEJMcpc2300906, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300906, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300894, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': '<final_result>Residual volume</final_result>  In this patient, the most likely physiological change that has occurred is a decrease in residual volume. Residual volume is the amount of air remaining in the lungs after a maximal exhalation. Living at high altitudes, such as 10,000 feet above sea level, can lead to hypoxia (low oxygen levels) due to the lower atmospheric pressure and consequently lower oxygen availability. The body compensates for this hypoxia by increasing ventilation, which can cause a decrease in residual volume. This is because the lungs adapt to the lower oxygen environment by increasing the amount of air that is expelled during exhalation, reducing the residual volume. The symptoms of shortness of breath, jugular venous distention, and pedal edema are consistent with this adaptation and the physiological changes associated with living at high altitudes.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

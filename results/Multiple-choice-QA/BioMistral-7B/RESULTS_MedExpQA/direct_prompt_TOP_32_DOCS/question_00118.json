@@ -1,0 +1,17 @@
+{
+    "background": "A 72-year-old woman with no past history of interest. After a complicated renal colic, a 2 cm cystic lesion in the tail of the pancreas, together with multiple bilateral renal cystic lesions, is found by chance in the abdominal CT scan. Endoscopic ultrasonography shows a polycystic lesion formed by multiple vesicles with central calcification in the tail of the pancreas with no connection to the duct of Wirsung. Fluid analysis is compatible with a serous cystadenoma. Of the following, which is the most correct attitude regarding the management of this patient:",
+    "option": "\nA. Surgical resection (corporocaudal pancreatectomy) \nB. Endoscopic ultrasonography-guided puncture and ethanolization of the puncture \nC. Follow-up of the lesion by MRI \nD. Kidney-pancreas transplant\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: StatPearls, Content: The patients need to be made aware and educated. Though having a resection for a confirmed benign lesion is unlikely to recur and does not mandate a follow-up. Whereas patients undergoing surgery for lesions with suspicious characteristics need regular follow-up with imaging. Cystic neoplasms of the pancreas have undergone extensive research and have now been classified into well-defined categories, with recommended management strategies. A middle-aged woman with a cystic lesion in the body and tail region of the pancreas very likely has a mucinous cystic lesion of the pancreas. Mucinous cystadenoma, though uncommon, constitutes about 27% of cystic neoplasms of the pancreas. A detailed evaluation with CT and/or MRI abdomen and discussion with the radiologist to rule out suspicious features is pertinent to plan surgical strategy."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result>Endoscopic ultrasonography-guided puncture and ethanolization of the puncture",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

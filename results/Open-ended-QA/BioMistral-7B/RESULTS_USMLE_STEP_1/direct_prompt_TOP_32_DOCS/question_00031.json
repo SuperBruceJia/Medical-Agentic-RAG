@@ -1,0 +1,17 @@
+{
+    "background": "A 4-year-old girl with type 1 diabetes mellitus is brought to the emergency department by her father because of a 4- hour episode of restlessness, sweating, and confusion that occurred during the night. Yesterday, he allowed her to eat cupcakes and cotton candy at a county fair. At her bedtime that evening, he increased her dose of subcutaneous intermediate-acting and long-acting insulin. Her symptoms began 6 hours later, then resolved spontaneously. After being informed this morning of this nighttime episode, the mother insisted the father bring the patient to the hospital. On arrival, the patient is alert. Her vital signs are within normal limits. Examination shows no abnormalities. Her fingerstick blood glucose concentration is 72 mg/dL. Urinalysis is negative for glucose and ketones. Which of the following is the most likely explanation for this patient's nighttime symptoms?",
+    "option": "\nA. Hyperglycemia caused by increased glucose consumption \nB. Hyperglycemia caused by increased glycogen metabolism \nC. Hyperglycemia caused by insufficient exogenous insulin \nD. Hypoglycemia caused by excess exogenous insulin \nE. Hypoglycemia caused by excessive renal glucose loss \nF. Hypoglycemia caused by increased glucagon secretion \nG. Nightmare disorder \nH. Sleep terror disorder\n",
+    "ground_truth": "D",
+    "prediction": "The most likely explanation for this patient's nighttime symptoms is hypoglycemia due to an inappropriately large dose of insulin given to the patient at bedtime. This dose of insulin resulted in a nocturnal hypoglycemia episode that spontaneously resolved. The patient's father misinterpreted the patient's symptoms as a manifestation of a low-blood sugar episode, and thus brought the patient to the hospital. ",
+    "document": [
+        "ID: NEJMcpc2115858, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>The most likely explanation for this patient's nighttime symptoms is hypoglycemia due to an inappropriately large dose of insulin given to the patient at bedtime. This dose of insulin resulted in a nocturnal hypoglycemia episode that spontaneously resolved. The patient's father misinterpreted the patient's symptoms as a manifestation of a low-blood sugar episode, and thus brought the patient to the hospital. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

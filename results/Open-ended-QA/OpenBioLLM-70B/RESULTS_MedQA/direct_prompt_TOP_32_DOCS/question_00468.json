@@ -1,0 +1,12 @@
+{
+    "background": "A 24-year-old man is brought in to the emergency department by his parents who found him in his room barely responsive and with slurring speech. The patients’ parents say that a bottle of oxycodone was found at his bedside and was missing 15 pills. On physical examination, the patient appears drowsy and lethargic and is minimally responsive to stimuli. His respiratory rate is 8/min and shallow, blood pressure is 130/90 mm Hg, and pulse is 60/min. On physical examination, miosis is present, and the pupils appear pinpoint. The patient is given a drug to improve his symptoms. Which of the following is the mechanism of action of the drug that was most likely administered?",
+    "option": "\nA. μ, κ, and ẟ receptor antagonist \nB. μ receptor agonist \nC. к receptor agonist and μ receptor antagonist \nD. μ receptor partial agonist and к receptor agonist\n",
+    "ground_truth": "A",
+    "prediction": "μ-opioid receptor antagonist",
+    "document": [
+        "ID: NEJMcpc2107355, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802830, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100272, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': '<final_result>μ-opioid receptor antagonist</final_result> The drug most likely administered to the patient is a μ-opioid receptor antagonist. This class of drugs reverses the effects of opioid overdose by competitively binding to the same receptors as the opioids, thereby displacing them and reversing their effects. The clinical presentation of the patient, including the signs of opioid overdose such as pinpoint pupils and respiratory depression, along with the history of oxycodone ingestion, supports the administration of a μ-opioid receptor antagonist. These drugs are the mainstay of treatment for opioid overdose and help to rapidly reverse the life-threatening respiratory depression associated with opioid toxicity.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

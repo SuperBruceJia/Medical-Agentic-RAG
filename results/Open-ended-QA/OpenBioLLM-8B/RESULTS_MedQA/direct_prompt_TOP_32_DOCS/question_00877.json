@@ -1,0 +1,19 @@
+{
+    "background": "A pulmonologist is analyzing the vital signs of patients with chronic obstructive pulmonary disease (COPD) who presented to an emergency room with respiratory distress and subsequently required intubation. The respiratory rates of 7 patients with COPD during their initial visit to the emergency room are shown:\nPatient 1 22 breaths per minute\nPatient 2 32 breaths per minute\nPatient 3 23 breaths per minute\nPatient 4 30 breaths per minute\nPatient 5 32 breaths per minute\nPatient 6 32 breaths per minute\nPatient 7 23 breaths per minute\nWhich of the following is the mode of these respiratory rates?\"",
+    "option": "\nA. 30 breaths per minute \nB. 32 breaths per minute \nC. 10 breaths per minute \nD. 27.7 breaths per minute\n",
+    "ground_truth": "B",
+    "prediction": "{'content': 'The mode of the respiratory rates is 32 breaths per minute.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: Management of Acute Exacerbations of Chronic Obstructive Pulmonary Disease, Content: Two hundred sixty-eight consecutive patients were identified based on ED records, but 37.2 percent were hospitalized as a result of the index ED visit; data from these patients were not analyzed further. Of the patients discharged from the ED, 23.1 percent relapsed. The investigators found that two factors significantly increased the risk of relapse: nighttime versus day or evening presentation (p = 0.013), and weekend versus weekday presentation (33.6 percent versus 26.6 percent, p = 0.049). Two factors did not significantly affect risk of relapse: season of admission and length of ED stay. The analysis considered each predictor individually in univariable analyses.",
+        "ID: Management of Acute Exacerbations of Chronic Obstructive Pulmonary Disease, Content: More than half of the patients with COPD were hospitalized (54.8 percent, l31/239 patients). A chief complaint of dyspnea, urgent versus nonurgent visit, and use of IV fluids were associated with admission. Age and use of bronchodilators had no predictive value. Use of IV fluids was the best predictor, and when considered in a multivariable analysis, it was the only significant independent predictor of admission. (external validity, 1/4; internal validity, Level 3) identified all patients presenting to an ED with a complaint of dyspnea and they provided separate results for those patients with COPD. Seventy-one percent of the 24 COPD patients were admitted, and the investigators compared several variables between those patients admitted and those discharged from the ED. Those admitted had higher body temperature, lower pH and PaO values, and higher PaCO values than those discharged from the ED.",
+        "ID: Management of Acute Exacerbations of Chronic Obstructive Pulmonary Disease, Content: Although PaCO was not a significant discriminator between those who died and those who survived in this group, pH was. With a threshold of 7.28, the lowest pH during hospital course performed as the best predictor of mortality. Contrary to expectation, the lowest pH was not recorded immediately before death in most cases (13/17 or 76 percent). Additional analyses identified several predictors measurable at admission that were predictive of inhospital mortality: high blood urea nitrogen, low systolic blood pressure, and low arterial pH. Two studies of somewhat more heterogeneous populations of patients admitted to the ICU with respiratory failure evaluated predictors of inhospital mortality; both included substantial numbers of patients with acute exacerbation of COPD."
+    ],
+    "response": {
+        "content": "The mode of the respiratory rates is 32 breaths per minute.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

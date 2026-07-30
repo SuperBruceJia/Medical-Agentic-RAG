@@ -1,0 +1,19 @@
+{
+    "background": "A 38-year-old woman presents with eye dryness and a foreign body sensation in the eyes. On physical examination, the oral cavity shows mucosal ulceration and atrophy. Biopsy of the lower lip shows marked lymphocytic infiltration of the minor salivary glands. Which of the following is most likely seen in this patient?",
+    "option": "\nA. Anti-Sj\u00f6gren's syndrome type B (SS-B) antibody \nB. Anti-centromere antibody \nC. Anti-Jo-1 antibody \nD. Anti-Scl-70 antibodies\n",
+    "ground_truth": "A",
+    "prediction": "Anti-SSA/Ro antibodies and Anti-SSB/La antibodies",
+    "document": [
+        "ID: PMC8483036, Content: ",
+        "ID: StatPearls, Content: A Schirmer test will also help confirm ocular dryness. The mouth may appear parched, with a smooth tongue, and thin mucosae. Approximately 50% demonstrate enlarged parotid, and/or submandibular glands at some point. Extraglandular involvement often manifests in polyarthritis, lower extremity purpura, and/or evidence of peripheral neuropathy. Evaluation of a patient with suspected Sjogren syndrome should include an evaluation of oral and ocular dryness and function. In addition to the history, this may include the performance of a Schirmer test, slit-lamp exam with vital dye staining, salivary flow rate, and/or nuclear scintigraphic evaluation of the salivary glandular function. Assessment of autoantibodies (ANA, RF, SS-A, and SS-B) should also be performed.",
+        "ID: PMC6700588, Content: The diagnosis of Sj\u00f6gren\u2019s presents a challenge to clinicians, particularly when the initial presentation differs from the exocrine manifestation of dry eyes and mouth. This is highlighted by the emphasis diagnostic criteria have placed on ocular and oral findings. To make a diagnosis of primary Sj\u00f6gren\u2019s, the American-European Consensus Classification Criteria requires four of six criteria, including: ocular or oral symptoms, objective ocular or oral signs, histopathology from a lip biopsy and the presence of autoantibodies.1 Our patient only met three of the criteria (dry eyes and mouth for more than 3 months and positive anti-SS-A and anti-SS-B antibodies), which led to a presumed diagnosis of primary Sj\u00f6gren\u2019s."
+    ],
+    "response": {
+        "content": "<final_result>Anti-SSA/Ro antibodies and Anti-SSB/La antibodies</final_result>\n\nThe patient's symptoms of eye dryness and a foreign body sensation, along with mucosal ulceration and atrophy, are suggestive of Sj\u00f6gren's syndrome, an autoimmune disorder characterized by lymphocytic infiltration of exocrine glands, particularly the salivary and lacrimal glands. The biopsy of the lower lip showing marked lymphocytic infiltration of the minor salivary glands further supports this diagnosis.\n\nThe presence of Anti-SSA/Ro antibodies and Anti-SSB/La antibodies is commonly associated with Sj\u00f6gren's syndrome. These autoantibodies are part of the serological criteria used to help diagnose the condition. While the presence of these antibodies is not exclusive to Sj\u00f6gren's syndrome and can be seen in other autoimmune diseases, their presence in the context of the patient's clinical presentation and biopsy findings would be highly suggestive of this diagnosis. Other findings that might be seen in this patient include parotid gland enlargement and xerostomia (dry mouth), which are also features of Sj\u00f6gren's syndrome.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

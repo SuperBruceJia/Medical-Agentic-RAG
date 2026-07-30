@@ -1,0 +1,24 @@
+{
+    "background": "A 81-year-old man is brought to the emergency department after he fell asleep at the dinner table and was not able to be roused by his family. His past medical history is significant for Alzheimer disease though he is still relatively functional at baseline. He has also been taking warfarin over the last 3 months after he suffered a deep venous thrombosis. After he was transported to the ED, his family found that the pills his grandson takes for seizures were missing. On presentation, he is found to be somnolent and physical exam reveals ataxia and nystagmus. After determining the cause of this patient's symptoms, his physicians begin monitoring his international normalized ratio, because they are concerned that it will start trending down. Which of the following treatments would most improve the urinary excretion of the substance likely responsible for these symptoms?",
+    "option": "\nA. Ammonium chloride \nB. Mannitol \nC. Sodium bicarbonate \nD. Thiazide diuretics\n",
+    "ground_truth": "C",
+    "prediction": "A",
+    "document": [
+        "ID: NEJMcpc2027090, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027090, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2309349, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115852, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Uremic encephalopathy typically presents with tremors and multifocal myoclonus in addition to asterixis. Another important cause of acute encephalopathy is toxic encephalopathy caused by common medications. Any medication causing an increase in serum ammonia may lead to acute encephalopathy with asterixis. The most common example is valproate. Many other anticonvulsants, including carbamazepine, phenytoin, and gabapentin, have been used. Many medication groups, including antibiotics such as cefepime, antipsychotics such as clozapine, and benzodiazepines such as lorazepam, have also been reported. There have been multiple reports of medication-induced falls secondary to a lower extremity or axial muscle asterixis. A high index of suspicion and testing to look for asterixis is clinically valuable under such circumstances. Structural brain pathology may cause asterixis, which is often unilateral. The most common lesion site is the thalamus.",
+        "ID: NEJMcpc1802828, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: The presence of asterixis should alert the clinician to look for any serious underlying cause and is often an indication for hospital admission. Obtaining a detailed history of any underlying liver, kidney, lung, or heart problems is crucial, in addition to obtaining a history of medication intake, especially anticonvulsants and alcohol. Serum ammonia and a complete metabolic panel, including electrolytes and liver and renal function tests, are strongly indicated. Brain neuroimaging may be necessary if a structural brain pathology is suspected. Asterixis is an important clinical sign that a clinician should look for, especially when toxic-metabolic encephalopathy is considered in the differential diagnosis. The patient may not have other obvious neurological signs.",
+        "ID: NEJMcpc2402500, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>A. Ammonium chloride</final_result>\n\nThe patient's symptoms, including somnolence, ataxia, and nystagmus, are highly suggestive of an overdose of a medication that affects the central nervous system. Given the context that the patient's grandson takes medication for seizures, it is likely that the patient ingested an anticonvulsant, such as phenytoin. Phenytoin overdose can lead to these symptoms, and it is known to be more effectively excreted in an acidic urine. Ammonium chloride, which acidifies the urine, would therefore be the most appropriate choice to enhance the urinary excretion of phenytoin.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

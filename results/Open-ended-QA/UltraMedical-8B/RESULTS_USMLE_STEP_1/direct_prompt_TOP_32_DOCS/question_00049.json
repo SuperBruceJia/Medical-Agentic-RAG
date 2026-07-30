@@ -1,0 +1,19 @@
+{
+    "background": "A 34-year-old woman with myasthenia gravis comes to the emergency department because of a 2-day history of increasing weakness, shortness of breath, and abdominal cramping. Current medications are prednisone and pyridostigmine. Her temperature is 37°C (98.6°F), pulse is 45/min, and respirations are 25/min and shallow. Her voice is soft and hypernasal, and she coughs weakly when swallowing water. Breath and heart sounds are normal. Pulmonary testing shows inability to generate a normal negative inspiratory force during forced inspiration. The abdomen is soft and nontender, with increased bowel sounds. Muscle strength is 4/5 diffusely, with severe, continuous, and diffuse fasciculations. Deep tendon reflexes are sluggish, but symmetric. Which of the following is the most likely cause of this patient's weakness?",
+    "option": "\nA. Aspiration pneumonia \nB. Guillain-Barré syndrome \nC. Insufficient dose of prednisone \nD. Motor neuron disease \nE. Pyridostigmine overdose\n",
+    "ground_truth": "E",
+    "prediction": "Cholinesterase inhibitor toxicity",
+    "document": [
+        "ID: NEJMcps1812367, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312734, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312734, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Cholinesterase inhibitor toxicity</final_result>\n\nExplanation:\nThe patient's presentation is suggestive of a cholinesterase inhibitor toxicity, which is consistent with her use of pyridostigmine, a medication used to manage myasthenia gravis. The clinical features include muscle weakness, respiratory distress, abdominal cramping, and fasciculations. The bradycardia (pulse of 45/min) and shallow, rapid respirations are also indicative of a cholinergic crisis, which can occur with excessive cholinesterase inhibitor activity. The pulmonary testing showing an inability to generate a normal negative inspiratory force during forced inspiration is indicative of respiratory muscle weakness, which is a serious complication of cholinesterase inhibitor toxicity. The abdominal cramping and increased bowel sounds can be attributed to increased parasympathetic activity affecting the gastrointestinal tract.\n\nThe normal temperature rules out an infectious cause, and the normal breath and heart sounds, along with the absence of focal neurological deficits, make central nervous system pathologies less likely. The patient's symptoms are not typical of myasthenic crisis, which would present with worsening muscle weakness and potentially respiratory failure without the fasciculations and with normal or decreased bowel sounds.\n\nIn summary, the most likely cause of this patient's weakness is cholinesterase inhibitor toxicity due to an overdose of pyridostigmine, and she should be treated with atropine to counteract the muscarinic effects and pralidoxime to reverse the inhibition of acetylcholinesterase, along with supportive care including respiratory support if necessary.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

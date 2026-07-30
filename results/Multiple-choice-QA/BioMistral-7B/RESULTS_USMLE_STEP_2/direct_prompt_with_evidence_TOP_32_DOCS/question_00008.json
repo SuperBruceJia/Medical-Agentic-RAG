@@ -1,0 +1,17 @@
+{
+    "background": "A 70-year-old man comes to the clinic because of a 3-day history of fatigue, dark urine, decreased urine output, mild pain with urination, and a low-grade fever. He has gout, hypertension, and osteoarthritis. His medications are allopurinol, hydrochlorothiazide, and acetaminophen. Temperature is 37.9\u00b0C (100.2\u00b0F), pulse is 88/min, respirations are 24/min, and blood pressure is 160/95 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 97%. Jugular venous pressure is 7 cm H2O (N=5\u20139). Cardiopulmonary examination shows no abnormalities. Which of the following is the most appropriate next step in management?",
+    "option": "\nA. Discontinuation of acetaminophen therapy \nB. Intravenous administration of fluids \nC. Measurement of postvoid residual volume \nD. Oral trimethoprim-sulfamethoxazole therapy \nE. Renal biopsy\n",
+    "ground_truth": "C",
+    "prediction": "E",
+    "document": [
+        "ID: StatPearls, Content: Check for signs of infection (lung, skin, intra-abdominal), fever, chills, diaphoresis, cough, congestion, nausea, vomiting, diarrhea, dysuria, frequency, pyuria, hematuria Sepsis/shock, burn, bleeding, dehydration (history of diarrhea and vomiting) skin tenting, worsening third spacing from intravascular depletion (pitting edema and ascites), hypotension Nephrotoxic medication history, contrast exposure, poorly controlled hypertension or diabetes mellitus Flank pain, concerning for pyelonephritis; colicky pain concern for nephrolithiasis; boggy prostate, urinary hesitancy, anuria, concerning for benign prostatic hyperplasia (BPH); smoking history, concerning for bladder cancer; spinal cord trauma, concerning for neurogenic bladder. Laboratory evaluation for azotemia includes a basic metabolic panel (BMP), BUN/Cr, urinary sodium (Na), protein, Cr, urea, urine osmolality (Ur Osmo), urinalysis (UA)."
+    ],
+    "response": {
+        "content": " <final_result>E</final_result> Renal biopsy is the most appropriate next step in management. <final_text>The patient is at risk for acute kidney injury (AKI) due to the development of anuria and increased creatinine level. AKI is a common cause of sepsis, which can lead to sepsis-induced AKI. The patient has a history of gout, hypertension, and osteoarthritis, which are risk factors for AKI. The patient also has a history of taking allopurin",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

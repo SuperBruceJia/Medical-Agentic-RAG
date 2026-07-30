@@ -1,0 +1,19 @@
+{
+    "background": "A 64-year-old male with a past medical history of two myocardial infarctions presents to the emergency room with shortness of breath. He notes that he stopped taking his furosemide two weeks prior, because he ran out of pills. On exam, his oxygen saturation is 78%, his lungs have crackles throughout, and jugular venous pulsation is located at the earlobe. EKG and troponin levels are normal. Which of the following is consistent with this man's pulmonary physiology?",
+    "option": "\nA. Decreased Aa gradient, decreased surface area for diffusion, normal diffusion distance \nB. Decreased Aa gradient, increased surface area for diffusion, decreased diffusion distance \nC. Increased Aa gradient, normal surface area for diffusion, increased diffusion distance \nD. Increased Aa gradient, decreased surface area for diffusion, increased diffusion distance\n",
+    "ground_truth": "D",
+    "prediction": "Transudative pulmonary edema due to left ventricular dysfunction or increased hydrostatic pressure",
+    "document": [
+        "ID: NEJMcpc1810386, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1800926, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300906, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Transudative pulmonary edema due to left ventricular dysfunction or increased hydrostatic pressure</final_result>\n\nThe patient's presentation is consistent with congestive heart failure exacerbation, likely precipitated by the cessation of furosemide, a diuretic that helps manage fluid overload in heart failure patients. The presence of jugular venous distension at the earlobe, crackles throughout the lung fields, and an oxygen saturation of 78% suggest pulmonary edema. The fact that the EKG and troponin levels are normal makes acute myocardial infarction less likely, although the patient's history of myocardial infarctions increases the risk of heart failure.\n\nThe pulmonary physiology in this case is likely transudative pulmonary edema due to left ventricular dysfunction or increased hydrostatic pressure, as seen in heart failure. In transudative pulmonary edema, the fluid in the alveoli is primarily due to increased hydrostatic pressure in the pulmonary capillaries or decreased oncotic pressure in the plasma, rather than inflammation or infection of the lung parenchyma.\n\nThe patient's presentation does not suggest a primary pulmonary process, such as pneumonia or pulmonary embolism, which would typically present with a different set of clinical findings and possibly abnormal EKG or troponin levels if the embolism was causing significant strain on the right side of the heart. The normal EKG and troponin levels make acute coronary syndrome less likely, although it cannot be completely ruled out without continuous monitoring or further testing. The patient's symptoms are more consistent with acute decompensated heart failure (ADHF) with pulmonary edema.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

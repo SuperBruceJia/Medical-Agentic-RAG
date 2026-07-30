@@ -1,0 +1,19 @@
+{
+    "background": "A 50-year-old man presents to his primary care doctor following an inguinal hernia repair. The patient reports no pain in his lower abdomen or groin, no constipation, and states that he enjoys his usual diet. He denies any use of alcohol, tobacco, or illicit drugs. He has returned to work as a cruise ship attendant. Preoperative workup included chest radiography which demonstrated an opacification in his right middle lobe. The patient agrees to undergo computed tomography (CT) of his chest without contrast for further evaluation. The radiologist reports an 8 mm nodule in the patient's peripheral right middle lobe that has regular margins and appears calcified. One year later, the patient obtains another chest CT without contrast that reports the nodule size as 10 mm with similar characteristics. What is the most appropriate next step in management?",
+    "option": "\nA. CT chest without contrast in 24 months \nB. Positive emission tomography (PET) of chest now \nC. Right middle lobectomy now \nD. Bronchoscopy-guided biopsy now\n",
+    "ground_truth": "B",
+    "prediction": "Follow-up chest CT with contrast in 6-12 months, or consider PET-CT if there are clinical concerns for malignancy despite the benign imaging characteristics",
+    "document": [
+        "ID: NEJMcpc1610100, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201234, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1509455, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Follow-up chest CT with contrast in 6-12 months, or consider PET-CT if there are clinical concerns for malignancy despite the benign imaging characteristics</final_result>\n\nThe nodule in question has shown a slight increase in size from 8 mm to 10 mm over a period of one year. The increase in size is a concern, but the nodule still has regular margins and appears calcified, which are features that are often associated with benign processes. However, given the increase in size, it is prudent to monitor the nodule more closely.\n\nThe management of pulmonary nodules is guided by factors such as size, growth rate, and the presence of risk factors for lung cancer. In this case, the nodule is relatively small, but the growth over a year warrants further investigation. A follow-up chest CT with contrast can provide more information about the nodule's characteristics, such as vascularity, which can help distinguish between benign and malignant processes.\n\nIf there are clinical concerns for malignancy despite the benign imaging characteristics, a PET-CT scan could be considered. PET-CT can be useful in evaluating the metabolic activity of the nodule, which can help differentiate between benign and malignant lesions, although it is not without its limitations and should be interpreted in the context of the patient's clinical picture.\n\nIt is also important to consider the patient's risk factors for lung cancer, which may include a history of smoking, exposure to secondhand smoke, occupational exposures, or a family history of lung cancer. However, in this patient's case, there is no reported use of alcohol, tobacco, or illicit drugs, which are common risk factors for lung cancer.\n\nUltimately, the management should be individualized based on the patient's risk factors, the characteristics of the nodule, and the clinical judgment of the treating physician.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

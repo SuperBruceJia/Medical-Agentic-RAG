@@ -1,0 +1,17 @@
+{
+    "background": "A 20-year-old male college student presents to the emergency room at 4 AM in the morning with complaints of abdominal cramps, nausea, vomiting, and diarrhea for the past 2 hours. He was studying for his exams last night when he became hungry and ate some food from the afternoon after heating it for a while. He says that his symptoms began an hour after he ate the food. His temperature is 37°C (98.6°F), respiratory rate is 15/min, pulse is 106/min, and blood pressure is 90/78 mm Hg. A physical examination is within normal limits except for signs of dehydration. What is the most likely diagnosis?",
+    "option": "\nA. Cryptosporidiosis \nB. C. difficile colitis \nC. Bacillus cereus infection \nD. Norovirus infection\n",
+    "ground_truth": "C",
+    "prediction": "The most likely diagnosis is food poisoning due to eating food that has not been cooked properly or has been contaminated with bacteria or virus. Other possible diagnoses include gastritis, appendicitis, or peptic ulcer disease. ",
+    "document": [
+        "ID: NEJMcps1902741, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>The most likely diagnosis is food poisoning due to eating food that has not been cooked properly or has been contaminated with bacteria or virus. Other possible diagnoses include gastritis, appendicitis, or peptic ulcer disease. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

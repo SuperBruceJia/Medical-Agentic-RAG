@@ -1,0 +1,17 @@
+{
+    "background": "A 56-year-old man with a history of pancreatic cancer presents to the surgical intensive care unit following a pancreaticoduodenectomy. Over the next 3 days, the patient's drainage output is noted to exceed 1 liter per day. In the early morning of postoperative day 4, the nurse states that the patient is difficult to arouse. His temperature is 99.5\u00b0F (37.5\u00b0C), blood pressure is 107/88 mmHg, pulse is 120/min, respirations are 17/min, and oxygen saturation is 98% on room air. His skin and mucous membranes are dry on physical exam. Laboratory values are ordered as seen below.\n\nSerum:\nNa+: 154 mEq/L\nCl-: 100 mEq/L\nK+: 4.3 mEq/L\nHCO3-: 27 mEq/L\nBUN: 20 mg/dL\nGlucose: 99 mg/dL\nCreatinine: 1.1 mg/dL\n\nWhich of the following is the best next step in management?",
+    "option": "\nA. 0.9% saline IV \nB. 5% dextrose IV \nC. 5% dextrose IV with 0.45% saline IV \nD. Oral free water replacement\n",
+    "ground_truth": "A",
+    "prediction": "B",
+    "document": [
+        "ID: PMC3437249, Content: He returned to the emergency department, where he appeared ill and was found to be moderately dehydrated. Evaluation showed a white-cell count of 84,600 per cubic millimeter, with circulating lymphoblasts; a sodium level of 133 mmol per liter; potassium, 5.9 mmol per liter; bicarbonate, 16 mmol per liter; creatinine, 1.0 mg per deciliter (88.4 \u03bcmol per liter); phosphorus, 8.5 mg per deciliter (2.7 mmol per liter); calcium, 6.7 mg per deciliter (1.7 mmol per liter); uric acid, 12.3 mg per deciliter (732 \u03bcmol per liter); and lactate dehydrogenase, 4233 IU per liter. Chest radiography revealed a small mediastinal mass, and an electrocardiogram was normal."
+    ],
+    "response": {
+        "content": " <final_result>B. 5% dextrose IV</final_result>The best next step in management is to give 5% dextrose IV. The patient's blood glucose level is low (99 mg/dL), indicating that he is experiencing hypoglycemia. Dextrose is a type of intravenous (IV) fluid that contains a high concentration of glucose, which can be used to treat hypoglycemia. It is important to note that the rate of dextrose infusion will depend on the severity of the hypog",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

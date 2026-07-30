@@ -1,0 +1,51 @@
+{
+    "background": "A 34-year-old woman with poorly controlled Crohn disease comes to the physician because of a 2-week history of hair loss and a rash on her face. She has also noticed that food has recently tasted bland to her. She had to undergo segmental small bowel resection several times because of intestinal obstruction and fistula formation. Examination shows several bullous, erythematous perioral plaques. There are two well-circumscribed circular patches of hair loss on the scalp. A deficiency of which of the following is the most likely cause of this patient's condition?",
+    "option": "\nA. Niacin \nB. Cobalamin \nC. Iron \nD. Zinc\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: pubmed23n0999, Content: A 39-year-old woman with a history of Roux-en-Y gastric bypass (RYGB) surgery and alcohol use presented with a confluent erythematous rash involving the perineum spreading outward to the abdomen, thighs and lower back. She had angular cheilitis and glossitis. The rash was painful and blistering in scattered areas. She was hypotensive and appeared to be in septic or hypovolemic shock at presentation. Serum levels of zinc and vitamin B6 were critically low and biopsy of her rash returned suggestive of a nutritional deficiency as its source. The rash slowly improved over the following 2 weeks with oral zinc and vitamin B6 replacement. The body rash resembled that of infants born with inherited defects in zinc transporters, referred to as acrodermatitis enteropathica (AE). This case may represent an acquired case of AE in the setting of prior RYGB.",
+        "ID: NEJMicm2114098, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: wiki20220301en003, Content: In rare cases, hypercoagulation disorders and portal vein thrombosis have been described. Malnutrition Symptoms People with Crohn's disease may develop anemia due to vitamin B12, folate, iron deficiency, or due to anemia of chronic disease. The most common is iron deficiency anemia from chronic blood loss, reduced dietary intake, and persistent inflammation leading to increased hepcidin levels, restricting iron absorption in the duodenum. As Crohn's disease most commonly affects the terminal ileum where the vitamin B12/intrinsic factor complex is absorbed, B12 deficiency may be seen. This is particularly common after surgery to remove the ileum. Involvement of the duodenum and jejunum can impair the absorption of many other nutrients including folate. People with Crohn's often also have issues with small bowel bacterial overgrowth syndrome, which can produce micronutrient deficiencies.",
+        "ID: StatPearls, Content: Folate/Vitamin B12 deficiency: Megaloblastic anemia (pernicious anemia) and neurological symptoms. Lack of vitamin B12 can also cause glossitis and angular cheilitis. Patients susceptible to hypovitaminosis B12 also usually are folate deficient. Iron deficiency: Microcytic anemia (fatigue, exertional dyspnea, palpitations, headache, pica), glossitis, angular cheilitis, koilonychia (spoon nails), and alopecia areata (non-scarring hair loss). If the patient is also experiencing dysphagia, a barium swallow or upper endoscopy may reveal esophageal webs, making the diagnosis of Plummer-Vinson syndrome (AKA, sideropenic dysphagia or Paterson-Brown-Kelly syndrome).",
+        "ID: StatPearls, Content: C deficiency. Again, look for pallor. If an eating disorder is suspected, look for vomiting-related oral damage, for example, discoloration of teeth, loss of enamel, cavities, and enlarged salivary glands. A consultation with a dentist may be helpful. Look for loss of buccal fat pads or sunken facial appearance. This can be associated with various conditions such as eating disorders, marasmus, tuberculosis (TB), or HIV/AIDS. Skin: Assess the general health of the skin. Xeroderma (extremely dry skin) can signify vitamin A and/or essential fatty acid deficiencies. Petechia, purpura, and ecchymosis may be associated with vitamin C and vitamin K deficiencies. Vitamin C deficiency can also present with perifollicular hemorrhage. Poorly healed wounds indicate vitamin C, protein, and/or zinc deficiencies. Pigmentation and rashes in sun-exposed areas (around the neck and on extremities in glove and stocking patterns) can be due to niacin deficiency.",
+        "ID: wiki20220301en123, Content: Signs and symptoms Polyps are found throughout the GI tract (most frequently in the stomach and large intestine, followed by the small intestine) though typically avoid the esophagus. A biopsy will reveal them to be hamartomas; the possibility that they progress to cancer is generally considered to be low, although it has been reported multiple times in the past. Chronic diarrhea and protein-losing enteropathy are often observed. Possible collateral features include variable anomalies of ectodermal tissues, such as alopecia, atrophy of the nails, or skin pigmentation Causes The cause of the disease is unknown. It was originally thought that the epidermal changes were secondary to profound malnutrition as a result of protein-losing enteropathy. Recent findings have called this hypothesis into question; specifically, the hair and nail changes may not improve with improved nutrition.",
+        "ID: StatPearls, Content: The bowel function does not return to normal, and the patient continues to have watery and foul-smelling diarrhea. It is associated with bloating, crampy abdominal pain, and loud borborygmi. Fever is not a common finding. The patient has steatorrhea. There is a history of anorexia and weight loss. The patient presents signs and symptoms of anemia: fatigue, pallor, or dyspnea on exertion secondary to B12 and folate deficiency due to malabsorption. The physical examination is significant for glossitis, cheilitis, stomatitis, pedal edema, or protuberant abdomen findings. The patient may show signs of malnutrition, including anorexia, inability to concentrate, cold intolerance, fatigue and irritability, poor wound healing, and propensity for frequent infections. There are many diseases, both infectious and inflammatory, that can present with prolonged diarrhea and mimic tropical sprue. The diagnosis is made after the exclusion of these conditions.",
+        "ID: NEJMcpc2301032, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 34-year-old woman with poorly controlled Crohn disease comes to the physician because of a 2-week history of hair loss and a rash on her face. She has also noticed that food has recently tasted bland to her. She had to undergo segmental small bowel resection several times because of intestinal obstruction and fistula formation. Examination shows several bullous, erythematous perioral plaques. There are two well-circumscribed circular patches of hair loss on the scalp. A deficiency of which of the following is the most likely cause of this patient's condition?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Niacin \nB. Cobalamin \nC. Iron \nD. Zinc\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-dc4e291a49cc4a4190bd6611d8f7628c",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Niacin - Niacin deficiency can cause pellagra, which presents with dermatitis, diarrhea, and dementia. The dermatitis in pellagra is typically a symmetric, scaly, erythematous rash that worsens with sun exposure. However, it does not typically cause hair loss or taste disturbances.\\nB. Cobalamin - Cobalamin (vitamin B12) deficiency can lead to megaloblastic anemia, neuropathy, and glossitis. It can also cause skin changes and hair changes, but the presentation is usually more subtle and not typically associated with bullous lesions or alopecia areata.\\nC. Iron - Iron deficiency can cause anemia, glossitis, angular cheilitis, and koilonychia (spoon-shaped nails). It can also cause hair loss, but the rash described in this patient is not characteristic of iron deficiency.\\nD. Zinc - Zinc deficiency can cause a characteristic rash (acrodermatitis enteropathica), which includes perioral and acral dermatitis, and can also cause hair loss (alopecia) and altered taste sensation. The patient's history of multiple bowel resections increases the risk of zinc malabsorption.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "<final_result>D. Zinc</final_result>\n\nThe patient's symptoms, including the bullous, erythematous perioral plaques, patches of hair loss on the scalp, and a recent change in taste sensation, are most consistent with zinc deficiency. Additionally, the patient's history of multiple bowel resections increases the likelihood of zinc malabsorption, making zinc deficiency the most likely cause of her condition.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

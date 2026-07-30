@@ -1,0 +1,17 @@
+{
+    "background": "A 62-year-old man presents to his primary care doctor with continued hypertension despite adherence to multiple anti-hypertensive medications. The physician suspects that the patient may have elevated aldosterone levels and wants to initiate a trial of an aldosterone receptor antagonist. The patient is very concerned about side effects, particularly impotence and gynecomastia, as he had a friend who took a similar medication and had these side-effects. Which of the following is the best medication to initiate, given his concerns and the physician's diagnosis?",
+    "option": "\nA. Spironolactone \nB. Eplerenone \nC. Triamterene \nD. Ethacrynic acid\n",
+    "ground_truth": "B",
+    "prediction": "The best medication to initiate is spironolactone, as it has the lowest risk of gynecomastia and impotence among the aldosterone receptor antagonists. Spironolactone is also available as a generic and is less expensive than other options. ",
+    "document": [
+        "ID: StatPearls, Content: Please see the StatPearls' companion resource, \" ,\" for more information. is a more specific medication that, unlike spironolactone, does not block androgen receptors. This makes it more acceptable and preferred for long-term treatment in men as it avoids possible gynecomastia and erectile dysfunction, especially if low-dose spironolactone is not effective. Eplerenone has a relatively short half-life of about 4 hours, which is longer than spironolactone's half-life of only 1.4 hours. However, spironolactone is more effective in controlling blood pressure. Eplerenone is usually started at 50 mg daily and titrated upward, up to a maximum of about 200 mg twice a day. Please see the companion StatPearls' reference resource, \" ,\" for more information."
+    ],
+    "response": {
+        "content": " <final_result>The best medication to initiate is spironolactone, as it has the lowest risk of gynecomastia and impotence among the aldosterone receptor antagonists. Spironolactone is also available as a generic and is less expensive than other options. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 34-year-old man comes to the physician because of frequent headaches and blurry vision during the past 4 months. He has also had difficulties achieving an erection over the past few weeks. Physical examination shows a temporal visual field deficit bilaterally. An MRI of the brain shows an intrasellar mass. The mass is most likely derived from which of the following types of cells?",
+    "option": "\nA. Thyrotrophs \nB. Lactotrophs \nC. Somatotrophs \nD. Gonadotrophs\n",
+    "ground_truth": "B",
+    "prediction": "D",
+    "document": [
+        "ID: wiki20220301en032, Content: Signs and symptoms The symptoms due to a prolactinoma are broadly divided into those that are caused by increased prolactin levels or mass effect. Gynecomastia (an increase in male breast size) Erectile dysfunction (in males) Those that are caused by mass effect are: Headaches Vision Changes-visual field deficits, blurred vision, decreased visual acuity Cranial nerve palsies-especially with invasive tumors or with pituitary apoplexy Seizures, Hydrocephalus, Unilateral exophthalmos are rare presentations Pituitary apoplexy is a medical emergency because of spontaneous hemorrhage into the pituitary tumor and presents with severe headaches, vision changes, and panhypopituitarism."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> The most likely origin of the patient's symptoms is a pituitary tumor. The tumor is most likely a prolactinoma due to the patient's history of erectile dysfunction and the MRI findings of an intrasellar mass.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 42-year-old woman with breast cancer has metastases at the level of the intervertebral foramina between the 4th and 5th cervical vertebrae and between the 4th and 5th thoracic vertebrae. Which spinal nerves will be injured?",
+    "option": "\nA. Fourth cervical and fourth thoracic nerves \nB. Fifth cervical and fifth thoracic nerves \nC. Fourth cervical and fifth thoracic nerves \nD. Fifth cervical and fourth thoracic nerve \nE. Third cervical and fourth thoracic nerve\n",
+    "ground_truth": "D",
+    "prediction": "C",
+    "document": [
+        "ID: pubmed23n0099, Content: A 39-year-old white woman with breast cancer, metastatic to her skeleton, developed low back and left lower extremity pain and lower extremity weakness. A bone scan evidenced increased radioisotope activity in her lumbar spine and a computed tomography (CT) scan showed a lesion of the L4 vertebra. Because of myelographic findings of a extradural defect at the L4-5 disc space and the possibility of a herniated disc causing the patient's pain and neurologic deficit in her lower extremities, the patient underwent surgery and a large herniated L4-5 disc was removed. As a consequence, the patient experienced relief of the lower extremity pain and return of strength in her lower extremities. She died a considerable time later from refractory hypercalcemia."
+    ],
+    "response": {
+        "content": " <final_result>C. Fourth cervical and fifth thoracic nerves</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "background": "A 40-year-old obese man with a history of diabetes and chronic kidney disease presents with one day of excruciating pain, swelling, and redness in his greater toe. He denies any inciting trauma or similar prior episodes. Vital signs are stable. On examination, the right first toe is grossly erythematous and edematous, with range of motion limited due to pain. Deposition of which of the following is associated with the most likely underlying joint disorder?",
+    "option": "\nA. Calcium phosphate \nB. Calcium oxalate \nC. Monosodium urate \nD. Copper\n",
+    "ground_truth": "C",
+    "prediction": "Urate crystals",
+    "document": [
+        "ID: StatPearls, Content: Patients usually present with a red, warm, and swollen foot. Pain may or may not be present. Radiographs of the affected area can show a range of pathologies from osteopenia, fracture and dislocations, and severe joint destruction. Evaluation and diagnostics should include a CBC, CRP, and ESR to rule out an infectious process. Gout typically presents as an acute and extremely painful red, swollen, great toe specifically affecting the metatarsophalangeal joint (MTP). The pathogenesis remains unclear but is thought to be due to a purine metabolism defect causing monosodium urate crystals to deposit in joints. Patients usually have elevated uric acid in the blood, but the diagnosis is made by aspiration of the joint to find negatively birefringent crystals.",
+        "ID: StatPearls, Content: Treatment for acute episodes is rest with intraarticular injection of cortisone, oral nonsteroidal anti-inflammatory medications, glucocorticoids, or colchicine. Allopurinol or other xanthine oxidase inhibitors are used to prevent future occurrences. Additionally, conservative treatments such as weight loss and avoiding purine-rich food and alcoholic beverages are adjunctive measures to help alleviate symptoms. Hallux rigidus is a degenerative joint disease of the MPJ joint of the great toe. Patients typically present with a painful, stiff toe with tenderness to palpation of the MPJ joint dorsally. Osteophytes may be palpable dorsally on the physical exam. The most common physical exam finding is usually a decrease in active and passive range of motion, most notably dorsiflexion.",
+        "ID: NEJMicm2112548, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Urate crystals</final_result>\n\nExplanation: The clinical presentation described is suggestive of acute gouty arthritis, which is characterized by sudden onset of severe pain, swelling, and redness in a joint, often the first metatarsophalangeal joint. The patient's history of obesity, diabetes, and chronic kidney disease are risk factors for the development of gout. Gout is caused by the deposition of monosodium urate crystals in the joints and soft tissues, which occurs when there is an overproduction of uric acid or decreased renal excretion of uric acid. The urate crystals can be seen under polarized light microscopy as negatively birefringent needles in the synovial fluid obtained from the affected joint.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

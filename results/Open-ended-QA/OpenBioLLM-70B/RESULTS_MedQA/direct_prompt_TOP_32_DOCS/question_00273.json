@@ -1,0 +1,12 @@
+{
+    "background": "A 57-year-old man comes to the physician because of a 3-week history of abdominal bloating and increased frequency of stools. He describes the stools as bulky, foul-smelling, and difficult to flush. He also has a 4-month history of recurrent dull upper abdominal pain that usually lasts for a few days, worsens after meals, and is not relieved with antacids. He has had a 10-kg (22-lb) weight loss in the past 4 months. He has no personal or family history of serious illness. He has smoked 1 pack of cigarettes daily for 37 years. He has a 12-year history of drinking 6 to 8 beers daily. He is 160 cm (5 ft 3 in) tall and weighs 52 kg (115 lb); BMI is 20 kg/m2. His vital signs are within normal limits. Abdominal examination shows mild epigastric tenderness without rebound or guarding. Bowel sounds are normal. The remainder of the examination shows no abnormalities. Which of the following is the most appropriate next step in diagnosis?",
+    "option": "\nA. Abdominal CT scan \nB. Endoscopic ultrasonography \nC. Abdominal ultrasound \nD. Upper gastrointestinal endoscopy\n",
+    "ground_truth": "A",
+    "prediction": "CT scan of the abdomen",
+    "document": [
+        "ID: NEJMcpc2402499, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900592, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913476, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': \"<final_result>CT scan of the abdomen</final_result> Explanation: Given the patient's symptoms of abdominal bloating, increased frequency of stools, bulky and foul-smelling stools, recurrent upper abdominal pain, weight loss, and risk factors such as smoking and alcohol consumption, the most appropriate next step in diagnosis is a CT scan of the abdomen. This imaging study can help identify potential causes of the symptoms such as pancreatic lesions, liver disease, or gastrointestinal malignancies. The CT scan will provide detailed cross-sectional images of the abdomen, allowing for a thorough evaluation of the gastrointestinal tract, pancreas, liver, and other abdominal organs. This is crucial in guiding further management and treatment decisions.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

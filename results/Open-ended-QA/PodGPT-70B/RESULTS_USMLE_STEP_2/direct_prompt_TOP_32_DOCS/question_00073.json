@@ -1,0 +1,24 @@
+{
+    "background": "A 76-year-old woman, who is receiving home hospice care because of end-stage metastatic lung cancer diagnosed 1 month ago, is examined at home at the request of her family because of a 3-hour history of labored breathing despite receiving 100% oxygen at 5 L/min via face mask. Pulse is 92/min, respirations are 18/min, and blood pressure is 105/62 mm Hg. Pulse oximetry on 100% oxygen via face mask shows an oxygen saturation of 85%. The patient appears cachectic and is in mild distress, showing increased work of breathing with prominent sternocleidomastoid muscles and intermittent agonal respirations. Which of the following is the most appropriate next step in management?",
+    "option": "\nA. Administer intravenous morphine \nB. Admit the patient to the hospital for further evaluation \nC. Initiate a propofol infusion \nD. Transition the patient to noninvasive positive pressure ventilation \nE. No further action is indicated\n",
+    "ground_truth": "A",
+    "prediction": "Administer opioids and/or benzodiazepines to alleviate dyspnea and anxiety",
+    "document": [
+        "ID: NEJMcpc2004974, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027093, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900598, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2004991, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900598, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1909621, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2004991, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2002417, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Administer opioids and/or benzodiazepines to alleviate dyspnea and anxiety</final_result>\n\nThis patient is experiencing severe dyspnea and distress, which is a common symptom in patients with end-stage cancer. The low oxygen saturation despite receiving 100% oxygen suggests that the patient's respiratory failure is likely irreversible. In this scenario, the primary goal of management is to alleviate the patient's symptoms and improve their comfort, rather than attempting to reverse the underlying cause of the respiratory failure.\n\nAdministering opioids and/or benzodiazepines can help to reduce the patient's dyspnea, anxiety, and distress. Opioids, such as morphine, can decrease the respiratory rate and reduce the sensation of dyspnea, while benzodiazepines, such as midazolam, can help to alleviate anxiety and promote relaxation. These medications can be administered orally, subcutaneously, or intravenously, depending on the patient's ability to swallow and their overall clinical condition.\n\nOther options, such as intubation and mechanical ventilation, are not likely to be beneficial in this patient's case, as they would not address the underlying cause of the respiratory failure and would likely cause significant discomfort and distress. Additionally, the patient's advanced age, cachectic state, and end-stage cancer suggest that a more palliative approach is appropriate, focusing on symptom management and comfort rather than aggressive life-sustaining interventions.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

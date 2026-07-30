@@ -1,0 +1,17 @@
+{
+    "background": "A 40-year-old woman presents to her primary care physician for a checkup. She has felt weaker lately and has lost some weight. She denies any urinary issues. Her BUN at her last visit 4 months ago was 45 mg/dL, and her creatinine was 2.0 mg/dL. Her laboratory studies this visit are seen below:\n\nHemoglobin: 8 g/dL\nHematocrit: 29%\nLeukocyte count: 9,500/mm^3 with normal differential\nPlatelet count: 197,000/mm^3\n\nSerum:\nNa+: 139 mEq/L\nCl-: 100 mEq/L\nK+: 5.9 mEq/L\nHCO3-: 17 mEq/L\nBUN: 59 mg/dL\nGlucose: 99 mg/dL\nCreatinine: 2.3 mg/dL\nCa2+: 9.0 mg/dL\n\nWhich of the following is the most likely diagnosis?",
+    "option": "\nA. Acute kidney failure \nB. Chronic kidney failure \nC. Obstructive uropathy \nD. Renal cell carcinoma\n",
+    "ground_truth": "B",
+    "prediction": "D",
+    "document": [
+        "ID: PMC10133839, Content: The blood level of creatinine was 2.87 mg per deciliter (254 \u03bcmol per liter; reference range, 0.60 to 1.50 mg per deciliter [53 to 133 \u03bcmol per liter]), and the blood urea nitrogen level was 62 mg per deciliter (22 mmol per liter; reference range, 8 to 25 mg per deciliter [3 to 9 mmol per liter]). Other laboratory test results are shown in Table 1. Urinalysis revealed 3+ blood and 2+ protein, without bilirubin, urobilinogen, glucose, ketones, leukocyte esterase, or nitrates; the specific gravity and pH were normal. Microscopic examination of the urinary sediment revealed 10 to 20 red cells per high-power field (reference range, 0 to 2) and 3 to 5 white cells per high-power field (reference value, &lt;10), and there were muddy-brown casts without dysmorphic red cells. The total protein:creatinine ratio in a spot urine sample was 6.41 (reference value, &lt;0.15). A peripheral-blood smear was obtained."
+    ],
+    "response": {
+        "content": " <final_result>D. Renal cell carcinoma</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 32-year-old male presents to the emergency department because of fever and diarrhea. He was in his normal state of health until 2 weeks ago when he went abroad on a vacation. During his trip he went kayaking, visited spas, interacted with local animals, and ate local foods. Since returning he has had 3-day history of fever, cough, headache, and diarrhea. He drinks socially and has a 15-pack-year history of smoking. On presentation his temperature is 102.3°F (39.1°C), blood pressure is 105/62 mmHg, pulse is 91/min, respirations are 18/min, and O2 saturation is 91% on room air. Chest exam reveals fine crackles on auscultation. Chest radiograph reveals patchy infiltrates in both lungs and labs reveal mild hyponatremia and mild elevation of AST/ALT levels. The organism that is most likely responsible for this patient's symptoms is associated with which of the following characteristics?",
+    "option": "\nA. Can form an endospore \nB. Has no cell wall \nC. Is more common in parrot owners \nD. Is transmitted by air conditioning\n",
+    "ground_truth": "D",
+    "prediction": "B",
+    "document": [
+        "ID: NEJMcpc2402493, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027093, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402493, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115846, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1706111, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1512458, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1909620, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2211369, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': \"<final_result>B. Has no cell wall</final_result> The patient's symptoms, including fever, cough, headache, and diarrhea, along with the findings of patchy infiltrates on chest radiograph and mild elevation of AST/ALT levels, are suggestive of a respiratory infection with possible hepatic involvement. The organism most likely responsible for these symptoms is associated with the characteristic of having no cell wall, which is indicative of a viral infection. Viruses are known to cause respiratory infections and can also affect the liver. Additionally, the patient's recent travel history and exposure to different environments and animals could have increased his risk of acquiring a viral infection.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

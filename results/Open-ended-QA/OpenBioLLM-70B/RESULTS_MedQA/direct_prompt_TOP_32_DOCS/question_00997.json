@@ -1,0 +1,12 @@
+{
+    "background": "A 47-year-old woman is brought to the emergency department by paramedics. She was found unconscious on a park bench by a bystander. Her history is unobtainable. Vitals include a pulse of 64/min, a respiratory rate of 7/min, and a blood pressure of 110/70 mm Hg. On examination, the patient is unresponsive to voice and touch but shows a flexor response to pain. Her breathing is shallow. The pupils are constricted, and a response to light cannot be determined. An arterial blood gas sample reveals:\npH 7.26\nPco2 70 mm Hg\nHCO3-  26 mEq/L\nWhich of the following could explain this patient's presentation?",
+    "option": "\nA. Diabetic ketoacidosis \nB. Diuretic overdose \nC. Hyperventilation \nD. Opioid overdose\n",
+    "ground_truth": "D",
+    "prediction": "Alveolar hypoventilation",
+    "document": [
+        "ID: NEJMcpc1509361, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027080, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107355, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': \"<final_result>Alveolar hypoventilation</final_result> This patient's presentation is consistent with alveolar hypoventilation, which is characterized by a decreased respiratory rate leading to an increase in carbon dioxide (Pco2) and subsequent respiratory acidosis. The constricted pupils and flexor response to pain suggest opioid overdose as a possible cause.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

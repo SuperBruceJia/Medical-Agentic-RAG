@@ -1,0 +1,17 @@
+{
+    "background": "A 67-year-old man with transitional cell carcinoma of the bladder comes to the physician because of a 2-day history of ringing sensation in his ear. He received this first course of neoadjuvant chemotherapy 1 week ago. Pure tone audiometry shows a sensorineural hearing loss of 45 dB. The expected beneficial effect of the drug that caused this patient's symptoms is most likely due to which of the following actions?",
+    "option": "\nA. Inhibition of proteasome \nB. Hyperstabilization of microtubules \nC. Generation of free radicals \nD. Cross-linking of DNA\n",
+    "ground_truth": "D",
+    "prediction": "A",
+    "document": [
+        "ID: wiki20220301en137, Content: In patients with evidence of early muscular invasion, radical curative surgery in the form of a cysto-prostatectomy usually with lymph node sampling can also be performed. In such patients, a bowel loop is often used to create either a \"neo-bladder\" or an \"ileal conduit\" which act as a place for the storage of urine before it is evacuated from the body either via the urethra or a urostomy respectively. Advanced or metastatic transitional cell carcinomas First-line chemotherapy regimens for advanced or metastatic transitional cell carcinomas consists of gemcitabine and cisplatin) or a combination of methotrexate, vinblastine, adriamycin, and cisplatin. Taxanes or vinflunine have been used as second-line therapy (after progression on a platinum containing chemotherapy). Immunotherapy such as pembrolizumab is often used as second-line therapy for metastatic urothelial carcinoma that has progressed despite treatment with GC or MVAC."
+    ],
+    "response": {
+        "content": " <final_result>A.</final_result> The expected beneficial effect of the drug that caused this patient's symptoms is most likely due to the inhibition of proteasome.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 6-week-old girl is brought to the pediatrician for a post-natal visit. She was born at 38 weeks gestation to a 25-year-old woman via an uncomplicated spontaneous vaginal delivery. The mother reports that prenatal screening revealed no developmental abnormalities and that the baby has been gaining weight, feeding, stooling, and urinating appropriately. Physical exam of the infant is unremarkable. The mother has a history of polycystic ovarian syndrome and is curious about the development of her daughter's ovaries. Which of the following is true regarding the baby\u2019s reproductive system at this time?",
+    "option": "\nA. The baby has not yet developed oocytes \nB. The baby\u2019s oocytes are arrested in prophase \nC. The baby\u2019s oocytes are arrested in interphase \nD. The baby\u2019s oocytes are fully matured\n",
+    "ground_truth": "B",
+    "prediction": "D",
+    "document": [
+        "ID: pubmed23n0897, Content: Preterm ovarian hyperstimulation syndrome is a rare syndrome in which preterm infant girls have hypogastric, upper leg and labial swelling accompanied by elevated serum oestradiol levels and ovarian follicular cysts on ultrasound. Our case is an infant born at 23 weeks gestational age who at 30 weeks postconceptional age (PCA) developed elevated 17-hydroxyprogesterone on her newborn screen with associated clitoromegaly and a ventral groove on the inferior aspect of the erectile tissue. An initial pelvic ultrasound at 32 weeks PCA demonstrated a normal appearing uterus, but the ovaries were not visualised. At 39 weeks PCA, follicular ovarian cysts were noted bilaterally (31\u00d726\u00d721 mm on left and 38\u00d725\u00d736 mm on right). Without treatment, oestradiol and testosterone levels began normalising by 42 weeks PCA. After this point, the right ovarian cysts had resolved and the left ovarian cyst continued to diminish in size."
+    ],
+    "response": {
+        "content": " <final_result>D. The baby\u2019s oocytes are fully matured</final_result> The baby has not yet developed oocytes. The baby\u2019s oocytes are arrested in prophase. The baby\u2019s oocytes are arrested in interphase. The baby\u2019s oocytes are fully matured.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

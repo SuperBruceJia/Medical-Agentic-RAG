@@ -1,0 +1,17 @@
+{
+    "background": "In a sample of 100 individuals, the mean leukocyte count is 7500/mm\u00b3, with a standard deviation of 1000/mm\u00b3. If the leukocyte counts in this population follow a normal (gaussian) distribution, approximately 50% of individuals will have which of the following total leukocyte counts?",
+    "option": "\nA. 5500\u20139500/mm\u00b3 \nB. <6500/mm3 or >8500/mm\u00b3 \nC. 6500\u20138500/mm\u00b3 \nD. <7500/mm\u00b3 \nE. >9500/mm\u00b3\n",
+    "ground_truth": "D",
+    "prediction": "50% of individuals will have a total leukocyte count between 6500/mm\u00b3 and 8500/mm\u00b3",
+    "document": [
+        "ID: PMC9904022, Content: Leucocyte count (cells mm\u22123) 31 7,400 (1,777-24,400) 8,660 (1,770-24,400) 4,500-10,000 Platelets (x103 \u00b5L\u22121) 27 210 (130-278) 220 (130-398) 150-350 a Source: Normal laboratory values in healthy adults (https://www.msdmanuals.com/professional/resources/normal-laboratory-values/normal-laboratory-values)."
+    ],
+    "response": {
+        "content": " <final_result>50% of individuals will have a total leukocyte count between 6500/mm\u00b3 and 8500/mm\u00b3</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

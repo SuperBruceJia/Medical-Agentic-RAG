@@ -1,0 +1,19 @@
+{
+    "background": "A 29-year-old woman presents to the physician with a blurred vision of her right eye for 2 days. She has pain around her right eye during eye movement. She takes no medications. At the clinic, her blood pressure is 110/70 mm Hg, the pulse is 72/min, respirations are 15/min, and the temperature is 36.5℃ (97.7℉). On physical examination, illumination of the left eye results in bilateral pupillary constriction while illumination of the right eye results in a mild bilateral pupillary dilation. Fundoscopic examination shows optic disk swelling in the right eye. The color vision test shows decreased perception in the right eye. The remainder of the physical examination shows no abnormalities. Specific additional history should be obtained regarding which of the following?",
+    "option": "\nA. Dry eyes \nB. High-risk sexual behaviour \nC. Oral ulcers \nD. Sensory loss\n",
+    "ground_truth": "D",
+    "prediction": " Recent visual disturbances, including transient visual loss or visual field defects, and a history of migraine with aura ",
+    "document": [
+        "ID: NEJMcpc2211511, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115854, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027089, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Recent visual disturbances, including transient visual loss or visual field defects, and a history of migraine with aura </final_result>\n\nThe patient's presentation is suggestive of optic neuritis, which is often associated with multiple sclerosis (MS). Optic neuritis typically presents with pain on eye movement, blurred vision, and sometimes with a relative afferent pupillary defect (RAPD), which is not explicitly mentioned in the vignette but can be inferred from the description of pupillary responses. The fundoscopic findings of optic disk swelling and decreased color vision in the affected eye further support this diagnosis.\n\nIn the context of optic neuritis, it is important to obtain a detailed history regarding any recent visual disturbances, as well as a history of migraine with aura, as migraines can be a risk factor for MS. Additionally, it is important to ask about symptoms that could suggest a demyelinating disease like MS, such as transient visual loss or visual field defects, limb weakness, sensory changes, or other neurological symptoms.\n\nThe patient should also be asked about her family history of autoimmune diseases, previous episodes of similar symptoms, and any other neurological symptoms that might suggest a broader neurological condition. Finally, the patient's occupational and lifestyle history could provide clues to potential exposure to toxins or infections that might affect the optic nerve.\n\nGiven the patient's age and the absence of other systemic symptoms, it is less likely that she has a systemic illness causing her visual symptoms, but it is still important to consider her full medical history and any potential risk factors for other conditions that could lead to optic neuritis or similar visual disturbances.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

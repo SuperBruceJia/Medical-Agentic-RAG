@@ -1,0 +1,17 @@
+{
+    "background": "A 47-year-old woman seeks evaluation at your office because she has had postcoital vaginal bleeding for the past 8 months with occasional intermenstrual watery, blood-tinged vaginal discharge. Her family history is negative for malignancies and inherited disorders. She is the result of a pregnancy complicated by numerous miscarriages in the 1960s, for which her mother received diethylstilbestrol. During a pelvic examination, you notice a polypoid mass on the anterior wall of the vagina. The bimanual examination is negative for adnexal masses. You suspect the presence of carcinoma and, therefore, send tissue samples to pathology, which confirmed the presence of malignant cells. Which of the following is the most likely malignant tumor in this patient?",
+    "option": "\nA. Clear cell adenocarcinoma \nB. Melanoma \nC. Botryoid sarcoma \nD. Verrucous carcinoma\n",
+    "ground_truth": "A",
+    "prediction": "D",
+    "document": [
+        "ID: PMC7368490, Content: Case presentation A 34-year-old nulligravid woman was referred to our academical medical centre with a large vaginal mass. She was seen in the emergency room 1 month earlier with a newly self-discovered mass in the vagina, an incidental finding while showering. She mentioned only a slight feeling of pressure in the vagina before discovering the mass but denied any symptoms of pain or abdominal swelling. She stated to have had intermittent vaginal spotting over the last few weeks. The patient had no remarkable medical or surgical history, apart from a laparoscopically removed benign ovarian cyst. There was no family history of breast, ovarian or endometrial cancer. Investigations The abdominal examination did not reveal any abnormalities. There was no abdominal swelling or pain. On vaginal examination, a large mass was palpable in the fornix posterior. Speculum investigation revealed a finger-shaped and easy-bleeding mass in the posterior fornix."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> The most likely malignant tumor in this patient is verrucous carcinoma.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

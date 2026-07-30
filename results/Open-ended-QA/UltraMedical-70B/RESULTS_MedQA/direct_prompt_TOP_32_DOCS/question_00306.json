@@ -1,0 +1,24 @@
+{
+    "background": "A 61-year-old man presents to his primary care provider complaining of abdominal pain and constipation. He reports a 4-day history of steady right lower quadrant pain. He has had one small bowel movement in 4 days. Normally he has a bowel movement once a day. His medical history is notable for poorly controlled hypertension and hyperlipidemia. He takes enalapril, hydrochlorothiazide, aspirin, and atorvastatin. He has a 40 pack-year smoking history and drinks 3-4 beers per day. His diet consists primarily of fast food. His temperature is 101.8°F (38.8°C), blood pressure is 160/95 mmHg, pulse is 90/min, and respirations are 16/min. A review of the patient’s medical record reveals colonoscopy results from 1 year ago. Relevant findings included multiple small, pedunculated polyps which were removed, multiple colonic mucosal outpouchings, and no other masses. This patient’s condition is most strongly associated with which of the following disorders?",
+    "option": "\nA. Alpha-1-antitrypsin deficiency \nB. Autosomal recessive polycystic kidney disorder \nC. Ehlers-Danlos syndrome \nD. Goodpasture syndrome\n",
+    "ground_truth": "C",
+    "prediction": "\\nDiverticulitis\\n",
+    "document": [
+        "ID: NEJMcpc2211360, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1503829, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1810391, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913476, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913476, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402499, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900589, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC6060279, Content: On evaluation in the clinic, the patient reported mild pain above the left eye but no headache, neck pain, back pain, urinary retention, fecal incontinence, fever, chills, morning stiffness, muscle pain, muscle swelling, dark stools, melena, or hematemesis. He had a history of atrial fibrillation, hypertension, gout, osteoarthritis of the knees, gastroesophageal reflux disease, and Barrett’s esophagus, which had been diagnosed by means of biopsy 7 years before this admission. Roux-en-Y gastric bypass had been performed 6 years before this admission. Medications were allopurinol, amlodipine, furosemide, indomethacin, losartan, metoprolol, omeprazole, rivaroxaban, bupropion, cyanocobalamin, ergo-calciferol, and a thiamine supplement. The patient was divorced, lived alone, and worked as a store manager. He did not smoke tobacco. His father and brother had both died of esophageal cancer."
+    ],
+    "response": {
+        "content": "<final_result>\nDiverticulitis\n</final_result>\n\nThe patient's presentation of steady right lower quadrant pain, constipation, fever, and a history of colonic mucosal outpouchings (diverticula) found during a previous colonoscopy is suggestive of diverticulitis. Diverticulitis is the inflammation or infection of one or more diverticula, which are common in the Western population, particularly in those who consume a low-fiber diet, like the one described for this patient. The presence of fever and abdominal pain, along with the patient's history, supports this diagnosis over other potential causes of his symptoms.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

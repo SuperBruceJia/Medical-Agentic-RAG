@@ -1,0 +1,17 @@
+{
+    "background": "A 10-year-old boy is brought to the physician because of a generalized, non-itchy rash for 2 days. He has also had a fever and sore throat for 4 days. He has not received any routine childhood vaccinations. Examination shows a flushed face except around his mouth. A diffuse, papular, erythematous rash that blanches with pressure is seen over the trunk. Pharyngeal erythema and a red beefy tongue are noted. His leukocyte count is 11,200/mm3 (75% segmented neutrophils, 22% lymphocytes). Without treatment, this patient's current condition puts him at greatest risk for which of the following complications?",
+    "option": "\nA. Coronary artery aneurysms \nB. Encephalitis \nC. Mitral valve regurgitation \nD. Minimal change disease\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: wiki20220301en033, Content: The course of the disease can be divided into three clinical phases. The acute febrile phase, which usually lasts for one to two weeks, is characterized by fever, conjunctival injection, erythema of the oral mucosa, erythema and swelling of the hands and feet, rash, cervical adenopathy, aseptic meningitis, diarrhea, and hepatic dysfunction. Myocarditis is common during this time, and a pericardial effusion may be present. Coronary arteritis may be present, but aneurysms are generally not yet visible by echocardiography. The subacute phase begins when fever, rash, and lymphadenopathy resolve at about one to two weeks after the onset of fever, but irritability, anorexia, and conjunctival injection persist. Desquamation of the fingers and toes and thrombocytosis are seen during this stage, which generally lasts until about four weeks after the onset of fever. Coronary artery aneurysms usually develop during this time, and the risk for sudden death is highest."
+    ],
+    "response": {
+        "content": " <final_result>B. Encephalitis</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

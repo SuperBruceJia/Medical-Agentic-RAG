@@ -1,0 +1,51 @@
+{
+    "background": "A 24-year-old woman comes to the emergency department with her boyfriend 2 hours after an episode of loss of consciousness. She was seated and was being tattooed on her right upper flank when she became diaphoretic, pale, and passed out. According to her boyfriend, the patient slipped to the floor and her arms and legs moved in a jerky fashion for a few seconds. She regained consciousness within half a minute and was alert and fully oriented immediately. She has no history of serious illness. She works as an event manager and has had more stress than usual due to a recent concert tour. She appears well. Her temperature is 37°C (98.4°F), pulse is 68/min, respirations are 16/min, and blood pressure is 120/72 mm Hg. Her cardiopulmonary examination shows no abnormalities. Neurologic examination shows no focal findings. An ECG shows an incomplete right bundle branch block. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Vasovagal syncope \nB. Orthostatic syncope \nC. Cardiac arrhythmia \nD. Cardiac structural abnormality\n\"\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: NEJMcpc1900142, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402505, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2002420, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802825, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2004975, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: After the event, the patient should have an entirely normal physical exam. Abnormalities on physical exam (such as tongue biting, which suggests seizure, or ongoing pallor, which suggests symptomatic anemia) or atypical history should prompt a more thorough evaluation into the underlying cause of syncope. Every patient with a complaint of syncope should have a complete history and physical exam, with attention to the presence or absence of pallor, cardiac abnormalities (murmurs, tachy/bradydysrhythmias, and irregular heartbeat), pulmonary abnormalities, and signs of trauma. Patients may require radiographic studies of trauma sustained during the vasovagal event. Every person undergoing evaluation for syncope including presumed vasovagal syncope should have an ECG to look for evidence of underlying arrhythmogenic cardiac abnormalities, such as Wolff-Parkinson-White syndrome, prolonged QT syndrome, Brugada syndrome, or heart blocks.",
+        "ID: NEJMcpc2300970, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300894, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 24-year-old woman comes to the emergency department with her boyfriend 2 hours after an episode of loss of consciousness. She was seated and was being tattooed on her right upper flank when she became diaphoretic, pale, and passed out. According to her boyfriend, the patient slipped to the floor and her arms and legs moved in a jerky fashion for a few seconds. She regained consciousness within half a minute and was alert and fully oriented immediately. She has no history of serious illness. She works as an event manager and has had more stress than usual due to a recent concert tour. She appears well. Her temperature is 37°C (98.4°F), pulse is 68/min, respirations are 16/min, and blood pressure is 120/72 mm Hg. Her cardiopulmonary examination shows no abnormalities. Neurologic examination shows no focal findings. An ECG shows an incomplete right bundle branch block. Which of the following is the most likely diagnosis?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Vasovagal syncope \nB. Orthostatic syncope \nC. Cardiac arrhythmia \nD. Cardiac structural abnormality\n\"\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-80e30f30e98a4e04ade8a664c7830769",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Vasovagal syncope: The patient's symptoms, including diaphoresis, pallor, and loss of consciousness triggered by a stressful or painful stimulus (tattooing), are consistent with vasovagal syncope. The episode was brief, and she regained consciousness quickly, which is typical of this condition. B. Orthostatic syncope: This type of syncope is usually associated with a change in position, such as standing up from a seated or lying position, which was not the case here. The patient was seated when the episode occurred. C. Cardiac arrhythmia: While an ECG showed an incomplete right bundle branch block, this is not a common cause of syncope, especially in a young, otherwise healthy individual. D. Cardiac structural abnormality: The patient's history and examination do not suggest any structural heart disease, and the ECG findings are not indicative of a structural abnormality.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the analysis, the most likely diagnosis is:\n\n<final_result>A. Vasovagal syncope</final_result>\n\nThe patient's symptoms, including diaphoresis, pallor, and loss of consciousness triggered by a stressful or painful stimulus (tattooing), are consistent with vasovagal syncope. The episode was brief, and she regained consciousness quickly, which is typical of this condition. The other options are less likely given the patient's history and examination findings.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

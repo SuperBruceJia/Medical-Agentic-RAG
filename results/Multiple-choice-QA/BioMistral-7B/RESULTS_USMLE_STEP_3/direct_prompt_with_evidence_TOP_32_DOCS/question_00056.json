@@ -1,0 +1,17 @@
+{
+    "background": "A randomized controlled trial is conducted to assess the effectiveness of a new combination-drug antihypertensive therapy (Drug X) compared with a standard antihypertensive single-drug therapy. Study participants include 140 women (70%) and 60 men (30%) ages 30 to 60 years, with baseline blood pressure measurements of 150/95 mm Hg or higher. The investigators defined antihypertensive therapy as effective if the treatment resulted in a blood pressure measurement below 140/90 mm Hg. When designing the study, the investigators set the probability of wrongly finding that Drug X is more effective than the standard therapy as 1%; they set the probability of wrongly finding that the effectiveness of the two drugs is the same as 10%. Which of the following is the most accurate estimate of the statistical power in this study?",
+    "option": "\nA. 1% \nB. 10% \nC. 40% \nD. 90% \nE. 99%\n",
+    "ground_truth": "D",
+    "prediction": "None",
+    "document": [
+        "ID: PMC11499762, Content: Eligibility criteria Population: individuals aged 18 and over, regardless of sex or race, diagnosed with primary hypertension. Intervention: combinations of dual, triple or quadruple low-dose antihypertensive drugs, regardless of fixed-dose combinations or free-drug combinations. All components must be in low doses and used in initiating treatment. Comparison: active antihypertensive regimens or placebo. For active comparisons, the defined daily dose (DDD) must match that of the intervention group. If the control is also a combination therapy, it must contain a different number of antihypertensive drug classes from the intervention group. The DDD of placebo is set to 1. Outcomes: must include at least one of the following outcomes: reduction in systolic/diastolic blood pressure, rate of achieving target blood pressure, and proportion of adverse events (AEs), serious adverse events (SAEs) and all-cause dropout after at least 4 weeks of treatment."
+    ],
+    "response": {
+        "content": " Based on the provided background information, the most appropriate answer option is E. 99%. The statistical power is the probability of correctly rejecting the null hypothesis (i.e., the probability of type II error). The null hypothesis is that the effectiveness of the two drugs is the same, and the alternative hypothesis is that Drug X is more effective than the standard therapy. The investigators set the probability of wrongly finding that Drug X is more effective than the standard therapy as 1% (i.e., type I error). They set the probability of wrongly finding that the effectiveness of the two drugs is the same as ",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

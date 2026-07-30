@@ -1,0 +1,17 @@
+{
+    "background": "A 66-year-old patient diagnosed with stage IV pancreatic adenocarcinoma 8 months ago. He follows treatment with delayed release morphine 200 mg/12 hours orally, kerosene and lactulose. For the last 15 days he has reported paresthesias and occasional lancinating pain in the right lumbar and periumbilical area that does not subside with rescue morphine. The neurological examination is normal. Indicate the most appropriate management:",
+    "option": "\nA. Perform computed axial tomography and evaluate nerve compression since it is neuropathic pain \nB. Evaluate neurolytic treatment since neuropathic pain is difficult to control \nC. Decrease the dose of morphine as it is ineffective in this type of pain \nD. Administer amitriptyline or gabapentin, dexamethasone and increase the dose of morphine\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: Endotext, Content: Fat soluble vitamins should be replaced as their absorption may be limited in FCPD. If available, sublingual or parenteral formulations of vitamin D may be preferred, to guard against pancreatic osteodystrophy. Smoking and alcohol must be avoided altogether. Pain is a common symptom of FCPD and can occur due to acute inflammation of the pancreas, increased pressure within the parenchyma and the ductal system, ischemia of the gland, microvascular complications such as neuritis, and due to the space-occupying effect of pseudocysts. Abdominal pain is ideally managed by non-opioid analgesic, though in later stages their judicious use may be necessary. Subcutaneous octreotide, a synthetic somatostatin analogue, has been used to reduce the pain of chronic pancreatitis. It inhibits pancreatic secretion and increases the contractility of the sphincter of oddi."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> The most appropriate management is to administer amitriptyline or gabapentin, dexamethasone and increase the dose of morphine.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

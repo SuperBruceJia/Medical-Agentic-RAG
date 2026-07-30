@@ -1,0 +1,17 @@
+{
+    "background": "An investigator is studying the function of different enzymes in various human cell types. A subset of normal human cells with an elevated intracellular concentration of bisphosphoglycerate mutase is harvested and isolated. Which of the following is most likely to be absent in these cells?",
+    "option": "\nA. \u03b1-ketoglutarate dehydrogenase \nB. Pyruvate kinase \nC. Glutathione reductase \nD. Carbonic anhydrase\n",
+    "ground_truth": "A",
+    "prediction": "D",
+    "document": [
+        "ID: wiki20220301en191, Content: In 1977, Badwey first demonstrated phosphoglycolate phosphatase activity in human erythrocytes and speculated that the enzyme\u2019s activity may function to protect red cells from inadvertently formed phosphoglycolate, which is synthesized by pyruvate kinase. The implication of phosphoglycolate phosphatase\u2019s role in human red blood cells was discovered when its substrate, phosphoglycolate, was shown to be a potent activator of the enzyme 2,3-bisphosphoglycerate phosphatase(2,3-DPG), another hydrolase which catalyzes the metabolic reaction of 2,3-bisphosphoglycerate to 3-phosphoglycerate. In the presence of 0.02 mM phosphoglycolate, the phosphatase activity of 2,3-DPG is activated more than 1000-fold."
+    ],
+    "response": {
+        "content": " <final_result>D. Carbonic anhydrase</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

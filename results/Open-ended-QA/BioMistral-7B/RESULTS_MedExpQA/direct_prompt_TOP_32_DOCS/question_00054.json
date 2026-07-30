@@ -1,0 +1,17 @@
+{
+    "background": "A 14-year-old female patient in good general condition presents since 4 days ago a very pruritic generalized cutaneous eruption formed by erythematous-edematous plaques between 2 and 15 cm in diameter without desquamation with a tendency to acquire an annular morphology that individually disappear in less than 24 hours. The mucous membranes are respected. Your first diagnostic impression would be:",
+    "option": "\nA. Urticaria \nB. Rubella \nC. Toxicoderma \nD. Staphylococcal toxic shock \nE. Scabies\n",
+    "ground_truth": "A",
+    "prediction": "Drug reaction (TEN)",
+    "document": [
+        "ID: pubmed23n0701, Content: The term \"urticaria multiforme\" has recently been proposed to replace acute annular urticaria and refers to a benign cutaneous hypersensitivity reaction characterized by the acute onset of large, polycyclic, and annular wheals with ecchymotic centers. It is associated with acral and facial angioedema, dermatographism, favorable response to antihistamines, and a self-limited course. It is most often mistaken for erythema multiforme and occasionally for serum sickness-like reaction. We report a case of urticaria multiforme in a 4-month-old infant, followed by a review of the literature."
+    ],
+    "response": {
+        "content": " <final_result>Drug reaction (TEN)</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

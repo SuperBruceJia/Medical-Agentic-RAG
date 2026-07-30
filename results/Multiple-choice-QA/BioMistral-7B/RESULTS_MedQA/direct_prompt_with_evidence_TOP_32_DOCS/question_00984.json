@@ -1,0 +1,17 @@
+{
+    "background": "A 70-year-old man is brought to the emergency department by his wife for incomprehensible speech. Upon first inspection you note the man is drooling and his eyes are tearing excessively. The patient's wife explains that the man was tilling the fields on the family beet farm when she found him collapsed on a pile of freshly picked beets. The patient seemed confused so the wife brought him in promptly, and states it has only been ten minutes since the patient was found down in the fields. Physical exam is deferred due to a confused and combative patient who is speaking clearly yet his sentences do not make any sense. The patients clothes are removed in the ED. Vital signs are currently being obtained. Which of the following is the best initial step in management?",
+    "option": "\nA. Neostigmine \nB. Physostigmine \nC. 2-pralidoxime \nD. Intubation\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: Bronchodilators and steroids may be used for pulmonary symptoms. If the primary exposure is KNOWN to be lewisite, an antidote is available \u2013 British Anti-Lewisite. Pulmonary agents such as Phosgene (smells of freshly mown hay) and Chlorine gases are choking agents causing predominantly respiratory symptoms and act as irritants. Presentation is notable for noncardiogenic pulmonary edema, though this is not immediate and may not be observed by prehospital providers. Treatment is the removal of the agent, and further treatment is supportive including bronchodilators as well as increased PEEP settings if intubated. Nerve agents such as Sarin, Soman, Tabun, VX cause the victims to exhibit the SLUDGE and \u201cKiller B\u2019s\u201d mnemonic and include salivation, lacrimation, urination, and defecation."
+    ],
+    "response": {
+        "content": " <final_result>D. Intubation</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

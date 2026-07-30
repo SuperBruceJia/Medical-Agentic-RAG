@@ -1,0 +1,17 @@
+{
+    "background": "An investigator is studying the cell morphologies of the respiratory tract. He obtains a biopsy from the mainstem bronchus of a patient. On microscopic examination, the biopsy sample shows uniform squamous cells in layers. Which of the following best describes the histologic finding seen in this patient?",
+    "option": "\nA. Metaplasia \nB. Normal epithelium \nC. Dysplasia \nD. Anaplasia\n\"\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: wiki20220301en099, Content: Structure The respiratory epithelium lining the upper respiratory airways is classified as ciliated pseudostratified columnar epithelium. This designation is due to the arrangement of the multiple cell types composing the respiratory epithelium. While all cells make contact with the basement membrane and are, therefore, a single layer of cells, the nuclei are not aligned in the same plane. Hence, it appears as though several layers of cells are present and the epithelium is called pseudostratified (falsely layered). The respiratory mucosa transitions to simple cuboidal epithelium and finally to simple squamous epithelium in the alveolar ducts and alveoli."
+    ],
+    "response": {
+        "content": " <final_result>A. Metaplasia</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

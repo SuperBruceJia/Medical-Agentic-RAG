@@ -1,0 +1,51 @@
+{
+    "background": "A 26-year-old man presents to his physician with a history of diarrhea and vomiting for the past 24 hours. On physical examination, his temperature is 36.9ºC (98.4ºF), pulse rate is 110/min, blood pressure is 102/74 mm Hg, and respiratory rate is 16/min. A resident working under the physician plots a Darrow-Yannet diagram for the patient. The diagram is shown in the picture where the green dotted line represents the new fluid status. Which of the following is most likely to show increased secretion in this patient?",
+    "option": "\nA. B-type natriuretic peptide \nB. Bradykinin \nC. Renin \nD. Vasoactive intestinal peptide\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: If severe, the loss of fluid and electrolytes can result in cardiac arrhythmias, myopathy, tetany, and hypovolemic shock. Diagnosis of VIPoma is made in patients with secretory diarrhea usually greater than 3.0 liters per day with a serum VIP level around 250 to 500 pg/ml (reference range is less than 190 pg/ml). Secretory diarrhea has a low fecal osmotic gap of less than 50 mOsm/kg. It is important to repeat levels of VIP to confirm diagnosis since levels may not be elevated between episodes of watery diarrhea. It is also imperative to determine VIP levels when the patient is symptomatic, as the VIPoma may only secrete VIP intermittently. Hence, a normal level may be a false negative. Among children suspected of having VIPoma, catecholamine levels should also need to be measured. Levels of pancreatic polypeptide are elevated in tumors originating from the pancreas. Electrolyte abnormalities include hypokalemia, hypochlorhydria, hypomagnesemia, hyperglycemia, and hypercalcemia.",
+        "ID: PMC6157587, Content: Her review of systems was positive for decreased appetite, subjective fever with frequent rigours and sweats. She denied measuring her temperature at home. Social history was significant for intravenous cocaine and subcutaneous morphine abuse. Family history was positive for premature coronary artery disease in her brother and pancreatic cancer in her son. On physical examination, her vital signs were as follows: blood pressure 175/103 mm Hg, heart rate 113 beats per minute, temperature 36.7°C, respiratory rate 22 per minute and oxygen saturation 98% on room air. Her oral mucosa was dry. There was reproducible chest tenderness in the left lower side. Heart sounds S1 and S2 were heard without any murmurs, rubs or gallops. Lungs were clear to auscultation with good air entry bilaterally. Her abdomen appeared normal on gross inspection. Normal bowel sounds were heard in all four quadrants.",
+        "ID: NEJMcpc2402499, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900598, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC6356450, Content: ",
+        "ID: NEJMcpc1913476, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Jugular venous distention is another classical finding that must be assessed in all patients with HF. In patients with elevated left-sided filling pressures, hepatojugular reflux (sustained increase in JVP of >4 cm after applying pressure over the liver with the patient lying at a 45° angle) is often seen. Patients with Stage D HF may show signs of poor perfusion, such as hypotension, reduced capillary refill, cold extremities, poor mentation, and reduced urine output. There may be pulsus alternans (an alternating weak and strong pulse), suggestive of severe ventricular dysfunction. The pulse can be irregular in the presence of atrial fibrillation or ectopic beats. Some degree of peripheral edema is present with most HF. Weight gain is another method for assessing volume retention, and precise daily weights can be a useful monitoring tool.",
+        "ID: Endotext, Content: Hypertonic saline infusion is then commenced, initially with a bolus dose of 250 ml given over 10 – 15 minutes, followed by a slower infusion rate of 0.15 ml/Kg/min. Serum sodium and osmolality are measured every 30 minutes. The infusion is terminated once the serum sodium is ≥150 mOsm/L. Typically, protocols allow up to a maximum of 3 hours of infusion. At this point, a plasma copeptin is measured and the patient is asked to drink water at 30ml/Kg within 30 minutes. This is followed by intravenous infusion of 5% glucose (dextrose) at 500 ml/hour for one hour. Serum sodium is measured once more after completing the 5% glucose infusion to ensure its return to normal values. Vital parameters, including blood pressure and heart rate must be constantly assessed, preferably on a monitor."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 26-year-old man presents to his physician with a history of diarrhea and vomiting for the past 24 hours. On physical examination, his temperature is 36.9ºC (98.4ºF), pulse rate is 110/min, blood pressure is 102/74 mm Hg, and respiratory rate is 16/min. A resident working under the physician plots a Darrow-Yannet diagram for the patient. The diagram is shown in the picture where the green dotted line represents the new fluid status. Which of the following is most likely to show increased secretion in this patient?\n</background>\n\nThe available answer options are:\n<option>\n\nA. B-type natriuretic peptide \nB. Bradykinin \nC. Renin \nD. Vasoactive intestinal peptide\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-22471e9a5e2e40119aca64760a8ab3dd",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. B-type natriuretic peptide (BNP) is a hormone that is secreted by the heart in response to increased wall tension in the ventricles. It has natriuretic, diuretic, and vasodilatory properties, which are not directly relevant to the patient's symptoms of diarrhea and vomiting.\\nB. Bradykinin is a potent vasodilator and can increase vascular permeability and cause smooth muscle contraction. It is involved in inflammation and pain but is not typically associated with gastrointestinal symptoms.\\nC. Renin is an enzyme produced by the kidneys and is part of the renin-angiotensin-aldosterone system (RAAS). It is released in response to low blood pressure, low sodium levels, or decreased blood flow to the kidneys. However, the patient's blood pressure is within normal limits, and there is no indication of dehydration severe enough to trigger renin release.\\nD. Vasoactive intestinal peptide (VIP) is a neuropeptide that has a wide range of functions, including increasing intestinal secretion, which is directly relevant to the patient's symptoms of diarrhea and vomiting.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the analysis, the most likely option to show increased secretion in this patient is:\n\n<final_result>D. Vasoactive intestinal peptide</final_result>\n\nVasoactive intestinal peptide (VIP) is a neuropeptide that has a wide range of functions, including increasing intestinal secretion. Given the patient's symptoms of diarrhea and vomiting, VIP is the most relevant option among the choices provided.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

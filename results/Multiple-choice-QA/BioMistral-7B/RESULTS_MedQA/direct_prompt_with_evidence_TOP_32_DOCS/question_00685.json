@@ -1,0 +1,17 @@
+{
+    "background": "A healthy 21-year-old man undergoes physical fitness testing prior to long-term submarine deployment. To evaluate his pulmonary function, lung and thoracic compliance are measured at different system pressures. A graph of the relationship between his lung volume and transpulmonary pressure is shown. The dotted line in this graph corresponds to which of the following lung volumes?",
+    "option": "\nA. Inspiratory capacity \nB. Tidal volume \nC. Functional residual capacity \nD. Total lung capacity\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: As oxygen demand increases and carbon dioxide builds up (i.e., exercise), the lungs will accommodate by increasing the respiratory rate to facilitate the diffusion of these gases. Chest wall compliance counteracts the force of lung compliance, attempting to increase lung volume (contrary to lung compliance, where the lungs attempt to decrease volume) Poiseuille\u2019s law describes airway resistance, the law states: R = (8*n*l)/(pi * r ^4), where R = resistance, n = viscosity of air, l = length of the airway, and r = radius of the airway. It is essential to note the inverse fourth power relationship between the radius of the airway and the resistance. Small adjustments in airway radius will substantially alter the resistance. Pulmonary function tests (PFTs) serve the purpose of both the investigation and monitoring of patients with pulmonary disease. They provide information relating to both large and small airways, lung parenchyma, and pulmonary capillary bed."
+    ],
+    "response": {
+        "content": " <final_result>D. Total lung capacity</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

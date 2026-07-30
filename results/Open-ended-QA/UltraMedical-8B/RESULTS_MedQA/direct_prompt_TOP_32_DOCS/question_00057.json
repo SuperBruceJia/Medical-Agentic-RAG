@@ -1,0 +1,19 @@
+{
+    "background": "A 15-year-old woman presents with fever, altered mental status and a petechial rash on her lower extremities and back since yesterday evening. She also says she has been nauseous for the past 3 hours and has vomited twice. The patient mentions she has had heavy menstrual bleeding for the past few days. Her blood pressure is 95/80 mm Hg and her temperature is 40.0°C (104.0°F). On physical examination, the patient appears diaphoretic. A pelvic examination reveals a tampon in her vagina. Binding and activation of which of the following T cell receptors is responsible for this patient’s most likely condition?",
+    "option": "\nA. B7 receptor \nB. Variable β-sequence of the T cell receptor \nC. CD3 \nD. IgCAM\n",
+    "ground_truth": "B",
+    "prediction": "MHC class II",
+    "document": [
+        "ID: NEJMcpc2107344, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Stigmata of liver disease such as caput medusa, spider angiomas, jaundice, or gynecomastia may be seen with hepatic failure. If the patient is not immunosuppressed rectal examination may be indicated by symptoms or for evaluation of melena or hematochezia. CNS-related problems may include meningitis, focal demyelinating lesions, or malignancies from immunosuppression. Presenting complaints could range from headaches, meningismus, altered mental status, vision changes, focal weakness, or seizures. History and physical should be directed based on the patient’s HIV status and a weighted differential considering the presenting complaints and symptoms. Infection should always be suspected; therefore, asking about the CD4 status, headache, fevers, sick contacts, and prophylaxis should be explored.",
+        "ID: StatPearls, Content: There is a spectrum of presentations for this condition depending on the severity and duration of infection. On examination of the abdomen, there may be a palpable, tender suprapubic mass and inguinal lymphadenopathy. On inspection of the genitalia, malodorous discharge or frank pus may come from the urethra. The clinician may find tachycardia, hypotension, and pyrexia when taking basic vital signs. Blood tests often show leukocytosis and a raised C-reactive protein (CRP). Blood cultures should be taken; however, these often do not isolate an organism. All patients with a differential of pyocytis should be catheterized. This has dual diagnostic and therapeutic benefits. A sample of the bladder contents should be taken for microbiology, cultures, and sensitivities. Most common organisms isolated are .,and . have also been isolated."
+    ],
+    "response": {
+        "content": "<final_result>MHC class II</final_result>\n\nThe patient's presentation with fever, altered mental status, petechial rash, and a tampon in situ is highly suggestive of Toxic Shock Syndrome (TSS). TSS is caused by toxins produced by Staphylococcus aureus or, less commonly, Streptococcus pyogenes. The toxins involved in TSS act as superantigens, which are able to bind to MHC class II molecules on antigen-presenting cells and T cell receptors (specifically the variable region of the beta chain of the T cell receptor) without the need for antigen processing. This leads to the non-specific activation of a large population of T cells, resulting in the release of cytokines and the clinical features of TSS. The heavy menstrual bleeding and the presence of a tampon in this patient's case are a classic epidemiological association with TSS, as tampons can serve as a nidus for bacterial growth.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 65-year-old man with metastatic lung cancer has been experiencing severe, unremitting pain. He has required escalating doses of oral morphine, but is now having dose limiting side-effects. His pain management team recommends using a medication that can reduce his opioid need through interaction with the NMDA-receptor. Which of the following was the most likely recommended agent?",
+    "option": "\nA. Propofol \nB. Ketamine \nC. Fentanyl \nD. Midazolam\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: Ketamine for Chronic Non-Cancer Pain A 2023 Update, Content: Pharmacological interventions considered for chronic non-cancer pain include nonopioid analgesics (e.g., nonsteroidal anti-inflammatory drugs, acetaminophen), antidepressants, antiepileptic drugs, other adjuvant medications (e.g., topical agents, cannabis and cannabinoids), opioids, and infusion therapies (e.g., ketamine, lidocaine). Ketamine, an -methyl-D-aspartate receptor antagonist, has been approved and primarily used as an anesthetic induction drug in doses ranging between 1 and 4.5 mg/kg. As it also interacts with other receptors, ketamine has been explored for other indications such as depressive disorders, suicidal ideation, substance use disorders, anxiety disorders, refractory status epilepticus, bronchial asthma exacerbations, and pain management."
+    ],
+    "response": {
+        "content": " <final_result>B. Ketamine</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 67-year-old man is brought to the emergency department with severe, crushing, retrosternal chest pain for the last 45 minutes. The pain radiates to his left shoulder and is associated with sweating. The past medical history is significant for hypercholesterolemia, for which he takes lovastatin. He smoked as a youth but quit at 40 years of age. On arrival at the emergency department, the vital signs were as follows: pulse 58/min, respiratory rate 22/min, and blood pressure 90/56 mm Hg. He is sweating profusely. The jugular venous pulse is visible 2.5 cm above the sternal angle. Auscultation reveals soft S1 and S2 heart sounds with an added S4 and bilateral inspiratory crackles at the lung bases. The electrocardiogram shows ST-elevations in leads V1 and V2. A diagnosis of an anteroseptal infarction is made. The patient was given aspirin on the way to the hospital. He is started on dopamine, morphine, nitroglycerin, and streptokinase. Which of the following would be the most concerning development over the next 24h this patient?",
+    "option": "\nA. Hemoptysis \nB. Easy fatigability \nC. Persistent ST-segment elevation \nD. Shortness of breath\n",
+    "ground_truth": "A",
+    "prediction": "Ventricular tachycardia",
+    "document": [
+        "ID: pubmed23n0564, Content: A 79-year-old woman was out in the garden having lunch on a hot summer's day. She developed stabbing chest pains more severe on her left side, associated with radiation down her left arm. Severity was 7 out of 10. There was no relief of pain with glyceryl trinitrate spray. Risk factors for ischaemic heart disease include hyperlipidaemia, being an ex-smoker 40 years ago, no history of diabetes or hypertension. There was a family history of her father having a myocardial infarction at the age of 54. ECG revealed widespread deep symmetrical T-wave inversion in the chest leads and lateral limb leads. The patient's serum creatine kinase level was 180 IU/l (normaL range 30-135), troponin I level was 6.56 g/l (normal range 0-0.10), D-dimer was negative and random serum cholesterol level was 5.3 mmol/l (3.8-5.2). Significant coronary stenoses were excluded. A left ventriculogram revealed a hyperkinetic base and a dyskinetic apical region of the left ventricle. Echocardiography showed normal valves, basal septal hypertrophy and a dilated akinetic apex, with the region of akinesia spanning more than the arterial territory. Takotsubo cardiomyopathy. Treatment with aspirin, ACE inhibitor, beta blocker and a statin."
+    ],
+    "response": {
+        "content": " <final_result>Ventricular tachycardia</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

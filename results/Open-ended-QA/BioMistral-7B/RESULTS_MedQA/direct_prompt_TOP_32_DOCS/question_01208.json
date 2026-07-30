@@ -1,0 +1,17 @@
+{
+    "background": "Which of the following patient presentations seen in a pediatric immunology clinic is most consistent with a diagnosis of Bruton's agammaglobulinemia?",
+    "option": "\nA. A 15-month-old girl who has had repeated otitis media, pneumonia, and progressive clumsiness since beginning to walk in the past three months \nB. A 10-month-old boy who has had recurrent viral infections as well as hypocalcemia during neonatal period \nC. A 4-year-old girl who has had repeated oral candidasis in the past nine months \nD. A 9-month-old boy who has had recurrent otitis media and pneumococcal pneumonia in the past three months\n",
+    "ground_truth": "D",
+    "prediction": "A 2-year-old male child who presents with recurrent infections, especially pneumonia, otitis media, and sinusitis, and a history of failure to thrive and chronic diarrhea is most consistent with a diagnosis of Bruton's agammaglobulinemia.",
+    "document": [
+        "ID: StatPearls, Content: In patients who develop severe life-threatening infections or recurrent respiratory tract infections despite antibiotic therapy, a trial of antibody replacement therapy in the form of intravenous immunoglobulin (IVIG) is indicated. Routine immunizations should be performed, including a conjugated heptavalent pneumococcal vaccine for routine immunization in children beginning at age 2 months. Due to the frequency of ear infections, the placement of tympanostomy tubes should be considered. Functional endoscopic sinus surgery (FESS) for chronic sinusitis may also be a consideration. X-linked (Bruton) agammaglobulinemia: recurrent bacterial infections affect boys, and genetic studies may reveal the presence of Bruton tyrosine kinase (BTK) mutations). Common variable immunodeficiency: recurrent bacterial infections usually later in life (second-fourth decade). Diagnosis is verified once all causes of immunodeficiency have been ruled out."
+    ],
+    "response": {
+        "content": " <final_result>A 2-year-old male child who presents with recurrent infections, especially pneumonia, otitis media, and sinusitis, and a history of failure to thrive and chronic diarrhea is most consistent with a diagnosis of Bruton's agammaglobulinemia.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

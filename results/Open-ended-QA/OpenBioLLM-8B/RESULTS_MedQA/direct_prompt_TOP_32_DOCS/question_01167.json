@@ -1,0 +1,19 @@
+{
+    "background": "A 3-year-old boy is brought to the clinic by his parents because he ‘hasn’t been himself lately’ and reportedly gets tired very easily from his swimming classes in comparison to the other kids. He also ‘can’t catch his breath’ at times. The mother also reports that he seems to be slightly shorter than other children his age. His temperature is 36.6°C (97.9°F), blood pressure is 110/70 mm Hg, and respiratory rate is 14/min. On auscultation, a localized harsh pansystolic murmur is heard over the left sternal border at the level of the 2nd–3rd intercostal space. The murmur becomes louder when the patient is asked to squat. An echocardiogram is performed. Which of the structures below gives rise to the defective structure that is causing this patient’s symptoms?",
+    "option": "\nA. Endocardial cushion \nB. Infundibular septum \nC. 3rd pharyngeal arch \nD. Rathke’s pouch\n",
+    "ground_truth": "A",
+    "prediction": "{'content': \"The defective structure causing this patient's symptoms is the aortic valve. The aortic valve gives rise to the stenotic valve that is causing the harsh pansystolic murmur heard over the left sternal border.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: StatPearls, Content: The average age of development of cyanosis is 2 days. Measured oxygen (O ) saturation can be variable. A small number of patients (16%) can show low O saturation at rest and a modest drop in levels with crying; this can be moderately improved with oxygenation. A precordial bulge can be present on physical examination, though it is not a reliable indicator. However, over 50% of patients have a pulmonary systolic ejection murmur, the intensity of which can vary from grade 1 to grade 3. The murmurs can be heard clearest along the left sternal border. The second heart sound at the cardiac base is single mainly, though sometimes it can have a very close split and rarely have an ejection click.",
+        "ID: PMC11177271, Content: A term male newborn with a gestational age of 38 weeks and a weight of 3800 g presented with severe respiratory distress immediately after birth. He was transferred to the neonatal intensive care unit and required endotracheal intubation for ventilatory support. On a physical examination, tachycardia, tachypnea, generalised oedema and hepatomegaly were observed. A grade IV/VI pansystolic murmur was heard at the apex with an active precordium. A chest X-ray revealed marked cardiomegaly (figure 1). An ECG showed sinus rhythm with evidence of left atrial (LA) enlargement. Transthoracic echocardiography revealed severe enlargement of the LA and left ventricle (LV), moderate tricuspid regurgitation (estimated tricuspid regurgitation pressure gradient of 50 mm Hg), severe MR, absence of MS and a small amount of pericardial effusion. The LV ejection fraction was 66%.",
+        "ID: NEJMcpc1601838, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The defective structure causing this patient's symptoms is the aortic valve. The aortic valve gives rise to the stenotic valve that is causing the harsh pansystolic murmur heard over the left sternal border.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

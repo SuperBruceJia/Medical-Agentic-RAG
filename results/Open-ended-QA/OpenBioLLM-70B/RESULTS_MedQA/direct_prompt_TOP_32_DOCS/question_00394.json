@@ -1,0 +1,12 @@
+{
+    "background": "A 54-year-old woman presents with fatigue, malaise, and shortness of breath over the past 5 months. Past medical history is significant for rheumatoid arthritis diagnosed 23 years ago for which she takes naproxen as needed. Her vital signs include: temperature 36.9°C (98.4°F), blood pressure 135/88 mm Hg, pulse 92/min. Physical examination is significant for conjunctival pallor and bilateral ulnar deviation of the metacarpophalangeal joints. Laboratory findings are significant for the following:\nHemoglobin 9.2 g/dL\nMean corpuscular volume 76 fL\nLeukocyte count 7,000/mm3\nPlatelet count 220,000/mm3\nSerum ferritin 310 ng/mL\nErythrocyte sedimentation rate 85 mm/h\nWhich of the following is a feature of this patient's anemia?",
+    "option": "\nA. ↑ serum transferrin receptors \nB. ↑ transferrin saturation \nC. Upregulation of hepcidin \nD. ↑ reticulocyte count\n",
+    "ground_truth": "C",
+    "prediction": "Microcytic anemia",
+    "document": [
+        "ID: NEJMcps1900774, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1909627, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1502149, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': \"<final_result>Microcytic anemia</final_result> The patient's laboratory findings of a low mean corpuscular volume (MCV) of 76 fL and a low hemoglobin level of 9.2 g/dL are indicative of microcytic anemia. This type of anemia is characterized by small red blood cells and is commonly associated with iron deficiency, which can be caused by chronic blood loss or inadequate dietary intake of iron. The patient's history of rheumatoid arthritis and the use of naproxen, a nonsteroidal anti-inflammatory drug (NSAID), could contribute to gastrointestinal bleeding, leading to iron deficiency anemia.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

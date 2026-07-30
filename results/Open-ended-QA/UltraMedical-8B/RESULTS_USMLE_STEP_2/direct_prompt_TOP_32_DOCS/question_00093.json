@@ -1,0 +1,19 @@
+{
+    "background": "A 65-year-old man with mild hypertension comes to the veterans’ administration outpatient clinic because he is concerned about having an abdominal aortic aneurysm. He says he feels well. His medications are metoprolol and lisinopril. His older brother, who was \"seemingly in good health,\" recently underwent emergency repair of a ruptured abdominal aortic aneurysm that had not been diagnosed previously. The patient retired from the military 15 years ago. He smoked one-half pack of cigarettes daily for 20 years but quit 20 years ago. He is 183 cm (6 ft 0 in) tall and weighs 84 kg (185 lb); BMI is 25 kg/m². Pulse is 72/min and regular, and blood pressure is 140/85 mm Hg. Abdominal examination shows no organomegaly or tenderness to palpation. The aortic pulsation is estimated at 3 cm in width. A midepigastric bruit is heard. The remainder of the examination shows no abnormalities. Which of the following is the most appropriate next step in diagnosis?",
+    "option": "\nA. CT scan of the abdomen and pelvis \nB. Digital angiography of the aorta \nC. Duplex ultrasonography of the abdomen \nD. X-ray of the abdomen \nE. No diagnostic imaging is indicated\n",
+    "ground_truth": "C",
+    "prediction": "Abdominal ultrasound",
+    "document": [
+        "ID: NEJMcpc2100278, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913468, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100278, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Abdominal ultrasound</final_result>\n\nThe patient has a family history of abdominal aortic aneurysm (AAA), which is a significant risk factor for the development of this condition. Although his blood pressure is elevated, it is not in the hypertensive crisis range, and he is already on antihypertensive therapy with metoprolol and lisinopril. The physical examination findings of a wide aortic pulsation and a midepigastric bruit further raise the suspicion for AAA.\n\nThe most appropriate next step in diagnosis for a patient with suspected AAA is abdominal ultrasound. This non-invasive test is the initial imaging modality of choice for the detection of AAA due to its high sensitivity and specificity. It is also widely available and cost-effective. If the ultrasound confirms the presence of an AAA, further management would depend on the size of the aneurysm and the presence of symptoms or risk factors for rupture.\n\nAdditional imaging modalities such as computed tomography (CT) angiography, magnetic resonance angiography (MRA), or digital subtraction angiography (DSA) may be considered if the ultrasound findings are inconclusive or if further evaluation of the aneurysm's anatomy is required. However, these tests are typically reserved for preoperative planning or when the ultrasound results are indeterminate.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

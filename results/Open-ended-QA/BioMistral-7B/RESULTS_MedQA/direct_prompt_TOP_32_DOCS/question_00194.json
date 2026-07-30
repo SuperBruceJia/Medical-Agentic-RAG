@@ -1,0 +1,17 @@
+{
+    "background": "A 3-year-old boy is brought to the pediatrician because of abdominal pain and constipation for 3 weeks. His mother says he has been increasingly irritable recently. His vocabulary consists of 50 words and he does not use sentences. Physical examination shows pale conjunctivae and abdominal tenderness. He refers to himself by name but is unable to name body parts or count to three. Peripheral blood smear shows small, pale red blood cells with basophilic stippling. Which of the following processes is most likely impaired in this patient?",
+    "option": "\nA. Conversion of ferrous iron to ferric iron \nB. Conversion of porphobilinogen to hydroxymethylbilane \nC. Conversion of aminolevulinic acid to porphobilinogen \nD. Conversion of uroporphyrinogen III to coproporphyrinogen III\n",
+    "ground_truth": "C",
+    "prediction": "The patient is experiencing anemia. ",
+    "document": [
+        "ID: NEJMcpc2107354, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": " <final_result>The patient is experiencing anemia. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

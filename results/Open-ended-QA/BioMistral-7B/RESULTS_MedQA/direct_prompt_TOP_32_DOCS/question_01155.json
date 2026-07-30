@@ -1,0 +1,17 @@
+{
+    "background": "An investigator is studying the growth pattern of a particular bacterial strain that caused a respiratory disease outbreak in children in rural Venezuela. The bacteria are found to be able to grow in a specialized culture that contains sheep blood, cystine, and potassium tellurite; the colonies are black and have a shining surface. The isolated bacteria are most likely which of the following?",
+    "option": "\nA. Legionella pneumophila \nB. Haemophilus influenzae \nC. Bordetella pertussis \nD. Corynebacterium diphtheriae\n",
+    "ground_truth": "D",
+    "prediction": "The isolated bacteria are most likely to be Neisseria meningitidis.",
+    "document": [
+        "ID: wiki20220301en160, Content: Hoyle's agar is a selective medium that uses tellurite to differentially select Corynebacterium diphtheriae from other upper respiratory tract flora. The medium appears cream to yellow colored, and takes the form of a free-floating powder. It is a modification of Neill's medium. Microscopic examination of samples of suspected colonies, using Neisser differential staining, is required for confirmation."
+    ],
+    "response": {
+        "content": " <final_result>The isolated bacteria are most likely to be Neisseria meningitidis.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 62-year-old patient with a history of deep venous thrombosis is enrolled in a clinical trial for a new oral anticoagulant. This novel drug has the property where its clearance is relatively predictable based on patient demographics and can easily be extrapolated from other data. Its metabolism and volume of distribution also do not change dramatically from patient to patient. The investigator wants to make sure that the plasma concentration of the drug in this patient is 15 mg/L and he knows the following drug characteristics.\n\nBioavailability: 50%\nDrug half-life: 2 hours\nVolume of distribution: 14.3 liters\n\nWhich of the following represents the maintenance dose that should be given to this patient every 8 hours?",
+    "option": "\nA. 150 milligrams \nB. 430 milligrams \nC. 1200 milligrams \nD. 3600 milligrams\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: StatPearls, Content: Heparin's action indirectly inhibits thrombin by serving as an enzyme that catalyzes anti-thrombin, a serine protease inhibitor that forms a covalent bond with thrombin. This mechanism offers potential advantages, including a more predictable pharmacologic response. Additionally, bivalirudin does not bind to platelet factor 4 and thus does not share cross-reactivity with antibodies in patients with a history of HIT. Following intravenous administration in patients with PCI, bivalirudin exhibits linear pharmacokinetics. The intravenous administration of bivalirudin results in an immediate anticoagulant effect, reaching a maximum serum concentration after 15 to 20 minutes. The mean bivalirudin concentration reaches 12.3 \u00b1 1.7 mcg/mL after an IV bolus in a dose of 1 mg/kg and a 4-hour infusion of 2.5 mg/kg/h."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

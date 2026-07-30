@@ -1,0 +1,19 @@
+{
+    "background": "A 12-year-old girl is brought to the office because of a 2-day history of chest pain. She also had a 3-day history of fever that has since resolved. When she lies down, the pain worsens and she has shortness of breath. Her temperature is 37°C (98.6°F). A friction rub is heard. Which of the following is the most likely causal infectious agent?",
+    "option": "\nA. Coxsackievirus \nB. Mumps virus \nC. Staphylococcus aureus \nD. Staphylococcus epidermidis \nE. Viridans streptococcus\n",
+    "ground_truth": "A",
+    "prediction": " Mycoplasma pneumoniae ",
+    "document": [
+        "ID: NEJMcpc1909620, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: The incubation period also varies within syndromes, and maximum transmission occurs within the first two weeks of infection. Exanthema presents as maculopapular eruptions surrounded by an erythematous halo. They appear on the face and neck and then spread to the trunk and extremities within twenty-four hours. The lesions spare the palms and soles. They can be associated with petechiae and cervical adenopathy. Aseptic meningitis presents as fever and irritability in infants and as fever, headache, stiff neck, nausea, and vomiting in children or adults. are known to be associated with epidemic pleurodynia or Bornholm disease. Pleurodynia is characterized by chest pain that worsens with breathing and can often be confused with myocardial infarction. The pain can last from two days to two weeks. Many patients have associated fever, abdominal pain, and tender muscles of the trunk and extremities.",
+        "ID: NEJMcps2311297, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result> Mycoplasma pneumoniae </final_result>\n\nThe clinical presentation of chest pain that worsens when lying down, a history of fever, and the presence of a friction rub on auscultation are suggestive of acute pericarditis. In children, Mycoplasma pneumoniae is a common cause of atypical pneumonia, which can be associated with pericarditis. While viral etiologies such as Coxsackievirus are also common causes of pericarditis in children, Mycoplasma pneumoniae is a significant consideration given the history of fever and respiratory symptoms. Other potential causes include bacterial infections like Streptococcus pyogenes, but Mycoplasma pneumoniae is more commonly associated with atypical presentations of pericarditis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

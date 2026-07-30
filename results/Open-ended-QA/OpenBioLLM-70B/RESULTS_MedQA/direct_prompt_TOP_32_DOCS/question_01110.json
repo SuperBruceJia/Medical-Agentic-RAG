@@ -1,0 +1,12 @@
+{
+    "background": "A previously healthy 16-year-old boy comes to the physician because of a 5-day history of pain at the back of his left ankle. His mother had a myocardial infarction at 54 years. His BMI is 23 kg/m2. There is tenderness above the left posterior calcaneus and a firm, 3-cm, skin-colored nodule that moves with the left Achilles tendon. A photomicrograph from a biopsy of the nodule is shown. Serum studies in this patient are most likely to show increased levels of which of the following?",
+    "option": "\nA. Rheumatoid factor \nB. Angiotensin converting enzyme \nC. Low-density lipoprotein \nD. Triglycerides\n",
+    "ground_truth": "C",
+    "prediction": "Increased levels of LDL",
+    "document": [
+        "ID: NEJMcpc1916257, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1916257, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1909623, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": "{'content': \"<final_result>Increased levels of LDL</final_result>  The patient's presentation with a firm, skin-colored nodule above the left posterior calcaneus that moves with the Achilles tendon, along with a family history of myocardial infarction, suggests the possibility of a xanthoma. Xanthomas are lipid-rich nodules that can occur in various parts of the body and are often associated with dyslipidemias, particularly elevated levels of low-density lipoprotein (LDL) cholesterol. Given the patient's symptoms and risk factors, serum studies are most likely to show increased levels of LDL cholesterol.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

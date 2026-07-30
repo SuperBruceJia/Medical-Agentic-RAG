@@ -1,0 +1,17 @@
+{
+    "background": "A 2-year-old boy is brought to the physician for evaluation of pallor and increasing lethargy for 2 days. One week ago, he experienced abdominal pain, vomiting, and bloody diarrhea that have since subsided. The patient's father states that they returned early from a 6-week roadtrip in Mexico because of these symptoms. His parents have been giving him oral rehydration solution. His immunizations are up-to-date. He appears pale. His temperature is 38.4\u00b0C (101.1\u00b0F), pulse is 130/min, respirations are 35/min, and blood pressure is 95/50 mm Hg. Examination shows scleral icterus. The abdomen is soft and nontender; there is no rebound or guarding. Bowel sounds are hyperactive. The remainder of the examination shows no abnormalities. Laboratory studies show:\nHemoglobin 8.5 g/dL\nMean corpuscular volume 94 \u03bcm3\nLeukocyte count 18,000/mm3\nPlatelet count 45,000/mm3\nProthrombin time 12 sec\nPartial thromboplastin time 34 sec\nSerum\nUrea nitrogen 28 mg/dL\nCreatinine 1.6 mg/dL\nBilirubin\nTotal 2.5 mg/dL\nDirect 0.1 mg/dL\nLactate dehydrogenase 1658 U/L\nA blood smear shows schistocytes. Which of the following is the most likely diagnosis?\"",
+    "option": "\nA. Henoch-Sch\u00f6nlein Purpura \nB. Thrombotic thrombocytopenic purpura \nC. Hemolytic uremic syndrome \nD. Immune thrombocytopenic purpura\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: PMC9306225, Content: The white-cell count was 26,500 per cubic millimeter, with 91.0% neutrophils, 5.5% lymphocytes, 3.0% monocytes, 0.2% eosinophils, and 0.3% basophils. The hematocrit was 44.5%, and the platelet count was 541,000 per cubic millimeter. The serum sodium level was 130 mmol per liter, the chloride level 90 mmol per liter, the carbon dioxide level 25 mmol per liter, the blood urea nitrogen level 23 mg per deciliter (8.2 mmol per liter), the creatinine level 1.8 mg per deciliter (160 \u03bcmol per liter; baseline value [3 months before presentation], 0.7 mg per deciliter [62 \u03bcmol per liter]), the glucose level 264 mg per deciliter (14.7 mmol per liter), and the total bilirubin level 1.8 mg per deciliter (31 \u03bcmol per liter). The international normalized ratio was 1.4, and the partial-thromboplastin time was 27.0 seconds. The lactic acid level was 3.3 mmol per liter (normal range, 0.5 to 1.6)."
+    ],
+    "response": {
+        "content": " <final_result>B. Thrombotic thrombocytopenic purpura</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

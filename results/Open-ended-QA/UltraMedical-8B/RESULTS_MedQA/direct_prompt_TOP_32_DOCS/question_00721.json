@@ -1,0 +1,19 @@
+{
+    "background": "A 23-year-old woman comes to the physician because of a 2-month history of episodic headaches associated with dizziness, nausea, and vomiting. Over-the-counter pain medications have failed to reduce her symptoms. An MRI of the brain shows isolated dilation of the left lateral ventricle. This dilatation is most likely caused by blockade of which of the following structures?",
+    "option": "\nA. Arachnoid villi \nB. Interventricular foramen \nC. Median aperture \nD. Lateral apertures\n",
+    "ground_truth": "B",
+    "prediction": "Third ventricle",
+    "document": [
+        "ID: NEJMcpc2201241, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1913472, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Third ventricle</final_result>\n\nThe isolated dilation of the left lateral ventricle suggests that there is a blockage in the flow of cerebrospinal fluid (CSF) out of the lateral ventricle. The lateral ventricles are connected to the third ventricle by the lateral ventricular (or temporal) horn, and from the third ventricle, CSF flows into the fourth ventricle through the cerebral aqueduct (of Sylvius). A blockage in the cerebral aqueduct would cause dilation of the lateral ventricles on the side of the obstruction, which is consistent with the MRI findings. This condition is known as aqueductal stenosis and can lead to hydrocephalus if not treated. The third ventricle is the structure that, when blocked, would cause isolated dilation of one lateral ventricle.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

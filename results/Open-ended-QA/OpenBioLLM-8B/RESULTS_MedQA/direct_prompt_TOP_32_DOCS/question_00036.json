@@ -1,0 +1,19 @@
+{
+    "background": "A 65-year-old woman schedules an appointment with her physician for evaluation of weight loss and weakness. The weakness is more noticeable when climbing stairs and combing hair. The weakness improves after brief exercise. She also has bladder incontinence for the past 4 weeks and was given an anticholinesterase agent with no improvement. What is the most likely cause of the symptoms?",
+    "option": "\nA. Duchenne muscular dystrophy \nB. Hypothyroidism \nC. Myasthenia gravis \nD. Paraneoplastic syndrome from small cell carcinoma of the lung\n",
+    "ground_truth": "D",
+    "prediction": "{'content': \"The most likely cause of the patient's symptoms is Lambert-Eaton syndrome.\", 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: StatPearls, Content: Opsoclonus is the common manifestation in children, whereas ataxia is more prominent in adults. Myasthenia gravis: Most commonly seen in patients with thymoma and is clinically manifested as a weakness of voluntary muscles and diaphragmatic weakness. Anti-AchR (acetylcholine receptor) antibody is positive in those patients, and electromyography (EMG) shows a decremental response to repetitive nerve stimulation. Lambert-Eaton myasthenic syndrome (LEMS): It is caused due to impairment of voltage-gated calcium channels (VGCC) due to autoantibodies on the presynaptic membrane at the neuromuscular junction, which leads to decreased acetylcholine release. LEMS is strongly associated with small cell lung cancer (SCLC), about 3% of patients develop LEMS, and it can occur at any stage of the disease.",
+        "ID: StatPearls, Content: Oropharyngeal and ocular muscles are mildly affected, so eyelid ptosis and mild diplopia may also be present. Autonomic symptoms such as dry mouth, constipation, impotence in males, and postural hypotension may be seen. The triad of proximal muscle weakness, depressed reflexes, and autonomic dysfunction help in making the diagnosis. Similar to MG, LES can be diagnosed by looking for the antibodies. However, when LES is diagnosed, the more pressing issue is that it is a paraneoplastic syndrome and may be a sign of an underlying malignancy, most commonly small-cell lung cancer (50% to 70%). Treatment of LES includes addressing the underlying cause. Unfortunately, because it is associated with small-cell lung cancer, the cure is highly unlikely. For the symptomatic treatment guanidine, aminopyridines, or acetylcholinesterase inhibitors may be used. Amifampridine (3,4-diaminopyridine) is used to significantly improve muscle strength.",
+        "ID: pubmed23n0181, Content: Two disorders of neuromuscular transmission producing muscle weakness and easy fatigability which may confront the physician are myasthenia gravis and the myasthenic syndrome. The former has early symptoms and signs of oculobulbar and then extremity weakness with rapid decline of action potential and contractile strength with repetitive use and nerve-muscle stimulation. Anticholinesterases improve strength. The myasthenic syndrome has early symptoms and signs of pelvic girdle, pectoral girdle and proximal limb muscle weakness. This is worst when first starting to use or carry out nerve muscle stimulation in the rested muscles. It improves significantly for a time with use or on rapid stimulation, and then declines with continued activation. Deep tendon reflexes are sluggish or absent. Small cell carcinoma of the lung is often associated. Guanidine improves the strength. Other features and possible underlying mechanisms of the two disorders help to differentiate and treat them."
+    ],
+    "response": {
+        "content": "The most likely cause of the patient's symptoms is Lambert-Eaton syndrome.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "background": "A 59-year-old overweight woman presents to the urgent care clinic with the complaint of severe abdominal pain for the past 2 hours. She also complains of a dull pain in her back with nausea and vomiting several times. Her pain has no relation with food. Her past medical history is significant for recurrent abdominal pain due to cholelithiasis. Her father died at the age of 60 with some form of abdominal cancer. Her temperature is 37\u00b0C (98.6\u00b0F), respirations are 15/min, pulse is 67/min, and blood pressure is 122/98 mm Hg. Physical exam is unremarkable. However, a CT scan of the abdomen shows a calcified mass near her gallbladder. Which of the following diagnoses should be excluded first in this patient?",
+    "option": "\nA. Acute cholecystitis \nB. Gallbladder cancer \nC. Choledocholithiasis \nD. Pancreatitis\n",
+    "ground_truth": "B",
+    "prediction": "B",
+    "document": [
+        "ID: PMC6731926, Content: Given the clinical suspicion for neoplastic aetiology of her common bile duct obstruction, a CT scan (pancreatico-biliary protocol) was performed and revealed a partially defined hypodense lesion in the head of the pancreas measuring about 1.4\u00d71.5 cm with no associated lymphadenopathy or liver metastasis. The tumour marker CA 19.9 resulted high at 180.9 U/mL (normal 0\u201327). At that time, the patient declined any potential surgical intervention. Her next day liver function tests were remarkably improved, and she was discharged home with the recommendation to follow-up in 1 week for further discussion of her condition. However, 24 hours after her discharge, she developed severe, diffuse abdominal pain associated with nausea and vomiting. On arrival in our emergency room, her examination revealed a temperature of 38.2, blood pressure 110/70 mm Hg and heart rate 120/minute. She had diffuse abdominal tenderness to palpation with guarding and rigidity."
+    ],
+    "response": {
+        "content": " <final_result>B</final_result> Gallbladder cancer should be excluded first in this patient.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

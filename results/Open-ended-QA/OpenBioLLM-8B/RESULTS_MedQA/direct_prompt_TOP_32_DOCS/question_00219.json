@@ -1,0 +1,19 @@
+{
+    "background": "A 4-year-old girl is brought to the emergency department with a persistent cough, fever, and vomiting. The past year the child has been admitted to the hospital 3 times with pneumonia. For the past 1 week, the child has been experiencing thick purulent cough and says that her chest feels ‘heavy’. Her stools have been loose and foul-smelling over the past week. Her parents are also concerned that she has not gained much weight due to her frequent hospital visits. She was born at 39 weeks gestation via spontaneous vaginal delivery and is up to date on all vaccines and is meeting all developmental milestones. On physical exam, the temperature is 39.1°C (102.4°F). She appears lethargic and uncomfortable. Crackles are heard in the lower lung bases, with dullness to percussion. A small nasal polyp is also present on inspection. Which of the following is the most likely cause for the girl’s symptoms?",
+    "option": "\nA. Dysfunction in a transmembrane regulator \nB. Inefficient breakdown of leucine, isoleucine, and valine \nC. Dysfunction in the motility of respiratory cilia \nD. Deficiency in lymphocytic activity\n",
+    "ground_truth": "A",
+    "prediction": "{'content': 'The most likely cause for the girl’s symptoms is a combination of recurrent pneumonia and cystic fibrosis. The history of recurrent pneumonia, along with the symptoms of a thick purulent cough, feeling heavy in the chest, loose and foul-smelling stools, and failure to thrive, are all suggestive of cystic fibrosis. The presence of a nasal polyp may also be indicative of chronic sinusitis, which can be associated with cystic fibrosis.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: PMC8915381, Content: The first patient (infant A) was a 4-month-old female infant brought to medical attention with faltering growth and persistent cough since early infancy. The acute presentation was due to the worsening respiratory distress and apathy for 3 days without fever. She had a persistent nonproductive cough since the late neonatal period, which was not further investigated for it was attributed to episodes of uncomplicated respiratory infections. During the physical examination, she was not febrile, pale, or icteric, nor did she have any dysmorphic features. However, her mouth was visibly open at rest, possibly due to mild macroglossia. She was tachypneic (respiratory rate: 60/min, the normal range for 3–6 months: 30–55) and had subcostal and intercostal recessions with nasal flaring. Her heart rate was 136 bpm (the normal range for 3–6 months: 120–160) with an oxygen saturation >92% on nasal prong oxygen.",
+        "ID: NEJMcpc2107346, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402490, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The most likely cause for the girl’s symptoms is a combination of recurrent pneumonia and cystic fibrosis. The history of recurrent pneumonia, along with the symptoms of a thick purulent cough, feeling heavy in the chest, loose and foul-smelling stools, and failure to thrive, are all suggestive of cystic fibrosis. The presence of a nasal polyp may also be indicative of chronic sinusitis, which can be associated with cystic fibrosis.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

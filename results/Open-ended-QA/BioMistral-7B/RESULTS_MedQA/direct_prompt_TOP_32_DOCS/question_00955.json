@@ -1,0 +1,17 @@
+{
+    "background": "A 59-year-old woman presents to the outpatient clinic for worsening symptoms of congestive heart failure. She states that while she used to be able to go for short walks, she is no longer able to do so. Now, even simple tasks like getting ready in the morning have become burdensome for her. When she gets tired, sitting down helps to alleviate her symptoms. Her blood pressure is 136/92 mm Hg and heart rate is 76/min. On physical examination, she has regular heart sounds but does have 1+ pitting edema to her bilateral lower extremities. What is her New York Heart Association Functional Classification for congestive heart failure?",
+    "option": "\nA.  New York Heart Association Class IIa \nB. New York Heart Association Class IIb \nC. New York Heart Association Class III \nD. New York Heart Association Class IV\n",
+    "ground_truth": "C",
+    "prediction": "The patient is classified as New York Heart Association (NYHA) class III, indicating that she has marked limitations in physical activity, is comfortable only at rest, and is comfortable at rest less than half of the time. ",
+    "document": [
+        "ID: StatPearls, Content: Serving as an independent predictor of mortality, the NYHA Classification is employed in clinical settings to assess the appropriateness of therapeutic interventions for patients in stage C or D of heart failure. The 4 NYHA heart failure classes are: No restrictions in physical activity. Ordinary physical activity does not induce undue fatigue, palpitations, or dyspnea. Slight limitations in physical activity. Comfortable at rest, but ordinary activities result in fatigue, palpitations, or dyspnea. Significant restrictions in physical activity. Comfortable at rest, but less than ordinary activities lead to fatigue, palpitations, or dyspnea. Unable to engage in physical activity without discomfort. Symptoms of heart failure are present at rest, and any physical activity exacerbates the discomfort. The etiology of HF will vary among LVEF classifications."
+    ],
+    "response": {
+        "content": " <final_result>The patient is classified as New York Heart Association (NYHA) class III, indicating that she has marked limitations in physical activity, is comfortable only at rest, and is comfortable at rest less than half of the time. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

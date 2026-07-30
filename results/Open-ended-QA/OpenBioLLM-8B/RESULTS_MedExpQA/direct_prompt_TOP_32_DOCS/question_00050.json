@@ -1,0 +1,19 @@
+{
+    "background": "A 40-year-old woman consults because she has noticed a lump in the superoexternal quadrant of the right breast for the past month. She provides a mammography report describing a BIRADS 3 lesion. What is the best course of action?",
+    "option": "\nA. Reassure him, since an imaging test has already been done and malignancy has been ruled out \nB. This classification probably implies surgery since the probability of cancer is greater than 10%. He explains it to you and refers you preferentially to the Breast Unit \nC. This is a probably benign finding, since there is less than a 2% chance of cancer. He explains that it requires follow-up every 6-12 months until 24 months or a biopsy \nD. The findings are of low suspicion of cancer (between 2 and 10 %) but a biopsy is necessary\n",
+    "ground_truth": "C",
+    "prediction": "{'content': 'The best course of action is to perform a biopsy of the lesion. This is indicated by the BIRADS 3 classification, which suggests a suspicious finding that needs further evaluation. A biopsy will provide definitive information about the nature of the lesion, allowing for appropriate management planning.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: Endotext, Content: If the risk is believed to be greater, core biopsy is recommended. Stereotactically directed core biopsy is ideal for evaluation of calcifications and provides highly discriminative information regarding the presence or absence of malignancy. If this technique is not available, insertion of a wire into the lesion radiographically followed by surgical excision or mere removal of a palpable lesion is warranted. Careful examination distinguishes solitary, discrete, dominant, persistent masses from vague nodularity and thickening. recommend the following evaluation: In women less than age 35, all dominant discrete palpable lesions require referral to a surgeon. If vague nodularity, thickening or asymmetrical nodularity is present, the examination is repeated at midcycle after one or two menstrual cycles. If the abnormality resolves, the patient is reassured and if not, referred to a surgeon. Breast imaging may be appropriate.",
+        "ID: StatPearls, Content: BI-RADS 0 refers to an incomplete evaluation with further imaging required including additional mammographic views including spot compression or magnification and or ultrasound. BI-RADS 1 refers to a negative examination, meaning that there are no masses, suspicious calcifications or areas of architectural distortion. There can be no description of a finding in the report if it is categorized as a BI-RADS 1. BI-RADS 2 is consistent with benign findings. Benign findings include secretory calcifications, simple cysts, fat-containing lesions, calcified fibroadenomas, implants and intramammary lymph nodes. BI-RADS 3 is probably benign and should have shortened interval follow-up to determine stability. The risk of malignancy is below 2%.",
+        "ID: NEJMcpc1609109, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "The best course of action is to perform a biopsy of the lesion. This is indicated by the BIRADS 3 classification, which suggests a suspicious finding that needs further evaluation. A biopsy will provide definitive information about the nature of the lesion, allowing for appropriate management planning.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "background": "A 27-year-old woman comes to the physician because of increasing shortness of breath and a non-productive cough for 2 months. She has been unable to perform her daily activities. She has had malaise and bilateral ankle pain during this period. She noticed her symptoms after returning from a vacation to Arizona. She is a research assistant at the university geology laboratory. She is originally from Nigeria and visits her family there twice a year; her last trip was 3 months ago. Her temperature is 37.8°C (100°F), pulse is 100/min, respirations are 24/min, and blood pressure is 112/72 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 94%. There is no palpable cervical or axillary lymphadenopathy. The lungs are clear to auscultation. Her left eye is notable for ciliary injection and photophobia. The remainder of the examination shows no abnormalities. A complete blood count is within the reference range. An x-ray of the chest is shown. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Sarcoidosis \nB. Pulmonary tuberculosis \nC. Hodgkin's lymphoma \nD. Histoplasmosis\n",
+    "ground_truth": "A",
+    "prediction": "Acute Pulmonary Coccidioidomycosis",
+    "document": [
+        "ID: NEJMcps2304844, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107356, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900595, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps2214685, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2107356, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900589, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300968, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2312724, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Acute Pulmonary Coccidioidomycosis</final_result>\n\nThe patient's symptoms of shortness of breath, non-productive cough, malaise, and bilateral ankle pain, along with her recent travel to Arizona, suggest a diagnosis of acute pulmonary coccidioidomycosis, also known as Valley Fever. Coccidioidomycosis is caused by the inhalation of spores of the fungi Coccidioides immitis or Coccidioides posadasii, which are endemic to the soil in certain arid regions of the Southwestern United States, such as Arizona. The patient's occupation as a research assistant in a geology laboratory may also increase her risk of exposure to the soil.\n\nThe presence of ciliary injection and photophobia in the left eye could indicate anterior uveitis, which can be associated with coccidioidomycosis. The absence of lymphadenopathy and the clear lungs on auscultation do not rule out this diagnosis, as coccidioidomycosis can present with a variety of pulmonary and extrapulmonary manifestations.\n\nThe patient's symptoms are not typical for other respiratory conditions such as tuberculosis, which is more common in Nigeria, but the lack of specific information about the chest x-ray findings in the provided background makes it difficult to completely rule out other diagnoses without further imaging review. However, given the clinical presentation and epidemiological context, acute pulmonary coccidioidomycosis is the most likely diagnosis.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

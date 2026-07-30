@@ -1,0 +1,19 @@
+{
+    "background": "A post-mortem lung examination of a 68-year-old male overweight male with evidence of chronic lower extremity edema, a 60 pack-year smoking history and daily productive cough would be most likely to reveal:",
+    "option": "\nA. Hypereosinophilia \nB. Reid Index > 50% \nC. Non-caseating granulomas \nD. Evidence of a necrotizing infection\n",
+    "ground_truth": "B",
+    "prediction": "Chronic bronchitis with emphysematous changes",
+    "document": [
+        "ID: PMC9477212, Content: ",
+        "ID: NEJMicm2211399, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC9477212, Content: "
+    ],
+    "response": {
+        "content": "<final_result>Chronic bronchitis with emphysematous changes</final_result>\n\nThe patient's history of a 60 pack-year smoking habit and daily productive cough are classic signs of chronic bronchitis, which is a form of chronic obstructive pulmonary disease (COPD). The chronic lower extremity edema may suggest the presence of cor pulmonale, a condition where the right side of the heart fails due to increased resistance in the lungs, often secondary to chronic lung diseases like COPD. This can lead to pulmonary hypertension and eventually right-sided heart failure, which can cause peripheral edema.\n\nEmphysema, another form of COPD, is characterized by the destruction of the alveoli (air sacs) in the lungs and is commonly seen in long-term smokers. The combination of chronic bronchitis and emphysema in a patient with such a significant smoking history would likely lead to the findings noted in the post-mortem lung examination.\n\nThe examination might reveal hypertrophy of the bronchial walls, thickening of the bronchial mucous, and emphysematous changes such as decreased lung elasticity, destruction of alveolar walls, and enlargement of air spaces. These changes are consistent with the patient's history and symptoms.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

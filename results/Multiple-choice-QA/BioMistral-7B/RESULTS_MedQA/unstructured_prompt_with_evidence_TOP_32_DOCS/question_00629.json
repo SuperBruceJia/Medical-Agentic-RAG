@@ -1,0 +1,17 @@
+{
+    "background": "A 16-year-old boy is brought to the emergency department by ambulance from a soccer game. During the game, he was about to kick the ball when another player collided with his leg from the front. He was unable to stand up after this collision and reported severe knee pain. On presentation, he was found to have a mild knee effusion. Physical exam showed that his knee could be pushed posteriorly at 90 degrees of flexion but it could not be pulled anteriorly in the same position. The anatomic structure that was most likely injured in this patient has which of the following characteristics?",
+    "option": "\nA. Runs anteriorly from the medial femoral condyle \nB. Runs medially from the lateral femoral condyle \nC. Runs posteriorly from the lateral femoral condyle \nD. Runs posteriorly from the medial femoral condyle\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: StatPearls, Content: He now presents with new onset right medial knee pain and decreased range-of-motion of the right knee joint. Diagnosis is typically made on plain radiographs demonstrating Pellegrini-Stieda sign accompanied by pain or restriction of range-of-motion of the knee joint. Pellegrini-Stieda sign is typically described by a longitudinally linear opacity, characteristic of calcification in the soft tissue located medial to the medial femoral condyle. This calcification seen on imaging represents the ossification of the medial collateral ligament, which typically does not develop until approximately three weeks after the initial injury."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result>The most likely anatomic structure injured in this patient is the medial collateral ligament (MCL) of the knee joint.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

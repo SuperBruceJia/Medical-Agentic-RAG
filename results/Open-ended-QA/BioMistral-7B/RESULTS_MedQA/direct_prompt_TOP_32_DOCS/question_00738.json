@@ -1,0 +1,17 @@
+{
+    "background": "Public health researchers are reviewing data from an outbreak of hepatitis A that was traced to contaminated produce from a popular restaurant. A case series investigation with prospective and retrospective follow-up found that 500 individuals dined at the restaurant during the week of study. The incidence of hepatitis A infection was found to be 25%, and the total number of deaths recorded among the incident cases was 5 individuals. What was the case-fatality rate for the hepatitis A outbreak?",
+    "option": "\nA. 4% \nB. 10% \nC. 20% \nD. 25%\n",
+    "ground_truth": "A",
+    "prediction": "The case-fatality rate for the hepatitis A outbreak was 1.92%.",
+    "document": [
+        "ID: PMC7462161, Content: Objective 4: To determine the risk of sequelae in the population attributable to foodborne infections, we will calculate population attributable fractions using standard formulae.68 We will also describe the proportion of cases of each sequela with specific foodborne infections. Here, the total number of cases of each sequela occurring in British Columbia during the study period will be the denominator (eg, total number of cases of acute kidney injury), and the numerators will be the numbers of cases of each sequela occurring in those with specific foodborne infections (eg, total number of cases of hepatitis A virus, and of STEC, with acute kidney injury). We will also describe the proportion of individuals with sequela who do not have a foodborne infection, but who do have an ICD code for prior gastroenteritis, and use this to estimate the additional proportions of sequelae that may have an unidentified foodborne infection."
+    ],
+    "response": {
+        "content": " <final_result>The case-fatality rate for the hepatitis A outbreak was 1.92%.</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

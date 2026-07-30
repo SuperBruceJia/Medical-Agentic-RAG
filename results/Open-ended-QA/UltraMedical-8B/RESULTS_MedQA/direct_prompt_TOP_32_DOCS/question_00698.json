@@ -1,0 +1,19 @@
+{
+    "background": "A 34-year-old man comes to the physician with a 2-month history of difficulty concentrating at work. He is worried he may lose his job due to poor performance. He feels constantly tired but attributes his fatigue to waking up early most mornings and being unable to fall back asleep. His wife has noticed that he has been speaking more slowly than usual and his appetite has decreased. He used to enjoy dance classes with her but has not been as interested in this recently. He is a veteran who returned from a deployment to Afghanistan 2 years ago. Which of the following is the most likely diagnosis?",
+    "option": "\nA. Major depressive disorder \nB. Adjustment disorder \nC. Acute stress disorder \nD. Post traumatic stress disorder\n",
+    "ground_truth": "A",
+    "prediction": "Major Depressive Disorder (MDD)",
+    "document": [
+        "ID: NEJMcpc1802833, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2004981, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1802833, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>Major Depressive Disorder (MDD)</final_result>\n\nThe patient's symptoms, including difficulty concentrating, fatigue, changes in appetite, decreased interest in previously enjoyed activities (anhedonia), and slowed speech, are consistent with major depressive disorder. The fact that these symptoms have been present for 2 months and are affecting his social and work life further supports this diagnosis. Additionally, the history of deployment to Afghanistan suggests that he may have been exposed to significant stress, which is a risk factor for depression. The onset of symptoms following a potentially traumatic event is also suggestive of post-traumatic stress disorder (PTSD), which can co-occur with depression. However, the specific symptoms described are more indicative of MDD, and further assessment would be needed to rule out or diagnose PTSD. A comprehensive evaluation including a detailed history, physical examination, and possibly mental health screening tools or psychiatric assessment would be warranted to confirm the diagnosis and to initiate appropriate treatment.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

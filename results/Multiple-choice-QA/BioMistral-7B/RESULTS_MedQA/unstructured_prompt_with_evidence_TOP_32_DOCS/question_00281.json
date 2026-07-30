@@ -1,0 +1,17 @@
+{
+    "background": "A 75-year-old man presents to a medical clinic for evaluation of a large, tense, pruritic bulla on his inner thighs, abdomen, and lower abdomen. A skin biopsy is performed, which shows an epidermal basement membrane with immunoglobulin G (IgG) antibodies and linear immunofluorescence. Which of the following is the most likely cell junction to which the antibodies bind?",
+    "option": "\nA. Desmosomes \nB. Gap junctions \nC. Hemidesmosomes \nD. Tight junctions\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: wiki20220301en337, Content: When the condition is active, the basement membrane is dissolved by the antibodies produced, and areas of skin lift away at the base, causing hard blisters which scar if they burst. In other words, this is a desquamating/blistering disease in which the epithelium \"unzips\" from the underlying connective tissue, allowing fluid to gather that subsequently manifest as bullae, or blisters. Diagnosis Diagnostic techniques: antibodies (IgG) precipitate complement (C3) in the lamina lucida of the basement membrane. Circulating auto-antibodies to BP-1 antigen (located in hemidesmosome). 50% have BP-2. Positive Nikolsky sign. IgG, C3 deposition at BM creating smooth line in immunofluorescent analysis."
+    ],
+    "response": {
+        "content": " <final_result>D</final_result> The most likely cell junction to which the antibodies bind is the tight junction.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

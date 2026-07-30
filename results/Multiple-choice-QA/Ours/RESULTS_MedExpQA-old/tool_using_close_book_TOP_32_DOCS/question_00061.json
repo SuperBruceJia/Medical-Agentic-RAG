@@ -1,0 +1,51 @@
+{
+    "background": "68-year-old woman, with a history of 2 major depressive episodes in her lifetime, who consults for symptoms of sadness, depressed mood, anhedonia, asthenia and anorexia compatible with a new depressive episode. She was prescribed 10 mg of escitalopram and was evaluated 2 weeks later. In this review the patient reports feeling very well, she wakes up early very hyperactive and with 'a lot of desire to do things', she says she has a lot of energy and is more talkative than usual. She does not report being irritable and is able to sleep for 6 hours continuously. Given this situation, what would you think the patient has?",
+    "option": "\nA. Bipolar disorder type I \nB. Drug-induced hypomania \nC. Normal response to escitalopram \nD. Frontal dementia\n",
+    "ground_truth": "C",
+    "prediction": "B",
+    "document": [
+        "ID: PMC4766583, Content: This patient did not have a recent loss or trauma to account for her symptoms. It was possible that she was in the depressive phase of an emerging pediatric bipolar disorder, since she had some risk factors, including an early onset of depression, atypical depression with hypersomnia, and an extensive family history of mood disorders. However, the absence of adverse effects (e.g., agitation) associated with her use of escitalopram argues against a current diagnosis of bipolar illness.12-15 The patient had several risk factors for major depressive disorder, including a family history of depression,16 the presence of another nonaffective psychiatric disorder predating the depression (anxiety), female sex (after puberty), and multiple major life stressors (including a physical illness, family conflict, and poor performance in school).",
+        "ID: NEJMcpc1609309, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Clinical features suggestive of bipolar depression are early age of onset, acute onset, recurrent episodes of depression (more than 5 episodes), positive family history of bipolar disorder, antidepressant-induced hypomania, depression with psychotic symptoms before the age of 25, postpartum depression, and depressive mixed state. During history taking patients often ignore past hypomanic or manic episodes, so clinicians must explore periods with mood dysregulation associated with decreased need for sleep and increased energy in the past. A careful assessment of the risk of suicide and homicide is essential. Once the patient is stabilized, a formal mental status examination is mandatory. Patients suffering from depression show poor/limited eye contact during the interview, have a flat or blunted affect with decreased speech and increased reaction time.",
+        "ID: NEJMcpc1802833, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1712229, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2115857, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1609309, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC6936524, Content: At the first examination, it was determined that he had both PTSD and mood disorder symptoms; he was depressed and agitated. Treatment of the mood disorder symptoms was given priority. First, we prescribed antidepressants (clomipramine 100 mg and mirtazapine 45 mg), which proved only partially effective, and his anxiety symptoms, including agitation, were not adequately controlled."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\n68-year-old woman, with a history of 2 major depressive episodes in her lifetime, who consults for symptoms of sadness, depressed mood, anhedonia, asthenia and anorexia compatible with a new depressive episode. She was prescribed 10 mg of escitalopram and was evaluated 2 weeks later. In this review the patient reports feeling very well, she wakes up early very hyperactive and with 'a lot of desire to do things', she says she has a lot of energy and is more talkative than usual. She does not report being irritable and is able to sleep for 6 hours continuously. Given this situation, what would you think the patient has?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Bipolar disorder type I \nB. Drug-induced hypomania \nC. Normal response to escitalopram \nD. Frontal dementia\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-785579dccbae42ab95424a87a98410c7",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Bipolar disorder type I: The patient has a history of major depressive episodes, which is a common feature of bipolar disorder. However, the rapid onset of hypomanic symptoms after starting escitalopram is more suggestive of a drug-induced state rather than a spontaneous hypomanic episode characteristic of bipolar disorder type I. B. Drug-induced hypomania: The patient's symptoms of hyperactivity, increased energy, and talkativeness, which emerged shortly after starting escitalopram, are consistent with drug-induced hypomania. This is a known side effect of antidepressants, especially in individuals with a history of mood disorders. C. Normal response to escitalopram: While some improvement in mood and energy is expected with escitalopram, the patient's symptoms of hyperactivity and significant increase in energy are beyond what would be considered a normal therapeutic response. D. Frontal dementia: The patient's symptoms do not align with the typical presentation of frontal dementia, which would include cognitive decline, behavioral changes, and often, a more gradual onset of symptoms.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the patient's history and the rapid onset of hypomanic symptoms after starting escitalopram, the most likely diagnosis is **B. Drug-induced hypomania**. The patient's symptoms of hyperactivity, increased energy, and talkativeness are consistent with this condition, and these symptoms emerged shortly after the initiation of the medication. While the patient has a history of major depressive episodes, the rapid and specific nature of the symptoms suggests a drug-induced effect rather than a spontaneous hypomanic episode characteristic of bipolar disorder type I. The symptoms also do not align with the typical presentation of frontal dementia, and a normal response to escitalopram would not typically include such pronounced hyperactivity and increased energy.\n\n<final_result>B. Drug-induced hypomania</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

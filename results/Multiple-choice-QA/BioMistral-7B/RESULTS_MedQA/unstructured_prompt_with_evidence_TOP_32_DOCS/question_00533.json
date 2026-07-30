@@ -1,0 +1,17 @@
+{
+    "background": "A 36-year-old woman presents with increased tiredness and lethargy for the past 4 weeks. Investigations show her hemoglobin level to be 8.6 gm/dL and serum creatinine of 4.6 mg/dL. The serum is negative for antinuclear antibodies (ANA) and positive for C3 nephritic factor. Urinalysis shows a 3+ proteinuria. The renal biopsy demonstrates hypercellular glomerulus with electron dense deposits along the glomerular basement membrane. What is the most likely cause?",
+    "option": "\nA. Membrano proliferative glomerulonephritis (MPGN) \nB. Rapidly progressive glomerulonephritis (RPGN) \nC. Minimal change disease \nD. Membranous glomerulonephritis (MGN)\n",
+    "ground_truth": "A",
+    "prediction": "B",
+    "document": [
+        "ID: PMC11800071, Content: Her renal function continued to worsen, and a thorough workup was performed (table 2). Serologies were remarkable for positive antinuclear antibody (ANA) and low complement components (C3, 49 mg/dL; C4, 17 mg/dL), whereas anti-double-stranded DNA, anti-Smith antibody and ANCA were negative (table 2). A renal biopsy was performed, and on hospital day 7, renal pathology findings resulted. Light microscopy revealed cellular crescents and fibrinoid necrosis in 2 out of 16 glomeruli and 5%\u201310% tubulointerstitial fibrosis without immune complex deposits, segmental glomerulosclerosis, endocapillary proliferation or acute tubular necrosis. There were scattered red blood cell casts. The arterioles were unremarkable. The interlobular arteries and large-sized arteries showed mild intimal fibrosis (figure 2). Immunofluorescence showed trace irregular mesangial staining for C3 but no staining for IgA, IgG, IgM, C4, C1q, fibrinogen, albumin, kappa or lambda."
+    ],
+    "response": {
+        "content": " <final_result>B. Rapidly progressive glomerulonephritis (RPGN)</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

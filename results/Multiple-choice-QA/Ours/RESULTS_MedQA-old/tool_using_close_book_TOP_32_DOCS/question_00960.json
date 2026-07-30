@@ -1,0 +1,51 @@
+{
+    "background": "A 52-year-old man presents to the clinic with a headache and dizziness for the past month. The patient reports that about 4 weeks ago he developed a “nagging” headache. He thought he had a cold, so he tried over the counter ibuprofen that provided only mild and temporary relief. Recently, he also started feeling dizzy and nauseous, which only resolves when he steps outside to shovel the snow. The patient’s medical history is significant for hypertension, type II diabetes mellitus, and asthma. His medications include amlodipine, metformin, glimepiride, and a fluticasone/salmeterol inhaler. The patient has been living at his upstate cabin for the past 5 weeks but denies other recent travel. He denies smoking tobacco or illicit drug use. The patient’s temperature is 99°F (37.2°C), blood pressure is 130/78 mmHg, pulse is 72/min, and respirations are 16/min with an oxygen saturation of 98% on room air. The patient is currently asymptomatic while sitting in the office, and physical examination is unremarkable. Labs are drawn, as shown below:\n\nHemoglobin: 20 g/dL\nHematocrit: 60%\nLeukocyte count: 10,050 cells/mm^3 with normal differential\nPlatelet count: 350,000/mm^3\n\nWhich of the following underlies the patient’s most likely diagnosis?",
+    "option": "\nA. Medication side effect \nB. Myeloproliferative neoplasm \nC. Neuronal hyperexcitability \nD. Toxic exposure\n",
+    "ground_truth": "D",
+    "prediction": "D",
+    "document": [
+        "ID: NEJMcpc2027094, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100271, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps1606750, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2027094, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: pubmed23n0930, Content: A 47 year old man presented with a combination of dry mouth and lightheadedness while standing. His medical background was unremarkable except for cigarette smoking and hyperlipidemia. Sjögren's syndrome was ruled out, and he was referred for evaluation of orthostatic hypotension, which by then included syncopal episodes and injuries. Additional symptoms included dry eyes, constipation, reduced sweating, and erectile dysfunction. After excluding medications and structural cardiac abnormalities as causes of orthostatic hypotension, a clinical autonomic evaluation was performed. The pattern of beat-to-beat blood pressure associated with performance of the Valsalva maneuver, and a low plasma norepinephrine level that did not increase in response to standing, established that the orthostatic hypotension was neurogenic. Treatment with an alpha-adrenoceptor agonist and fludrocortisone yielded partial improvement. After systemic diseases involving autonomic failure were excluded, cardiac sympathetic neuroimaging was performed by 123I-metaliodobenzylguanidine (MIBG) scanning. The normal uptake seen in the heart indicated intact post ganglionic sympathetic innervation. There were no signs of central neurodegeneration or peripheral neuropathy. Because of symptoms and signs of both parasympathetic and sympathetic failure without denervation, an autonomic ganglionopathy was considered. A high titer of antibody to the neuronal nicotinic receptor, which mediates ganglionic neurotransmission, was obtained. The diagnosis of autoimmune autonomic ganglionopathy (AAG) was made, and the management strategy shifted to first lowering the antibody burden by plasma exchanges and then instituting chronic anti-autoimmune treatment with rituximab and a low dose of cortiosteroid. The patient showed remarkable improvement.",
+        "ID: NEJMcpc1904045, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100271, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2412514, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 52-year-old man presents to the clinic with a headache and dizziness for the past month. The patient reports that about 4 weeks ago he developed a “nagging” headache. He thought he had a cold, so he tried over the counter ibuprofen that provided only mild and temporary relief. Recently, he also started feeling dizzy and nauseous, which only resolves when he steps outside to shovel the snow. The patient’s medical history is significant for hypertension, type II diabetes mellitus, and asthma. His medications include amlodipine, metformin, glimepiride, and a fluticasone/salmeterol inhaler. The patient has been living at his upstate cabin for the past 5 weeks but denies other recent travel. He denies smoking tobacco or illicit drug use. The patient’s temperature is 99°F (37.2°C), blood pressure is 130/78 mmHg, pulse is 72/min, and respirations are 16/min with an oxygen saturation of 98% on room air. The patient is currently asymptomatic while sitting in the office, and physical examination is unremarkable. Labs are drawn, as shown below:\n\nHemoglobin: 20 g/dL\nHematocrit: 60%\nLeukocyte count: 10,050 cells/mm^3 with normal differential\nPlatelet count: 350,000/mm^3\n\nWhich of the following underlies the patient’s most likely diagnosis?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Medication side effect \nB. Myeloproliferative neoplasm \nC. Neuronal hyperexcitability \nD. Toxic exposure\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-5c2606de28494089a858618a9ddf8e95",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Medication side effect: The patient is on multiple medications, but none of the listed medications (amlodipine, metformin, glimepiride, fluticasone/salmeterol) are commonly associated with causing significant increases in hemoglobin or hematocrit levels. B. Myeloproliferative neoplasm: Elevated hemoglobin and hematocrit levels can be seen in polycythemia vera, a type of myeloproliferative neoplasm. However, this condition is typically chronic and would present with additional symptoms and laboratory findings. C. Neuronal hyperexcitability: This is not a likely cause of elevated hemoglobin or hematocrit levels. D. Toxic exposure: The patient\\u2019s symptoms and elevated hemoglobin/hematocrit levels could be consistent with carbon monoxide (CO) poisoning, especially given the context of living in an upstate cabin and feeling better when shoveling snow outside. CO binds to hemoglobin with a much higher affinity than oxygen, leading to increased levels of carboxyhemoglobin and a false elevation in hemoglobin and hematocrit.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the analysis, the most likely diagnosis is:\n\n<final_result>D. Toxic exposure</final_result>\n\nThe patient’s symptoms of headache, dizziness, and nausea, along with the elevated hemoglobin and hematocrit levels, are consistent with carbon monoxide (CO) poisoning. The context of living in an upstate cabin and feeling better when shoveling snow outside further supports this diagnosis, as CO exposure is more likely in enclosed spaces with poor ventilation, such as a cabin with a wood-burning stove or other sources of combustion.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

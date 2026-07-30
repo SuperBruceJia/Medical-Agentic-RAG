@@ -1,0 +1,17 @@
+{
+    "background": "A young man comes to the emergency room with a second-degree flame burn of 10% of the body surface, affecting the right arm in an extensive and circular manner. There is no arterial pulse in the hand measured by Doppler. What is the treatment of choice?",
+    "option": "\nA. Occlusive sulfadiazine-arginine cures and depth assessment at one week \nB. Lymphatic drainage and assess a vascular by-pass \nC. Escharotomy or emergency decompression incisions \nD. Expectant management \nE. Amputation of the extremity\n",
+    "ground_truth": "C",
+    "prediction": "The first choice treatment is amputation of the arm. ",
+    "document": [
+        "ID: StatPearls, Content: In any severe flame burn, you should always consider possible associated inhalation injury, carbon monoxide, or cyanide poisoning (see Inhalation Injury chapter). Severe burn wound management should be directed to your local burn center. The burns should be gently cleansed and covered with clean dressings. Extensive debridement and application of topical antimicrobial creams or ointment are not needed if the patient is urgently transferred to a burn center because they need to do their burn assessment once the patient arrives. In certain situations, an emergent escharotomy may be necessary before transfer. An escharotomy is a surgical procedure performed to relieve the constricting effect of full-thickness burns. Because full-thickness burns are firm, leathery, and nonpliable, they can limit the typical swelling."
+    ],
+    "response": {
+        "content": " <final_result>The first choice treatment is amputation of the arm. </final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "background": "A 55-year-old man presents to the emergency department with a headache. He states that this is the worst headache he has ever had and that his symptoms have not been improving. The patient complains of pain in his jaw that is worse when he chews. He has a past medical history of insomnia and is currently taking alprazolam. His temperature is 98.2°F (36.8°C), blood pressure is 157/98 mmHg, pulse is 90/min, respirations are 15/min, and oxygen saturation is 98% on room air. Physical exam is notable for tenderness over the patient's scalp, jaw, and temporal area. Which of the following is the best next step in management?",
+    "option": "\nA. CT head \nB. Ibuprofen \nC. IV steroids \nD. Lumbar puncture\n",
+    "ground_truth": "C",
+    "prediction": "\\nPrescribe a corticosteroid.\\n",
+    "document": [
+        "ID: NEJMcpc1706099, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402484, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1904042, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: wiki20220301en003, Content: One recommended diagnostic approach is as follows. If any urgent red flags are present such as visual loss, new seizures, new weakness, new confusion, further workup with imaging and possibly a lumbar puncture should be done (see red flags section for more details). If the headache is sudden onset (thunderclap headache), a computed tomography test to look for a brain bleed (subarachnoid hemorrhage) should be done. If the CT scan does not show a bleed, a lumbar puncture should be done to look for blood in the CSF, as the CT scan can be falsely negative and subarachnoid hemorrhages can be fatal. If there are signs of infection such as fever, rash, or stiff neck, a lumbar puncture to look for meningitis should be considered. If there is jaw claudication and scalp tenderness in an older person, a temporal artery biopsy to look for temporal arteritis should be performed and immediate treatment should be started.",
+        "ID: PMC6301534, Content: A 47-year-old man sought chiropractic treatment for paroxysmal episodes of right hemicranial pain and tingling of the right face and ipsilateral hemitongue for 3 months. His trouble had begun with a dry cough and dysarthria which resolved spontaneously within 2 weeks. The patient described his headache as right suboccipital pain spreading across the anterior hemicranium to the periorbital and maxillary regions, with tingling of the right half of the tongue. The pains were brought out by an abrupt head turning to the right, forward neck glide or chewing. Symptoms usually lasted for minutes. He had no prior head and neck trauma, or systemic disorders. At first, the patient was examined by a neurologist. There was no elevation in white blood cell count, erythrocyte sedimentation rate and C reactive protein. Routine chemical parameters fell within normal ranges. Rheumatoid factor and antinuclear antibody were negative.",
+        "ID: NEJMcpc2027094, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1706099, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2100271, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": {
+        "content": "<final_result>\nPrescribe a corticosteroid.\n</final_result>\n\nThe patient's symptoms of a severe headache, jaw claudication, and tenderness over the scalp, jaw, and temporal area are highly suggestive of giant cell arteritis (GCA), also known as temporal arteritis. GCA is a medical emergency because it can lead to irreversible vision loss if not treated promptly. The best next step in management is to start high-dose corticosteroids immediately, even before a temporal artery biopsy is performed, which is the gold standard for diagnosis. The corticosteroids will help to prevent further complications, such as vision loss, while the diagnosis is being confirmed. The patient's age and clinical presentation are classic for GCA, and the urgency of treatment takes precedence over waiting for biopsy results.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

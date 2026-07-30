@@ -1,0 +1,17 @@
+{
+    "background": "A 50-year-old man returns to the office for a follow-up examination. During the past 2 months, he has had increased blood pressure readings during several checks at the office and at home. He says he has felt well. He has major depressive disorder and gout. Medications are fluoxetine and allopurinol. His maternal grandfather had congestive heart failure and the patient's older brother has hypertension. The patient has smoked one-half pack of cigarettes daily for 32 years. He is 180 cm (5 ft 11 in) tall and weighs 95 kg (210 lb); BMI is 29 kg/m\u00b2. Pulse is 70/min and blood pressure is 152/90 mm Hg. Physical examination discloses no abnormalities. Which of the following medications is contraindicated in this patient?",
+    "option": "\nA. Amlodipine \nB. Doxazosin \nC. Hydrochlorothiazide \nD. Lisinopril \nE. Metoprolol\n",
+    "ground_truth": "C",
+    "prediction": "D",
+    "document": [
+        "ID: Therapeutics Letter, Content: He has been healthy, except for an occasional upper respiratory tract infection. He has no history of heart disease or stroke. Family history reveals that his mother died of a stroke age 79, and father died of colon cancer age 75. He is a non-smoker, drinks 2 ounces of scotch daily and does no regular exercise. He is 5\u20328\u2033 (173 cm) tall and weighs 200 lb (91 kg). His general physical examination is normal, except for resting BP, which averaged 150/98 mmHg on repeated measurements in the sitting position. On review of his chart you discover that BP was 138/88 mmHg 1 year ago. You recommend an exercise program and a reduced calorie, no added salt diet. Laboratory investigations: CBC, creatinine, electrolytes, FBS, urinalysis, and EKG are normal. Over the next 6 months you repeat the BP measurements during three office visits. He is reducing calories and exercising, his weight has decreased by 5 lbs and his average seated BP is 146/94."
+    ],
+    "response": {
+        "content": " <final_result>D. Lisinopril</final_result> The patient has a history of major depressive disorder and gout, and is currently taking fluoxetine and allopurinol. He also has a family history of hypertension and congestive heart failure. The patient is a smoker with a BMI of 29 kg/m2. The patient's blood pressure readings have been elevated for the past 2 months. The patient's family history and current medications increase the patient's risk of cardiovascular disease. Therefore, a medication that is contr",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

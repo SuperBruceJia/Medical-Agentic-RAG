@@ -1,0 +1,51 @@
+{
+    "background": "A male newborn is evaluated 24 hours after delivery for high-pitched crying, poor feeding, rhinorrhea, and low-grade fever. He was born at 40 weeks' gestation at 2514 g (5.54 lb) to a 28-year-old woman, gravida 3, para 2, by an uncomplicated cesarean section. Apgar scores were 8 and 9 at 1 and 5 minutes, respectively. The mother did not receive prenatal care. The infant's temperature is 38.0°C (100.4°F), pulse is 170/min, and blood pressure is 71/39 mm Hg. Examination shows hyperreflexia, tremors, and an excessive startle response. These symptoms are mostly like due to maternal use of which of the following?",
+    "option": "\nA. Mu receptor agonist \nB. Nicotinic acetylcholine receptor agonist \nC. Monoamine reuptake antagonist \nD. Thyroperoxidase inhibitor\n",
+    "ground_truth": "A",
+    "prediction": "A",
+    "document": [
+        "ID: NEJMcpc2309725, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201243, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC7986683, Content: A female newborn term infant (Ballard-Score: estimated 40 postgestational weeks) was hospitalised 6 hours after birth due to asphyxia needing cardiopulmonary resuscitation for 30 min in a public obstetric clinic. She arrived by taxi in a bad general condition with cyanosis, body temperature of 35.9°C and heart rate of 100 beats/min. Her body weight was 2500 g. At admission, cervical subcutaneous emphysema was noted. She was warmed externally with a heating lamp and manually ventilated with an Ambu bag due to respiratory insufficiency. After improvement of her spontaneous breathing pattern, oxygen was administered via nasal cannula. Her oxygen saturation was 82% with and 60% without supplementary oxygen. The Silverman Score was 6/10 with a respiratory rate of 100 cycles/min and a heart rate of 152 beats/min. Antibiotic treatment was started with ampicillin 100 mg/kg, cefotaxime 100 mg/kg both two times a day and 24-hourly gentamicin 5 mg/kg.",
+        "ID: NEJMcpc2100277, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2402487, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: PMC8915348, Content: Situation Baby E was born at 32 weeks postmenstrual age. She was admitted for respiratory distress syndrome. Baby E is currently being mechanically ventilated and is receiving 10 μgg/kg/hour of intravenous morphine. She tends to retain secretions in her lungs, so endotracheal suctioning is performed as required. An hour ago, when suctioning was performed, Baby E’s heart rate climbed from 150 to 170 beats per minute. She also displayed a hyperextended posture and finger splaying. After the procedure, Baby E cried silently. After 3 min of containment, she settled and remained in a calm state. Baby A was born at 37 weeks gestational age. He developed a wound breakdown following a laparotomy for malrotation of bowel; the wound has now healed. Before a heel lance this morning, Baby A was given sucrose. When undergoing the procedure, Baby A showed an exaggerated response, withdrawing both legs and displaying a hyperextended posture.",
+        "ID: PMC3632254, Content: A full-term female infant weighing 2825 g was born by vaginal delivery to a 20-year-old woman who had been pregnant for the second time. The infant had Apgar scores of 8 at both 1 minute and 5 minutes and was described as a “happy blue baby” — that is, cyanotic but well appearing. Initial hemoglobin oxygen saturation, measured in ambient air with the use of pulse oximetry, was 30 to 50%, and the partial pressure of arterial oxygen (PaO2) was 107 mm Hg. After intubation and delivery of 100% oxygen, hemoglobin saturation fluctuated around 85%, and the arterial PaO2 reached 369 mm Hg. The physical examination revealed only cyanosis and moderate hepatomegaly. The infant was extubated, with a transition to oxygen delivery by means of nasal cannula. She was clinically well, although hemoglobin oxygen saturation remained low, at 80 to 90%, despite the absence of evidence of arterial hypoxia. Laboratory data (Table 1) were notable for moderate anemia with reticulocytosis.",
+        "ID: PMC11795244, Content: After a period of apparent stability, at 3 months of age, she developed hypothermia (minimum temperature 36.4°C) and a gradual decline in heart rate from 120 to 130 beats/min to 90–100 beats/min a few days later. Additionally, she was described as sleepier and less reactive than before. Over time the frequency of respiratory incidents increased, and she developed obstructive apnoeas with the need for intervention and short assisted ventilation. Non-invasive respiratory support was restarted. Physical examination at that time showed a moderately reactive neonate with a superficial breathing pattern, an enlarged liver and weak iliac pulses. She had a breathing rate of 20–30/min, oxygen saturation of 98% with room air and a blood pressure of 60/28 mm Hg. Cerebral function monitoring (CFM) showed seizures. Investigations revealed serum sodium of 85 mmol/L, serum creatinine of 131 mmol/L and metabolic acidosis (pH 7.15, pCO2 5.5 kPa and bicarbonate 13.6 mmol/L)."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA male newborn is evaluated 24 hours after delivery for high-pitched crying, poor feeding, rhinorrhea, and low-grade fever. He was born at 40 weeks' gestation at 2514 g (5.54 lb) to a 28-year-old woman, gravida 3, para 2, by an uncomplicated cesarean section. Apgar scores were 8 and 9 at 1 and 5 minutes, respectively. The mother did not receive prenatal care. The infant's temperature is 38.0°C (100.4°F), pulse is 170/min, and blood pressure is 71/39 mm Hg. Examination shows hyperreflexia, tremors, and an excessive startle response. These symptoms are mostly like due to maternal use of which of the following?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Mu receptor agonist \nB. Nicotinic acetylcholine receptor agonist \nC. Monoamine reuptake antagonist \nD. Thyroperoxidase inhibitor\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-e7fdd007296d4100a97682fd6b71fc91",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Mu receptor agonist: This is a plausible option as it refers to opioids, which can cause neonatal abstinence syndrome (NAS) in newborns when used during pregnancy. Symptoms of NAS include high-pitched crying, poor feeding, tremors, and hyperreflexia, which are consistent with the infant's presentation.\\nB. Nicotinic acetylcholine receptor agonist: This is less likely because these agents are not commonly associated with the symptoms observed in the infant. Nicotinic acetylcholine receptor agonists can cause symptoms such as increased heart rate, but not the typical signs of NAS.\\nC. Monoamine reuptake antagonist: This is also less likely as it refers to drugs like tricyclic antidepressants, which can cause withdrawal symptoms in newborns, but the symptoms are usually milder and less specific than those seen in NAS.\\nD. Thyroperoxidase inhibitor: This is unlikely because these drugs affect thyroid function and would not typically cause the symptoms observed in the infant.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the comparison, the symptoms of the newborn, such as high-pitched crying, poor feeding, rhinorrhea, and low-grade fever, along with hyperreflexia, tremors, and an excessive startle response, are most consistent with neonatal abstinence syndrome (NAS). NAS is typically caused by maternal use of mu receptor agonists, such as opioids, during pregnancy.\n\n<final_result>A. Mu receptor agonist</final_result>",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

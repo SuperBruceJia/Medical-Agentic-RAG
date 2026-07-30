@@ -1,0 +1,17 @@
+{
+    "background": "While on a teaching sabbatical in Uruguay, a pathologist examined the excised liver of an 18-year-old otherwise healthy female who passed away due to massive hepatic necrosis 5 days after she underwent general anesthesia to repair a fractured femur. Which of the following is a general anesthetic most likely responsible for her death?",
+    "option": "\nA. Lidocaine \nB. Midazolam \nC. Halothane \nD. Desflurane\n",
+    "ground_truth": "C",
+    "prediction": "C",
+    "document": [
+        "ID: LiverTox, Content: Indeed, this case was later re-adjudicated as being very likely due to cefazolin rather than sevoflurane. [Modified from: Singhal S, Gray T, Guzman G, Verma A, Anand K. Sevoflurane hepatotoxicity: a case report of sevoflurane hepatic necrosis and review of the literature. A 37 year man underwent resection of an abdominal wall mass under midazolam, nitrous oxide, propofol and sevoflurane anesthesia and was discharged the same day. Three days after surgery, he developed nausea, vomiting, abdominal pain and jaundice. He had no history of liver disease, drug reactions, alcohol abuse or risk factors for viral hepatitis. He had undergone an appendectomy under general anesthesia four years previously, but the anesthetics used were not known. Other medications included postoperative pain management with codeine and acetaminophen (<1 gram daily)."
+    ],
+    "response": {
+        "content": " <final_result>C. Halothane</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

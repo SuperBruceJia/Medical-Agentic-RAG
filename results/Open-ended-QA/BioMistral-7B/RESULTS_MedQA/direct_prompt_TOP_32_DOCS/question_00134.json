@@ -1,0 +1,17 @@
+{
+    "background": "A 55-year-old man with a history of chronic glomerulonephritis due to IgA nephropathy presents to your office with bone pain. Which of the following laboratory findings would you most expect upon analysis of this patient's serum?",
+    "option": "\nA. Increased PTH, decreased calcium, increased phosphate, decreased calcitriol \nB. Decreased PTH, increased calcium, increased phosphate, increased calcitriol \nC. Decreased PTH, decreased calcium, increased phosphate, decreased calcitriol \nD. Normal PTH, normal calcium, normal phosphate, normal calcitriol\n",
+    "ground_truth": "A",
+    "prediction": "Hypercalcemia",
+    "document": [
+        "ID: Endotext, Content: Finally, a careful family history should provide clues as to whether the patient manifests any of the variants of familial hyperparathyroidism. Laboratory testing should be guided by the results of a careful history and a detailed physical examination and should be geared toward assessing the extent of the alteration in calcium homeostasis and toward establishing the underlying diagnosis and determining its severity. Useful laboratory screening may include a complete blood count (CBC), serum total and ionized calcium, PTH, 25(OH)D, 1,25(OH) D, phosphorus, serum creatinine and calculation of estimated glomerular filtration rate (GFR), urinalysis and 24-hour urine collection for calcium and creatinine."
+    ],
+    "response": {
+        "content": " <final_result>Hypercalcemia</final_result>",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

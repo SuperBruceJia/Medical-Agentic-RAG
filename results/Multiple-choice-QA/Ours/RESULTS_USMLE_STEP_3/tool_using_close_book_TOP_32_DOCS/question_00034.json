@@ -1,0 +1,51 @@
+{
+    "background": "A 31-year-old woman, gravida 3, para 2, who is at 32 weeks' gestation, is admitted to the hospital because of a 1-week history of progressive dyspnea and wheezing. She says her heart is \"racing\" and she is coughing up a small amount of blood-streaked sputum. Medical history is significant for hypothyroidism, for which she takes levothyroxine. An intravenous catheter is placed. Vital signs are temperature 36.9°C (98.4°F), pulse 132/min, respirations 32/min, and blood pressure 135/78 mm Hg. Pulse oximetry on 100% oxygen via nasal cannula shows an oxygen saturation of 92%. Auscultation of the lungs discloses decreased breath sounds at the bases with expiratory crackles bilaterally. Cardiac examination discloses an irregularly irregular rhythm, an indistinct point of maximal impulse, and a loud S1. A grade 3/6, low-pitched, diastolic, rumbling murmur is audible at the apex; a distinct snapping sound precedes the murmur. Fetal heart rate is 144/min. Which of the following is the most likely cause of the findings in this patient?",
+    "option": "\nA. Atrial septal defect with development of pulmonary hypertension \nB. Chronic mitral regurgitation secondary to rheumatic heart disease \nC. Coarctation of the aorta \nD. Congenital aortic stenosis \nE. Mitral stenosis complicated by atrial fibrillation\n",
+    "ground_truth": "E",
+    "prediction": "E",
+    "document": [
+        "ID: NEJMcpc2300894, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201230, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: pubmed23n0087, Content: To report one case of a rare heart disease (Isolated Hypoplasia of the Right Ventricle) and discuss the methodology used to propose surgery with goal. Good follow up results. To report a case. One patient studied in the Cardiology Department of the Santa Marta Hospital, Lisbon, and submitted to surgery in the Cardiothoracic Surgery Department of the same Hospital. A 22 years old woman, who had cyanosis since birth, normal cardiac auscultatory findings, pulmonary oligohemia in the chest Roentgenogram and right atrial strain on the Electrocardiogram. She had an echocardiogram (M1 Mode and 2D) and catheterised, with pressure and oximetry measurements. During the latter procedure, the atrial septal defect was occluded for 20 minutes with a Fogarty catheter and pressure and oximetries were reevaluated. She was later operated. The Echocardiogram showed right ventricular hypoplasia, with a normally inserted tricuspid valve and a dilated right atrium. The hemodynamic study confirmed the presence of an atrial septal defect with right to left shunt, normal pulmonary artery pressure, no gradients and giant \"a\" wave in the right auriculogram. The right ventriculography showed right ventricular inflow hypoplasia. The occlusion of the atrial septal defect with the balloon catheter decreased the peripheral insaturation, without a significant increase in the right ventricular pressure. With this information, surgery was proposed (closure of the atrial septal defect), with good results (4 years of follow-up). The interruption of the shunt with a balloon allows us to see if the right ventricle can handle properly the volume load. With this information surgery can be suggested. It may be rather simple as in this case.",
+        "ID: NEJMcpc2300894, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300906, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps2202710, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2300906, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcps2006666, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release."
+    ],
+    "response": [
+        {
+            "role": "system",
+            "content": "You are a medical professional specializing in evidence-based medicine (EBM). Your role is to answer questions using a systematic approach, integrating the best available research evidence, clinical expertise, and patient-specific factors."
+        },
+        {
+            "role": "user",
+            "content": "Here is the background information and question about the patient:\n<background>\nA 31-year-old woman, gravida 3, para 2, who is at 32 weeks' gestation, is admitted to the hospital because of a 1-week history of progressive dyspnea and wheezing. She says her heart is \"racing\" and she is coughing up a small amount of blood-streaked sputum. Medical history is significant for hypothyroidism, for which she takes levothyroxine. An intravenous catheter is placed. Vital signs are temperature 36.9°C (98.4°F), pulse 132/min, respirations 32/min, and blood pressure 135/78 mm Hg. Pulse oximetry on 100% oxygen via nasal cannula shows an oxygen saturation of 92%. Auscultation of the lungs discloses decreased breath sounds at the bases with expiratory crackles bilaterally. Cardiac examination discloses an irregularly irregular rhythm, an indistinct point of maximal impulse, and a loud S1. A grade 3/6, low-pitched, diastolic, rumbling murmur is audible at the apex; a distinct snapping sound precedes the murmur. Fetal heart rate is 144/min. Which of the following is the most likely cause of the findings in this patient?\n</background>\n\nThe available answer options are:\n<option>\n\nA. Atrial septal defect with development of pulmonary hypertension \nB. Chronic mitral regurgitation secondary to rheumatic heart disease \nC. Coarctation of the aorta \nD. Congenital aortic stenosis \nE. Mitral stenosis complicated by atrial fibrillation\n\n</option>\n\n1. Compare each option with the case details, analyzing key clues in the text to identify the best choice.\n2. Once sufficient information is gathered, return the best option term with the option capital within <final_result></final_result> tags, placing the explanation outside of the <final_result> tags."
+        },
+        {
+            "content": null,
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+                {
+                    "id": "chatcmpl-tool-18707cb5ce9c4614ae35f29e916685e1",
+                    "function": {
+                        "arguments": "{\"comparisons\": \"A. Atrial septal defect with development of pulmonary hypertension: This condition can lead to right heart failure and pulmonary hypertension, but the patient's symptoms and physical exam findings (e.g., irregularly irregular rhythm, loud S1, diastolic murmur) are more consistent with left-sided heart disease. B. Chronic mitral regurgitation secondary to rheumatic heart disease: This can cause dyspnea, tachycardia, and a low-pitched diastolic murmur, but the presence of an irregularly irregular rhythm and a snapping sound preceding the murmur is more characteristic of mitral stenosis. C. Coarctation of the aorta: This typically presents with upper extremity hypertension and lower extremity hypotension, which is not seen in this patient. D. Congenital aortic stenosis: This can cause dyspnea and a systolic murmur, but the patient has a diastolic murmur and an irregularly irregular rhythm, which are not typical for aortic stenosis. E. Mitral stenosis complicated by atrial fibrillation: This condition can present with dyspnea, tachycardia, a low-pitched diastolic murmur, and an irregularly irregular rhythm, all of which are present in this patient.\"}",
+                        "name": "perform_comparison"
+                    },
+                    "type": "function"
+                }
+            ]
+        },
+        {
+            "content": "Based on the patient's symptoms and physical examination findings, the most likely cause of the findings is:\n\n<final_result>E. Mitral stenosis complicated by atrial fibrillation</final_result>\n\nThe patient's presentation of progressive dyspnea, wheezing, tachycardia, and a low-pitched diastolic murmur at the apex, along with an irregularly irregular rhythm, strongly suggests mitral stenosis complicated by atrial fibrillation. The presence of a snapping sound preceding the murmur is also characteristic of mitral stenosis. The other options do not fully account for the combination of symptoms and physical findings observed in this patient.",
+            "refusal": null,
+            "role": "assistant",
+            "audio": null,
+            "function_call": null,
+            "tool_calls": []
+        }
+    ]
+}

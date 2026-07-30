@@ -1,0 +1,12 @@
+{
+    "background": "A 25-year-old man presents to his primary care provider complaining of several weeks of intense itching, particularly localized around his anus. Of note, the patient denies any recent travel, sexual contacts, fever, dysuria, or diarrhea. His temperature is 98.1°F (36.7°C), blood pressure is 110/70 mmHg, pulse is 65/min, and respirations are 12/min. On exam, the patient demonstrates severe excoriations in his perianal region with slight erythema over the areas that are torn. He does not have any other dermatologic findings. The scotch tape test is positive. The patient has a previous documented allergy to albendazole. Which of the following is an alternative medication that can be used?",
+    "option": "\nA. Amphotericin B \nB. Ivermectin \nC. Praziquantel \nD. Pyrantel pamoate\n",
+    "ground_truth": "D",
+    "prediction": "Levamizole",
+    "document": [
+        "ID: NEJMicm1500116, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc2201244, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: The diagnosis is made by biopsy as the clinical presentation is nonspecific. The finding of trophozoites on microscopic examination of the biopsy specimen is diagnostic. Treatment is with metronidazole, but emetine (no longer made in the US due to its increased toxicity) may also be used in metronidazole failures. should be suspected in cases with erythema, edema, and a foul-smelling exudate or discharge. Superficial erosions may sometimes be seen. Lymphadenopathy may be present in severe cases. Diagnosis is made by culturing the exudate or discharge. Mild cases can be treated with topical metronidazole, while more severe cases should receive oral antibiotics (metronidazole 400 mg to 500 mg twice a day or 15 to 35 mg/kg per day in divided doses) for 7 days."
+    ],
+    "response": "{'content': '<final_result>Levamizole</final_result>', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}"
+}

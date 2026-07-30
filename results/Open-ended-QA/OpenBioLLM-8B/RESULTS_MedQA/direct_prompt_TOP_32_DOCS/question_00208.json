@@ -1,0 +1,19 @@
+{
+    "background": "A clinical researcher is interested in creating a new drug for HIV patients. Darunavir has been particularly efficacious in recent patients; however, some have experienced an increased incidence of hyperglycemia. A new drug called DN501 is developed with the same mechanism of action as darunavir but fewer side effects. Which of the following is the mechanism of action of DN501?",
+    "option": "\nA. Prevents viral transcription \nB. Inhibits viral assembly \nC. Inhibits viral entry \nD. Prevents T-cell binding\n",
+    "ground_truth": "B",
+    "prediction": "{'content': 'The mechanism of action of DN501 is inhibition of the HIV protease enzyme.', 'refusal': None, 'role': 'assistant', 'audio': None, 'function_call': None, 'tool_calls': []}",
+    "document": [
+        "ID: pubmed23n0636, Content: Darunavir is currently the most recently approved HIV-1 protease inhibitor. It is approved for twice-daily dosing with ritonavir in treatment-experienced patients as young as 6 years of age and is available in numerous pill strengths. Emergence of darunavir-specific mutations is generally slow; therefore it can retain activity against viral strains that are resistant to other protease inhibitors, including tipranavir. Darunavir pharmacokinetics, clinical efficacy, resistance mutations and pharmacodynamics, and adverse effects are reviewed here. Substantial data support its use as a potent, well-tolerated option for salvage therapy in highly treatment-experienced children and adolescents.",
+        "ID: NEJMcpc1900417, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: pubmed23n0574, Content: Effective combination therapy for HIV/AIDS is now available and has made a major impact on HIV-related mortality and morbidity. The effects of even the most active of antiretroviral drugs are hampered by drug resistance and tolerability issues. Darunavir (TMC114), coadministered with low-dose ritonavir (darunavir/r), is a new HIV-1 protease inhibitor that has been designed to be active against both wild-type and multi-resistant virus. Darunavir/r 600/100 mg b.i.d. in a combination antiretroviral regimen in the POWER trials has provided treatment-experienced patients with substantially greater virological and immunological benefits compared with standard of care. This article reviews the presently available data on darunavir, its pharmacology, pharmacokinetics, drug-drug interactions and clinical trial results, as well as examining darunavir from a health economic perspective."
+    ],
+    "response": {
+        "content": "The mechanism of action of DN501 is inhibition of the HIV protease enzyme.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}

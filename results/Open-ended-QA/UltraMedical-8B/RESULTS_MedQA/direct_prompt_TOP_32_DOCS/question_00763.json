@@ -1,0 +1,19 @@
+{
+    "background": "A 42-year-old chronic alcoholic man was admitted to the hospital for inappropriate behavior and disturbed memory. He presents with severe retrograde memory loss, confusion, and confabulation. Neurologic examination showed horizontal nystagmus. He also has bilateral pretibial pitting edema and perioral erythema. CT studies of the brain were normal. The duty physician suspects the patient may be vitamin deficient. Which of the following reactions does the deficient vitamin mediate?",
+    "option": "\nA. Alpha-Ketoglutarate + NAD+ + CoA <=> Succinyl-CoA + CO2 + NADH \nB. Succinate + FAD (enzyme bound) <=> Fumarate + FADH2 \nC. Isocitrate + NAD+ <=> Alpha-Ketoglutarate + CO2 + NADH \nD. Succinyl-CoA + Pi + GDP <=> Succinate + GTP + CoA\n",
+    "ground_truth": "A",
+    "prediction": "Thiamine (Vitamin B1) deficiency mediates the conversion of pyruvate to acetyl-CoA in the mitochondria, a critical step in glucose metabolism.",
+    "document": [
+        "ID: NEJMcpc1900591, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: NEJMcpc1900591, Content: Due to copyright restrictions, the NEJM clinical case report dataset is not included in this open-source release.",
+        "ID: StatPearls, Content: Recent statistics showed that 12.5% of patients at autopsy with a history of chronic alcoholism showed Wernicke encephalopathic lesions. Wernicke lesions may consist of vascular congestion, petechial hemorrhages, and microglial proliferation. Chronic cases also include gliosis, demyelination, and loss of neuropil with relative preservation of neurons. Although neuronal loss is most prominent in the relatively unmyelinated medial thalamus, atrophy of the mammillary bodies is the most specific finding associated with Wernicke encephalopathy. The cardinal symptoms of Wernicke syndrome include gait ataxia, horizontal nystagmus, and encephalopathy. The encephalopathy may be characterized by inattentiveness, delirium, and profound disorientation to person/place/time. Although horizontal nystagmus is the most common ocular finding, vertical nystagmus may also occur."
+    ],
+    "response": {
+        "content": "<final_result>Thiamine (Vitamin B1) deficiency mediates the conversion of pyruvate to acetyl-CoA in the mitochondria, a critical step in glucose metabolism.</final_result>\n\nExplanation:\nThe patient's presentation with severe retrograde memory loss, confusion, and confabulation, along with horizontal nystagmus, bilateral pretibial pitting edema, and perioral erythema, is suggestive of Wernicke-Korsakoff syndrome, a condition commonly associated with chronic alcoholism and thiamine (vitamin B1) deficiency. The normal CT studies do not rule out this diagnosis, as the syndrome can present with or without radiological changes. Thiamine is a coenzyme for several enzymes, including pyruvate dehydrogenase, which is crucial for the metabolism of glucose. The conversion of pyruvate to acetyl-CoA is a key step in the Krebs cycle, and without adequate thiamine, this process is impaired, leading to neurological symptoms due to energy deficiency in the brain. The administration of thiamine is essential for the treatment of Wernicke-Korsakoff syndrome to prevent further neurological damage and to potentially reverse some of the symptoms.",
+        "refusal": null,
+        "role": "assistant",
+        "audio": null,
+        "function_call": null,
+        "tool_calls": []
+    }
+}
