@@ -23,7 +23,7 @@
 - [Prompt format](#-Prompt-format)
   - [System prompt](#System-prompt)
   - [User prompt for multiple-choice QA](#User-prompt-for-multiple-choice-QA)
-  - [User prompt for open-ended QA](#User-prompt-for-open-ended QA)
+  - [User prompt for open-ended QA](#User-prompt-for-open-ended-QA)
   - [User prompt for cache-and-prune memory bank mechanism](#User-prompt-for-cache-and-prune-memory-bank-mechanism)
 - [Toolkit description](#-Toolkit-description)
 - [Dataset description](#-Dataset-description)
@@ -65,6 +65,10 @@ Then, the most important part is to install/compile vLLM:
 - `pip install --editable vllm-0.17.0 --no-cache-dir`
 
 Then, the vLLM will be compiled from source and installed. Other vLLM versions (e.g., 0.6.3), can also be compiled in this way.
+<details>
+<summary>Running demonstration (left tmux serves the model, the other tmux runs the Python/Shell script)</summary>
+<a href="https://www.sciencedirect.com/science/article/pii/S1386505626000791"> <img src="figures/demonstration.jpg"></a>
+</details>
 
 <details>
 <summary>To set up the Transformers and Triton saving path, run the following commands in your terminal:</summary>
