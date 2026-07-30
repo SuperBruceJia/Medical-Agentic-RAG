@@ -89,7 +89,7 @@ We use a two-stage retrieval pipeline:
 1. **Document retrieval:** SPECTER performs coarse-grained semantic search over each evidence source and retrieves the top-K candidate documents.
 2. **Evidence reranking:** gte-Qwen2-7B-instruct computes fine-grained query–document similarity and selects the top-R most relevant documents for downstream evidence grounding and medical reasoning.
 
-By default, the system retrieves 32 candidates from each of the six sources, producing 192 candidates in total, and reranks them to retain the 32 most relevant documents. This multi-source design provides complementary evidence from biomedical literature, clinical studies, textbooks, case reports, and general medical knowledge.
+By default, the system retrieves $32$ candidates from each of the six sources, producing $192$ candidates in total, and reranks them to retain the $32$ most relevant documents. This multi-source design provides complementary evidence from biomedical literature, clinical studies, textbooks, case reports, and general medical knowledge.
 
 ## Retrieval
 The retrieval module identifies clinically relevant evidence from **six medical and scientific sources**:
