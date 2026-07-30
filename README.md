@@ -86,8 +86,8 @@ Please change `/projectnb/vkolagrp/` to your own path. After running the command
 # 🚀 Quick start
 We use a two-stage retrieval pipeline:
 
-1. **Document retrieval:** $\texttt{SPECTER}$ performs coarse-grained semantic search over each evidence source and retrieves the top-$K$ candidate documents.
-2. **Evidence reranking:** $\texttt{gte-Qwen2-7B-instruct}$ computes fine-grained query–document similarity and selects the top-$R$ most relevant documents for downstream evidence grounding and medical reasoning.
+1. **Document retrieval:** SPECTER performs coarse-grained semantic search over each evidence source and retrieves the top-K candidate documents.
+2. **Evidence reranking:** gte-Qwen2-7B-instruct computes fine-grained query–document similarity and selects the top-R most relevant documents for downstream evidence grounding and medical reasoning.
 
 By default, the system retrieves 32 candidates from each of the six sources, producing 192 candidates in total, and reranks them to retain the 32 most relevant documents. This multi-source design provides complementary evidence from biomedical literature, clinical studies, textbooks, case reports, and general medical knowledge.
 
@@ -237,7 +237,7 @@ Review your answer and return the best option term with the option capital withi
 ```
 
 # 🧰 Toolkit description
-we designed **five specialized tools** to serve as the diagnostic aid kit within our AI agent. For question interpretation, the agent uses $\texttt{perform_comparison}$ to handle multiple choice tasks and $\texttt{generate_options}$ for open-ended scenarios, enabling flexible reasoning formats. In particular, $\texttt{generate_options}$ is tailored for scenarios lacking predefined choices, enabling the agent to propose plausible answer candidates from the contextual details of the case. Additionally, the $\texttt{enable_search}$ tool determines whether external evidence is necessary to support a diagnosis. To facilitate evidence retrieval and interpretation, $\texttt{relevance_analysis}$ evaluates the semantic alignment between the patient’s case and retrieved documents, while $\texttt{locate_evidence}$ identifies and grounds specific articles most pertinent to the diagnosis.
+we designed **five specialized tools** to serve as the diagnostic aid kit within our AI agent. For question interpretation, the agent uses **perform_comparison** to handle multiple choice tasks and **generate_options** for open-ended scenarios, enabling flexible reasoning formats. In particular, **generate_options** is tailored for scenarios lacking predefined choices, enabling the agent to propose plausible answer candidates from the contextual details of the case. Additionally, the **enable_search** tool determines whether external evidence is necessary to support a diagnosis. To facilitate evidence retrieval and interpretation, **relevance_analysis** evaluates the semantic alignment between the patient’s case and retrieved documents, while **locate_evidence** identifies and grounds specific articles most pertinent to the diagnosis.
 <a href="https://www.sciencedirect.com/science/article/pii/S1386505626000791"> <img src="figures/Toolkit.jpg"></a> 
 <a href="https://www.sciencedirect.com/science/article/pii/S1386505626000791"> <img src="figures/Tool-Description-Table.jpg"></a> 
 
@@ -259,7 +259,7 @@ We manually evaluated the **accuracy** of all models, including BioMistral (7B),
 <a href="https://www.sciencedirect.com/science/article/pii/S1386505626000791"> <img src="figures/MCQA-Performance.jpg"></a> 
 
 ## Open-ended QA performance
-We manually evaluated the performance of all models, including BioMistral (7B), OpenBioLLM (8B and 70B), UltraMedical (8B and 70B), and PodGPT (70B), using three embedding-based metrics: **BERTScore F1** computed with $\texttt{deberta-xlarge-mnli}$, **similarity scores** from $\texttt{SFR-Embedding-2_R}$, and **similarity scores** from $\texttt{gte-Qwen2-7B-instruct}$ models.
+We manually evaluated the performance of all models, including BioMistral (7B), OpenBioLLM (8B and 70B), UltraMedical (8B and 70B), and PodGPT (70B), using three embedding-based metrics: **BERTScore F1** computed with deberta-xlarge-mnli, **similarity scores** from SFR-Embedding-2_R, and **similarity scores** from gte-Qwen2-7B-instruct models.
 We provide evaluation code [here](./evaluation-open-ended-QA).
 <a href="https://www.sciencedirect.com/science/article/pii/S1386505626000791"> <img src="figures/Open-ended-QA-Performance.jpg"></a> 
 
@@ -275,7 +275,7 @@ We compared performance with and without tool access to evaluate the impact of i
 For real-world deployment, please refer to the [vLLM Distributed Inference and Serving](https://docs.vllm.ai/en/latest/serving/distributed_serving.html) and [OpenAI Compatible Server](https://docs.vllm.ai/en/latest/serving/openai_compatible_server.html). We provide a deployment script [here](https://github.com/vkola-lab/PodGPT/blob/main/scripts/deployment.py).
 
 > [!NOTE]
-> At the time, the vLLM version we were using was `0.6.3` to serve the $\texttt{Qwen2.5 72B}$ model. Please check [this version](https://github.com/vllm-project/vllm/releases/tag/v0.6.3).
+> At the time, the vLLM version we were using was `0.6.3` to serve the Qwen2.5 72B model. Please check [this version](https://github.com/vllm-project/vllm/releases/tag/v0.6.3).
 
 vLLM can be deployed as a server that implements the OpenAI API protocol. This allows vLLM to be used as a drop-in replacement for applications using OpenAI API. By default, it starts the server at `http://localhost:8000`.
 ```shell
