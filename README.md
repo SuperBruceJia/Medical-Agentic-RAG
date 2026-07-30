@@ -413,8 +413,15 @@ At the root of the project, you will see:
 │   ├── MedQA
 │   ├── PubMedQA
 │   └── USMLE
-├── chat_template
-│   └── tool_chat_template_llama3.1_json.jinja
+├── evaluation-open-ended-QA
+│   ├── bert_score.py
+│   ├── GTE-embedding-Model.py
+│   └── SFR-embedding-Model.py
+├── results
+│   ├── Ablation-study
+│   ├── Multiple-choice-QA
+│   ├── Open-ended-QA
+│   └── Qwen3-models-for-rebuttal
 └── utils
     ├── answer_extraction.py
     ├── benchmark_utils.py
