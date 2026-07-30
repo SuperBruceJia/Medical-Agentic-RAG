@@ -368,7 +368,7 @@ VLLM_RPC_TIMEOUT=10000 vllm serve meta-llama/Llama-3.3-70B-Instruct \
     --lora-modules adapter=Llama-3.3-70B-Instruct-2048/checkpoint-18640
 ```
 
-# 🧐Algorithm
+# 🧐 Algorithm
 Given a patient’s background and clinical question, the AI agent dynamically determines whether external evidence is required and autonomously invokes the appropriate tools.
 
 When evidence retrieval is enabled, the system:
