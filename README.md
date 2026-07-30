@@ -372,8 +372,8 @@ VLLM_RPC_TIMEOUT=10000 vllm serve meta-llama/Llama-3.3-70B-Instruct \
 Given a patient’s background and clinical question, the AI agent dynamically determines whether external evidence is required and autonomously invokes the appropriate tools.
 
 When evidence retrieval is enabled, the system:
-1. Retrieves the top-$K$ candidate documents from the medical evidence database.
-2. Reranks the candidates and selects the top-$R$ most relevant documents.
+1. Retrieves the top-K candidate documents from the medical evidence database.
+2. Reranks the candidates and selects the top-R most relevant documents.
 3. Processes the reranked documents incrementally in batches.
 4. Identifies and grounds relevant evidence from each batch.
 5. Stores useful evidence in a **cache-and-prune memory bank** while removing irrelevant information from the active context.
